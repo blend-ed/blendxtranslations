@@ -190,6 +190,22 @@ msgstr ""
 "Ссылка действует %(days)s дн. Если будет отправлена новая, эта перестанет "
 "работать."
 
+#. Translators: %(date)s is the trial's last day ("31 Dec 2026").
+msgid "Your Blend-ed trial ends on %(date)s"
+msgstr "Ваш пробный период Blend-ed заканчивается %(date)s"
+
+#. Translators: %(name)s is a first name, %(organisation)s the organisation's
+#. name, %(date)s the trial's last
+#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+msgid ""
+"Hi %(name)s,\n"
+"\n"
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+msgstr ""
+"Здравствуйте, %(name)s!\n"
+"\n"
+"Пробный период Blend-ed для %(organisation)s заканчивается %(date)s. После этого ваша команда и слушатели не смогут войти, а курсы, программы и потоки организации будут удалены с %(deletes)s. Обратитесь в Blend-ed, чтобы перейти на платный тариф и сохранить всё."
+
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
 #. take a time zone from).
@@ -280,6 +296,18 @@ msgid ""
 msgstr ""
 "Вы давно не открывали свои курсы. Несколько минут сегодня помогут не "
 "отстать, а ваш прогресс ждёт вас."
+
+#. Translators: {course} is the Course's title.
+msgid "Publish requested for {course}"
+msgstr "Запрошена публикация курса {course}"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} finished their steps in {course} and asks you to set its modes and "
+"publish it."
+msgstr ""
+"{who} выполнил(а) свои шаги в курсе {course} и просит вас задать его форматы"
+" и опубликовать его."
 
 #. Translators: {who} is the person asking, {library} the library's title and
 #. {note} their own message.
@@ -474,12 +502,11 @@ msgstr ""
 msgid "Invoice %(invoice)s from %(seller)s"
 msgstr "Счёт %(invoice)s от %(seller)s"
 
-msgid "Claim your free place at %(seller)s"
+msgid "Claim your free seat at %(seller)s"
 msgstr "Получите бесплатное место в %(seller)s"
 
-msgid "A free place at %(seller)s was requested for this email address."
-msgstr ""
-"Для этого адреса электронной почты запрошено бесплатное место в %(seller)s."
+msgid "A free seat at %(seller)s was requested for this email address."
+msgstr "Для этого адреса эл. почты запрошено бесплатное место в %(seller)s."
 
 msgid ""
 "Sign in, or create an account, with this email address, then open the link "
@@ -494,8 +521,8 @@ msgstr ""
 "Ссылка действует до %(day)s. Если вы этого не запрашивали, проигнорируйте "
 "это письмо."
 
-msgid "Claim your place"
-msgstr "Получить место"
+msgid "Claim your seat"
+msgstr "Получите своё место"
 
 #. Translators: %(seats)s is a number of seats ("20 seats"); %(target)s a
 #. course and %(batch)s its intake.
@@ -1230,8 +1257,8 @@ msgstr "Дата занятия, на которую вы записаны, от
 msgid "Off the waitlist"
 msgstr "Из листа ожидания"
 
-msgid "A place freed and you are booked on a Session date."
-msgstr "Освободилось место, и вы записаны на дату занятия."
+msgid "A seat freed up and you are booked on a Session date."
+msgstr "Освободилось место, и вы забронированы на дату занятия."
 
 msgid "Instructor time off"
 msgstr "Нерабочее время преподавателя"
@@ -1366,6 +1393,16 @@ msgstr "Курс, созданный с помощью AI, готов"
 msgid ""
 "A course you generated with AI finished building and is ready to review."
 msgstr "Курс, созданный вами с помощью AI, готов к проверке."
+
+msgid "Publish requested"
+msgstr "Запрошена публикация"
+
+msgid ""
+"An author finished a course's steps and asks you to set its modes and "
+"publish it."
+msgstr ""
+"Автор выполнил шаги курса и просит вас задать его форматы и опубликовать "
+"его."
 
 msgid "A deadline moves"
 msgstr "Срок переносится"
@@ -2016,11 +2053,11 @@ msgstr "Здравствуйте, {{ full_name }}!"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
-"You have a place in %(course)s at {{ org_name }}. Open it any time from My "
+"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
 "learning."
 msgstr ""
-"У вас есть место на %(course)s в {{ org_name }}. Откройте его в любое время "
-"в разделе «Моё обучение»."
+"У вас есть место в курсе %(course)s в {{ org_name }}. Открывайте его в любое"
+" время в разделе «Моё обучение»."
 
 msgid "You got this email because you were enrolled in {{ course_name }}."
 msgstr "Вы получили это письмо, потому что вас записали на {{ course_name }}."
@@ -2183,19 +2220,19 @@ msgstr ""
 "Вы получили это письмо, потому что получаете оповещения об обращениях в "
 "поддержку в {{ org_name }}."
 
-msgid "Claim your place at {{ org_name }}"
-msgstr "Получите место в {{ org_name }}"
+msgid "Claim your seat at {{ org_name }}"
+msgstr "Получите своё место в {{ org_name }}"
 
-msgid "Your place is waiting:"
+msgid "Your seat is waiting:"
 msgstr "Ваше место ждёт вас:"
 
 #. Translators: %(address)s is the buyer's email address in bold.
 msgid ""
-"Sign in or create an account with %(address)s, then claim your place: it is "
+"Sign in or create an account with %(address)s, then claim your seat: it is "
 "for this address."
 msgstr ""
-"Войдите или создайте аккаунт с адресом %(address)s, затем получите место: "
-"оно предназначено для этого адреса."
+"Войдите или создайте учётную запись с адресом %(address)s, затем получите "
+"своё место: оно предназначено для этого адреса."
 
 msgid ""
 "This link works until {{ expires_on }}. If you didn't ask for this, ignore "
@@ -2205,7 +2242,7 @@ msgstr ""
 "проигнорируйте это письмо."
 
 msgid ""
-"You got this email because a place at {{ org_name }} was requested for {{ "
+"You got this email because a seat at {{ org_name }} was requested for {{ "
 "email_address }}."
 msgstr ""
 "Вы получили это письмо, потому что для {{ email_address }} было запрошено "
@@ -2263,7 +2300,7 @@ msgstr ""
 "регистрацию, чтобы открыть его."
 
 #. Translators: %(address)s is the enrolled email address in bold.
-msgid "Register with %(address)s: the place is for this address."
+msgid "Register with %(address)s: the seat is for this address."
 msgstr ""
 "Зарегистрируйтесь с адресом %(address)s: место предназначено для этого "
 "адреса."
@@ -2490,9 +2527,9 @@ msgid "Your access to %(title)s changed. Open the course to see what's new."
 msgstr ""
 "Ваш доступ к «%(title)s» изменился. Откройте курс, чтобы узнать, что нового."
 
-msgid "You have a place in %(title)s. Open it from My learning."
+msgid "You have a seat in %(title)s. Open it from My learning."
 msgstr ""
-"У вас есть место на «%(title)s». Откройте его в разделе «Моё обучение»."
+"У вас есть место в «%(title)s». Откройте его в разделе «Моё обучение»."
 
 msgid "Go to my program"
 msgstr "Перейти к программе"
@@ -2971,17 +3008,17 @@ msgid "{title}: your date is cancelled"
 msgstr "{title}: ваша дата отменена"
 
 msgid ""
-"The date of {title} you had a place on is cancelled. You can book another "
+"The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 msgstr ""
-"Дата занятия «{title}», на которую у вас было место, отменена. Вы можете "
+"Дата «{title}», на которую у вас было место, отменена. Вы можете "
 "забронировать другую дату."
 
-msgid "{title}: you have a place"
+msgid "{title}: you have a seat"
 msgstr "{title}: у вас есть место"
 
-msgid "A place freed on {title} and you are booked for {when}."
-msgstr "Освободилось место на {title}, и вы записаны на {when}."
+msgid "A seat freed up on {title} and you are booked for {when}."
+msgstr "Освободилось место в «{title}», и вы забронированы на {when}."
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.

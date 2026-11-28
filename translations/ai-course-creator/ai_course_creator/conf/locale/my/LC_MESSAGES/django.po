@@ -107,6 +107,9 @@ msgstr "'key' လိုအပ်ပါသည်။"
 msgid "The '{key}' field is read-only."
 msgstr "'{key}' အကွက်သည် ဖတ်ရန်သာ ဖြစ်ပါသည်။"
 
+msgid "Your organisation's trial has ended."
+msgstr "သင့်အဖွဲ့အစည်း၏ စမ်းသပ်မှု ပြီးဆုံးသွားပါပြီ။"
+
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr ""

@@ -973,6 +973,7 @@
   "v5.course.overview.openAnnouncement": "Apri annuncio",
   "v5.course.overview.openTitle": "Apri {title}",
   "v5.course.overview.opensOnBody": "Le sezioni si aprono man mano che il corso procede.",
+  "v5.course.overview.opensOnTabBody": "Questa pagina si apre insieme al corso.",
   "v5.course.overview.opensOnTitle": "Il tuo corso si apre il {date}",
   "v5.course.overview.viewAll": "Vedi tutto",
   "v5.course.overview.viewGrades": "Visualizza i voti",

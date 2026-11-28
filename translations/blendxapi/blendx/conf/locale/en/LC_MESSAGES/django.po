@@ -178,6 +178,22 @@ msgstr ""
 "The link works for %(days)s days. If a new one is sent, this one stops "
 "working."
 
+#. Translators: %(date)s is the trial's last day ("31 Dec 2026").
+msgid "Your Blend-ed trial ends on %(date)s"
+msgstr "Your Blend-ed trial ends on %(date)s"
+
+#. Translators: %(name)s is a first name, %(organisation)s the organisation's
+#. name, %(date)s the trial's last
+#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+msgid ""
+"Hi %(name)s,\n"
+"\n"
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+msgstr ""
+"Hi %(name)s,\n"
+"\n"
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
 #. take a time zone from).
@@ -263,6 +279,18 @@ msgid ""
 msgstr ""
 "You haven't opened your courses for a while. A few minutes today keeps you "
 "on track, and your progress is waiting for you."
+
+#. Translators: {course} is the Course's title.
+msgid "Publish requested for {course}"
+msgstr "Publish requested for {course}"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} finished their steps in {course} and asks you to set its modes and "
+"publish it."
+msgstr ""
+"{who} finished their steps in {course} and asks you to set its modes and "
+"publish it."
 
 #. Translators: {who} is the person asking, {library} the library's title and
 #. {note} their own message.
@@ -451,11 +479,11 @@ msgstr ""
 msgid "Invoice %(invoice)s from %(seller)s"
 msgstr "Invoice %(invoice)s from %(seller)s"
 
-msgid "Claim your free place at %(seller)s"
-msgstr "Claim your free place at %(seller)s"
+msgid "Claim your free seat at %(seller)s"
+msgstr "Claim your free seat at %(seller)s"
 
-msgid "A free place at %(seller)s was requested for this email address."
-msgstr "A free place at %(seller)s was requested for this email address."
+msgid "A free seat at %(seller)s was requested for this email address."
+msgstr "A free seat at %(seller)s was requested for this email address."
 
 msgid ""
 "Sign in, or create an account, with this email address, then open the link "
@@ -469,8 +497,8 @@ msgid ""
 msgstr ""
 "The link works until %(day)s. If you didn't ask for this, ignore this email."
 
-msgid "Claim your place"
-msgstr "Claim your place"
+msgid "Claim your seat"
+msgstr "Claim your seat"
 
 #. Translators: %(seats)s is a number of seats ("20 seats"); %(target)s a
 #. course and %(batch)s its intake.
@@ -1197,8 +1225,8 @@ msgstr "A Session date you booked was cancelled."
 msgid "Off the waitlist"
 msgstr "Off the waitlist"
 
-msgid "A place freed and you are booked on a Session date."
-msgstr "A place freed and you are booked on a Session date."
+msgid "A seat freed up and you are booked on a Session date."
+msgstr "A seat freed up and you are booked on a Session date."
 
 msgid "Instructor time off"
 msgstr "Instructor time off"
@@ -1332,6 +1360,16 @@ msgid ""
 "A course you generated with AI finished building and is ready to review."
 msgstr ""
 "A course you generated with AI finished building and is ready to review."
+
+msgid "Publish requested"
+msgstr "Publish requested"
+
+msgid ""
+"An author finished a course's steps and asks you to set its modes and "
+"publish it."
+msgstr ""
+"An author finished a course's steps and asks you to set its modes and "
+"publish it."
 
 msgid "A deadline moves"
 msgstr "A deadline moves"
@@ -1975,10 +2013,10 @@ msgstr "Hi {{ full_name }},"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
-"You have a place in %(course)s at {{ org_name }}. Open it any time from My "
+"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
 "learning."
 msgstr ""
-"You have a place in %(course)s at {{ org_name }}. Open it any time from My "
+"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
 "learning."
 
 msgid "You got this email because you were enrolled in {{ course_name }}."
@@ -2138,18 +2176,18 @@ msgid ""
 msgstr ""
 "You got this email because you get support ticket alerts at {{ org_name }}."
 
-msgid "Claim your place at {{ org_name }}"
-msgstr "Claim your place at {{ org_name }}"
+msgid "Claim your seat at {{ org_name }}"
+msgstr "Claim your seat at {{ org_name }}"
 
-msgid "Your place is waiting:"
-msgstr "Your place is waiting:"
+msgid "Your seat is waiting:"
+msgstr "Your seat is waiting:"
 
 #. Translators: %(address)s is the buyer's email address in bold.
 msgid ""
-"Sign in or create an account with %(address)s, then claim your place: it is "
+"Sign in or create an account with %(address)s, then claim your seat: it is "
 "for this address."
 msgstr ""
-"Sign in or create an account with %(address)s, then claim your place: it is "
+"Sign in or create an account with %(address)s, then claim your seat: it is "
 "for this address."
 
 msgid ""
@@ -2160,10 +2198,10 @@ msgstr ""
 "this email."
 
 msgid ""
-"You got this email because a place at {{ org_name }} was requested for {{ "
+"You got this email because a seat at {{ org_name }} was requested for {{ "
 "email_address }}."
 msgstr ""
-"You got this email because a place at {{ org_name }} was requested for {{ "
+"You got this email because a seat at {{ org_name }} was requested for {{ "
 "email_address }}."
 
 msgid "Thanks for your purchase"
@@ -2216,8 +2254,8 @@ msgstr ""
 "your registration to open it."
 
 #. Translators: %(address)s is the enrolled email address in bold.
-msgid "Register with %(address)s: the place is for this address."
-msgstr "Register with %(address)s: the place is for this address."
+msgid "Register with %(address)s: the seat is for this address."
+msgstr "Register with %(address)s: the seat is for this address."
 
 msgid ""
 "You got this email because {{ org_name }} enrolled {{ email_address }}."
@@ -2431,8 +2469,8 @@ msgstr "You're enrolled in %(title)s"
 msgid "Your access to %(title)s changed. Open the course to see what's new."
 msgstr "Your access to %(title)s changed. Open the course to see what's new."
 
-msgid "You have a place in %(title)s. Open it from My learning."
-msgstr "You have a place in %(title)s. Open it from My learning."
+msgid "You have a seat in %(title)s. Open it from My learning."
+msgstr "You have a seat in %(title)s. Open it from My learning."
 
 msgid "Go to my program"
 msgstr "Go to my program"
@@ -2903,17 +2941,17 @@ msgid "{title}: your date is cancelled"
 msgstr "{title}: your date is cancelled"
 
 msgid ""
-"The date of {title} you had a place on is cancelled. You can book another "
+"The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 msgstr ""
-"The date of {title} you had a place on is cancelled. You can book another "
+"The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 
-msgid "{title}: you have a place"
-msgstr "{title}: you have a place"
+msgid "{title}: you have a seat"
+msgstr "{title}: you have a seat"
 
-msgid "A place freed on {title} and you are booked for {when}."
-msgstr "A place freed on {title} and you are booked for {when}."
+msgid "A seat freed up on {title} and you are booked for {when}."
+msgstr "A seat freed up on {title} and you are booked for {when}."
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.

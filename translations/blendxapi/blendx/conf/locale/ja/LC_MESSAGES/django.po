@@ -163,6 +163,22 @@ msgid ""
 "working."
 msgstr "このリンクは%(days)s日間有効です。新しいリンクが送信されると、このリンクは無効になります。"
 
+#. Translators: %(date)s is the trial's last day ("31 Dec 2026").
+msgid "Your Blend-ed trial ends on %(date)s"
+msgstr "Blend-ed のトライアルは %(date)s に終了します"
+
+#. Translators: %(name)s is a first name, %(organisation)s the organisation's
+#. name, %(date)s the trial's last
+#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+msgid ""
+"Hi %(name)s,\n"
+"\n"
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+msgstr ""
+"%(name)s様\n"
+"\n"
+"%(organisation)s の Blend-ed トライアルは %(date)s に終了します。その後はチームと学習者がサインインできなくなり、講座、プログラム、受講期は %(deletes)s に削除されます。すべてを残すには、Blend-ed に連絡してアップグレードしてください。"
+
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
 #. take a time zone from).
@@ -238,6 +254,16 @@ msgid ""
 "You haven't opened your courses for a while. A few minutes today keeps you "
 "on track, and your progress is waiting for you."
 msgstr "しばらく講座を開いていません。今日数分学習するだけで順調に進められます。進捗はそのまま残っています。"
+
+#. Translators: {course} is the Course's title.
+msgid "Publish requested for {course}"
+msgstr "{course} の公開が依頼されました"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} finished their steps in {course} and asks you to set its modes and "
+"publish it."
+msgstr "{who} が {course} の作業を完了し、講座モードの設定と公開を依頼しています。"
 
 #. Translators: {who} is the person asking, {library} the library's title and
 #. {note} their own message.
@@ -414,10 +440,10 @@ msgstr "このメールは、このアドレスが注文の請求先メールア
 msgid "Invoice %(invoice)s from %(seller)s"
 msgstr "%(seller)s からの請求書 %(invoice)s"
 
-msgid "Claim your free place at %(seller)s"
+msgid "Claim your free seat at %(seller)s"
 msgstr "%(seller)s の無償の受講枠を受け取る"
 
-msgid "A free place at %(seller)s was requested for this email address."
+msgid "A free seat at %(seller)s was requested for this email address."
 msgstr "このメールアドレスで %(seller)s の無償の受講枠がリクエストされました。"
 
 msgid ""
@@ -429,7 +455,7 @@ msgid ""
 "The link works until %(day)s. If you didn't ask for this, ignore this email."
 msgstr "このリンクは %(day)s まで有効です。お心当たりがない場合は、このメールを無視してください。"
 
-msgid "Claim your place"
+msgid "Claim your seat"
 msgstr "受講枠を受け取る"
 
 #. Translators: %(seats)s is a number of seats ("20 seats"); %(target)s a
@@ -1115,7 +1141,7 @@ msgstr "予約したセッションの日程がキャンセルされました。
 msgid "Off the waitlist"
 msgstr "キャンセル待ちから繰り上げ"
 
-msgid "A place freed and you are booked on a Session date."
+msgid "A seat freed up and you are booked on a Session date."
 msgstr "受講枠に空きが出たため、セッションの日程に予約されました。"
 
 msgid "Instructor time off"
@@ -1240,6 +1266,14 @@ msgstr "AI 生成講座の準備完了"
 msgid ""
 "A course you generated with AI finished building and is ready to review."
 msgstr "AI で生成した講座の作成が完了し、確認できるようになりました。"
+
+msgid "Publish requested"
+msgstr "公開の依頼"
+
+msgid ""
+"An author finished a course's steps and asks you to set its modes and "
+"publish it."
+msgstr "作成者が講座の作業を完了し、講座モードの設定と公開を依頼しています。"
 
 msgid "A deadline moves"
 msgstr "期限の変更"
@@ -1843,7 +1877,7 @@ msgstr "{{ full_name }}様"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
-"You have a place in %(course)s at {{ org_name }}. Open it any time from My "
+"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
 "learning."
 msgstr "{{ org_name }} の %(course)s の受講枠があります。マイ学習からいつでも開けます。"
 
@@ -1981,15 +2015,15 @@ msgid ""
 "You got this email because you get support ticket alerts at {{ org_name }}."
 msgstr "このメールは、{{ org_name }} のサポートチケット通知を受け取る設定になっているため送信されました。"
 
-msgid "Claim your place at {{ org_name }}"
+msgid "Claim your seat at {{ org_name }}"
 msgstr "{{ org_name }} の受講枠を受け取る"
 
-msgid "Your place is waiting:"
+msgid "Your seat is waiting:"
 msgstr "受講枠をご用意しています："
 
 #. Translators: %(address)s is the buyer's email address in bold.
 msgid ""
-"Sign in or create an account with %(address)s, then claim your place: it is "
+"Sign in or create an account with %(address)s, then claim your seat: it is "
 "for this address."
 msgstr "%(address)s でサインインまたはアカウントを作成してから、受講枠を受け取ってください。受講枠はこのアドレス宛てです。"
 
@@ -1999,7 +2033,7 @@ msgid ""
 msgstr "このリンクは {{ expires_on }} まで有効です。お心当たりがない場合は、このメールを無視してください。"
 
 msgid ""
-"You got this email because a place at {{ org_name }} was requested for {{ "
+"You got this email because a seat at {{ org_name }} was requested for {{ "
 "email_address }}."
 msgstr "このメールは、{{ email_address }} 宛てに {{ org_name }} の受講枠がリクエストされたため送信されました。"
 
@@ -2051,7 +2085,7 @@ msgstr ""
 "にあなたを受講登録しました。開くには登録を完了してください。"
 
 #. Translators: %(address)s is the enrolled email address in bold.
-msgid "Register with %(address)s: the place is for this address."
+msgid "Register with %(address)s: the seat is for this address."
 msgstr "%(address)s で登録してください。受講枠はこのアドレス宛てです。"
 
 msgid ""
@@ -2249,7 +2283,7 @@ msgstr "%(title)s に受講登録されました"
 msgid "Your access to %(title)s changed. Open the course to see what's new."
 msgstr "%(title)s へのアクセスが変更されました。講座を開いて変更点をご確認ください。"
 
-msgid "You have a place in %(title)s. Open it from My learning."
+msgid "You have a seat in %(title)s. Open it from My learning."
 msgstr "%(title)s の受講枠があります。マイ学習から開いてください。"
 
 msgid "Go to my program"
@@ -2698,14 +2732,14 @@ msgid "{title}: your date is cancelled"
 msgstr "{title}: 日程がキャンセルされました"
 
 msgid ""
-"The date of {title} you had a place on is cancelled. You can book another "
+"The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 msgstr "受講枠を予約していた {title} の日程がキャンセルされました。別の日程を予約できます。"
 
-msgid "{title}: you have a place"
+msgid "{title}: you have a seat"
 msgstr "{title}: 受講枠を確保しました"
 
-msgid "A place freed on {title} and you are booked for {when}."
+msgid "A seat freed up on {title} and you are booked for {when}."
 msgstr "{title} の受講枠に空きが出たため、{when} に予約されました。"
 
 #. Translators: {title} is the session's name; {count} how many hours until it

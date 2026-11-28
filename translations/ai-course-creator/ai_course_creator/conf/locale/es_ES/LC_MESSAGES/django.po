@@ -108,6 +108,9 @@ msgstr "Se requiere una 'key'."
 msgid "The '{key}' field is read-only."
 msgstr "El campo '{key}' es de solo lectura."
 
+msgid "Your organisation's trial has ended."
+msgstr "La prueba de su organización ha finalizado."
+
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr ""

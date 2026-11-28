@@ -187,6 +187,22 @@ msgstr ""
 "လင့်ခ်သည် %(days)s ရက် အလုပ်လုပ်ပါသည်။ အသစ်တစ်ခု ပို့ပါက ဤလင့်ခ် "
 "အလုပ်မလုပ်တော့ပါ။"
 
+#. Translators: %(date)s is the trial's last day ("31 Dec 2026").
+msgid "Your Blend-ed trial ends on %(date)s"
+msgstr "သင်၏ Blend-ed စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးပါမည်"
+
+#. Translators: %(name)s is a first name, %(organisation)s the organisation's
+#. name, %(date)s the trial's last
+#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+msgid ""
+"Hi %(name)s,\n"
+"\n"
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+msgstr ""
+"မင်္ဂလာပါ %(name)s၊\n"
+"\n"
+"%(organisation)s အတွက် Blend-ed စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးပါမည်။ ထို့နောက် သင့်အဖွဲ့နှင့် သင်ယူသူများ အကောင့်ဝင်၍ မရတော့ဘဲ ၎င်း၏ သင်တန်းများ၊ ပရိုဂရမ်များနှင့် အသုတ်များကို %(deletes)s မှစ၍ ဖျက်ပါမည်။ အဆင့်မြှင့်တင်ပြီး အားလုံးကို ဆက်ထားရန် Blend-ed ကို ဆက်သွယ်ပါ။"
+
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
 #. take a time zone from).
@@ -278,6 +294,18 @@ msgstr ""
 "သင့်သင်တန်းများကို မဖွင့်ရသည်မှာ ကြာပါပြီ။ ယနေ့ မိနစ်အနည်းငယ်က သင့်ကို "
 "လမ်းကြောင်းမှန်ပေါ်တွင် ထားပေးမည်ဖြစ်ပြီး သင့်တိုးတက်မှုက သင့်ကို "
 "စောင့်နေပါသည်။"
+
+#. Translators: {course} is the Course's title.
+msgid "Publish requested for {course}"
+msgstr "{course} အတွက် ထုတ်ဝေရန် တောင်းဆိုထားသည်"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} finished their steps in {course} and asks you to set its modes and "
+"publish it."
+msgstr ""
+"{who} သည် {course} ရှိ ၎င်းတို့၏ အဆင့်များကို ပြီးစီးပြီး ၎င်း၏ ပုံစံများကို"
+" သတ်မှတ်ကာ ထုတ်ဝေရန် သင့်ကို တောင်းဆိုထားပါသည်။"
 
 #. Translators: {who} is the person asking, {library} the library's title and
 #. {note} their own message.
@@ -469,12 +497,12 @@ msgstr ""
 msgid "Invoice %(invoice)s from %(seller)s"
 msgstr "%(seller)s မှ ငွေတောင်းခံလွှာ %(invoice)s"
 
-msgid "Claim your free place at %(seller)s"
-msgstr "%(seller)s တွင် သင့်အခမဲ့နေရာကို ရယူပါ"
+msgid "Claim your free seat at %(seller)s"
+msgstr "%(seller)s တွင် သင်၏ အခမဲ့ နေရာကို ရယူပါ"
 
-msgid "A free place at %(seller)s was requested for this email address."
+msgid "A free seat at %(seller)s was requested for this email address."
 msgstr ""
-"ဤအီးမေးလ်လိပ်စာအတွက် %(seller)s တွင် အခမဲ့နေရာတစ်ခု တောင်းဆိုထားပါသည်။"
+"ဤအီးမေးလ်လိပ်စာအတွက် %(seller)s တွင် အခမဲ့ နေရာတစ်ခု တောင်းဆိုထားပါသည်။"
 
 msgid ""
 "Sign in, or create an account, with this email address, then open the link "
@@ -489,8 +517,8 @@ msgstr ""
 "လင့်ခ်သည် %(day)s အထိ အလုပ်လုပ်ပါသည်။ ဤအရာကို သင်မတောင်းဆိုခဲ့ပါက "
 "ဤအီးမေးလ်ကို လျစ်လျူရှုပါ။"
 
-msgid "Claim your place"
-msgstr "သင့်နေရာကို ရယူပါ"
+msgid "Claim your seat"
+msgstr "သင်၏ နေရာကို ရယူပါ"
 
 #. Translators: %(seats)s is a number of seats ("20 seats"); %(target)s a
 #. course and %(batch)s its intake.
@@ -1241,10 +1269,10 @@ msgstr "သင်ကြိုတင်စာရင်းသွင်းထား
 msgid "Off the waitlist"
 msgstr "စောင့်ဆိုင်းစာရင်းမှ ထွက်ပြီး"
 
-msgid "A place freed and you are booked on a Session date."
+msgid "A seat freed up and you are booked on a Session date."
 msgstr ""
-"နေရာတစ်ခု လွတ်သွားပြီး သင့်ကို စာသင်ချိန်ရက်စွဲတစ်ခုတွင် "
-"ကြိုတင်စာရင်းသွင်းပေးထားပါသည်။"
+"နေရာတစ်ခု လွတ်လာသဖြင့် စာသင်ချိန် ရက်စွဲတစ်ခုတွင် သင့်ကို "
+"ကြိုတင်စာရင်းသွင်းပေးပြီးပါပြီ။"
 
 msgid "Instructor time off"
 msgstr "နည်းပြ အားလပ်ချိန်"
@@ -1387,6 +1415,16 @@ msgid ""
 msgstr ""
 "AI ဖြင့် သင်ဖန်တီးထားသော သင်တန်းတစ်ခု တည်ဆောက်ပြီးစီး၍ ပြန်လည်စစ်ဆေးရန် "
 "အသင့်ဖြစ်ပါပြီ။"
+
+msgid "Publish requested"
+msgstr "ထုတ်ဝေရန် တောင်းဆိုထားသည်"
+
+msgid ""
+"An author finished a course's steps and asks you to set its modes and "
+"publish it."
+msgstr ""
+"ရေးသားသူတစ်ဦးက သင်တန်းတစ်ခု၏ အဆင့်များကို ပြီးစီးပြီး ၎င်း၏ ပုံစံများကို "
+"သတ်မှတ်ကာ ထုတ်ဝေရန် သင့်ကို တောင်းဆိုထားပါသည်။"
 
 msgid "A deadline moves"
 msgstr "နောက်ဆုံးရက် ရွှေ့သည့်အခါ"
@@ -2041,11 +2079,11 @@ msgstr "မင်္ဂလာပါ {{ full_name }}၊"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
-"You have a place in %(course)s at {{ org_name }}. Open it any time from My "
+"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
 "learning."
 msgstr ""
-"{{ org_name }} ရှိ %(course)s တွင် သင့်နေရာ ရှိပါသည်။ ကျွန်ုပ်၏ သင်ယူမှုမှ "
-"အချိန်မရွေး ဖွင့်နိုင်ပါသည်။"
+"{{ org_name }} ရှိ %(course)s တွင် သင့်အတွက် နေရာ ရှိပါသည်။ ကျွန်ုပ်၏ "
+"သင်ယူမှုမှ အချိန်မရွေး ဖွင့်ပါ။"
 
 msgid "You got this email because you were enrolled in {{ course_name }}."
 msgstr ""
@@ -2217,19 +2255,19 @@ msgstr ""
 "{{ org_name }} တွင် အကူအညီ တီကတ် သတိပေးချက်များကို သင်လက်ခံရရှိသောကြောင့် "
 "ဤအီးမေးလ်ကို သင်ရရှိခြင်း ဖြစ်ပါသည်။"
 
-msgid "Claim your place at {{ org_name }}"
-msgstr "{{ org_name }} တွင် သင့်နေရာကို ရယူပါ"
+msgid "Claim your seat at {{ org_name }}"
+msgstr "{{ org_name }} တွင် သင်၏ နေရာကို ရယူပါ"
 
-msgid "Your place is waiting:"
-msgstr "သင့်နေရာ စောင့်နေပါသည်-"
+msgid "Your seat is waiting:"
+msgstr "သင်၏ နေရာ စောင့်နေပါသည်-"
 
 #. Translators: %(address)s is the buyer's email address in bold.
 msgid ""
-"Sign in or create an account with %(address)s, then claim your place: it is "
+"Sign in or create an account with %(address)s, then claim your seat: it is "
 "for this address."
 msgstr ""
-"%(address)s ဖြင့် အကောင့်ဝင်ပါ သို့မဟုတ် အကောင့်ဖန်တီးပါ၊ ထို့နောက် "
-"သင့်နေရာကို ရယူပါ- ၎င်းသည် ဤလိပ်စာအတွက် ဖြစ်ပါသည်။"
+"%(address)s ဖြင့် အကောင့်ဝင်ပါ သို့မဟုတ် အကောင့်တစ်ခု ဖန်တီးပြီး သင်၏ "
+"နေရာကို ရယူပါ- ၎င်းသည် ဤလိပ်စာအတွက် ဖြစ်ပါသည်။"
 
 msgid ""
 "This link works until {{ expires_on }}. If you didn't ask for this, ignore "
@@ -2239,11 +2277,11 @@ msgstr ""
 "ဤအီးမေးလ်ကို လျစ်လျူရှုပါ။"
 
 msgid ""
-"You got this email because a place at {{ org_name }} was requested for {{ "
+"You got this email because a seat at {{ org_name }} was requested for {{ "
 "email_address }}."
 msgstr ""
 "{{ email_address }} အတွက် {{ org_name }} တွင် နေရာတစ်ခု "
-"တောင်းဆိုခဲ့သောကြောင့် ဤအီးမေးလ်ကို သင်ရရှိခြင်း ဖြစ်ပါသည်။"
+"တောင်းဆိုထားသောကြောင့် သင် ဤအီးမေးလ်ကို ရရှိခြင်း ဖြစ်ပါသည်။"
 
 msgid "Thanks for your purchase"
 msgstr "ဝယ်ယူသည့်အတွက် ကျေးဇူးတင်ပါသည်"
@@ -2296,7 +2334,7 @@ msgstr ""
 "စာရင်းသွင်းထားပါသည်။ ၎င်းကို ဖွင့်ရန် သင့်မှတ်ပုံတင်ခြင်းကို ပြီးဆုံးပါ။"
 
 #. Translators: %(address)s is the enrolled email address in bold.
-msgid "Register with %(address)s: the place is for this address."
+msgid "Register with %(address)s: the seat is for this address."
 msgstr "%(address)s ဖြင့် မှတ်ပုံတင်ပါ- နေရာသည် ဤလိပ်စာအတွက် ဖြစ်ပါသည်။"
 
 msgid ""
@@ -2534,8 +2572,10 @@ msgstr ""
 "%(title)s သို့ သင့်ဝင်ရောက်ခွင့် ပြောင်းလဲသွားပါသည်။ အသစ်များကို ကြည့်ရန် "
 "သင်တန်းကို ဖွင့်ပါ။"
 
-msgid "You have a place in %(title)s. Open it from My learning."
-msgstr "%(title)s တွင် သင့်နေရာ ရှိပါသည်။ ကျွန်ုပ်၏ သင်ယူမှုမှ ဖွင့်ပါ။"
+msgid "You have a seat in %(title)s. Open it from My learning."
+msgstr ""
+"%(title)s တွင် သင့်အတွက် နေရာ ရှိပါသည်။ ၎င်းကို ကျွန်ုပ်၏ သင်ယူမှုမှ "
+"ဖွင့်ပါ။"
 
 msgid "Go to my program"
 msgstr "ကျွန်ုပ်၏ ပရိုဂရမ်သို့ သွားရန်"
@@ -3019,19 +3059,19 @@ msgid "{title}: your date is cancelled"
 msgstr "{title}- သင့်ရက်စွဲကို ပယ်ဖျက်လိုက်ပါပြီ"
 
 msgid ""
-"The date of {title} you had a place on is cancelled. You can book another "
+"The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 msgstr ""
-"သင်နေရာရရှိထားသော {title} ၏ ရက်စွဲကို ပယ်ဖျက်လိုက်ပါသည်။ အခြားရက်စွဲတစ်ခုကို"
-" ကြိုတင်စာရင်းသွင်းနိုင်ပါသည်။"
+"သင် နေရာ ရယူထားသော {title} ၏ ရက်စွဲကို ပယ်ဖျက်လိုက်ပါပြီ။ "
+"အခြားရက်စွဲတစ်ခုကို ကြိုတင်စာရင်းသွင်းနိုင်ပါသည်။"
 
-msgid "{title}: you have a place"
-msgstr "{title}- သင့်နေရာ ရရှိပါပြီ"
+msgid "{title}: you have a seat"
+msgstr "{title}- သင့်အတွက် နေရာ ရှိပါသည်"
 
-msgid "A place freed on {title} and you are booked for {when}."
+msgid "A seat freed up on {title} and you are booked for {when}."
 msgstr ""
-"{title} တွင် နေရာတစ်ခု လွတ်သွားပြီး သင့်ကို {when} အတွက် "
-"ကြိုတင်စာရင်းသွင်းပေးထားပါသည်။"
+"{title} တွင် နေရာတစ်ခု လွတ်လာသဖြင့် {when} အတွက် သင့်ကို "
+"ကြိုတင်စာရင်းသွင်းပေးပြီးပါပြီ။"
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.

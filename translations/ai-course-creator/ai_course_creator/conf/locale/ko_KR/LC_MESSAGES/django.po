@@ -95,6 +95,9 @@ msgstr "'key'가 필요합니다."
 msgid "The '{key}' field is read-only."
 msgstr "'{key}' 필드는 읽기 전용입니다."
 
+msgid "Your organisation's trial has ended."
+msgstr "소속 조직의 체험이 종료되었습니다."
+
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr "조직에서 직원용 AI가 꺼져 있습니다. Blend-ed에 문의하세요."

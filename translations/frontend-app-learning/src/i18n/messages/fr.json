@@ -973,6 +973,7 @@
   "v5.course.overview.openAnnouncement": "Ouvrir l’annonce",
   "v5.course.overview.openTitle": "Ouvrir {title}",
   "v5.course.overview.opensOnBody": "Les sections s’ouvrent au fil du cours.",
+  "v5.course.overview.opensOnTabBody": "Cette page s’ouvre avec le cours.",
   "v5.course.overview.opensOnTitle": "Votre cours ouvre le {date}",
   "v5.course.overview.viewAll": "Tout voir",
   "v5.course.overview.viewGrades": "Voir les notes",
