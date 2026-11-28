@@ -163,6 +163,22 @@ msgid ""
 "working."
 msgstr "此链接在 %(days)s 天内有效。如果发送了新链接，此链接将失效。"
 
+#. Translators: %(date)s is the trial's last day ("31 Dec 2026").
+msgid "Your Blend-ed trial ends on %(date)s"
+msgstr "您的 Blend-ed 试用将于 %(date)s 结束"
+
+#. Translators: %(name)s is a first name, %(organisation)s the organisation's
+#. name, %(date)s the trial's last
+#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+msgid ""
+"Hi %(name)s,\n"
+"\n"
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+msgstr ""
+"%(name)s，您好：\n"
+"\n"
+"%(organisation)s 的 Blend-ed 试用将于 %(date)s 结束。此后，您的团队和学员将无法登录，其课程、项目和班期将于 %(deletes)s 起删除。请联系 Blend-ed 升级以保留所有内容。"
+
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
 #. take a time zone from).
@@ -234,6 +250,16 @@ msgid ""
 "You haven't opened your courses for a while. A few minutes today keeps you "
 "on track, and your progress is waiting for you."
 msgstr "您已有一段时间没有打开课程了。今天花几分钟就能保持进度，您的学习进度正在等着您。"
+
+#. Translators: {course} is the Course's title.
+msgid "Publish requested for {course}"
+msgstr "已申请发布 {course}"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} finished their steps in {course} and asks you to set its modes and "
+"publish it."
+msgstr "{who} 已完成 {course} 中的步骤，请您设置其课程模式并发布。"
 
 #. Translators: {who} is the person asking, {library} the library's title and
 #. {note} their own message.
@@ -405,11 +431,11 @@ msgstr "您收到此邮件，是因为此地址是该订单的账单电子邮件
 msgid "Invoice %(invoice)s from %(seller)s"
 msgstr "来自 %(seller)s 的发票 %(invoice)s"
 
-msgid "Claim your free place at %(seller)s"
-msgstr "领取您在 %(seller)s 的免费名额"
+msgid "Claim your free seat at %(seller)s"
+msgstr "领取您在 %(seller)s 的免费席位"
 
-msgid "A free place at %(seller)s was requested for this email address."
-msgstr "此电子邮件地址已申请 %(seller)s 的一个免费名额。"
+msgid "A free seat at %(seller)s was requested for this email address."
+msgstr "已为此电子邮件地址申请 %(seller)s 的免费席位。"
 
 msgid ""
 "Sign in, or create an account, with this email address, then open the link "
@@ -420,8 +446,8 @@ msgid ""
 "The link works until %(day)s. If you didn't ask for this, ignore this email."
 msgstr "此链接在 %(day)s 之前有效。如果这不是您的请求，请忽略此邮件。"
 
-msgid "Claim your place"
-msgstr "领取您的名额"
+msgid "Claim your seat"
+msgstr "领取您的席位"
 
 #. Translators: %(seats)s is a number of seats ("20 seats"); %(target)s a
 #. course and %(batch)s its intake.
@@ -1101,8 +1127,8 @@ msgstr "您预约的一个课堂日期已取消。"
 msgid "Off the waitlist"
 msgstr "已移出候补名单"
 
-msgid "A place freed and you are booked on a Session date."
-msgstr "有名额空出，您已被预约到一个课堂日期。"
+msgid "A seat freed up and you are booked on a Session date."
+msgstr "有席位空出，您已被预约到一个课堂日期。"
 
 msgid "Instructor time off"
 msgstr "讲师休假"
@@ -1226,6 +1252,14 @@ msgstr "AI 生成的课程已就绪"
 msgid ""
 "A course you generated with AI finished building and is ready to review."
 msgstr "您用 AI 生成的课程已构建完成，可以进行审阅。"
+
+msgid "Publish requested"
+msgstr "已申请发布"
+
+msgid ""
+"An author finished a course's steps and asks you to set its modes and "
+"publish it."
+msgstr "一位作者已完成课程的步骤，请您设置其课程模式并发布。"
 
 msgid "A deadline moves"
 msgstr "截止日期变更"
@@ -1828,9 +1862,9 @@ msgstr "{{ full_name }}，您好："
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
-"You have a place in %(course)s at {{ org_name }}. Open it any time from My "
+"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
 "learning."
-msgstr "您已在 {{ org_name }} 获得 %(course)s 的名额。您可以随时从“我的学习”中打开。"
+msgstr "您在 {{ org_name }} 的 %(course)s 中拥有席位。可随时从“我的学习”中打开。"
 
 msgid "You got this email because you were enrolled in {{ course_name }}."
 msgstr "您收到此邮件，是因为您已报名 {{ course_name }}。"
@@ -1960,17 +1994,17 @@ msgid ""
 "You got this email because you get support ticket alerts at {{ org_name }}."
 msgstr "您收到此邮件，是因为您在 {{ org_name }} 接收支持工单提醒。"
 
-msgid "Claim your place at {{ org_name }}"
-msgstr "领取您在 {{ org_name }} 的名额"
+msgid "Claim your seat at {{ org_name }}"
+msgstr "领取您在 {{ org_name }} 的席位"
 
-msgid "Your place is waiting:"
-msgstr "您的名额已为您保留："
+msgid "Your seat is waiting:"
+msgstr "您的席位已为您保留："
 
 #. Translators: %(address)s is the buyer's email address in bold.
 msgid ""
-"Sign in or create an account with %(address)s, then claim your place: it is "
+"Sign in or create an account with %(address)s, then claim your seat: it is "
 "for this address."
-msgstr "请使用 %(address)s 登录或创建账户，然后领取您的名额：该名额仅限此地址。"
+msgstr "请使用 %(address)s 登录或创建账户，然后领取您的席位：该席位专属于此地址。"
 
 msgid ""
 "This link works until {{ expires_on }}. If you didn't ask for this, ignore "
@@ -1978,9 +2012,9 @@ msgid ""
 msgstr "此链接在 {{ expires_on }} 之前有效。如果这不是您的请求，请忽略此邮件。"
 
 msgid ""
-"You got this email because a place at {{ org_name }} was requested for {{ "
+"You got this email because a seat at {{ org_name }} was requested for {{ "
 "email_address }}."
-msgstr "您收到此邮件，是因为有人为 {{ email_address }} 申请了 {{ org_name }} 的名额。"
+msgstr "您收到此邮件，是因为有人为 {{ email_address }} 申请了 {{ org_name }} 的席位。"
 
 msgid "Thanks for your purchase"
 msgstr "感谢您的购买"
@@ -2024,8 +2058,8 @@ msgid ""
 msgstr "{{ org_name }} 已为您报名 {{ platform_name }} 上的 %(name)s。请完成注册以打开。"
 
 #. Translators: %(address)s is the enrolled email address in bold.
-msgid "Register with %(address)s: the place is for this address."
-msgstr "请使用 %(address)s 注册：该名额仅限此地址。"
+msgid "Register with %(address)s: the seat is for this address."
+msgstr "请使用 %(address)s 注册：该席位专属于此地址。"
 
 msgid ""
 "You got this email because {{ org_name }} enrolled {{ email_address }}."
@@ -2213,8 +2247,8 @@ msgstr "您已报名 %(title)s"
 msgid "Your access to %(title)s changed. Open the course to see what's new."
 msgstr "您对 %(title)s 的访问权限已更改。打开课程查看新内容。"
 
-msgid "You have a place in %(title)s. Open it from My learning."
-msgstr "您已获得 %(title)s 的名额。请从“我的学习”中打开。"
+msgid "You have a seat in %(title)s. Open it from My learning."
+msgstr "您在 %(title)s 中拥有席位。请从“我的学习”中打开。"
 
 msgid "Go to my program"
 msgstr "前往我的项目"
@@ -2651,15 +2685,15 @@ msgid "{title}: your date is cancelled"
 msgstr "{title}：您的日期已取消"
 
 msgid ""
-"The date of {title} you had a place on is cancelled. You can book another "
+"The date of {title} you had a seat on is cancelled. You can book another "
 "date."
-msgstr "您已预约名额的 {title} 日期已取消。您可以预约其他日期。"
+msgstr "您在 {title} 中拥有席位的日期已取消。您可以预约其他日期。"
 
-msgid "{title}: you have a place"
-msgstr "{title}：您已获得名额"
+msgid "{title}: you have a seat"
+msgstr "{title}：您已拥有席位"
 
-msgid "A place freed on {title} and you are booked for {when}."
-msgstr "{title} 有名额空出，您已被预约到 {when}。"
+msgid "A seat freed up on {title} and you are booked for {when}."
+msgstr "{title} 有席位空出，您已被预约到 {when}。"
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.

@@ -94,6 +94,9 @@ msgstr "必须提供“key”。"
 msgid "The '{key}' field is read-only."
 msgstr "“{key}”字段为只读。"
 
+msgid "Your organisation's trial has ended."
+msgstr "您组织的试用已结束。"
+
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr "您的组织已关闭职员 AI。请联系 Blend-ed。"

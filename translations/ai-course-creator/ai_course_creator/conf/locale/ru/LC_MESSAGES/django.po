@@ -105,6 +105,9 @@ msgstr "Требуется «key»."
 msgid "The '{key}' field is read-only."
 msgstr "Поле '{key}' доступно только для чтения."
 
+msgid "Your organisation's trial has ended."
+msgstr "Пробный период вашей организации закончился."
+
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr ""

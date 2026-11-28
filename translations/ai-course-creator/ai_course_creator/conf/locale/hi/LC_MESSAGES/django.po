@@ -106,6 +106,9 @@ msgstr "एक 'key' आवश्यक है।"
 msgid "The '{key}' field is read-only."
 msgstr "'{key}' फ़ील्ड केवल-पढ़ने योग्य है।"
 
+msgid "Your organisation's trial has ended."
+msgstr "आपके संगठन का परीक्षण समाप्त हो गया है।"
+
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr ""
