@@ -120,6 +120,14 @@ msgstr "Вход:"
 msgid "Your role at %(organisation)s"
 msgstr "Ваша роль в %(organisation)s"
 
+#. Translators: %(address)s is the web address where the organisation's people
+#. sign in.
+msgid "Hi %(name)s, your platform is ready at %(address)s."
+msgstr "Здравствуйте, %(name)s! Ваша платформа готова по адресу %(address)s."
+
+msgid "Hi, your platform is ready at %(address)s."
+msgstr "Здравствуйте! Ваша платформа готова по адресу %(address)s."
+
 #. Translators: %(address)s is the platform's web address.
 msgid ""
 "Hi %(name)s, your platform is live at %(address)s with your logo, colours "
@@ -149,6 +157,14 @@ msgstr ""
 
 msgid "%(organisation)s is ready"
 msgstr "Организация %(organisation)s готова"
+
+msgid ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
+msgstr ""
+"После входа мастер настройки поможет добавить логотип и цвета, а затем — "
+"создать первый курс, поток и команду. Это займёт около 30 минут."
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "

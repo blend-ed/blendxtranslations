@@ -116,6 +116,17 @@ msgstr "സൈൻ ഇൻ ചെയ്യുക:"
 msgid "Your role at %(organisation)s"
 msgstr "%(organisation)s-ലെ നിങ്ങളുടെ റോൾ"
 
+#. Translators: %(address)s is the web address where the organisation's people
+#. sign in.
+msgid "Hi %(name)s, your platform is ready at %(address)s."
+msgstr ""
+"നമസ്കാരം %(name)s, നിങ്ങളുടെ പ്ലാറ്റ്ഫോം %(address)s എന്ന വിലാസത്തിൽ "
+"തയ്യാറാണ്."
+
+msgid "Hi, your platform is ready at %(address)s."
+msgstr ""
+"നമസ്കാരം, നിങ്ങളുടെ പ്ലാറ്റ്ഫോം %(address)s എന്ന വിലാസത്തിൽ തയ്യാറാണ്."
+
 #. Translators: %(address)s is the platform's web address.
 msgid ""
 "Hi %(name)s, your platform is live at %(address)s with your logo, colours "
@@ -145,6 +156,15 @@ msgstr ""
 
 msgid "%(organisation)s is ready"
 msgstr "%(organisation)s തയ്യാറാണ്"
+
+msgid ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
+msgstr ""
+"നിങ്ങൾ സൈൻ ഇൻ ചെയ്യുമ്പോൾ, നിങ്ങളുടെ ലോഗോയും നിറങ്ങളും ചേർക്കാൻ ഒരു സജ്ജീകരണ"
+" ഗൈഡ് സഹായിക്കും, തുടർന്ന് നിങ്ങളുടെ ആദ്യ കോഴ്സ്, ബാച്ച്, ടീം എന്നിവയിലൂടെ "
+"നിങ്ങളെ നയിക്കും. ഇതിന് ഏകദേശം 30 മിനിറ്റ് എടുക്കും."
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "
