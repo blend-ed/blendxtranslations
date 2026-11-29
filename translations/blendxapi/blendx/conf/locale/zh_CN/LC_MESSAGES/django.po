@@ -141,7 +141,7 @@ msgid ""
 "When you sign in, a setup guide helps you add your logo and colours, then "
 "walks you through your first course, batch and team. It takes about 30 "
 "minutes."
-msgstr "登录后，设置向导将帮助您添加标识和颜色，然后引导您创建第一门课程、第一个班期和团队。大约需要 30 分钟。"
+msgstr "登录后，设置向导将帮助您添加徽标和配色，然后引导您创建第一门课程、第一个班期和团队。大约需要 30 分钟。"
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "

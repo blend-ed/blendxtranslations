@@ -110,7 +110,7 @@ msgstr "%(organisation)s에서의 역할"
 #. Translators: %(address)s is the web address where the organisation's people
 #. sign in.
 msgid "Hi %(name)s, your platform is ready at %(address)s."
-msgstr "%(name)s님, 플랫폼이 %(address)s에서 준비되었습니다."
+msgstr "%(name)s 님, 안녕하세요. 플랫폼이 %(address)s에서 준비되었습니다."
 
 msgid "Hi, your platform is ready at %(address)s."
 msgstr "안녕하세요. 플랫폼이 %(address)s에서 준비되었습니다."

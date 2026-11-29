@@ -110,10 +110,10 @@ msgstr "%(organisation)s でのあなたの役割"
 #. Translators: %(address)s is the web address where the organisation's people
 #. sign in.
 msgid "Hi %(name)s, your platform is ready at %(address)s."
-msgstr "%(name)s さん、プラットフォームの準備が整いました：%(address)s"
+msgstr "%(name)s様、プラットフォームが %(address)s で準備できました。"
 
 msgid "Hi, your platform is ready at %(address)s."
-msgstr "プラットフォームの準備が整いました：%(address)s"
+msgstr "プラットフォームが %(address)s で準備できました。"
 
 #. Translators: %(address)s is the platform's web address.
 msgid ""
@@ -142,7 +142,7 @@ msgid ""
 "walks you through your first course, batch and team. It takes about 30 "
 "minutes."
 msgstr ""
-"サインインすると、セットアップガイドがロゴと色の追加をお手伝いし、続いて最初の講座、受講期、チームの作成をご案内します。所要時間は約30分です。"
+"サインインすると、セットアップガイドがロゴとカラーの追加をお手伝いし、続いて最初の講座、受講期、チームの作成をご案内します。所要時間は約30分です。"
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "
