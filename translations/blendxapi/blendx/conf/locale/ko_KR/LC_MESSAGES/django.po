@@ -107,6 +107,14 @@ msgstr "로그인:"
 msgid "Your role at %(organisation)s"
 msgstr "%(organisation)s에서의 역할"
 
+#. Translators: %(address)s is the web address where the organisation's people
+#. sign in.
+msgid "Hi %(name)s, your platform is ready at %(address)s."
+msgstr "%(name)s님, 플랫폼이 %(address)s에서 준비되었습니다."
+
+msgid "Hi, your platform is ready at %(address)s."
+msgstr "안녕하세요. 플랫폼이 %(address)s에서 준비되었습니다."
+
 #. Translators: %(address)s is the platform's web address.
 msgid ""
 "Hi %(name)s, your platform is live at %(address)s with your logo, colours "
@@ -128,6 +136,14 @@ msgstr "안녕하세요. 로고, 색상, 이메일이 설정된 플랫폼이 운
 
 msgid "%(organisation)s is ready"
 msgstr "%(organisation)s 준비가 완료되었습니다"
+
+msgid ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
+msgstr ""
+"로그인하면 설정 가이드가 로고와 색상 추가를 도와드리고, 이어서 첫 강의, 기수, 팀을 만드는 과정을 안내합니다. 약 30분 정도 "
+"걸립니다."
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "

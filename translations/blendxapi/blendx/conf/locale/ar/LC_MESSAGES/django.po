@@ -116,6 +116,14 @@ msgstr "سجّل الدخول:"
 msgid "Your role at %(organisation)s"
 msgstr "دورك في %(organisation)s"
 
+#. Translators: %(address)s is the web address where the organisation's people
+#. sign in.
+msgid "Hi %(name)s, your platform is ready at %(address)s."
+msgstr "مرحبًا %(name)s، منصتك جاهزة على %(address)s."
+
+msgid "Hi, your platform is ready at %(address)s."
+msgstr "مرحبًا، منصتك جاهزة على %(address)s."
+
 #. Translators: %(address)s is the platform's web address.
 msgid ""
 "Hi %(name)s, your platform is live at %(address)s with your logo, colours "
@@ -144,6 +152,14 @@ msgstr ""
 
 msgid "%(organisation)s is ready"
 msgstr "%(organisation)s جاهزة"
+
+msgid ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
+msgstr ""
+"عند تسجيل الدخول، سيساعدك دليل الإعداد على إضافة شعارك وألوانك، ثم يرشدك "
+"خلال إنشاء أول مساق ودفعة وفريق. يستغرق ذلك نحو 30 دقيقة."
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "

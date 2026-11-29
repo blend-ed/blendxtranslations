@@ -117,6 +117,14 @@ msgstr "साइन इन करें:"
 msgid "Your role at %(organisation)s"
 msgstr "%(organisation)s में आपकी भूमिका"
 
+#. Translators: %(address)s is the web address where the organisation's people
+#. sign in.
+msgid "Hi %(name)s, your platform is ready at %(address)s."
+msgstr "नमस्ते %(name)s, आपका प्लेटफ़ॉर्म %(address)s पर तैयार है।"
+
+msgid "Hi, your platform is ready at %(address)s."
+msgstr "नमस्ते, आपका प्लेटफ़ॉर्म %(address)s पर तैयार है।"
+
 #. Translators: %(address)s is the platform's web address.
 msgid ""
 "Hi %(name)s, your platform is live at %(address)s with your logo, colours "
@@ -143,6 +151,15 @@ msgstr "नमस्ते, आपका प्लेटफ़ॉर्म आ�
 
 msgid "%(organisation)s is ready"
 msgstr "%(organisation)s तैयार है"
+
+msgid ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
+msgstr ""
+"साइन इन करने पर, एक सेटअप गाइड आपको अपना लोगो और रंग जोड़ने में मदद करेगी, "
+"फिर आपके पहले पाठ्यक्रम, बैच और टीम में आपका मार्गदर्शन करेगी। इसमें लगभग 30"
+" मिनट लगते हैं।"
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "

@@ -112,6 +112,14 @@ msgstr "Sign in:"
 msgid "Your role at %(organisation)s"
 msgstr "Your role at %(organisation)s"
 
+#. Translators: %(address)s is the web address where the organisation's people
+#. sign in.
+msgid "Hi %(name)s, your platform is ready at %(address)s."
+msgstr "Hi %(name)s, your platform is ready at %(address)s."
+
+msgid "Hi, your platform is ready at %(address)s."
+msgstr "Hi, your platform is ready at %(address)s."
+
 #. Translators: %(address)s is the platform's web address.
 msgid ""
 "Hi %(name)s, your platform is live at %(address)s with your logo, colours "
@@ -139,6 +147,15 @@ msgstr "Hi, your platform is live with your logo, colours and emails set up."
 
 msgid "%(organisation)s is ready"
 msgstr "%(organisation)s is ready"
+
+msgid ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
+msgstr ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "

@@ -107,6 +107,14 @@ msgstr "サインイン："
 msgid "Your role at %(organisation)s"
 msgstr "%(organisation)s でのあなたの役割"
 
+#. Translators: %(address)s is the web address where the organisation's people
+#. sign in.
+msgid "Hi %(name)s, your platform is ready at %(address)s."
+msgstr "%(name)s さん、プラットフォームの準備が整いました：%(address)s"
+
+msgid "Hi, your platform is ready at %(address)s."
+msgstr "プラットフォームの準備が整いました：%(address)s"
+
 #. Translators: %(address)s is the platform's web address.
 msgid ""
 "Hi %(name)s, your platform is live at %(address)s with your logo, colours "
@@ -128,6 +136,13 @@ msgstr "ロゴ、カラー、メールが設定されたプラットフォーム
 
 msgid "%(organisation)s is ready"
 msgstr "%(organisation)s の準備が整いました"
+
+msgid ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
+msgstr ""
+"サインインすると、セットアップガイドがロゴと色の追加をお手伝いし、続いて最初の講座、受講期、チームの作成をご案内します。所要時間は約30分です。"
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "

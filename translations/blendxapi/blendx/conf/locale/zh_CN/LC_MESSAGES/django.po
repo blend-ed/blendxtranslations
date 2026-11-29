@@ -107,6 +107,14 @@ msgstr "登录："
 msgid "Your role at %(organisation)s"
 msgstr "您在 %(organisation)s 的角色"
 
+#. Translators: %(address)s is the web address where the organisation's people
+#. sign in.
+msgid "Hi %(name)s, your platform is ready at %(address)s."
+msgstr "%(name)s，您好！您的平台已在 %(address)s 准备就绪。"
+
+msgid "Hi, your platform is ready at %(address)s."
+msgstr "您好！您的平台已在 %(address)s 准备就绪。"
+
 #. Translators: %(address)s is the platform's web address.
 msgid ""
 "Hi %(name)s, your platform is live at %(address)s with your logo, colours "
@@ -128,6 +136,12 @@ msgstr "您好！您的平台已上线，徽标、配色和电子邮件均已设
 
 msgid "%(organisation)s is ready"
 msgstr "%(organisation)s 已准备就绪"
+
+msgid ""
+"When you sign in, a setup guide helps you add your logo and colours, then "
+"walks you through your first course, batch and team. It takes about 30 "
+"minutes."
+msgstr "登录后，设置向导将帮助您添加标识和颜色，然后引导您创建第一门课程、第一个班期和团队。大约需要 30 分钟。"
 
 msgid ""
 "When you sign in, a setup guide walks you through your first course, batch "
