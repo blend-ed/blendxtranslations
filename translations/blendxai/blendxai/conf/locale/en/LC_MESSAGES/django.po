@@ -169,47 +169,6 @@ msgstr ""
 msgid "An error occurred while processing your request: {error}"
 msgstr "An error occurred while processing your request: {error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "Authentication credentials were not provided."
-
-msgid "You do not have permission to perform this action."
-msgstr "You do not have permission to perform this action."
-
-msgid "organisation_id is required"
-msgstr "organisation_id is required"
-
-msgid "Unknown organisation"
-msgstr "Unknown organisation"
-
-msgid "credits_allocated must be an integer"
-msgstr "credits_allocated must be an integer"
-
-msgid "credits_allocated must be >= 0"
-msgstr "credits_allocated must be >= 0"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-
-msgid "Unknown tenant"
-msgstr "Unknown tenant"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "credits_allocated must be an integer or null"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "The organisation has no AI credit pool yet"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."

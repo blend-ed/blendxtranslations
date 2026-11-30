@@ -168,47 +168,6 @@ msgstr "У вас нет прав на редактирование курсов
 msgid "An error occurred while processing your request: {error}"
 msgstr "При обработке запроса произошла ошибка: {error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "Учётные данные для аутентификации не предоставлены."
-
-msgid "You do not have permission to perform this action."
-msgstr "У вас нет прав на выполнение этого действия."
-
-msgid "organisation_id is required"
-msgstr "Требуется organisation_id"
-
-msgid "Unknown organisation"
-msgstr "Неизвестная организация"
-
-msgid "credits_allocated must be an integer"
-msgstr "credits_allocated должен быть целым числом"
-
-msgid "credits_allocated must be >= 0"
-msgstr "credits_allocated должен быть >= 0"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr ""
-"Распределение превышает лимит AI-кредитов платформы. Доступно кредитов: "
-"{remaining}."
-
-msgid "Unknown tenant"
-msgstr "Неизвестная клиентская организация"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "credits_allocated должен быть целым числом или null"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr ""
-"Доли превысят AI-кредиты организации. Для этой клиентской организации "
-"доступно кредитов: {remaining}."
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "У организации ещё нет пула AI-кредитов"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."

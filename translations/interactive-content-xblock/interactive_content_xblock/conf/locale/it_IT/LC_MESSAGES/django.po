@@ -31,6 +31,25 @@ msgstr ""
 "Codice JavaScript per l'interattività. Usa submitInteraction(data) per "
 "inviare dati all'XBlock."
 
+msgid "Script scope"
+msgstr "Ambito dello script"
+
+msgid ""
+"\"Block\": the JavaScript runs inside this block only; use root, "
+"submitInteraction and markComplete. \"Page\": it runs at the top level of "
+"the page, as before; inline onclick handlers can call its functions."
+msgstr ""
+"\"Blocco\": il JavaScript viene eseguito solo all'interno di questo blocco; "
+"usa root, submitInteraction e markComplete. \"Pagina\": viene eseguito al "
+"livello principale della pagina, come prima; i gestori onclick inline "
+"possono chiamare le sue funzioni."
+
+msgid "Block (this block only)"
+msgstr "Blocco (solo questo blocco)"
+
+msgid "Page (top level, as before)"
+msgstr "Pagina (livello principale, come prima)"
+
 msgid "Enable Debug Mode"
 msgstr "Attiva la modalità debug"
 
@@ -224,6 +243,16 @@ msgid ""
 msgstr ""
 "Come viene contrassegnato come completato questo blocco. Usa 'Alla "
 "visualizzazione' per simulazioni senza consegna."
+
+msgid ""
+"Block: the JavaScript runs inside this block only and uses root, "
+"submitInteraction and markComplete. Page: it runs at the top level of the "
+"page, as before, so inline onclick handlers can call its functions."
+msgstr ""
+"Blocco: il JavaScript viene eseguito solo all'interno di questo blocco e usa"
+" root, submitInteraction e markComplete. Pagina: viene eseguito al livello "
+"principale della pagina, come prima, quindi i gestori onclick inline possono"
+" chiamare le sue funzioni."
 
 msgid ""
 "Milliseconds the block must be viewed before auto-completing (On view mode "

@@ -172,47 +172,6 @@ msgstr ""
 msgid "An error occurred while processing your request: {error}"
 msgstr "သင့်တောင်းဆိုချက်ကို လုပ်ဆောင်စဉ် အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်- {error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "အထောက်အထား စိစစ်ရန် အချက်အလက်များ မပေးထားပါ။"
-
-msgid "You do not have permission to perform this action."
-msgstr "ဤလုပ်ဆောင်ချက်ကို ပြုလုပ်ရန် ခွင့်ပြုချက် မရှိပါ။"
-
-msgid "organisation_id is required"
-msgstr "organisation_id လိုအပ်ပါသည်"
-
-msgid "Unknown organisation"
-msgstr "အမည်မသိ အဖွဲ့အစည်း"
-
-msgid "credits_allocated must be an integer"
-msgstr "credits_allocated သည် ကိန်းပြည့် ဖြစ်ရမည်"
-
-msgid "credits_allocated must be >= 0"
-msgstr "credits_allocated သည် >= 0 ဖြစ်ရမည်"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr ""
-"ခွဲဝေမှုသည် ပလက်ဖောင်း AI ခရက်ဒစ် ကန့်သတ်ချက်ကို ကျော်လွန်နေပါသည်။ ခရက်ဒစ် "
-"{remaining} ခုသာ ကျန်ရှိပါသည်။"
-
-msgid "Unknown tenant"
-msgstr "အမည်မသိ ဖောက်သည်အဖွဲ့အစည်း"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "credits_allocated သည် ကိန်းပြည့် သို့မဟုတ် null ဖြစ်ရမည်"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr ""
-"ခွဲဝေမှုများသည် အဖွဲ့အစည်း၏ AI ခရက်ဒစ်များကို ကျော်လွန်ပါမည်။ "
-"ဤဖောက်သည်အဖွဲ့အစည်းအတွက် ခရက်ဒစ် {remaining} ခုသာ ကျန်ရှိပါသည်။"
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "အဖွဲ့အစည်းတွင် AI ခရက်ဒစ် စုပေါင်းရန်ပုံငွေ မရှိသေးပါ"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."

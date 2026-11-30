@@ -31,6 +31,25 @@ msgstr ""
 "အပြန်အလှန်တုံ့ပြန်မှုအတွက် JavaScript ကုဒ်။ XBlock သို့ ဒေတာပို့ရန် "
 "submitInteraction(data) ကို အသုံးပြုပါ။"
 
+msgid "Script scope"
+msgstr "စခရစ် နယ်ပယ်"
+
+msgid ""
+"\"Block\": the JavaScript runs inside this block only; use root, "
+"submitInteraction and markComplete. \"Page\": it runs at the top level of "
+"the page, as before; inline onclick handlers can call its functions."
+msgstr ""
+"\"ဘလော့ခ်\": JavaScript သည် ဤဘလော့ခ် အတွင်း၌သာ လုပ်ဆောင်သည်။ root၊ "
+"submitInteraction နှင့် markComplete ကို အသုံးပြုပါ။ \"စာမျက်နှာ\": ၎င်းသည် "
+"ယခင်အတိုင်း စာမျက်နှာ၏ ထိပ်ဆုံးအဆင့်တွင် လုပ်ဆောင်သည်။ inline onclick "
+"handler များက ၎င်း၏ function များကို ခေါ်နိုင်သည်။"
+
+msgid "Block (this block only)"
+msgstr "ဘလော့ခ် (ဤဘလော့ခ်သာ)"
+
+msgid "Page (top level, as before)"
+msgstr "စာမျက်နှာ (ထိပ်ဆုံးအဆင့်၊ ယခင်အတိုင်း)"
+
 msgid "Enable Debug Mode"
 msgstr "ဒီဘတ်မုဒ်ကို ဖွင့်ရန်"
 
@@ -221,6 +240,16 @@ msgid ""
 msgstr ""
 "ဤအကွက်ကို ပြီးဆုံးကြောင်း မည်သို့ အမှတ်အသားပြုမည်။ တင်သွင်းမှုမရှိသော "
 "simulation များအတွက် 'On view' ကို အသုံးပြုပါ။"
+
+msgid ""
+"Block: the JavaScript runs inside this block only and uses root, "
+"submitInteraction and markComplete. Page: it runs at the top level of the "
+"page, as before, so inline onclick handlers can call its functions."
+msgstr ""
+"ဘလော့ခ်: JavaScript သည် ဤဘလော့ခ် အတွင်း၌သာ လုပ်ဆောင်ပြီး root၊ "
+"submitInteraction နှင့် markComplete ကို အသုံးပြုသည်။ စာမျက်နှာ: ၎င်းသည် "
+"ယခင်အတိုင်း စာမျက်နှာ၏ ထိပ်ဆုံးအဆင့်တွင် လုပ်ဆောင်သဖြင့် inline onclick "
+"handler များက ၎င်း၏ function များကို ခေါ်နိုင်သည်။"
 
 msgid ""
 "Milliseconds the block must be viewed before auto-completing (On view mode "

@@ -31,6 +31,25 @@ msgstr ""
 "ഇന്ററാക്ടിവിറ്റിക്കുള്ള JavaScript കോഡ്. XBlock-ലേക്ക് ഡാറ്റ അയയ്ക്കാൻ "
 "submitInteraction(data) ഉപയോഗിക്കുക."
 
+msgid "Script scope"
+msgstr "സ്ക്രിപ്റ്റ് സ്കോപ്പ്"
+
+msgid ""
+"\"Block\": the JavaScript runs inside this block only; use root, "
+"submitInteraction and markComplete. \"Page\": it runs at the top level of "
+"the page, as before; inline onclick handlers can call its functions."
+msgstr ""
+"\"ബ്ലോക്ക്\": JavaScript ഈ ബ്ലോക്കിനുള്ളിൽ മാത്രം പ്രവർത്തിക്കുന്നു; root, "
+"submitInteraction, markComplete എന്നിവ ഉപയോഗിക്കുക. \"പേജ്\": ഇത് "
+"മുമ്പത്തെപ്പോലെ പേജിന്റെ ഏറ്റവും മുകളിലെ തലത്തിൽ പ്രവർത്തിക്കുന്നു; ഇൻലൈൻ "
+"onclick ഹാൻഡ്‌ലറുകൾക്ക് ഇതിന്റെ ഫംഗ്ഷനുകൾ വിളിക്കാം."
+
+msgid "Block (this block only)"
+msgstr "ബ്ലോക്ക് (ഈ ബ്ലോക്ക് മാത്രം)"
+
+msgid "Page (top level, as before)"
+msgstr "പേജ് (മുകളിലെ തലം, മുമ്പത്തെപ്പോലെ)"
+
 msgid "Enable Debug Mode"
 msgstr "ഡീബഗ് മോഡ് പ്രവർത്തനക്ഷമമാക്കുക"
 
@@ -221,6 +240,16 @@ msgid ""
 msgstr ""
 "ഈ ബ്ലോക്ക് എങ്ങനെ പൂർത്തിയായതായി അടയാളപ്പെടുത്തുന്നു. സമർപ്പണമില്ലാത്ത "
 "സിമുലേഷനുകൾക്ക് 'കാണുമ്പോൾ' ഉപയോഗിക്കുക."
+
+msgid ""
+"Block: the JavaScript runs inside this block only and uses root, "
+"submitInteraction and markComplete. Page: it runs at the top level of the "
+"page, as before, so inline onclick handlers can call its functions."
+msgstr ""
+"ബ്ലോക്ക്: JavaScript ഈ ബ്ലോക്കിനുള്ളിൽ മാത്രം പ്രവർത്തിക്കുകയും root, "
+"submitInteraction, markComplete എന്നിവ ഉപയോഗിക്കുകയും ചെയ്യുന്നു. പേജ്: ഇത് "
+"മുമ്പത്തെപ്പോലെ പേജിന്റെ ഏറ്റവും മുകളിലെ തലത്തിൽ പ്രവർത്തിക്കുന്നു, അതിനാൽ "
+"ഇൻലൈൻ onclick ഹാൻഡ്‌ലറുകൾക്ക് ഇതിന്റെ ഫംഗ്ഷനുകൾ വിളിക്കാം."
 
 msgid ""
 "Milliseconds the block must be viewed before auto-completing (On view mode "

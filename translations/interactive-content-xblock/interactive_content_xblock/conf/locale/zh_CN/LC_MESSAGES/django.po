@@ -29,6 +29,23 @@ msgid ""
 "to the XBlock."
 msgstr "用于交互的 JavaScript 代码。使用 submitInteraction(data) 向 XBlock 发送数据。"
 
+msgid "Script scope"
+msgstr "脚本作用域"
+
+msgid ""
+"\"Block\": the JavaScript runs inside this block only; use root, "
+"submitInteraction and markComplete. \"Page\": it runs at the top level of "
+"the page, as before; inline onclick handlers can call its functions."
+msgstr ""
+"“区块”：JavaScript 仅在此区块内运行；使用 root、submitInteraction 和 "
+"markComplete。“页面”：它在页面顶层运行（与以前相同）；内联 onclick 处理程序可以调用其函数。"
+
+msgid "Block (this block only)"
+msgstr "区块（仅此区块）"
+
+msgid "Page (top level, as before)"
+msgstr "页面（顶层，与以前相同）"
+
 msgid "Enable Debug Mode"
 msgstr "启用调试模式"
 
@@ -206,6 +223,14 @@ msgid ""
 "How this block is marked complete. Use 'On view' for simulations with no "
 "submission."
 msgstr "此块如何被标记为完成。对于无需提交的模拟，请使用“查看时”。"
+
+msgid ""
+"Block: the JavaScript runs inside this block only and uses root, "
+"submitInteraction and markComplete. Page: it runs at the top level of the "
+"page, as before, so inline onclick handlers can call its functions."
+msgstr ""
+"区块：JavaScript 仅在此区块内运行，并使用 root、submitInteraction 和 "
+"markComplete。页面：它在页面顶层运行（与以前相同），因此内联 onclick 处理程序可以调用其函数。"
 
 msgid ""
 "Milliseconds the block must be viewed before auto-completing (On view mode "

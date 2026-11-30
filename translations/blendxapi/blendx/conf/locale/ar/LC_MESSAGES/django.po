@@ -17,6 +17,7 @@ msgstr "أنت مدعو للتدريس"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
+#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "مرحبًا %(name)s،"
 
@@ -86,6 +87,48 @@ msgid ""
 msgstr ""
 "يعمل الرابط لمدة %(days)s يومًا. إذا طلبت رابطًا جديدًا، يتوقف هذا الرابط عن"
 " العمل."
+
+#. Translators: %(organisation)s is the organisation's name.
+msgid "Set your password for %(organisation)s"
+msgstr "عيّن كلمة مرورك لـ %(organisation)s"
+
+msgid ""
+"An account was made for you at %(organisation)s. Choose your password to "
+"sign in."
+msgstr "أُنشئ لك حساب في %(organisation)s. اختر كلمة مرورك لتسجيل الدخول."
+
+msgid "Choose your password"
+msgstr "اختر كلمة مرورك"
+
+#. Translators: %(address)s is the sign-in page's web address.
+msgid ""
+"The link works for %(days)s day and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgid_plural ""
+"The link works for %(days)s days and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgstr[0] ""
+"يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
+"المرور\" في صفحة تسجيل الدخول: %(address)s"
+msgstr[1] ""
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
+"المرور\" في صفحة تسجيل الدخول: %(address)s"
+msgstr[2] ""
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
+"المرور\" في صفحة تسجيل الدخول: %(address)s"
+msgstr[3] ""
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
+"المرور\" في صفحة تسجيل الدخول: %(address)s"
+msgstr[4] ""
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
+"المرور\" في صفحة تسجيل الدخول: %(address)s"
+msgstr[5] ""
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
+"المرور\" في صفحة تسجيل الدخول: %(address)s"
+
+msgid ""
+"You got this email because %(organisation)s made an account for %(email)s."
+msgstr "تلقيت هذه الرسالة لأن %(organisation)s أنشأت حسابًا لـ %(email)s."
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold.
@@ -203,17 +246,36 @@ msgstr ""
 msgid "Your Blend-ed trial ends on %(date)s"
 msgstr "تنتهي فترتك التجريبية من Blend-ed في %(date)s"
 
-#. Translators: %(name)s is a first name, %(organisation)s the organisation's
-#. name, %(date)s the trial's last
-#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. trial's last day and
+#. %(deletes)s the day its data is deleted ("7 Jan 2027").
 msgid ""
-"Hi %(name)s,\n"
-"\n"
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
+"team and learners can't sign in, and its courses, programs and batches are "
+"deleted from %(deletes)s."
 msgstr ""
-"مرحبًا %(name)s،\n"
-"\n"
-"تنتهي الفترة التجريبية من Blend-ed لـ %(organisation)s في %(date)s. بعد ذلك لا يمكن لفريقك ومتعلميك تسجيل الدخول، وتُحذف مساقاتها وبرامجها ودفعاتها اعتبارًا من %(deletes)s. تواصل مع Blend-ed للترقية والاحتفاظ بكل شيء."
+"تنتهي الفترة التجريبية من Blend-ed لـ %(organisation)s في %(date)s. بعد ذلك "
+"لن يتمكن فريقك ومتعلموك من تسجيل الدخول، وتُحذف مساقاتها وبرامجها ودفعاتها "
+"اعتبارًا من %(deletes)s."
+
+msgid "Contact Blend-ed to upgrade and keep everything."
+msgstr "تواصل مع Blend-ed للترقية والاحتفاظ بكل شيء."
+
+msgid "Trial ends"
+msgstr "تنتهي الفترة التجريبية"
+
+msgid "Deleted from"
+msgstr "تُحذف اعتبارًا من"
+
+msgid "Contact Blend-ed"
+msgstr "تواصل مع Blend-ed"
+
+msgid ""
+"You got this email because you manage %(organisation)s's Blend-ed trial "
+"(%(email)s)."
+msgstr ""
+"تلقيت هذه الرسالة لأنك تدير الفترة التجريبية من Blend-ed لـ %(organisation)s"
+" (%(email)s)."
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to

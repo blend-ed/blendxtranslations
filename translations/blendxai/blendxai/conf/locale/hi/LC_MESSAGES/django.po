@@ -169,47 +169,6 @@ msgstr ""
 msgid "An error occurred while processing your request: {error}"
 msgstr "आपके अनुरोध को संसाधित करते समय एक त्रुटि हुई: {error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "प्रमाणीकरण क्रेडेंशियल प्रदान नहीं किए गए।"
-
-msgid "You do not have permission to perform this action."
-msgstr "आपके पास यह कार्य करने की अनुमति नहीं है।"
-
-msgid "organisation_id is required"
-msgstr "organisation_id आवश्यक है"
-
-msgid "Unknown organisation"
-msgstr "अज्ञात संगठन"
-
-msgid "credits_allocated must be an integer"
-msgstr "credits_allocated एक पूर्णांक होना चाहिए"
-
-msgid "credits_allocated must be >= 0"
-msgstr "credits_allocated >= 0 होना चाहिए"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr ""
-"आवंटन प्लेटफ़ॉर्म की AI क्रेडिट सीमा से अधिक है। केवल {remaining} क्रेडिट "
-"उपलब्ध हैं।"
-
-msgid "Unknown tenant"
-msgstr "अज्ञात क्लाइंट संगठन"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "credits_allocated एक पूर्णांक या null होना चाहिए"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr ""
-"ये हिस्से संगठन के AI क्रेडिट से अधिक हो जाएँगे। इस क्लाइंट संगठन के लिए "
-"केवल {remaining} क्रेडिट शेष हैं।"
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "संगठन के पास अभी तक कोई AI क्रेडिट पूल नहीं है"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."

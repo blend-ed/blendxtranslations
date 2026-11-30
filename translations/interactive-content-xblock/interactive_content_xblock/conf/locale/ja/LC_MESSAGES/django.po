@@ -30,6 +30,23 @@ msgid ""
 msgstr ""
 "インタラクティブ機能のJavaScriptコード。XBlockにデータを送信するにはsubmitInteraction(data)を使用します。"
 
+msgid "Script scope"
+msgstr "スクリプトの範囲"
+
+msgid ""
+"\"Block\": the JavaScript runs inside this block only; use root, "
+"submitInteraction and markComplete. \"Page\": it runs at the top level of "
+"the page, as before; inline onclick handlers can call its functions."
+msgstr ""
+"「ブロック」: JavaScript はこのブロック内でのみ実行され、root、submitInteraction、markComplete "
+"を使用します。「ページ」: 従来どおりページの最上位で実行され、インラインの onclick ハンドラーからその関数を呼び出せます。"
+
+msgid "Block (this block only)"
+msgstr "ブロック (このブロックのみ)"
+
+msgid "Page (top level, as before)"
+msgstr "ページ (従来どおり最上位)"
+
 msgid "Enable Debug Mode"
 msgstr "デバッグモードを有効にする"
 
@@ -206,6 +223,14 @@ msgid ""
 "How this block is marked complete. Use 'On view' for simulations with no "
 "submission."
 msgstr "このブロックが完了とマークされる方法。送信のないシミュレーションには「表示時」を使用してください。"
+
+msgid ""
+"Block: the JavaScript runs inside this block only and uses root, "
+"submitInteraction and markComplete. Page: it runs at the top level of the "
+"page, as before, so inline onclick handlers can call its functions."
+msgstr ""
+"ブロック: JavaScript はこのブロック内でのみ実行され、root、submitInteraction、markComplete "
+"を使用します。ページ: 従来どおりページの最上位で実行されるため、インラインの onclick ハンドラーからその関数を呼び出せます。"
 
 msgid ""
 "Milliseconds the block must be viewed before auto-completing (On view mode "

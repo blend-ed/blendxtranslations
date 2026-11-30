@@ -159,45 +159,6 @@ msgstr "ليس لديك إذن بتعديل المساقات. يُرجى الت�
 msgid "An error occurred while processing your request: {error}"
 msgstr "حدث خطأ أثناء معالجة طلبك: {error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "لم تُقدَّم بيانات اعتماد المصادقة."
-
-msgid "You do not have permission to perform this action."
-msgstr "ليس لديك إذن بتنفيذ هذا الإجراء."
-
-msgid "organisation_id is required"
-msgstr "organisation_id مطلوب"
-
-msgid "Unknown organisation"
-msgstr "مؤسسة غير معروفة"
-
-msgid "credits_allocated must be an integer"
-msgstr "يجب أن تكون قيمة credits_allocated عددًا صحيحًا"
-
-msgid "credits_allocated must be >= 0"
-msgstr "يجب أن تكون قيمة credits_allocated >= 0"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr "يتجاوز التخصيص حدّ رصيد AI للمنصة. يتبقّى {remaining} من الرصيد فقط."
-
-msgid "Unknown tenant"
-msgstr "مؤسسة عميلة غير معروفة"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "يجب أن تكون قيمة credits_allocated عددًا صحيحًا أو null"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr ""
-"ستتجاوز الحصص رصيد AI للمؤسسة. يتبقّى {remaining} من الرصيد فقط لهذه المؤسسة"
-" العميلة."
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "لا يوجد لدى المؤسسة رصيد AI مشترك بعد"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."

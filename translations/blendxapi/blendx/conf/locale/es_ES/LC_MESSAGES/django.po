@@ -17,6 +17,7 @@ msgstr "Le invitan a impartir clases"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
+#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "Hola, %(name)s:"
 
@@ -86,6 +87,40 @@ msgid ""
 msgstr ""
 "El enlace funciona durante %(days)s días. Si solicita uno nuevo, este dejará"
 " de funcionar."
+
+#. Translators: %(organisation)s is the organisation's name.
+msgid "Set your password for %(organisation)s"
+msgstr "Establezca su contraseña para %(organisation)s"
+
+msgid ""
+"An account was made for you at %(organisation)s. Choose your password to "
+"sign in."
+msgstr ""
+"Se ha creado una cuenta para usted en %(organisation)s. Elija su contraseña "
+"para iniciar sesión."
+
+msgid "Choose your password"
+msgstr "Elija su contraseña"
+
+#. Translators: %(address)s is the sign-in page's web address.
+msgid ""
+"The link works for %(days)s day and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgid_plural ""
+"The link works for %(days)s days and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgstr[0] ""
+"El enlace es válido durante %(days)s día y solo una vez. Después, use «¿Ha "
+"olvidado su contraseña?» en la página de inicio de sesión: %(address)s"
+msgstr[1] ""
+"El enlace es válido durante %(days)s días y solo una vez. Después, use «¿Ha "
+"olvidado su contraseña?» en la página de inicio de sesión: %(address)s"
+
+msgid ""
+"You got this email because %(organisation)s made an account for %(email)s."
+msgstr ""
+"Recibe este correo electrónico porque %(organisation)s creó una cuenta para "
+"%(email)s."
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold.
@@ -207,17 +242,37 @@ msgstr ""
 msgid "Your Blend-ed trial ends on %(date)s"
 msgstr "Su prueba de Blend-ed finaliza el %(date)s"
 
-#. Translators: %(name)s is a first name, %(organisation)s the organisation's
-#. name, %(date)s the trial's last
-#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. trial's last day and
+#. %(deletes)s the day its data is deleted ("7 Jan 2027").
 msgid ""
-"Hi %(name)s,\n"
-"\n"
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
+"team and learners can't sign in, and its courses, programs and batches are "
+"deleted from %(deletes)s."
 msgstr ""
-"Hola, %(name)s:\n"
-"\n"
-"La prueba de Blend-ed de %(organisation)s finaliza el %(date)s. Después, su equipo y sus estudiantes no podrán iniciar sesión, y sus cursos, programas y ediciones se eliminarán a partir del %(deletes)s. Póngase en contacto con Blend-ed para mejorar su plan y conservarlo todo."
+"La prueba de Blend-ed de %(organisation)s finaliza el %(date)s. Después, su "
+"equipo y sus estudiantes no podrán iniciar sesión, y sus cursos, programas y"
+" ediciones se eliminarán a partir del %(deletes)s."
+
+msgid "Contact Blend-ed to upgrade and keep everything."
+msgstr ""
+"Póngase en contacto con Blend-ed para mejorar su plan y conservarlo todo."
+
+msgid "Trial ends"
+msgstr "Fin de la prueba"
+
+msgid "Deleted from"
+msgstr "Eliminación a partir del"
+
+msgid "Contact Blend-ed"
+msgstr "Contactar con Blend-ed"
+
+msgid ""
+"You got this email because you manage %(organisation)s's Blend-ed trial "
+"(%(email)s)."
+msgstr ""
+"Recibe este correo electrónico porque gestiona la prueba de Blend-ed de "
+"%(organisation)s (%(email)s)."
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to

@@ -156,43 +156,6 @@ msgstr "您没有编辑课程的权限。请联系您的管理员。"
 msgid "An error occurred while processing your request: {error}"
 msgstr "处理您的请求时出错：{error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "未提供身份验证凭据。"
-
-msgid "You do not have permission to perform this action."
-msgstr "您没有执行此操作的权限。"
-
-msgid "organisation_id is required"
-msgstr "organisation_id 为必填项"
-
-msgid "Unknown organisation"
-msgstr "未知组织"
-
-msgid "credits_allocated must be an integer"
-msgstr "credits_allocated 必须为整数"
-
-msgid "credits_allocated must be >= 0"
-msgstr "credits_allocated 必须 >= 0"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr "分配额超出平台 AI 额度上限。仅剩 {remaining} 额度可用。"
-
-msgid "Unknown tenant"
-msgstr "未知租户"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "credits_allocated 必须为整数或 null"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr "分配额将超出组织的 AI 额度。此租户仅剩 {remaining} 额度。"
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "该组织尚无 AI 额度池"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."

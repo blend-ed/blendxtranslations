@@ -174,47 +174,6 @@ msgid "An error occurred while processing your request: {error}"
 msgstr ""
 "Bei der Verarbeitung Ihrer Anfrage ist ein Fehler aufgetreten: {error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "Es wurden keine Anmeldedaten angegeben."
-
-msgid "You do not have permission to perform this action."
-msgstr "Sie haben keine Berechtigung, diese Aktion auszuführen."
-
-msgid "organisation_id is required"
-msgstr "organisation_id ist erforderlich"
-
-msgid "Unknown organisation"
-msgstr "Unbekannte Organisation"
-
-msgid "credits_allocated must be an integer"
-msgstr "credits_allocated muss eine ganze Zahl sein"
-
-msgid "credits_allocated must be >= 0"
-msgstr "credits_allocated muss >= 0 sein"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr ""
-"Die Zuweisung überschreitet das AI-Credit-Limit der Plattform. Es sind nur "
-"noch {remaining} Credit(s) verfügbar."
-
-msgid "Unknown tenant"
-msgstr "Unbekannter Mandant"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "credits_allocated muss eine ganze Zahl oder null sein"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr ""
-"Die Anteile würden die AI-Credits der Organisation überschreiten. Für diesen"
-" Mandanten sind nur noch {remaining} Credit(s) verfügbar."
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "Die Organisation hat noch kein AI-Credit-Kontingent"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."
