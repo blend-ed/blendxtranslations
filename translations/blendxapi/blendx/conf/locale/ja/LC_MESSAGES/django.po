@@ -17,6 +17,7 @@ msgstr "講師として招待されています"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
+#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "%(name)s様"
 
@@ -77,6 +78,33 @@ msgid ""
 "The link works for %(days)s days. If you ask for a new one, this one stops "
 "working."
 msgstr "このリンクは%(days)s日間有効です。新しいリンクをリクエストすると、このリンクは無効になります。"
+
+#. Translators: %(organisation)s is the organisation's name.
+msgid "Set your password for %(organisation)s"
+msgstr "%(organisation)s のパスワードを設定"
+
+msgid ""
+"An account was made for you at %(organisation)s. Choose your password to "
+"sign in."
+msgstr "%(organisation)s であなたのアカウントが作成されました。パスワードを設定してサインインしてください。"
+
+msgid "Choose your password"
+msgstr "パスワードを設定"
+
+#. Translators: %(address)s is the sign-in page's web address.
+msgid ""
+"The link works for %(days)s day and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgid_plural ""
+"The link works for %(days)s days and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgstr[0] ""
+"このリンクは%(days)s日間、1回のみ有効です。その後は、サインインページの「パスワードをお忘れですか？」を使用してください: "
+"%(address)s"
+
+msgid ""
+"You got this email because %(organisation)s made an account for %(email)s."
+msgstr "このメールは、%(organisation)s が %(email)s のアカウントを作成したため送信されました。"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold.
@@ -182,17 +210,34 @@ msgstr "このリンクは%(days)s日間有効です。新しいリンクが送�
 msgid "Your Blend-ed trial ends on %(date)s"
 msgstr "Blend-ed のトライアルは %(date)s に終了します"
 
-#. Translators: %(name)s is a first name, %(organisation)s the organisation's
-#. name, %(date)s the trial's last
-#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. trial's last day and
+#. %(deletes)s the day its data is deleted ("7 Jan 2027").
 msgid ""
-"Hi %(name)s,\n"
-"\n"
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
+"team and learners can't sign in, and its courses, programs and batches are "
+"deleted from %(deletes)s."
 msgstr ""
-"%(name)s様\n"
-"\n"
-"%(organisation)s の Blend-ed トライアルは %(date)s に終了します。その後はチームと学習者がサインインできなくなり、講座、プログラム、受講期は %(deletes)s に削除されます。すべてを残すには、Blend-ed に連絡してアップグレードしてください。"
+"%(organisation)s の Blend-ed トライアルは %(date)s "
+"に終了します。終了後、チームと学習者はサインインできなくなり、講座、プログラム、受講期は %(deletes)s に削除されます。"
+
+msgid "Contact Blend-ed to upgrade and keep everything."
+msgstr "アップグレードしてすべてを維持するには、Blend-ed にお問い合わせください。"
+
+msgid "Trial ends"
+msgstr "トライアル終了日"
+
+msgid "Deleted from"
+msgstr "削除予定日"
+
+msgid "Contact Blend-ed"
+msgstr "Blend-ed に問い合わせる"
+
+msgid ""
+"You got this email because you manage %(organisation)s's Blend-ed trial "
+"(%(email)s)."
+msgstr ""
+"このメールは、あなたが %(organisation)s の Blend-ed トライアル (%(email)s) を管理しているため送信されました。"
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to

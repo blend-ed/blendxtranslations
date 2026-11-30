@@ -30,6 +30,23 @@ msgid ""
 msgstr ""
 "상호작용을 위한 JavaScript 코드입니다. submitInteraction(data)를 사용해 XBlock으로 데이터를 보내세요."
 
+msgid "Script scope"
+msgstr "스크립트 범위"
+
+msgid ""
+"\"Block\": the JavaScript runs inside this block only; use root, "
+"submitInteraction and markComplete. \"Page\": it runs at the top level of "
+"the page, as before; inline onclick handlers can call its functions."
+msgstr ""
+"\"블록\": JavaScript가 이 블록 안에서만 실행되며 root, submitInteraction, markComplete를 "
+"사용합니다. \"페이지\": 이전처럼 페이지 최상위에서 실행되며 인라인 onclick 핸들러가 해당 함수를 호출할 수 있습니다."
+
+msgid "Block (this block only)"
+msgstr "블록(이 블록만)"
+
+msgid "Page (top level, as before)"
+msgstr "페이지(이전처럼 최상위)"
+
 msgid "Enable Debug Mode"
 msgstr "디버그 모드 사용"
 
@@ -209,6 +226,14 @@ msgid ""
 "How this block is marked complete. Use 'On view' for simulations with no "
 "submission."
 msgstr "이 블록이 완료로 표시되는 방식입니다. 제출이 없는 시뮬레이션에는 '조회 시'를 사용하세요."
+
+msgid ""
+"Block: the JavaScript runs inside this block only and uses root, "
+"submitInteraction and markComplete. Page: it runs at the top level of the "
+"page, as before, so inline onclick handlers can call its functions."
+msgstr ""
+"블록: JavaScript가 이 블록 안에서만 실행되며 root, submitInteraction, markComplete를 사용합니다."
+" 페이지: 이전처럼 페이지 최상위에서 실행되므로 인라인 onclick 핸들러가 해당 함수를 호출할 수 있습니다."
 
 msgid ""
 "Milliseconds the block must be viewed before auto-completing (On view mode "

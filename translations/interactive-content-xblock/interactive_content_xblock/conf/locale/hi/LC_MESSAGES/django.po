@@ -31,6 +31,25 @@ msgstr ""
 "इंटरैक्टिविटी के लिए JavaScript कोड। XBlock को डेटा भेजने के लिए "
 "submitInteraction(data) का उपयोग करें।"
 
+msgid "Script scope"
+msgstr "स्क्रिप्ट का दायरा"
+
+msgid ""
+"\"Block\": the JavaScript runs inside this block only; use root, "
+"submitInteraction and markComplete. \"Page\": it runs at the top level of "
+"the page, as before; inline onclick handlers can call its functions."
+msgstr ""
+"\"ब्लॉक\": JavaScript केवल इसी ब्लॉक के अंदर चलता है; root, "
+"submitInteraction और markComplete का उपयोग करें। \"पेज\": यह पहले की तरह पेज"
+" के शीर्ष स्तर पर चलता है; इनलाइन onclick हैंडलर इसके फ़ंक्शन कॉल कर सकते "
+"हैं।"
+
+msgid "Block (this block only)"
+msgstr "ब्लॉक (केवल यह ब्लॉक)"
+
+msgid "Page (top level, as before)"
+msgstr "पेज (शीर्ष स्तर, पहले की तरह)"
+
 msgid "Enable Debug Mode"
 msgstr "डीबग मोड सक्षम करें"
 
@@ -218,6 +237,15 @@ msgid ""
 msgstr ""
 "यह ब्लॉक पूर्ण कैसे चिह्नित होता है। बिना सबमिशन वाले सिमुलेशन के लिए 'देखने"
 " पर' का उपयोग करें।"
+
+msgid ""
+"Block: the JavaScript runs inside this block only and uses root, "
+"submitInteraction and markComplete. Page: it runs at the top level of the "
+"page, as before, so inline onclick handlers can call its functions."
+msgstr ""
+"ब्लॉक: JavaScript केवल इसी ब्लॉक के अंदर चलता है और root, submitInteraction "
+"और markComplete का उपयोग करता है। पेज: यह पहले की तरह पेज के शीर्ष स्तर पर "
+"चलता है, इसलिए इनलाइन onclick हैंडलर इसके फ़ंक्शन कॉल कर सकते हैं।"
 
 msgid ""
 "Milliseconds the block must be viewed before auto-completing (On view mode "

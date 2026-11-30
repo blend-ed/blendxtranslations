@@ -17,6 +17,7 @@ msgstr "Вас приглашают преподавать"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
+#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "Здравствуйте, %(name)s!"
 
@@ -87,6 +88,43 @@ msgid ""
 msgstr ""
 "Ссылка действует %(days)s дн. Если вы запросите новую, эта перестанет "
 "работать."
+
+#. Translators: %(organisation)s is the organisation's name.
+msgid "Set your password for %(organisation)s"
+msgstr "Задайте пароль для организации %(organisation)s"
+
+msgid ""
+"An account was made for you at %(organisation)s. Choose your password to "
+"sign in."
+msgstr ""
+"Для вас создана учётная запись в организации %(organisation)s. Задайте "
+"пароль, чтобы войти."
+
+msgid "Choose your password"
+msgstr "Задайте пароль"
+
+#. Translators: %(address)s is the sign-in page's web address.
+msgid ""
+"The link works for %(days)s day and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgid_plural ""
+"The link works for %(days)s days and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgstr[0] ""
+"Ссылка действует %(days)s день и только один раз. После этого воспользуйтесь"
+" ссылкой «Забыли пароль?» на странице входа: %(address)s"
+msgstr[1] ""
+"Ссылка действует %(days)s дн. и только один раз. После этого воспользуйтесь "
+"ссылкой «Забыли пароль?» на странице входа: %(address)s"
+msgstr[2] ""
+"Ссылка действует %(days)s дн. и только один раз. После этого воспользуйтесь "
+"ссылкой «Забыли пароль?» на странице входа: %(address)s"
+
+msgid ""
+"You got this email because %(organisation)s made an account for %(email)s."
+msgstr ""
+"Вы получили это письмо, потому что организация %(organisation)s создала "
+"учётную запись для %(email)s."
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold.
@@ -210,17 +248,36 @@ msgstr ""
 msgid "Your Blend-ed trial ends on %(date)s"
 msgstr "Ваш пробный период Blend-ed заканчивается %(date)s"
 
-#. Translators: %(name)s is a first name, %(organisation)s the organisation's
-#. name, %(date)s the trial's last
-#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. trial's last day and
+#. %(deletes)s the day its data is deleted ("7 Jan 2027").
 msgid ""
-"Hi %(name)s,\n"
-"\n"
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
+"team and learners can't sign in, and its courses, programs and batches are "
+"deleted from %(deletes)s."
 msgstr ""
-"Здравствуйте, %(name)s!\n"
-"\n"
-"Пробный период Blend-ed для %(organisation)s заканчивается %(date)s. После этого ваша команда и слушатели не смогут войти, а курсы, программы и потоки организации будут удалены с %(deletes)s. Обратитесь в Blend-ed, чтобы перейти на платный тариф и сохранить всё."
+"Пробный период Blend-ed для организации %(organisation)s заканчивается "
+"%(date)s. После этого ваша команда и слушатели не смогут войти, а курсы, "
+"программы и потоки организации будут удалены с %(deletes)s."
+
+msgid "Contact Blend-ed to upgrade and keep everything."
+msgstr "Свяжитесь с Blend-ed, чтобы перейти на платный тариф и сохранить всё."
+
+msgid "Trial ends"
+msgstr "Окончание пробного периода"
+
+msgid "Deleted from"
+msgstr "Будет удалено с"
+
+msgid "Contact Blend-ed"
+msgstr "Связаться с Blend-ed"
+
+msgid ""
+"You got this email because you manage %(organisation)s's Blend-ed trial "
+"(%(email)s)."
+msgstr ""
+"Вы получили это письмо, потому что управляете пробным периодом Blend-ed "
+"организации %(organisation)s (%(email)s)."
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to

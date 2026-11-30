@@ -31,6 +31,24 @@ msgstr ""
 "شيفرة JavaScript للتفاعل. استخدم submitInteraction(data) لإرسال البيانات إلى"
 " XBlock."
 
+msgid "Script scope"
+msgstr "نطاق الشيفرة"
+
+msgid ""
+"\"Block\": the JavaScript runs inside this block only; use root, "
+"submitInteraction and markComplete. \"Page\": it runs at the top level of "
+"the page, as before; inline onclick handlers can call its functions."
+msgstr ""
+"\"الكتلة\": تعمل شيفرة JavaScript داخل هذه الكتلة فقط؛ استخدم root "
+"وsubmitInteraction وmarkComplete. \"الصفحة\": تعمل في المستوى الأعلى من "
+"الصفحة، كما في السابق؛ ويمكن لمعالجات onclick المضمّنة استدعاء دوالها."
+
+msgid "Block (this block only)"
+msgstr "الكتلة (هذه الكتلة فقط)"
+
+msgid "Page (top level, as before)"
+msgstr "الصفحة (المستوى الأعلى، كما في السابق)"
+
 msgid "Enable Debug Mode"
 msgstr "فعّل وضع تصحيح الأخطاء"
 
@@ -218,6 +236,15 @@ msgid ""
 msgstr ""
 "كيفية تمييز هذه الكتلة كمكتملة. استخدم 'عند العرض' للمحاكاة التي لا تتضمن "
 "إرسالاً."
+
+msgid ""
+"Block: the JavaScript runs inside this block only and uses root, "
+"submitInteraction and markComplete. Page: it runs at the top level of the "
+"page, as before, so inline onclick handlers can call its functions."
+msgstr ""
+"الكتلة: تعمل شيفرة JavaScript داخل هذه الكتلة فقط وتستخدم root "
+"وsubmitInteraction وmarkComplete. الصفحة: تعمل في المستوى الأعلى من الصفحة، "
+"كما في السابق، لذا يمكن لمعالجات onclick المضمّنة استدعاء دوالها."
 
 msgid ""
 "Milliseconds the block must be viewed before auto-completing (On view mode "

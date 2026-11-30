@@ -17,6 +17,7 @@ msgstr "သင်ကြားရန် သင့်ကို ဖိတ်ကြ�
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
+#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "မင်္ဂလာပါ %(name)s၊"
 
@@ -84,6 +85,38 @@ msgid ""
 msgstr ""
 "လင့်ခ်သည် %(days)s ရက် အလုပ်လုပ်ပါသည်။ အသစ်တစ်ခု တောင်းဆိုပါက ဤလင့်ခ် "
 "အလုပ်မလုပ်တော့ပါ။"
+
+#. Translators: %(organisation)s is the organisation's name.
+msgid "Set your password for %(organisation)s"
+msgstr "%(organisation)s အတွက် သင့်စကားဝှက်ကို သတ်မှတ်ပါ"
+
+msgid ""
+"An account was made for you at %(organisation)s. Choose your password to "
+"sign in."
+msgstr ""
+"%(organisation)s တွင် သင့်အတွက် အကောင့်တစ်ခု ပြုလုပ်ပေးထားသည်။ အကောင့်ဝင်ရန်"
+" သင့်စကားဝှက်ကို ရွေးပါ။"
+
+msgid "Choose your password"
+msgstr "သင့်စကားဝှက်ကို ရွေးပါ"
+
+#. Translators: %(address)s is the sign-in page's web address.
+msgid ""
+"The link works for %(days)s day and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgid_plural ""
+"The link works for %(days)s days and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgstr[0] ""
+"လင့်ခ်သည် %(days)s ရက်အတွင်းနှင့် တစ်ကြိမ်သာ အသုံးပြုနိုင်သည်။ ထို့နောက် "
+"အကောင့်ဝင်ရန် စာမျက်နှာရှိ \"စကားဝှက် မေ့နေပါသလား\" ကို အသုံးပြုပါ- "
+"%(address)s"
+
+msgid ""
+"You got this email because %(organisation)s made an account for %(email)s."
+msgstr ""
+"%(organisation)s က %(email)s အတွက် အကောင့်တစ်ခု ပြုလုပ်ထားသောကြောင့် သင် "
+"ဤအီးမေးလ်ကို ရရှိခြင်း ဖြစ်သည်။"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold.
@@ -209,17 +242,36 @@ msgstr ""
 msgid "Your Blend-ed trial ends on %(date)s"
 msgstr "သင်၏ Blend-ed စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးပါမည်"
 
-#. Translators: %(name)s is a first name, %(organisation)s the organisation's
-#. name, %(date)s the trial's last
-#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. trial's last day and
+#. %(deletes)s the day its data is deleted ("7 Jan 2027").
 msgid ""
-"Hi %(name)s,\n"
-"\n"
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
+"team and learners can't sign in, and its courses, programs and batches are "
+"deleted from %(deletes)s."
 msgstr ""
-"မင်္ဂလာပါ %(name)s၊\n"
-"\n"
-"%(organisation)s အတွက် Blend-ed စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးပါမည်။ ထို့နောက် သင့်အဖွဲ့နှင့် သင်ယူသူများ အကောင့်ဝင်၍ မရတော့ဘဲ ၎င်း၏ သင်တန်းများ၊ ပရိုဂရမ်များနှင့် အသုတ်များကို %(deletes)s မှစ၍ ဖျက်ပါမည်။ အဆင့်မြှင့်တင်ပြီး အားလုံးကို ဆက်ထားရန် Blend-ed ကို ဆက်သွယ်ပါ။"
+"%(organisation)s အတွက် Blend-ed စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးမည်။ "
+"ထို့နောက် သင့်အဖွဲ့နှင့် သင်ယူသူများ အကောင့်ဝင်၍ မရတော့ဘဲ ၎င်း၏ သင်တန်းများ၊"
+" ပရိုဂရမ်များနှင့် အသုတ်များကို %(deletes)s မှစ၍ ဖျက်ပါမည်။"
+
+msgid "Contact Blend-ed to upgrade and keep everything."
+msgstr "အဆင့်မြှင့်တင်ပြီး အရာအားလုံးကို ဆက်ထားရန် Blend-ed ကို ဆက်သွယ်ပါ။"
+
+msgid "Trial ends"
+msgstr "စမ်းသပ်မှု ပြီးဆုံးရက်"
+
+msgid "Deleted from"
+msgstr "ဖျက်မည့် စတင်ရက်"
+
+msgid "Contact Blend-ed"
+msgstr "Blend-ed ကို ဆက်သွယ်ပါ"
+
+msgid ""
+"You got this email because you manage %(organisation)s's Blend-ed trial "
+"(%(email)s)."
+msgstr ""
+"သင်သည် %(organisation)s ၏ Blend-ed စမ်းသပ်မှုကို စီမံသောကြောင့် ဤအီးမေးလ်ကို"
+" ရရှိခြင်း ဖြစ်သည် (%(email)s)။"
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to

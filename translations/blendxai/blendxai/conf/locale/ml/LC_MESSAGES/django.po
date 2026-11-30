@@ -173,47 +173,6 @@ msgid "An error occurred while processing your request: {error}"
 msgstr ""
 "നിങ്ങളുടെ അഭ്യർത്ഥന പ്രോസസ്സ് ചെയ്യുമ്പോൾ ഒരു പിശക് സംഭവിച്ചു: {error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "ആധികാരികത ഉറപ്പാക്കാനുള്ള ക്രെഡൻഷ്യലുകൾ നൽകിയിട്ടില്ല."
-
-msgid "You do not have permission to perform this action."
-msgstr "ഈ പ്രവർത്തനം നടത്താൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
-
-msgid "organisation_id is required"
-msgstr "organisation_id ആവശ്യമാണ്"
-
-msgid "Unknown organisation"
-msgstr "അജ്ഞാത സ്ഥാപനം"
-
-msgid "credits_allocated must be an integer"
-msgstr "credits_allocated ഒരു പൂർണ്ണസംഖ്യ ആയിരിക്കണം"
-
-msgid "credits_allocated must be >= 0"
-msgstr "credits_allocated >= 0 ആയിരിക്കണം"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr ""
-"വിഹിതം പ്ലാറ്റ്ഫോമിന്റെ AI ക്രെഡിറ്റ് പരിധി കവിയുന്നു. {remaining} "
-"ക്രെഡിറ്റ്(കൾ) മാത്രമേ ലഭ്യമായിട്ടുള്ളൂ."
-
-msgid "Unknown tenant"
-msgstr "അജ്ഞാത ക്ലയന്റ് സ്ഥാപനം"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "credits_allocated ഒരു പൂർണ്ണസംഖ്യയോ null-ഓ ആയിരിക്കണം"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr ""
-"വിഹിതങ്ങൾ സ്ഥാപനത്തിന്റെ AI ക്രെഡിറ്റുകൾ കവിയും. ഈ ക്ലയന്റ് സ്ഥാപനത്തിന് "
-"{remaining} ക്രെഡിറ്റ്(കൾ) മാത്രമേ ബാക്കിയുള്ളൂ."
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "സ്ഥാപനത്തിന് ഇതുവരെ AI ക്രെഡിറ്റ് പൂൾ ഇല്ല"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."

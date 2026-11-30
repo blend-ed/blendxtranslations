@@ -157,43 +157,6 @@ msgstr "講座を編集する権限がありません。管理者にお問い合
 msgid "An error occurred while processing your request: {error}"
 msgstr "リクエストの処理中にエラーが発生しました: {error}"
 
-msgid "Authentication credentials were not provided."
-msgstr "認証情報が提供されていません。"
-
-msgid "You do not have permission to perform this action."
-msgstr "この操作を実行する権限がありません。"
-
-msgid "organisation_id is required"
-msgstr "organisation_id は必須です"
-
-msgid "Unknown organisation"
-msgstr "不明な組織"
-
-msgid "credits_allocated must be an integer"
-msgstr "credits_allocated は整数である必要があります"
-
-msgid "credits_allocated must be >= 0"
-msgstr "credits_allocated は0以上である必要があります"
-
-msgid ""
-"Allocation exceeds the platform AI credit limit. Only {remaining} credit(s) "
-"remain available."
-msgstr "割り当て量がプラットフォームの AI クレジット上限を超えています。利用可能なクレジットは残り {remaining} のみです。"
-
-msgid "Unknown tenant"
-msgstr "不明なテナント"
-
-msgid "credits_allocated must be an integer or null"
-msgstr "credits_allocated は整数または null である必要があります"
-
-msgid ""
-"The shares would exceed the organisation's AI credits. Only {remaining} "
-"credit(s) remain for this tenant."
-msgstr "割り当てが組織の AI クレジットを超えます。このテナントで利用可能なクレジットは残り {remaining} のみです。"
-
-msgid "The organisation has no AI credit pool yet"
-msgstr "組織にはまだ AI クレジットプールがありません"
-
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
 "organisation admin."

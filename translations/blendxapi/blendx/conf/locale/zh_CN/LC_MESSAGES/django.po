@@ -17,6 +17,7 @@ msgstr "您受邀授课"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
+#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "%(name)s，您好："
 
@@ -77,6 +78,31 @@ msgid ""
 "The link works for %(days)s days. If you ask for a new one, this one stops "
 "working."
 msgstr "此链接在 %(days)s 天内有效。如果您申请新链接，此链接将失效。"
+
+#. Translators: %(organisation)s is the organisation's name.
+msgid "Set your password for %(organisation)s"
+msgstr "设置您在 %(organisation)s 的密码"
+
+msgid ""
+"An account was made for you at %(organisation)s. Choose your password to "
+"sign in."
+msgstr "已在 %(organisation)s 为您创建了一个账户。请设置密码以登录。"
+
+msgid "Choose your password"
+msgstr "设置您的密码"
+
+#. Translators: %(address)s is the sign-in page's web address.
+msgid ""
+"The link works for %(days)s day and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgid_plural ""
+"The link works for %(days)s days and only once. After that, use \"Forgot "
+"password\" on the sign-in page: %(address)s"
+msgstr[0] "该链接在 %(days)s 天内有效，且只能使用一次。之后，请在登录页面使用“忘记密码”：%(address)s"
+
+msgid ""
+"You got this email because %(organisation)s made an account for %(email)s."
+msgstr "您收到此邮件，是因为 %(organisation)s 为 %(email)s 创建了一个账户。"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold.
@@ -181,17 +207,33 @@ msgstr "此链接在 %(days)s 天内有效。如果发送了新链接，此链�
 msgid "Your Blend-ed trial ends on %(date)s"
 msgstr "您的 Blend-ed 试用将于 %(date)s 结束"
 
-#. Translators: %(name)s is a first name, %(organisation)s the organisation's
-#. name, %(date)s the trial's last
-#. day and %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. trial's last day and
+#. %(deletes)s the day its data is deleted ("7 Jan 2027").
 msgid ""
-"Hi %(name)s,\n"
-"\n"
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your team and learners can't sign in, and its courses, programs and batches are deleted from %(deletes)s. Contact Blend-ed to upgrade and keep everything."
+"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
+"team and learners can't sign in, and its courses, programs and batches are "
+"deleted from %(deletes)s."
 msgstr ""
-"%(name)s，您好：\n"
-"\n"
-"%(organisation)s 的 Blend-ed 试用将于 %(date)s 结束。此后，您的团队和学员将无法登录，其课程、项目和班期将于 %(deletes)s 起删除。请联系 Blend-ed 升级以保留所有内容。"
+"%(organisation)s 的 Blend-ed 试用将于 %(date)s 结束。此后，您的团队和学员将无法登录，其课程、项目和班期将从 "
+"%(deletes)s 起被删除。"
+
+msgid "Contact Blend-ed to upgrade and keep everything."
+msgstr "请联系 Blend-ed 升级并保留所有内容。"
+
+msgid "Trial ends"
+msgstr "试用结束日期"
+
+msgid "Deleted from"
+msgstr "删除起始日期"
+
+msgid "Contact Blend-ed"
+msgstr "联系 Blend-ed"
+
+msgid ""
+"You got this email because you manage %(organisation)s's Blend-ed trial "
+"(%(email)s)."
+msgstr "您收到此邮件，是因为您管理 %(organisation)s 的 Blend-ed 试用（%(email)s）。"
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
