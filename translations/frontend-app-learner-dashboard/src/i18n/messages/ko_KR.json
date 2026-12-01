@@ -231,7 +231,7 @@
   "learner.catalog.v5.item.complimentary": "무료 제공",
   "learner.catalog.v5.item.dates": "날짜",
   "learner.catalog.v5.item.effort": "약 {effort}",
-  "learner.catalog.v5.item.enrol": "싸다",
+  "learner.catalog.v5.item.enrol": "등록",
   "learner.catalog.v5.item.enrolFailed": "등록하지 못했습니다",
   "learner.catalog.v5.item.enrolFor": "{price}에 등록",
   "learner.catalog.v5.item.enrolFree": "무료로 등록",
