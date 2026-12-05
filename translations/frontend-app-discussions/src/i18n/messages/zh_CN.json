@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "内容不可用",
   "discussions.crossCourse.actionDenied": "您无权在此帖子所在的课程中执行该操作。未进行任何更改。",
   "discussions.crossCourse.actionFailed": "操作未成功。未做任何更改——请稍后重试。",
+  "discussions.crossCourse.allOrganisations": "所有组织",
   "discussions.crossCourse.audienceCourse": "{courseName} 中的所有人都能看到此内容。",
   "discussions.crossCourse.audienceOrganisation": "您组织中的所有人都能看到此内容。",
   "discussions.crossCourse.backToFeed": "返回动态",

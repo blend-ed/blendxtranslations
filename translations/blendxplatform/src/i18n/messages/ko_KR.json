@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "알림 기본값",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "조직",
   "blendxplatform.sidebar.menu.v5.operator.plan": "요금제 및 결제",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "플랫폼 브랜딩",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "작성 환경",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "조직 보기",
   "blendxplatform.sidebar.menu.v5.operator.providers": "제공업체",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "로그인 페이지",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "개발자 티켓",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "모든 조직 보기",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "강사로 보기",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "학습자로 보기",
-  "blendxplatform.sidebar.userMenu.wishlist": "위시리스트"
+  "blendxplatform.sidebar.userMenu.wishlist": "위시리스트",
+  "sidebar.allOrganisations": "모든 조직",
+  "sidebar.userMenu.manageOrganisation": "조직 관리",
+  "sidebar.userMenu.noOrganisationFound": "조직을 찾을 수 없습니다",
+  "sidebar.userMenu.searchOrganisations": "조직 검색",
+  "sidebar.userMenu.switchOrganisation": "조직 전환"
 }

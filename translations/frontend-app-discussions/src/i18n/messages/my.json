@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "အကြောင်းအရာ မရရှိနိုင်ပါ",
   "discussions.crossCourse.actionDenied": "ဤပို့စ်၏ သင်တန်းတွင် ၎င်းကို လုပ်ခွင့် မရှိပါ။ ဘာမှ မပြောင်းလဲပါ။",
   "discussions.crossCourse.actionFailed": "၎င်း မအောင်မြင်ခဲ့ပါ။ ဘာမှ မပြောင်းလဲပါ — ခဏအကြာတွင် ထပ်စမ်းကြည့်ပါ။",
+  "discussions.crossCourse.allOrganisations": "အဖွဲ့အစည်းအားလုံး",
   "discussions.crossCourse.audienceCourse": "{courseName} ရှိ လူတိုင်း ဤအရာကို မြင်နိုင်သည်။",
   "discussions.crossCourse.audienceOrganisation": "သင့်အဖွဲ့အစည်းရှိ လူတိုင်း ဤအရာကို မြင်နိုင်သည်။",
   "discussions.crossCourse.backToFeed": "ဖိဒ်သို့ ပြန်သွားရန်",

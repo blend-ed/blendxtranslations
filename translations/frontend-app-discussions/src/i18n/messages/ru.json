@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "Контент недоступен",
   "discussions.crossCourse.actionDenied": "Вам не разрешено делать это в курсе этой публикации. Ничего не изменено.",
   "discussions.crossCourse.actionFailed": "Операция не выполнена. Ничего не изменилось — попробуйте чуть позже.",
+  "discussions.crossCourse.allOrganisations": "Все организации",
   "discussions.crossCourse.audienceCourse": "Это видят все в курсе «{courseName}».",
   "discussions.crossCourse.audienceOrganisation": "Это видят все в вашей организации.",
   "discussions.crossCourse.backToFeed": "К ленте",

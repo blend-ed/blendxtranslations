@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "Contenu indisponible",
   "discussions.crossCourse.actionDenied": "Vous n’êtes pas autorisé à faire cela dans le cours de cette publication. Rien n’a été modifié.",
   "discussions.crossCourse.actionFailed": "Cela n’a pas abouti. Rien n’a été modifié — réessayez dans un instant.",
+  "discussions.crossCourse.allOrganisations": "Toutes les organisations",
   "discussions.crossCourse.audienceCourse": "Tout le monde dans {courseName} peut voir ceci.",
   "discussions.crossCourse.audienceOrganisation": "Tout le monde dans votre organisation peut voir ceci.",
   "discussions.crossCourse.backToFeed": "Retour au fil",

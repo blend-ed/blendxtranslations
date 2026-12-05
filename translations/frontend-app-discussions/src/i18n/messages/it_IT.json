@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "Contenuto non disponibile",
   "discussions.crossCourse.actionDenied": "Non sei autorizzato a farlo nel corso di questo post. Non è stato modificato nulla.",
   "discussions.crossCourse.actionFailed": "L'operazione non è andata a buon fine. Non è stato modificato nulla — riprova tra poco.",
+  "discussions.crossCourse.allOrganisations": "Tutte le organizzazioni",
   "discussions.crossCourse.audienceCourse": "Tutti in {courseName} possono vederlo.",
   "discussions.crossCourse.audienceOrganisation": "Tutti nella tua organizzazione possono vederlo.",
   "discussions.crossCourse.backToFeed": "Torna al feed",

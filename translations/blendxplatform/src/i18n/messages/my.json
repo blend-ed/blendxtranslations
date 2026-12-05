@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "အသိပေးချက် မူလသတ်မှတ်ချက်များ",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "အဖွဲ့အစည်းများ",
   "blendxplatform.sidebar.menu.v5.operator.plan": "အစီအစဉ်နှင့် ငွေတောင်းခံခြင်း",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "ပလက်ဖောင်း အမှတ်တံဆိပ်",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "ရေးသားဖန်တီးမှု အတွေ့အကြုံ",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "အဖွဲ့အစည်း မြင်ကွင်း",
   "blendxplatform.sidebar.menu.v5.operator.providers": "ဝန်ဆောင်မှုပေးသူများ",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "အကောင့်ဝင်ရန် စာမျက်နှာ",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "ဆော့ဖ်ဝဲရေးသူ တီကတ်များ",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "အဖွဲ့အစည်းအားလုံးကို ကြည့်ရန်",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "နည်းပြအဖြစ် ကြည့်ရန်",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "သင်ယူသူအဖြစ် ကြည့်ရန်",
-  "blendxplatform.sidebar.userMenu.wishlist": "ဆန္ဒစာရင်း"
+  "blendxplatform.sidebar.userMenu.wishlist": "ဆန္ဒစာရင်း",
+  "sidebar.allOrganisations": "အဖွဲ့အစည်းအားလုံး",
+  "sidebar.userMenu.manageOrganisation": "အဖွဲ့အစည်းကို စီမံရန်",
+  "sidebar.userMenu.noOrganisationFound": "အဖွဲ့အစည်း မတွေ့ပါ",
+  "sidebar.userMenu.searchOrganisations": "အဖွဲ့အစည်းများ ရှာရန်",
+  "sidebar.userMenu.switchOrganisation": "အဖွဲ့အစည်း ပြောင်းရန်"
 }

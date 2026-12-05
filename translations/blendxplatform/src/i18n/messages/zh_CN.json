@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "通知默认设置",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "组织",
   "blendxplatform.sidebar.menu.v5.operator.plan": "套餐和账单",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "平台品牌形象",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "创作体验",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "组织视图",
   "blendxplatform.sidebar.menu.v5.operator.providers": "提供商",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "登录页面",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "开发者工单",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "查看所有组织",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "以讲师身份查看",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "以学员身份查看",
-  "blendxplatform.sidebar.userMenu.wishlist": "心愿单"
+  "blendxplatform.sidebar.userMenu.wishlist": "心愿单",
+  "sidebar.allOrganisations": "所有组织",
+  "sidebar.userMenu.manageOrganisation": "管理组织",
+  "sidebar.userMenu.noOrganisationFound": "未找到组织",
+  "sidebar.userMenu.searchOrganisations": "搜索组织",
+  "sidebar.userMenu.switchOrganisation": "切换组织"
 }

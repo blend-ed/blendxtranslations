@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "コンテンツが利用できません",
   "discussions.crossCourse.actionDenied": "この投稿の講座ではその操作は許可されていません。何も変更されていません。",
   "discussions.crossCourse.actionFailed": "処理が完了しませんでした。何も変更されていません。しばらくしてからもう一度お試しください。",
+  "discussions.crossCourse.allOrganisations": "すべての組織",
   "discussions.crossCourse.audienceCourse": "{courseName} の全員がこれを閲覧できます。",
   "discussions.crossCourse.audienceOrganisation": "組織の全員がこれを閲覧できます。",
   "discussions.crossCourse.backToFeed": "フィードに戻る",

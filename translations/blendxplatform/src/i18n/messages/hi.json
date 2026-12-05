@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "सूचना डिफ़ॉल्ट",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "संगठन",
   "blendxplatform.sidebar.menu.v5.operator.plan": "प्लान और बिलिंग",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "प्लेटफ़ॉर्म ब्रांडिंग",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "लेखन अनुभव",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "संगठन दृश्य",
   "blendxplatform.sidebar.menu.v5.operator.providers": "प्रदाता",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "साइन-इन पेज",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "डेवलपर टिकट",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "सभी संगठन देखें",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "प्रशिक्षक के रूप में देखें",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "शिक्षार्थी के रूप में देखें",
-  "blendxplatform.sidebar.userMenu.wishlist": "इच्छा-सूची"
+  "blendxplatform.sidebar.userMenu.wishlist": "इच्छा-सूची",
+  "sidebar.allOrganisations": "सभी संगठन",
+  "sidebar.userMenu.manageOrganisation": "संगठन प्रबंधित करें",
+  "sidebar.userMenu.noOrganisationFound": "कोई संगठन नहीं मिला",
+  "sidebar.userMenu.searchOrganisations": "संगठन खोजें",
+  "sidebar.userMenu.switchOrganisation": "संगठन बदलें"
 }

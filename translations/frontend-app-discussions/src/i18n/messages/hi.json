@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "सामग्री अनुपलब्ध",
   "discussions.crossCourse.actionDenied": "आपको इस पोस्ट के पाठ्यक्रम में ऐसा करने की अनुमति नहीं है। कुछ नहीं बदला गया।",
   "discussions.crossCourse.actionFailed": "वह पूरा नहीं हुआ। कुछ भी नहीं बदला — थोड़ी देर में फिर से प्रयास करें।",
+  "discussions.crossCourse.allOrganisations": "सभी संगठन",
   "discussions.crossCourse.audienceCourse": "{courseName} में सभी इसे देख सकते हैं।",
   "discussions.crossCourse.audienceOrganisation": "आपके संगठन में सभी इसे देख सकते हैं।",
   "discussions.crossCourse.backToFeed": "फ़ीड पर वापस जाएँ",
