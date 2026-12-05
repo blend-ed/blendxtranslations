@@ -909,6 +909,8 @@
   "v5.course.language.failed": "ဘာသာစကားကို ပြောင်း၍မရပါ။ ထပ်စမ်းကြည့်ပါ။",
   "v5.course.language.label": "သင်တန်း ဘာသာစကား",
   "v5.course.language.option": "{name} · {percent}% ဘာသာပြန်ပြီး",
+  "v5.course.language.own": "ကျွန်ုပ်၏ ဘာသာစကားအတိုင်း ({name})",
+  "v5.course.language.this_course": "{label} · ဤသင်တန်းအတွက်သာ",
   "v5.course.loading": "ဖွင့်နေသည်",
   "v5.course.meta.dateRange": "{start} မှ {end} အထိ",
   "v5.course.meta.dates": "ရက်စွဲများ-",

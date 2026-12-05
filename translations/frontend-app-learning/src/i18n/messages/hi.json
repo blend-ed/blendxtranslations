@@ -909,6 +909,8 @@
   "v5.course.language.failed": "हम भाषा नहीं बदल सके। फिर से कोशिश करें।",
   "v5.course.language.label": "पाठ्यक्रम भाषा",
   "v5.course.language.option": "{name} · {percent}% अनुवादित",
+  "v5.course.language.own": "मेरी भाषा के समान ({name})",
+  "v5.course.language.this_course": "{label} · केवल इस पाठ्यक्रम के लिए",
   "v5.course.loading": "लोड हो रहा है",
   "v5.course.meta.dateRange": "{start} से {end}",
   "v5.course.meta.dates": "तारीखें:",
