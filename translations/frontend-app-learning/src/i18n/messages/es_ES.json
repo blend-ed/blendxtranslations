@@ -909,6 +909,8 @@
   "v5.course.language.failed": "No pudimos cambiar el idioma. Inténtelo de nuevo.",
   "v5.course.language.label": "Idioma del curso",
   "v5.course.language.option": "{name} · {percent} % traducido",
+  "v5.course.language.own": "Igual que mi idioma ({name})",
+  "v5.course.language.this_course": "{label} · solo para este curso",
   "v5.course.loading": "Cargando",
   "v5.course.meta.dateRange": "{start} a {end}",
   "v5.course.meta.dates": "Fechas:",

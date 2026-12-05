@@ -909,6 +909,8 @@
   "v5.course.language.failed": "Не удалось переключить язык. Повторите попытку.",
   "v5.course.language.label": "Язык курса",
   "v5.course.language.option": "{name} · переведено {percent}%",
+  "v5.course.language.own": "Мой язык ({name})",
+  "v5.course.language.this_course": "{label} · только для этого курса",
   "v5.course.loading": "Загрузка",
   "v5.course.meta.dateRange": "С {start} по {end}",
   "v5.course.meta.dates": "Даты:",

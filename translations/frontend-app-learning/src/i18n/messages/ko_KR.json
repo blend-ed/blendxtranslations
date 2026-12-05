@@ -909,6 +909,8 @@
   "v5.course.language.failed": "언어를 전환하지 못했습니다. 다시 시도하세요.",
   "v5.course.language.label": "강의 언어",
   "v5.course.language.option": "{name} · {percent}% 번역됨",
+  "v5.course.language.own": "내 언어와 동일({name})",
+  "v5.course.language.this_course": "{label} · 이 강의에만 적용",
   "v5.course.loading": "로딩 중",
   "v5.course.meta.dateRange": "{start}~{end}",
   "v5.course.meta.dates": "날짜:",

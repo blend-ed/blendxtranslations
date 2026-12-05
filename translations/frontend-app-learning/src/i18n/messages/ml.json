@@ -909,6 +909,8 @@
   "v5.course.language.failed": "ഭാഷ മാറ്റാൻ ഞങ്ങൾക്ക് കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക.",
   "v5.course.language.label": "കോഴ്സ് ഭാഷ",
   "v5.course.language.option": "{name} · {percent}% വിവർത്തനം ചെയ്തു",
+  "v5.course.language.own": "എന്റെ ഭാഷ തന്നെ ({name})",
+  "v5.course.language.this_course": "{label} · ഈ കോഴ്സിന് മാത്രം",
   "v5.course.loading": "ലോഡ് ചെയ്യുന്നു",
   "v5.course.meta.dateRange": "{start} മുതൽ {end} വരെ",
   "v5.course.meta.dates": "തീയതികൾ:",

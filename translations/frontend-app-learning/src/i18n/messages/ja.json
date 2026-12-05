@@ -909,6 +909,8 @@
   "v5.course.language.failed": "言語を切り替えられませんでした。もう一度お試しください。",
   "v5.course.language.label": "講座の言語",
   "v5.course.language.option": "{name} · {percent}%翻訳済み",
+  "v5.course.language.own": "自分の言語と同じ（{name}）",
+  "v5.course.language.this_course": "{label} · この講座のみ",
   "v5.course.loading": "読み込み中",
   "v5.course.meta.dateRange": "{start}〜{end}",
   "v5.course.meta.dates": "日程:",
