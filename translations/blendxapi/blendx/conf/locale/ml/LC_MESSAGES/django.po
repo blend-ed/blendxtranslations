@@ -789,6 +789,11 @@ msgstr "നിങ്ങളുടെ കോഴ്സ് {name} തയ്യാറ
 msgid "Open in Studio"
 msgstr "Studio-യിൽ തുറക്കുക"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr ""
+"ഈ കോഴ്സിന് പണമടച്ചതോ നിങ്ങൾക്ക് നൽകിയതോ ആയതിനാൽ ഇവിടെനിന്ന് ഇതിന്റെ "
+"എൻറോൾമെന്റ് റദ്ദാക്കാനാകില്ല."
+
 msgid "You do not have access to this course."
 msgstr "ഈ കോഴ്സിലേക്ക് നിങ്ങൾക്ക് ആക്സസ് ഇല്ല."
 

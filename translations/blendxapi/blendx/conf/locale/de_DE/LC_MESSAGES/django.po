@@ -794,6 +794,11 @@ msgstr "Ihr Kurs {name} ist bereit"
 msgid "Open in Studio"
 msgstr "In Studio öffnen"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr ""
+"Dieser Kurs wurde bezahlt oder Ihnen zur Verfügung gestellt und kann daher "
+"hier nicht verlassen werden."
+
 msgid "You do not have access to this course."
 msgstr "Sie haben keinen Zugriff auf diesen Kurs."
 

@@ -775,6 +775,9 @@ msgstr "مساقك {name} جاهز"
 msgid "Open in Studio"
 msgstr "افتح في Studio"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr "تم دفع رسوم هذا المساق أو منحه لك، لذا لا يمكن مغادرته من هنا."
+
 msgid "You do not have access to this course."
 msgstr "ليس لديك وصول إلى هذا المساق."
 

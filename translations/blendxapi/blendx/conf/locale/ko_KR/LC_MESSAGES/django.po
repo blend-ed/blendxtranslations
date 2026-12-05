@@ -691,6 +691,9 @@ msgstr "강의 {name}이(가) 준비되었습니다"
 msgid "Open in Studio"
 msgstr "Studio에서 열기"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr "결제했거나 제공받은 강의이므로 여기에서 수강을 취소할 수 없습니다."
+
 msgid "You do not have access to this course."
 msgstr "이 강의에 접근할 수 없습니다."
 

@@ -771,6 +771,11 @@ msgstr "आपका पाठ्यक्रम {name} तैयार है"
 msgid "Open in Studio"
 msgstr "Studio में खोलें"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr ""
+"इस पाठ्यक्रम का भुगतान किया गया था या यह आपको दिया गया था, इसलिए यहाँ से "
+"इसका नामांकन रद्द नहीं किया जा सकता।"
+
 msgid "You do not have access to this course."
 msgstr "आपको इस पाठ्यक्रम तक पहुँच नहीं है।"
 
