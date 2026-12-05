@@ -675,6 +675,9 @@ msgstr "您的课程 {name} 已就绪"
 msgid "Open in Studio"
 msgstr "在 Studio 中打开"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr "此课程已付费或是分配给您的，因此无法在此退出。"
+
 msgid "You do not have access to this course."
 msgstr "您无权访问此课程。"
 

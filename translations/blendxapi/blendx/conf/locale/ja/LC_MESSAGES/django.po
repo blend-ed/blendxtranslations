@@ -690,6 +690,9 @@ msgstr "講座 {name} の準備が整いました"
 msgid "Open in Studio"
 msgstr "Studio で開く"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr "この講座は支払い済み、または付与されたものであるため、ここで受講をやめることはできません。"
+
 msgid "You do not have access to this course."
 msgstr "この講座へのアクセス権がありません。"
 

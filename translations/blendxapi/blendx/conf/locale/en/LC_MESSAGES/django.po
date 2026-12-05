@@ -753,6 +753,9 @@ msgstr "Your course {name} is ready"
 msgid "Open in Studio"
 msgstr "Open in Studio"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr "This course was paid for or given to you, so it can't be left here."
+
 msgid "You do not have access to this course."
 msgstr "You do not have access to this course."
 

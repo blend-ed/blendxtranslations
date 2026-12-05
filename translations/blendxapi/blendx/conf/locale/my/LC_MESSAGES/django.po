@@ -780,6 +780,11 @@ msgstr "သင့်သင်တန်း {name} အသင့်ဖြစ်ပ�
 msgid "Open in Studio"
 msgstr "Studio တွင် ဖွင့်ရန်"
 
+msgid "This course was paid for or given to you, so it can't be left here."
+msgstr ""
+"ဤသင်တန်းကို ငွေပေးချေထားခြင်း သို့မဟုတ် သင့်အား ပေးအပ်ထားခြင်း ဖြစ်သဖြင့် "
+"ဤနေရာမှ ထွက်၍ မရပါ။"
+
 msgid "You do not have access to this course."
 msgstr "ဤသင်တန်းသို့ ဝင်ရောက်ခွင့် မရှိပါ။"
 
