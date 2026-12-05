@@ -14325,7 +14325,7 @@
   "v5.settings.gateway.geidea.secret": "API പാസ്‌വേഡ്",
   "v5.settings.gateway.keyInvalid": "ഇത് ശരിയായി തോന്നുന്നില്ല. ഇത് മറ്റ് കീകളുമായി (ടെസ്റ്റ് അല്ലെങ്കിൽ ലൈവ്) പൊരുത്തപ്പെടുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക.",
   "v5.settings.gateway.keysRefused": "ദാതാവ് ഈ കീകൾ സ്വീകരിച്ചില്ല. അവ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.",
-  "v5.settings.gateway.modeLive": "ലൈവ്",
+  "v5.settings.gateway.modeLive": "ലൈവ് മോഡ്",
   "v5.settings.gateway.modeTest": "ടെസ്റ്റ് മോഡ്",
   "v5.settings.gateway.paytabs.publishable": "പ്രൊഫൈൽ ID",
   "v5.settings.gateway.paytabs.secret": "സെർവർ കീ",
