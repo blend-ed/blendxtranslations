@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "Standardeinstellungen für Benachrichtigungen",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "Organisationen",
   "blendxplatform.sidebar.menu.v5.operator.plan": "Tarif und Abrechnung",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "Plattform-Branding",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "Kurserstellung",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "Organisationsansicht",
   "blendxplatform.sidebar.menu.v5.operator.providers": "Anbieter",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "Anmeldeseite",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "Entwickler-Tickets",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "Alle Organisationen anzeigen",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "Als Dozent anzeigen",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "Als Lernende:r anzeigen",
-  "blendxplatform.sidebar.userMenu.wishlist": "Wunschliste"
+  "blendxplatform.sidebar.userMenu.wishlist": "Wunschliste",
+  "sidebar.allOrganisations": "Alle Organisationen",
+  "sidebar.userMenu.manageOrganisation": "Organisation verwalten",
+  "sidebar.userMenu.noOrganisationFound": "Keine Organisation gefunden",
+  "sidebar.userMenu.searchOrganisations": "Organisationen suchen",
+  "sidebar.userMenu.switchOrganisation": "Organisation wechseln"
 }

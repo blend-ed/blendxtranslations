@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "ഉള്ളടക്കം ലഭ്യമല്ല",
   "discussions.crossCourse.actionDenied": "ഈ പോസ്റ്റിന്റെ കോഴ്സിൽ അത് ചെയ്യാൻ നിങ്ങൾക്ക് അനുമതിയില്ല. ഒന്നും മാറ്റിയിട്ടില്ല.",
   "discussions.crossCourse.actionFailed": "അത് നടന്നില്ല. ഒന്നും മാറ്റിയിട്ടില്ല — അൽപ്പസമയത്തിനകം വീണ്ടും ശ്രമിക്കുക.",
+  "discussions.crossCourse.allOrganisations": "എല്ലാ ഓർഗനൈസേഷനുകളും",
   "discussions.crossCourse.audienceCourse": "{courseName}-ലെ എല്ലാവർക്കും ഇത് കാണാം.",
   "discussions.crossCourse.audienceOrganisation": "നിങ്ങളുടെ സ്ഥാപനത്തിലെ എല്ലാവർക്കും ഇത് കാണാം.",
   "discussions.crossCourse.backToFeed": "ഫീഡിലേക്ക് മടങ്ങുക",

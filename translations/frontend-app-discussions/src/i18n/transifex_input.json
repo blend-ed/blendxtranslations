@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "Content unavailable",
   "discussions.crossCourse.actionDenied": "You are not allowed to do that in this post's course. Nothing was changed.",
   "discussions.crossCourse.actionFailed": "That did not go through. Nothing was changed — try again in a moment.",
+  "discussions.crossCourse.allOrganisations": "All organisations",
   "discussions.crossCourse.audienceCourse": "Everyone in {courseName} can see this.",
   "discussions.crossCourse.audienceOrganisation": "Everyone in your organisation can see this.",
   "discussions.crossCourse.backToFeed": "Back to feed",

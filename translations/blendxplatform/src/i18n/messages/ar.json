@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "الإعدادات الافتراضية للإشعارات",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "المؤسسات",
   "blendxplatform.sidebar.menu.v5.operator.plan": "الخطة والفوترة",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "الهوية البصرية للمنصة",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "تجربة التأليف",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "عرض المؤسسة",
   "blendxplatform.sidebar.menu.v5.operator.providers": "المزوّدون",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "صفحة تسجيل الدخول",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "تذاكر المطوّرين",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "عرض جميع المؤسسات",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "العرض كمدرّب",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "العرض كمتعلّم",
-  "blendxplatform.sidebar.userMenu.wishlist": "قائمة الرغبات"
+  "blendxplatform.sidebar.userMenu.wishlist": "قائمة الرغبات",
+  "sidebar.allOrganisations": "جميع المؤسسات",
+  "sidebar.userMenu.manageOrganisation": "إدارة المؤسسة",
+  "sidebar.userMenu.noOrganisationFound": "لم يُعثر على أي مؤسسة",
+  "sidebar.userMenu.searchOrganisations": "البحث في المؤسسات",
+  "sidebar.userMenu.switchOrganisation": "تبديل المؤسسة"
 }

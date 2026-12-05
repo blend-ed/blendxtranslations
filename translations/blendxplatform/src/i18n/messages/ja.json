@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "通知の既定値",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "組織",
   "blendxplatform.sidebar.menu.v5.operator.plan": "プランと請求",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "プラットフォームのブランディング",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "講座作成機能",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "組織ビュー",
   "blendxplatform.sidebar.menu.v5.operator.providers": "プロバイダー",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "サインインページ",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "開発者チケット",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "すべての組織を表示",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "講師として表示",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "受講者として表示",
-  "blendxplatform.sidebar.userMenu.wishlist": "ウィッシュリスト"
+  "blendxplatform.sidebar.userMenu.wishlist": "ウィッシュリスト",
+  "sidebar.allOrganisations": "すべての組織",
+  "sidebar.userMenu.manageOrganisation": "組織を管理",
+  "sidebar.userMenu.noOrganisationFound": "組織が見つかりません",
+  "sidebar.userMenu.searchOrganisations": "組織を検索",
+  "sidebar.userMenu.switchOrganisation": "組織を切り替え"
 }

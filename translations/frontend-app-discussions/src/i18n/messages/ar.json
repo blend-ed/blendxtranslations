@@ -71,6 +71,7 @@
   "discussions.content.unavailable.title": "المحتوى غير متاح",
   "discussions.crossCourse.actionDenied": "غير مسموح لك بفعل ذلك في مساق هذا المنشور. لم يتغير شيء.",
   "discussions.crossCourse.actionFailed": "لم تكتمل العملية. لم يتغير شيء — حاول مرة أخرى بعد قليل.",
+  "discussions.crossCourse.allOrganisations": "جميع المؤسسات",
   "discussions.crossCourse.audienceCourse": "يمكن لجميع المشاركين في {courseName} رؤية هذا.",
   "discussions.crossCourse.audienceOrganisation": "يمكن لجميع أعضاء مؤسستك رؤية هذا.",
   "discussions.crossCourse.backToFeed": "العودة إلى الموجز",

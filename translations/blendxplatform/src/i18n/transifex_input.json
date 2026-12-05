@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "Notification defaults",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "Organizations",
   "blendxplatform.sidebar.menu.v5.operator.plan": "Plan and billing",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "Platform branding",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "Authoring experience",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "Organisation view",
   "blendxplatform.sidebar.menu.v5.operator.providers": "Providers",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "Sign-in page",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "Developer tickets",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "View all organizations",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "View as instructor",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "View as learner",
-  "blendxplatform.sidebar.userMenu.wishlist": "Wishlist"
+  "blendxplatform.sidebar.userMenu.wishlist": "Wishlist",
+  "sidebar.allOrganisations": "All organisations",
+  "sidebar.userMenu.manageOrganisation": "Manage organisation",
+  "sidebar.userMenu.noOrganisationFound": "No organisation found",
+  "sidebar.userMenu.searchOrganisations": "Search organisations",
+  "sidebar.userMenu.switchOrganisation": "Switch organisation"
 }

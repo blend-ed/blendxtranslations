@@ -95,6 +95,9 @@
   "blendxplatform.sidebar.menu.v5.operator.notifications": "അറിയിപ്പ് ഡിഫോൾട്ടുകൾ",
   "blendxplatform.sidebar.menu.v5.operator.organizations": "സ്ഥാപനങ്ങൾ",
   "blendxplatform.sidebar.menu.v5.operator.plan": "പ്ലാനും ബില്ലിംഗും",
+  "blendxplatform.sidebar.menu.v5.operator.platformBranding": "പ്ലാറ്റ്ഫോം ബ്രാൻഡിംഗ്",
+  "blendxplatform.sidebar.menu.v5.operator.platformFeatures": "കോഴ്സ് തയ്യാറാക്കൽ അനുഭവം",
+  "blendxplatform.sidebar.menu.v5.operator.platformOrganisations": "സ്ഥാപന കാഴ്ച",
   "blendxplatform.sidebar.menu.v5.operator.providers": "ദാതാക്കൾ",
   "blendxplatform.sidebar.menu.v5.operator.signIn": "സൈൻ-ഇൻ പേജ്",
   "blendxplatform.sidebar.menu.v5.operator.tickets": "ഡെവലപ്പർ ടിക്കറ്റുകൾ",
@@ -143,5 +146,10 @@
   "blendxplatform.sidebar.userMenu.viewAllOrganizations": "എല്ലാ ഓർഗനൈസേഷനുകളും കാണുക",
   "blendxplatform.sidebar.userMenu.viewAsInstructor": "ഇൻസ്ട്രക്ടറായി കാണുക",
   "blendxplatform.sidebar.userMenu.viewAsLearner": "പഠിതാവായി കാണുക",
-  "blendxplatform.sidebar.userMenu.wishlist": "വിഷ്‌ലിസ്റ്റ്"
+  "blendxplatform.sidebar.userMenu.wishlist": "വിഷ്‌ലിസ്റ്റ്",
+  "sidebar.allOrganisations": "എല്ലാ ഓർഗനൈസേഷനുകളും",
+  "sidebar.userMenu.manageOrganisation": "ഓർഗനൈസേഷൻ കൈകാര്യം ചെയ്യുക",
+  "sidebar.userMenu.noOrganisationFound": "ഓർഗനൈസേഷനൊന്നും കണ്ടെത്തിയില്ല",
+  "sidebar.userMenu.searchOrganisations": "ഓർഗനൈസേഷനുകൾ തിരയുക",
+  "sidebar.userMenu.switchOrganisation": "ഓർഗ് മാറുക"
 }
