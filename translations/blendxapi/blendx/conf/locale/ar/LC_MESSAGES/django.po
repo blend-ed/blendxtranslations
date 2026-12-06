@@ -3051,3 +3051,35 @@ msgstr "علّق {name} على تذكرتك {title}: {comment}"
 
 msgid "New comment on your ticket"
 msgstr "تعليق جديد على تذكرتك"
+
+msgid "Certificate"
+msgstr "شهادة"
+
+msgid "Of Completion"
+msgstr "إتمام"
+
+msgid "Of attendance"
+msgstr "حضور"
+
+msgid "This certificate is presented to:"
+msgstr "تُمنح هذه الشهادة إلى:"
+
+msgid "This certificate is presented to"
+msgstr "تُمنح هذه الشهادة إلى"
+
+msgid "This certificate is given to:"
+msgstr "تُمنح هذه الشهادة إلى:"
+
+msgid "For attending the session below and taking part in its activities."
+msgstr "تقديرًا لحضور الجلسة أدناه والمشاركة في أنشطتها."
+
+msgid "Has successfully completed"
+msgstr "أتمّ بنجاح"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "مع %(organisation)s"
+
+msgid "Date"
+msgstr "التاريخ"
