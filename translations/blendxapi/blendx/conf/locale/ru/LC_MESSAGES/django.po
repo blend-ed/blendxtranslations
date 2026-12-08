@@ -17,7 +17,6 @@ msgstr "Вас приглашают преподавать"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
-#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "Здравствуйте, %(name)s!"
 
@@ -103,22 +102,26 @@ msgstr ""
 msgid "Choose your password"
 msgstr "Задайте пароль"
 
-#. Translators: %(address)s is the sign-in page's web address.
 msgid ""
-"The link works for %(days)s day and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s day and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgid_plural ""
-"The link works for %(days)s days and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s days and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgstr[0] ""
-"Ссылка действует %(days)s день и только один раз. После этого воспользуйтесь"
-" ссылкой «Забыли пароль?» на странице входа: %(address)s"
+"Ссылка действует %(days)s день и только один раз. Если она перестанет "
+"работать до того, как вы выберете пароль, попросите администратора в "
+"%(organisation)s отправить её снова."
 msgstr[1] ""
-"Ссылка действует %(days)s дн. и только один раз. После этого воспользуйтесь "
-"ссылкой «Забыли пароль?» на странице входа: %(address)s"
+"Ссылка действует %(days)s дн. и только один раз. Если она перестанет "
+"работать до того, как вы выберете пароль, попросите администратора в "
+"%(organisation)s отправить её снова."
 msgstr[2] ""
-"Ссылка действует %(days)s дн. и только один раз. После этого воспользуйтесь "
-"ссылкой «Забыли пароль?» на странице входа: %(address)s"
+"Ссылка действует %(days)s дн. и только один раз. Если она перестанет "
+"работать до того, как вы выберете пароль, попросите администратора в "
+"%(organisation)s отправить её снова."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -245,39 +248,24 @@ msgstr ""
 "работать."
 
 #. Translators: %(date)s is the trial's last day ("31 Dec 2026").
-msgid "Your Blend-ed trial ends on %(date)s"
-msgstr "Ваш пробный период Blend-ed заканчивается %(date)s"
+msgid "Your trial ends on %(date)s"
+msgstr "Ваш пробный период заканчивается %(date)s"
 
-#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. Translators: %(name)s is the organisation's or company's name, %(date)s the
 #. trial's last day and
-#. %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. %(deletes)s the day its data is deleted ("8 Jan 2027").
 msgid ""
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
-"team and learners can't sign in, and its courses, programs and batches are "
-"deleted from %(deletes)s."
+"The trial for %(name)s ends on %(date)s. After that it can't be used, and "
+"from %(deletes)s its courses and data are deleted."
 msgstr ""
-"Пробный период Blend-ed для организации %(organisation)s заканчивается "
-"%(date)s. После этого ваша команда и слушатели не смогут войти, а курсы, "
-"программы и потоки организации будут удалены с %(deletes)s."
+"Пробный период для %(name)s заканчивается %(date)s. После этого им нельзя "
+"будет пользоваться, а с %(deletes)s его курсы и данные удаляются."
 
-msgid "Contact Blend-ed to upgrade and keep everything."
-msgstr "Свяжитесь с Blend-ed, чтобы перейти на платный тариф и сохранить всё."
+msgid "Contact %(contact)s to keep everything."
+msgstr "Чтобы сохранить всё, свяжитесь с %(contact)s."
 
-msgid "Trial ends"
-msgstr "Окончание пробного периода"
-
-msgid "Deleted from"
-msgstr "Будет удалено с"
-
-msgid "Contact Blend-ed"
-msgstr "Связаться с Blend-ed"
-
-msgid ""
-"You got this email because you manage %(organisation)s's Blend-ed trial "
-"(%(email)s)."
-msgstr ""
-"Вы получили это письмо, потому что управляете пробным периодом Blend-ed "
-"организации %(organisation)s (%(email)s)."
+msgid "You got this email because you manage %(name)s."
+msgstr "Вы получили это письмо, потому что управляете %(name)s."
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
@@ -349,17 +337,6 @@ msgstr ""
 msgid "You're on the %(plan)s plan, with %(credits)s AI credits."
 msgstr "Вы на тарифе %(plan)s, AI-кредитов: %(credits)s."
 
-msgid "Your AI Suite trial ends on %(date)s"
-msgstr "Ваш пробный период AI Suite заканчивается %(date)s"
-
-msgid ""
-"The free trial for %(tenant)s ends on %(date)s. Export the courses you want "
-"to keep before %(deletes)s, when they are deleted."
-msgstr ""
-"Бесплатный пробный период для %(tenant)s заканчивается %(date)s. "
-"Экспортируйте курсы, которые хотите сохранить, до %(deletes)s — в этот день "
-"они будут удалены."
-
 msgid "Pick up where you left off"
 msgstr "Продолжите с того места, где остановились"
 
@@ -393,52 +370,6 @@ msgstr "{who} запрашивает право редактировать би�
 #. Translators: {library} is the library's title.
 msgid "Access request for {library}"
 msgstr "Запрос доступа к {library}"
-
-msgid "{count} open response to grade"
-msgid_plural "{count} open responses to grade"
-msgstr[0] "Открытых ответов для оценки: {count}"
-msgstr[1] "Открытых ответов для оценки: {count}"
-msgstr[2] "Открытых ответов для оценки: {count}"
-
-msgid "{count} offline result not entered"
-msgid_plural "{count} offline results not entered"
-msgstr[0] "Не внесено офлайн-результатов: {count}"
-msgstr[1] "Не внесено офлайн-результатов: {count}"
-msgstr[2] "Не внесено офлайн-результатов: {count}"
-
-#. Translators: {id} is the learner's account number, shown when they have no
-#. name.
-msgid "Learner {id}"
-msgstr "Слушатель {id}"
-
-#. Translators: {names} is a comma-separated list of learner names.
-msgid "{count} learner below the passing grade: {names}"
-msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "Слушателей ниже проходного балла: {count}: {names}"
-msgstr[1] "Слушателей ниже проходного балла: {count}: {names}"
-msgstr[2] "Слушателей ниже проходного балла: {count}: {names}"
-
-#. Translators: {line} is the list of learners above; {more} how many more are
-#. not named.
-msgid "{line} and {more} more"
-msgstr "{line} и ещё {more}"
-
-#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
-#. for a
-#. person who chose no time zone.
-msgid "Your action items for {day}"
-msgstr "Ваши задачи на {day}"
-
-msgid "Certificate expired"
-msgstr "Срок действия сертификата истёк"
-
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr ""
-"Срок действия вашего сертификата истёк. Пройдите курс снова, чтобы продлить "
-"его."
-
-msgid "Renew"
-msgstr "Продлить"
 
 msgid "a deadline"
 msgstr "срок"
@@ -503,6 +434,56 @@ msgstr "Сроки изменены в ваших потоках ({count})"
 
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} изменил(а) сроки курса {course}."
+
+msgid "Certificate"
+msgstr "Сертификат"
+
+msgid "Of Completion"
+msgstr "о завершении обучения"
+
+msgid "Of attendance"
+msgstr "о посещении"
+
+msgid "This certificate is presented to:"
+msgstr "Настоящий сертификат вручается:"
+
+msgid "This certificate is presented to"
+msgstr "Настоящий сертификат вручается"
+
+msgid "This certificate is given to:"
+msgstr "Этот сертификат выдан:"
+
+msgid "For attending the session below and taking part in its activities."
+msgstr "За посещение указанного ниже занятия и участие в его активностях."
+
+msgid "Has successfully completed"
+msgstr "Успешно завершено обучение:"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "при участии %(organisation)s"
+
+msgid "Date"
+msgstr "Дата"
+
+#. Translators: the word on a certificate's seal.
+msgid "Verified"
+msgstr "Подтверждён"
+
+msgid "Certificate expired"
+msgstr "Срок действия сертификата истёк"
+
+msgid "Your certificate has expired. Take the course again to renew it."
+msgstr ""
+"Срок действия вашего сертификата истёк. Пройдите курс снова, чтобы продлить "
+"его."
+
+msgid "Your certificate has expired."
+msgstr "Срок действия вашего сертификата истёк."
+
+msgid "Renew"
+msgstr "Продлить"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}, вы получили сертификат программы!"
@@ -797,6 +778,9 @@ msgstr ""
 msgid "You do not have access to this course."
 msgstr "У вас нет доступа к этому курсу."
 
+msgid "someone's"
+msgstr "кого-то"
+
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
 msgid "Crashlytics error report ({timestamp})"
@@ -852,9 +836,6 @@ msgstr "Дата выдачи: %(date)s"
 
 msgid "Programme"
 msgstr "Программа"
-
-msgid "Verified"
-msgstr "Подтверждён"
 
 #. Translators: follows the learner's name, which the certificate shows on its
 #. own line above; the sentence's subject is that name.
@@ -1257,12 +1238,6 @@ msgstr "Обновление курса"
 msgid "A course update was published from Studio."
 msgstr "В Studio опубликовано обновление курса."
 
-msgid "Audit access expiring soon"
-msgstr "Доступ в режиме аудита скоро закончится"
-
-msgid "An audit learner's access to a course is about to end."
-msgstr "Доступ слушателя в режиме аудита к курсу скоро закончится."
-
 msgid "You're added to a session"
 msgstr "Вас добавили на занятие"
 
@@ -1492,6 +1467,18 @@ msgstr ""
 "Кто-то другой переносит срок в управляемом вами потоке: продление для "
 "слушателя или сроки курса."
 
+msgid "Community — reply to you"
+msgstr "Сообщество — ответ вам"
+
+msgid "Someone replied to your post or your reply in the community."
+msgstr "Кто-то ответил на вашу публикацию или ваш ответ в сообществе."
+
+msgid "Community — reply on a post you follow"
+msgstr "Сообщество — ответ на публикацию, на которую вы подписаны"
+
+msgid "Someone replied on a community post you follow."
+msgstr "Кто-то ответил на публикацию в сообществе, на которую вы подписаны."
+
 msgid "Library access requested"
 msgstr "Запрошен доступ к библиотеке"
 
@@ -1540,13 +1527,22 @@ msgstr ""
 "Отправляется, когда Blend-ed открывает пространство AI Suite для клиента, "
 "чтобы настроить учётную запись, которая им управляет."
 
-msgid "AI Suite trial ending"
-msgstr "Окончание пробного периода AI Suite"
+msgid "Notification digest"
+msgstr "Дайджест уведомлений"
 
-msgid "Sent 7 days and 1 day before an AI Suite free trial ends."
+msgid "One email with the notifications you chose to get daily or weekly."
+msgstr ""
+"Одно письмо с уведомлениями, которые вы решили получать ежедневно или "
+"еженедельно."
+
+msgid "Trial ending"
+msgstr "Пробный период заканчивается"
+
+msgid ""
+"Sent 7 days and 1 day before a free trial ends, to the people who manage it."
 msgstr ""
 "Отправляется за 7 дней и за 1 день до окончания бесплатного пробного периода"
-" AI Suite."
+" тем, кто им управляет."
 
 msgid "Essay assignment grade received"
 msgstr "Получена оценка за задание-эссе"
@@ -1571,6 +1567,25 @@ msgid ""
 msgstr ""
 "Слушатель отправил работу на задание-эссе, которое включает этап оценки "
 "персоналом."
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post.
+msgid "{name} replied to you on “{title}”."
+msgstr "{name}: ответ вам в публикации «{title}»."
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post they follow.
+msgid "{name} replied on “{title}”, a post you follow."
+msgstr "{name}: ответ в публикации «{title}», на которую вы подписаны."
+
+#. Translators: %(label)s is the name of one kind of notification, such as
+#. "Discussion — new post".
+msgid "Stop emails about %(label)s"
+msgstr "Больше не получать письма: %(label)s"
+
+#. Translators: {count} is how many notifications the email gathers.
+msgid "Your notifications: {count} new"
+msgstr "Ваши уведомления: новых — {count}"
 
 msgid "Platform name"
 msgstr "Название платформы"
@@ -1965,23 +1980,70 @@ msgstr "Название клиента"
 msgid "The plan, its AI credits and its end (a sentence)"
 msgstr "Тариф, его AI-кредиты и дата окончания (предложение)"
 
-msgid "AI Suite — Trial ending"
-msgstr "AI Suite — окончание пробного периода"
+msgid "Your trial ends on {{ ends_on }}"
+msgstr "Ваш пробный период заканчивается {{ ends_on }}"
 
-msgid "Your AI Suite trial ends on {{ ends_on }}"
-msgstr "Ваш пробный период AI Suite заканчивается {{ ends_on }}"
+msgid "Open Blend-ed"
+msgstr "Открыть Blend-ed"
 
-msgid "Export your courses"
-msgstr "Экспортировать курсы"
+msgid "Name of the organisation or company on trial"
+msgstr "Название организации или компании на пробном периоде"
 
 msgid "Date the trial ends"
 msgstr "Дата окончания пробного периода"
 
-msgid "Date the trial's courses are deleted"
-msgstr "Дата удаления курсов пробного периода"
+msgid "Date the trial's data is deleted from"
+msgstr "Дата, с которой данные пробного периода удаляются"
+
+msgid "Who to contact to keep everything"
+msgstr "Кому писать, чтобы сохранить всё"
 
 msgid "Sign-in URL"
 msgstr "URL для входа"
+
+msgid ""
+"Sent daily or weekly with the notifications a person chose to get that way."
+msgstr ""
+"Отправляется ежедневно или еженедельно с уведомлениями, которые человек "
+"решил получать таким образом."
+
+msgid "Your notifications: {{ notification_count }} new"
+msgstr "Ваши уведомления: новых — {{ notification_count }}"
+
+msgid "Open your notifications"
+msgstr "Открыть ваши уведомления"
+
+msgid "Recipient full name"
+msgstr "Полное имя получателя"
+
+msgid "How many notifications it gathers"
+msgstr "Сколько уведомлений в нём собрано"
+
+msgid "The notifications, grouped by kind (rendered)"
+msgstr "Уведомления, сгруппированные по видам (в готовом виде)"
+
+msgid "Notifications page URL"
+msgstr "URL страницы уведомлений"
+
+msgid "Notification settings URL"
+msgstr "URL настроек уведомлений"
+
+msgid "Discussion notifications"
+msgstr "Уведомления об обсуждениях"
+
+msgid ""
+"Sent for course discussion and community activity a person gets by email: "
+"replies, new posts they chose to hear of, endorsements and reports."
+msgstr ""
+"Отправляется для активности в обсуждениях курса и в сообществе, о которой "
+"человек получает письма: ответы, новые публикации, о которых он решил "
+"узнавать, одобрения и жалобы."
+
+msgid "Open the discussion"
+msgstr "Открыть обсуждение"
+
+msgid "Discussion link"
+msgstr "Ссылка на обсуждение"
 
 msgid "Company account — Active"
 msgstr "Аккаунт компании — активен"
@@ -2487,26 +2549,51 @@ msgstr ""
 "пространство AI Suite для {{ email_address }}."
 
 msgid ""
-"The free trial for {{ tenant_name }} ends on {{ ends_on }}. After that you "
-"can't build or edit courses, and on {{ deletes_on }} its courses are "
-"deleted."
+"The free trial for {{ name }} ends on {{ ends_on }}. After that it can't be "
+"used, and from {{ deletes_on }} its courses and data are deleted."
 msgstr ""
-"Бесплатный пробный период для {{ tenant_name }} заканчивается {{ ends_on }}."
-" После этого вы не сможете создавать и редактировать курсы, а {{ deletes_on "
-"}} курсы будут удалены."
+"Бесплатный пробный период для {{ name }} заканчивается {{ ends_on }}. После "
+"этого им нельзя будет пользоваться, а с {{ deletes_on }} его курсы и данные "
+"удаляются."
 
 msgid ""
-"Export the courses you want to keep before then, or contact {{ org_name }} "
-"to keep using AI Suite."
+"Export what you want to keep before then, or contact {{ contact }} to keep "
+"everything."
 msgstr ""
-"Экспортируйте курсы, которые хотите сохранить, до этой даты или свяжитесь с "
-"{{ org_name }}, чтобы продолжить пользоваться AI Suite."
+"Экспортируйте то, что хотите сохранить, до этой даты или свяжитесь с {{ "
+"contact }}, чтобы сохранить всё."
+
+msgid "You got this email because you manage {{ name }}."
+msgstr "Вы получили это письмо, потому что управляете {{ name }}."
+
+msgid "Your notifications"
+msgstr "Ваши уведомления"
+
+msgid "Here is what happened since your last email from {{ org_name }}."
+msgstr ""
+"Вот что произошло с момента вашего последнего письма от {{ org_name }}."
+
+#. Translators: %(link)s is a link with the words "your notification
+#. settings".
+msgid "Choose how often these emails come in %(link)s."
+msgstr "Выберите, как часто приходят эти письма, %(link)s."
+
+msgid "your notification settings"
+msgstr "в ваших настройках уведомлений"
 
 msgid ""
-"You got this email because you manage {{ tenant_name }}'s AI Suite space."
+"You got this email because you chose to get these notifications daily or "
+"weekly."
 msgstr ""
-"Вы получили это письмо, потому что управляете пространством AI Suite "
-"организации {{ tenant_name }}."
+"Вы получили это письмо, потому что выбрали получать эти уведомления "
+"ежедневно или еженедельно."
+
+msgid ""
+"You got this email because of your discussion notification settings at {{ "
+"org_name }}."
+msgstr ""
+"Вы получили это письмо из-за настроек уведомлений об обсуждениях в {{ "
+"org_name }}."
 
 msgid ""
 "{{ org_name }} activated your account. You can have up to {{ learner_limit "
@@ -2621,6 +2708,12 @@ msgstr "Поздравляем! Вы успешно прошли «%(title)s» �
 msgid "You got this email because of your notification settings."
 msgstr ""
 "Вы получили это письмо в соответствии с вашими настройками уведомлений."
+
+msgid "Unsubscribe from this Course's announcements"
+msgstr "Отписаться от объявлений этого курса"
+
+msgid "Unsubscribe from these emails"
+msgstr "Отписаться от этих писем"
 
 msgid "A learner"
 msgstr "Слушатель"
@@ -2772,6 +2865,9 @@ msgstr "Просроченный счёт оплачен."
 
 msgid "The reason given:"
 msgstr "Указанная причина:"
+
+msgid "Announcements from %(course)s"
+msgstr "Объявления из курса %(course)s"
 
 msgid "Grades"
 msgstr "Оценки"
@@ -3126,6 +3222,41 @@ msgstr[2] "{title} начнётся через {count} мин."
 #. time.
 msgid "Your booked date of {title} starts at {when}."
 msgstr "Забронированная вами дата «{title}» начинается {when}."
+
+msgid "{count} open response to grade"
+msgid_plural "{count} open responses to grade"
+msgstr[0] "Открытых ответов для оценки: {count}"
+msgstr[1] "Открытых ответов для оценки: {count}"
+msgstr[2] "Открытых ответов для оценки: {count}"
+
+msgid "{count} offline result not entered"
+msgid_plural "{count} offline results not entered"
+msgstr[0] "Не внесено офлайн-результатов: {count}"
+msgstr[1] "Не внесено офлайн-результатов: {count}"
+msgstr[2] "Не внесено офлайн-результатов: {count}"
+
+#. Translators: {id} is the learner's account number, shown when they have no
+#. name.
+msgid "Learner {id}"
+msgstr "Слушатель {id}"
+
+#. Translators: {names} is a comma-separated list of learner names.
+msgid "{count} learner below the passing grade: {names}"
+msgid_plural "{count} learners below the passing grade: {names}"
+msgstr[0] "Слушателей ниже проходного балла: {count}: {names}"
+msgstr[1] "Слушателей ниже проходного балла: {count}: {names}"
+msgstr[2] "Слушателей ниже проходного балла: {count}: {names}"
+
+#. Translators: {line} is the list of learners above; {more} how many more are
+#. not named.
+msgid "{line} and {more} more"
+msgstr "{line} и ещё {more}"
+
+#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
+#. for a
+#. person who chose no time zone.
+msgid "Your action items for {day}"
+msgstr "Ваши задачи на {day}"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

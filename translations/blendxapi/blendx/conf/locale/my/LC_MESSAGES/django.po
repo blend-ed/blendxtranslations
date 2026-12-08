@@ -17,7 +17,6 @@ msgstr "သင်ကြားရန် သင့်ကို ဖိတ်ကြ�
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
-#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "မင်္ဂလာပါ %(name)s၊"
 
@@ -100,17 +99,18 @@ msgstr ""
 msgid "Choose your password"
 msgstr "သင့်စကားဝှက်ကို ရွေးပါ"
 
-#. Translators: %(address)s is the sign-in page's web address.
 msgid ""
-"The link works for %(days)s day and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s day and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgid_plural ""
-"The link works for %(days)s days and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s days and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgstr[0] ""
-"လင့်ခ်သည် %(days)s ရက်အတွင်းနှင့် တစ်ကြိမ်သာ အသုံးပြုနိုင်သည်။ ထို့နောက် "
-"အကောင့်ဝင်ရန် စာမျက်နှာရှိ \"စကားဝှက် မေ့နေပါသလား\" ကို အသုံးပြုပါ- "
-"%(address)s"
+"လင့်ခ်သည် %(days)s ရက် အသုံးပြုနိုင်ပြီး တစ်ကြိမ်သာ အသုံးပြုနိုင်သည်။ "
+"သင့်စကားဝှက် မရွေးမီ ၎င်း အလုပ်မလုပ်တော့ပါက လင့်ခ်ကို ထပ်ပို့ရန် "
+"%(organisation)s ရှိ အက်ဒမင်ကို တောင်းဆိုပါ။"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -239,39 +239,26 @@ msgstr ""
 "အလုပ်မလုပ်တော့ပါ။"
 
 #. Translators: %(date)s is the trial's last day ("31 Dec 2026").
-msgid "Your Blend-ed trial ends on %(date)s"
-msgstr "သင်၏ Blend-ed စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးပါမည်"
+msgid "Your trial ends on %(date)s"
+msgstr "သင့်စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးမည်"
 
-#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. Translators: %(name)s is the organisation's or company's name, %(date)s the
 #. trial's last day and
-#. %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. %(deletes)s the day its data is deleted ("8 Jan 2027").
 msgid ""
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
-"team and learners can't sign in, and its courses, programs and batches are "
-"deleted from %(deletes)s."
+"The trial for %(name)s ends on %(date)s. After that it can't be used, and "
+"from %(deletes)s its courses and data are deleted."
 msgstr ""
-"%(organisation)s အတွက် Blend-ed စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးမည်။ "
-"ထို့နောက် သင့်အဖွဲ့နှင့် သင်ယူသူများ အကောင့်ဝင်၍ မရတော့ဘဲ ၎င်း၏ သင်တန်းများ၊"
-" ပရိုဂရမ်များနှင့် အသုတ်များကို %(deletes)s မှစ၍ ဖျက်ပါမည်။"
+"%(name)s အတွက် စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးမည်။ ထို့နောက် ၎င်းကို "
+"အသုံးပြု၍ မရတော့ပါ၊ %(deletes)s မှစ၍ ၎င်း၏ သင်တန်းများနှင့် ဒေတာကို "
+"ဖျက်ပါမည်။"
 
-msgid "Contact Blend-ed to upgrade and keep everything."
-msgstr "အဆင့်မြှင့်တင်ပြီး အရာအားလုံးကို ဆက်ထားရန် Blend-ed ကို ဆက်သွယ်ပါ။"
+msgid "Contact %(contact)s to keep everything."
+msgstr "အရာအားလုံးကို ဆက်ထားလိုပါက %(contact)s ကို ဆက်သွယ်ပါ။"
 
-msgid "Trial ends"
-msgstr "စမ်းသပ်မှု ပြီးဆုံးရက်"
-
-msgid "Deleted from"
-msgstr "ဖျက်မည့် စတင်ရက်"
-
-msgid "Contact Blend-ed"
-msgstr "Blend-ed ကို ဆက်သွယ်ပါ"
-
-msgid ""
-"You got this email because you manage %(organisation)s's Blend-ed trial "
-"(%(email)s)."
+msgid "You got this email because you manage %(name)s."
 msgstr ""
-"သင်သည် %(organisation)s ၏ Blend-ed စမ်းသပ်မှုကို စီမံသောကြောင့် ဤအီးမေးလ်ကို"
-" ရရှိခြင်း ဖြစ်သည် (%(email)s)။"
+"သင်သည် %(name)s ကို စီမံသောကြောင့် ဤအီးမေးလ်ကို သင် ရရှိခြင်း ဖြစ်သည်။"
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
@@ -343,17 +330,6 @@ msgstr ""
 msgid "You're on the %(plan)s plan, with %(credits)s AI credits."
 msgstr "သင်သည် AI ခရက်ဒစ် %(credits)s ပါသော %(plan)s အစီအစဉ်တွင် ရှိပါသည်။"
 
-msgid "Your AI Suite trial ends on %(date)s"
-msgstr "သင့် AI Suite စမ်းသပ်မှု %(date)s တွင် ပြီးဆုံးပါမည်"
-
-msgid ""
-"The free trial for %(tenant)s ends on %(date)s. Export the courses you want "
-"to keep before %(deletes)s, when they are deleted."
-msgstr ""
-"%(tenant)s အတွက် အခမဲ့စမ်းသပ်မှုသည် %(date)s တွင် ပြီးဆုံးပါမည်။ "
-"သိမ်းထားလိုသော သင်တန်းများကို ၎င်းတို့ကို ဖျက်မည့် %(deletes)s မတိုင်မီ "
-"ထုတ်ယူပါ။"
-
 msgid "Pick up where you left off"
 msgstr "သင်ရပ်ထားခဲ့သည့်နေရာမှ ဆက်လုပ်ပါ"
 
@@ -389,45 +365,6 @@ msgstr "{who} က စာကြည့်တိုက် {library} ကို တ�
 #. Translators: {library} is the library's title.
 msgid "Access request for {library}"
 msgstr "{library} အတွက် ဝင်ရောက်ခွင့် တောင်းဆိုချက်"
-
-msgid "{count} open response to grade"
-msgid_plural "{count} open responses to grade"
-msgstr[0] "အမှတ်ပေးရန် ဖွင့်ထားသော တုံ့ပြန်ချက် {count} ခု"
-
-msgid "{count} offline result not entered"
-msgid_plural "{count} offline results not entered"
-msgstr[0] "မထည့်သွင်းရသေးသော အော့ဖ်လိုင်း ရလဒ် {count} ခု"
-
-#. Translators: {id} is the learner's account number, shown when they have no
-#. name.
-msgid "Learner {id}"
-msgstr "သင်ယူသူ {id}"
-
-#. Translators: {names} is a comma-separated list of learner names.
-msgid "{count} learner below the passing grade: {names}"
-msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "အောင်မှတ်အောက်ရှိ သင်ယူသူ {count} ဦး- {names}"
-
-#. Translators: {line} is the list of learners above; {more} how many more are
-#. not named.
-msgid "{line} and {more} more"
-msgstr "{line} နှင့် နောက်ထပ် {more} ခု"
-
-#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
-#. for a
-#. person who chose no time zone.
-msgid "Your action items for {day}"
-msgstr "{day} အတွက် သင်လုပ်ဆောင်ရန်များ"
-
-msgid "Certificate expired"
-msgstr "လက်မှတ် သက်တမ်းကုန်ပြီ"
-
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr ""
-"သင့်လက်မှတ် သက်တမ်းကုန်သွားပါပြီ။ သက်တမ်းတိုးရန် သင်တန်းကို ထပ်မံတက်ရောက်ပါ။"
-
-msgid "Renew"
-msgstr "သက်တမ်းတိုးရန်"
 
 msgid "a deadline"
 msgstr "နောက်ဆုံးရက်"
@@ -495,6 +432,57 @@ msgstr "သင့်အသုတ် {count} ခုတွင် သတ်မှ�
 
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} က {course} ၏ သတ်မှတ်ရက်များကို ပြောင်းခဲ့သည်။"
+
+msgid "Certificate"
+msgstr "လက်မှတ်"
+
+msgid "Of Completion"
+msgstr "ပြီးမြောက်မှုအတွက်"
+
+msgid "Of attendance"
+msgstr "တက်ရောက်မှုအတွက်"
+
+msgid "This certificate is presented to:"
+msgstr "ဤလက်မှတ်ကို ချီးမြှင့်သည့်သူ:"
+
+msgid "This certificate is presented to"
+msgstr "ဤလက်မှတ်ကို ချီးမြှင့်သည့်သူ"
+
+msgid "This certificate is given to:"
+msgstr "ဤလက်မှတ်ကို ပေးထားသည့်သူ:"
+
+msgid "For attending the session below and taking part in its activities."
+msgstr ""
+"အောက်ပါ စာသင်ချိန်ကို တက်ရောက်ပြီး ၎င်း၏ လှုပ်ရှားမှုများတွင် "
+"ပါဝင်ခဲ့သည့်အတွက်။"
+
+msgid "Has successfully completed"
+msgstr "အောင်မြင်စွာ ပြီးမြောက်ခဲ့သော သင်တန်း"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "%(organisation)s နှင့်အတူ"
+
+msgid "Date"
+msgstr "ရက်စွဲ"
+
+#. Translators: the word on a certificate's seal.
+msgid "Verified"
+msgstr "အတည်ပြုပြီး"
+
+msgid "Certificate expired"
+msgstr "လက်မှတ် သက်တမ်းကုန်ပြီ"
+
+msgid "Your certificate has expired. Take the course again to renew it."
+msgstr ""
+"သင့်လက်မှတ် သက်တမ်းကုန်သွားပါပြီ။ သက်တမ်းတိုးရန် သင်တန်းကို ထပ်မံတက်ရောက်ပါ။"
+
+msgid "Your certificate has expired."
+msgstr "သင့်လက်မှတ် သက်တမ်းကုန်သွားပြီ။"
+
+msgid "Renew"
+msgstr "သက်တမ်းတိုးရန်"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}၊ သင် ပရိုဂရမ် လက်မှတ်တစ်ခု ရရှိပါပြီ!"
@@ -788,6 +776,9 @@ msgstr ""
 msgid "You do not have access to this course."
 msgstr "ဤသင်တန်းသို့ ဝင်ရောက်ခွင့် မရှိပါ။"
 
+msgid "someone's"
+msgstr "တစ်စုံတစ်ဦး၏"
+
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
 msgid "Crashlytics error report ({timestamp})"
@@ -848,9 +839,6 @@ msgstr "ထုတ်ပေးသည့်ရက်- %(date)s"
 
 msgid "Programme"
 msgstr "ပရိုဂရမ်"
-
-msgid "Verified"
-msgstr "အတည်ပြုပြီး"
 
 #. Translators: follows the learner's name, which the certificate shows on its
 #. own line above; the sentence's subject is that name.
@@ -1263,13 +1251,6 @@ msgstr "သင်တန်း အပ်ဒိတ်"
 msgid "A course update was published from Studio."
 msgstr "Studio မှ သင်တန်း အပ်ဒိတ်တစ်ခု ထုတ်ဝေခဲ့ပါသည်။"
 
-msgid "Audit access expiring soon"
-msgstr "လေ့လာနားထောင်ခွင့် မကြာမီ ကုန်ဆုံးမည်"
-
-msgid "An audit learner's access to a course is about to end."
-msgstr ""
-"လေ့လာနားထောင်သူ သင်ယူသူတစ်ဦး၏ သင်တန်းဝင်ရောက်ခွင့် မကြာမီ ကုန်ဆုံးပါမည်။"
-
 msgid "You're added to a session"
 msgstr "သင့်ကို စာသင်ချိန်တစ်ခုသို့ ထည့်သွင်းထားသည်"
 
@@ -1511,6 +1492,22 @@ msgstr ""
 "သင် စီမံသော အသုတ်တွင် အခြားတစ်ဦးက နောက်ဆုံးရက်ကို ရွှေ့သည့်အခါ: သင်ယူသူ၏ "
 "တိုးချဲ့မှု သို့မဟုတ် သင်တန်း၏ သတ်မှတ်ရက်များ။"
 
+msgid "Community — reply to you"
+msgstr "အသိုင်းအဝိုင်း — သင့်ထံ အကြောင်းပြန်ချက်"
+
+msgid "Someone replied to your post or your reply in the community."
+msgstr ""
+"အသိုင်းအဝိုင်းတွင် သင့်ပို့စ် သို့မဟုတ် သင့်အကြောင်းပြန်ချက်ကို တစ်စုံတစ်ဦးက"
+" အကြောင်းပြန်ခဲ့သည်။"
+
+msgid "Community — reply on a post you follow"
+msgstr "အသိုင်းအဝိုင်း — သင်လိုက်ကြည့်သော ပို့စ်တစ်ခုတွင် အကြောင်းပြန်ချက်"
+
+msgid "Someone replied on a community post you follow."
+msgstr ""
+"သင်လိုက်ကြည့်သော အသိုင်းအဝိုင်း ပို့စ်တစ်ခုတွင် တစ်စုံတစ်ဦးက "
+"အကြောင်းပြန်ခဲ့သည်။"
+
 msgid "Library access requested"
 msgstr "စာကြည့်တိုက် ဝင်ရောက်ခွင့် တောင်းဆိုထားသည်"
 
@@ -1559,11 +1556,22 @@ msgstr ""
 "Blend-ed က ဖောက်သည်တစ်ဦးအတွက် AI Suite နေရာကို ဖွင့်ပေးသည့်အခါ ၎င်းကို "
 "စီမံသည့် အကောင့်ကို စီစဉ်သတ်မှတ်ရန် ပို့ပါသည်။"
 
-msgid "AI Suite trial ending"
-msgstr "AI Suite စမ်းသပ်မှု ပြီးဆုံးတော့မည်"
+msgid "Notification digest"
+msgstr "အသိပေးချက် အနှစ်ချုပ်"
 
-msgid "Sent 7 days and 1 day before an AI Suite free trial ends."
-msgstr "AI Suite အခမဲ့စမ်းသပ်မှု မပြီးဆုံးမီ 7 ရက်နှင့် 1 ရက်တွင် ပို့ပါသည်။"
+msgid "One email with the notifications you chose to get daily or weekly."
+msgstr ""
+"နေ့စဉ် သို့မဟုတ် အပတ်စဉ် ရယူရန် သင်ရွေးထားသော အသိပေးချက်များပါသည့် "
+"အီးမေးလ်တစ်စောင်။"
+
+msgid "Trial ending"
+msgstr "စမ်းသပ်မှု ပြီးဆုံးတော့မည်"
+
+msgid ""
+"Sent 7 days and 1 day before a free trial ends, to the people who manage it."
+msgstr ""
+"အခမဲ့စမ်းသပ်မှု မပြီးဆုံးမီ 7 ရက်နှင့် 1 ရက်အလိုတွင် ၎င်းကို စီမံသူများထံ "
+"ပို့သည်။"
 
 msgid "Essay assignment grade received"
 msgstr "စာစီစာကုံး အလုပ်ပေးစာ အမှတ်ရရှိပြီ"
@@ -1591,6 +1599,25 @@ msgid ""
 msgstr ""
 "သင်ယူသူတစ်ဦးသည် ဝန်ထမ်းအမှတ်ပေးအဆင့်ပါသော စာစီစာကုံး အလုပ်ပေးစာအတွက် "
 "တင်သွင်းမှုတစ်ခု ပြုလုပ်ခဲ့သည်။"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post.
+msgid "{name} replied to you on “{title}”."
+msgstr "“{title}” တွင် {name} က သင့်ကို အကြောင်းပြန်ခဲ့သည်။"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post they follow.
+msgid "{name} replied on “{title}”, a post you follow."
+msgstr "သင်လိုက်ကြည့်သော ပို့စ် “{title}” တွင် {name} က အကြောင်းပြန်ခဲ့သည်။"
+
+#. Translators: %(label)s is the name of one kind of notification, such as
+#. "Discussion — new post".
+msgid "Stop emails about %(label)s"
+msgstr "%(label)s အကြောင်း အီးမေးလ်များ ရပ်ရန်"
+
+#. Translators: {count} is how many notifications the email gathers.
+msgid "Your notifications: {count} new"
+msgstr "သင့်အသိပေးချက်များ- အသစ် {count} ခု"
 
 msgid "Platform name"
 msgstr "ပလက်ဖောင်းအမည်"
@@ -1986,23 +2013,70 @@ msgstr "ဖောက်သည် အမည်"
 msgid "The plan, its AI credits and its end (a sentence)"
 msgstr "အစီအစဉ်၊ ၎င်း၏ AI ခရက်ဒစ်များနှင့် ၎င်း၏ ပြီးဆုံးရက် (ဝါကျတစ်ကြောင်း)"
 
-msgid "AI Suite — Trial ending"
-msgstr "AI Suite — စမ်းသပ်မှု ပြီးဆုံးတော့မည်"
+msgid "Your trial ends on {{ ends_on }}"
+msgstr "သင့်စမ်းသပ်မှုသည် {{ ends_on }} တွင် ပြီးဆုံးမည်"
 
-msgid "Your AI Suite trial ends on {{ ends_on }}"
-msgstr "သင့် AI Suite စမ်းသပ်မှု {{ ends_on }} တွင် ပြီးဆုံးပါမည်"
+msgid "Open Blend-ed"
+msgstr "Blend-ed ကို ဖွင့်ရန်"
 
-msgid "Export your courses"
-msgstr "သင့်သင်တန်းများကို ထုတ်ယူပါ"
+msgid "Name of the organisation or company on trial"
+msgstr "စမ်းသပ်နေသော အဖွဲ့အစည်း သို့မဟုတ် ကုမ္ပဏီ၏ အမည်"
 
 msgid "Date the trial ends"
 msgstr "စမ်းသပ်မှု ပြီးဆုံးသည့်ရက်"
 
-msgid "Date the trial's courses are deleted"
-msgstr "စမ်းသပ်မှု၏ သင်တန်းများကို ဖျက်မည့်ရက်"
+msgid "Date the trial's data is deleted from"
+msgstr "စမ်းသပ်မှု၏ ဒေတာ ဖျက်မည့် စတင်ရက်"
+
+msgid "Who to contact to keep everything"
+msgstr "အရာအားလုံး ဆက်ထားရန် မည်သူ့ကို ဆက်သွယ်ရမည်နည်း"
 
 msgid "Sign-in URL"
 msgstr "အကောင့်ဝင်ရန် URL"
+
+msgid ""
+"Sent daily or weekly with the notifications a person chose to get that way."
+msgstr ""
+"တစ်ဦးတစ်ယောက်က ထိုနည်းဖြင့် ရယူရန် ရွေးထားသော အသိပေးချက်များနှင့်အတူ နေ့စဉ် "
+"သို့မဟုတ် အပတ်စဉ် ပို့သည်။"
+
+msgid "Your notifications: {{ notification_count }} new"
+msgstr "သင့်အသိပေးချက်များ- အသစ် {{ notification_count }} ခု"
+
+msgid "Open your notifications"
+msgstr "သင့်အသိပေးချက်များကို ဖွင့်ရန်"
+
+msgid "Recipient full name"
+msgstr "လက်ခံသူ၏ အမည်အပြည့်အစုံ"
+
+msgid "How many notifications it gathers"
+msgstr "၎င်း စုစည်းထားသော အသိပေးချက် အရေအတွက်"
+
+msgid "The notifications, grouped by kind (rendered)"
+msgstr "အမျိုးအစားအလိုက် စုစည်းထားသော အသိပေးချက်များ (ပြသထားသည့်ပုံစံ)"
+
+msgid "Notifications page URL"
+msgstr "အသိပေးချက်များ စာမျက်နှာ URL"
+
+msgid "Notification settings URL"
+msgstr "အသိပေးချက် ဆက်တင်များ URL"
+
+msgid "Discussion notifications"
+msgstr "ဆွေးနွေးမှု အသိပေးချက်များ"
+
+msgid ""
+"Sent for course discussion and community activity a person gets by email: "
+"replies, new posts they chose to hear of, endorsements and reports."
+msgstr ""
+"အီးမေးလ်ဖြင့် ရရှိသော သင်တန်း ဆွေးနွေးမှုနှင့် အသိုင်းအဝိုင်း "
+"လှုပ်ရှားမှုများအတွက် ပို့သည်- အကြောင်းပြန်ချက်များ၊ သိရှိလိုကြောင်း "
+"ရွေးထားသော ပို့စ်အသစ်များ၊ ထောက်ခံမှုများနှင့် တိုင်ကြားချက်များ။"
+
+msgid "Open the discussion"
+msgstr "ဆွေးနွေးမှုကို ဖွင့်ရန်"
+
+msgid "Discussion link"
+msgstr "ဆွေးနွေးမှု လင့်ခ်"
 
 msgid "Company account — Active"
 msgstr "ကုမ္ပဏီအကောင့် — အသက်ဝင်နေသည်"
@@ -2525,26 +2599,53 @@ msgstr ""
 "ဖွင့်ပေးသောကြောင့် ဤအီးမေးလ်ကို ရရှိခြင်း ဖြစ်ပါသည်။"
 
 msgid ""
-"The free trial for {{ tenant_name }} ends on {{ ends_on }}. After that you "
-"can't build or edit courses, and on {{ deletes_on }} its courses are "
-"deleted."
+"The free trial for {{ name }} ends on {{ ends_on }}. After that it can't be "
+"used, and from {{ deletes_on }} its courses and data are deleted."
 msgstr ""
-"{{ tenant_name }} အတွက် အခမဲ့စမ်းသပ်မှုသည် {{ ends_on }} တွင် ပြီးဆုံးပါမည်။"
-" ထို့နောက် သင်တန်းများကို တည်ဆောက်ခြင်း သို့မဟုတ် ပြင်ဆင်ခြင်း "
-"မပြုနိုင်တော့ဘဲ {{ deletes_on }} တွင် ၎င်း၏ သင်တန်းများကို ဖျက်ပါမည်။"
+"{{ name }} အတွက် အခမဲ့စမ်းသပ်မှုသည် {{ ends_on }} တွင် ပြီးဆုံးမည်။ "
+"ထို့နောက် ၎င်းကို အသုံးပြု၍ မရတော့ပါ၊ {{ deletes_on }} မှစ၍ ၎င်း၏ "
+"သင်တန်းများနှင့် ဒေတာကို ဖျက်ပါမည်။"
 
 msgid ""
-"Export the courses you want to keep before then, or contact {{ org_name }} "
-"to keep using AI Suite."
+"Export what you want to keep before then, or contact {{ contact }} to keep "
+"everything."
 msgstr ""
-"ထိုမတိုင်မီ သိမ်းထားလိုသော သင်တန်းများကို ထုတ်ယူပါ သို့မဟုတ် AI Suite ကို "
-"ဆက်သုံးရန် {{ org_name }} ကို ဆက်သွယ်ပါ။"
+"ထိုအချိန်မတိုင်မီ သင်ထိန်းသိမ်းလိုသည်ကို ထုတ်ယူပါ၊ သို့မဟုတ် အရာအားလုံးကို "
+"ဆက်ထားရန် {{ contact }} ကို ဆက်သွယ်ပါ။"
+
+msgid "You got this email because you manage {{ name }}."
+msgstr ""
+"သင်သည် {{ name }} ကို စီမံသောကြောင့် ဤအီးမေးလ်ကို သင် ရရှိခြင်း ဖြစ်သည်။"
+
+msgid "Your notifications"
+msgstr "သင့်အသိပေးချက်များ"
+
+msgid "Here is what happened since your last email from {{ org_name }}."
+msgstr ""
+"{{ org_name }} ထံမှ သင့်နောက်ဆုံး အီးမေးလ်နောက်ပိုင်း ဖြစ်ပျက်ခဲ့သည်များမှာ "
+"ဤသို့ ဖြစ်သည်။"
+
+#. Translators: %(link)s is a link with the words "your notification
+#. settings".
+msgid "Choose how often these emails come in %(link)s."
+msgstr "ဤအီးမေးလ်များ မည်မျှ မကြာခဏ ရောက်လာမည်ကို %(link)s တွင် ရွေးပါ။"
+
+msgid "your notification settings"
+msgstr "သင့်အသိပေးချက် ဆက်တင်များ"
 
 msgid ""
-"You got this email because you manage {{ tenant_name }}'s AI Suite space."
+"You got this email because you chose to get these notifications daily or "
+"weekly."
 msgstr ""
-"သင်သည် {{ tenant_name }} ၏ AI Suite နေရာကို စီမံသောကြောင့် ဤအီးမေးလ်ကို "
-"ရရှိခြင်း ဖြစ်ပါသည်။"
+"ဤအသိပေးချက်များကို နေ့စဉ် သို့မဟုတ် အပတ်စဉ် ရယူရန် သင်ရွေးခဲ့သောကြောင့် "
+"ဤအီးမေးလ်ကို သင် ရရှိခြင်း ဖြစ်သည်။"
+
+msgid ""
+"You got this email because of your discussion notification settings at {{ "
+"org_name }}."
+msgstr ""
+"{{ org_name }} ရှိ သင့်ဆွေးနွေးမှု အသိပေးချက် ဆက်တင်များကြောင့် ဤအီးမေးလ်ကို"
+" သင် ရရှိခြင်း ဖြစ်သည်။"
 
 msgid ""
 "{{ org_name }} activated your account. You can have up to {{ learner_limit "
@@ -2665,6 +2766,12 @@ msgstr ""
 
 msgid "You got this email because of your notification settings."
 msgstr "သင့်အသိပေးချက် ဆက်တင်များကြောင့် ဤအီးမေးလ်ကို သင်ရရှိခြင်း ဖြစ်ပါသည်။"
+
+msgid "Unsubscribe from this Course's announcements"
+msgstr "ဤသင်တန်း၏ ကြေညာချက်များမှ စာရင်းဖြုတ်ရန်"
+
+msgid "Unsubscribe from these emails"
+msgstr "ဤအီးမေးလ်များမှ စာရင်းဖြုတ်ရန်"
 
 msgid "A learner"
 msgstr "သင်ယူသူတစ်ဦး"
@@ -2818,6 +2925,9 @@ msgstr "သတ်မှတ်ရက် ကျော်လွန်နေသေ�
 
 msgid "The reason given:"
 msgstr "ပေးထားသော အကြောင်းပြချက်:"
+
+msgid "Announcements from %(course)s"
+msgstr "%(course)s မှ ကြေညာချက်များ"
 
 msgid "Grades"
 msgstr "အမှတ်အဆင့်များ"
@@ -3173,6 +3283,35 @@ msgstr[0] "{title} သည် {count} မိနစ်အတွင်း စတင
 msgid "Your booked date of {title} starts at {when}."
 msgstr ""
 "{title} တွင် သင်ကြိုတင်စာရင်းသွင်းထားသော ရက်စွဲသည် {when} တွင် စတင်ပါမည်။"
+
+msgid "{count} open response to grade"
+msgid_plural "{count} open responses to grade"
+msgstr[0] "အမှတ်ပေးရန် ဖွင့်ထားသော တုံ့ပြန်ချက် {count} ခု"
+
+msgid "{count} offline result not entered"
+msgid_plural "{count} offline results not entered"
+msgstr[0] "မထည့်သွင်းရသေးသော အော့ဖ်လိုင်း ရလဒ် {count} ခု"
+
+#. Translators: {id} is the learner's account number, shown when they have no
+#. name.
+msgid "Learner {id}"
+msgstr "သင်ယူသူ {id}"
+
+#. Translators: {names} is a comma-separated list of learner names.
+msgid "{count} learner below the passing grade: {names}"
+msgid_plural "{count} learners below the passing grade: {names}"
+msgstr[0] "အောင်မှတ်အောက်ရှိ သင်ယူသူ {count} ဦး- {names}"
+
+#. Translators: {line} is the list of learners above; {more} how many more are
+#. not named.
+msgid "{line} and {more} more"
+msgstr "{line} နှင့် နောက်ထပ် {more} ခု"
+
+#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
+#. for a
+#. person who chose no time zone.
+msgid "Your action items for {day}"
+msgstr "{day} အတွက် သင်လုပ်ဆောင်ရန်များ"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

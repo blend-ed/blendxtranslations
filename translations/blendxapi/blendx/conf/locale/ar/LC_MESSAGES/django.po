@@ -17,7 +17,6 @@ msgstr "أنت مدعو للتدريس"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
-#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "مرحبًا %(name)s،"
 
@@ -100,31 +99,32 @@ msgstr "أُنشئ لك حساب في %(organisation)s. اختر كلمة مرو
 msgid "Choose your password"
 msgstr "اختر كلمة مرورك"
 
-#. Translators: %(address)s is the sign-in page's web address.
 msgid ""
-"The link works for %(days)s day and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s day and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgid_plural ""
-"The link works for %(days)s days and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s days and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgstr[0] ""
-"يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
-"المرور\" في صفحة تسجيل الدخول: %(address)s"
+"يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
 msgstr[1] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
-"المرور\" في صفحة تسجيل الدخول: %(address)s"
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
 msgstr[2] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
-"المرور\" في صفحة تسجيل الدخول: %(address)s"
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
 msgstr[3] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
-"المرور\" في صفحة تسجيل الدخول: %(address)s"
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
 msgstr[4] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
-"المرور\" في صفحة تسجيل الدخول: %(address)s"
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
 msgstr[5] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. بعد ذلك، استخدم \"نسيت كلمة "
-"المرور\" في صفحة تسجيل الدخول: %(address)s"
+"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -243,39 +243,24 @@ msgstr ""
 "العمل."
 
 #. Translators: %(date)s is the trial's last day ("31 Dec 2026").
-msgid "Your Blend-ed trial ends on %(date)s"
-msgstr "تنتهي فترتك التجريبية من Blend-ed في %(date)s"
+msgid "Your trial ends on %(date)s"
+msgstr "تنتهي فترتك التجريبية في %(date)s"
 
-#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. Translators: %(name)s is the organisation's or company's name, %(date)s the
 #. trial's last day and
-#. %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. %(deletes)s the day its data is deleted ("8 Jan 2027").
 msgid ""
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
-"team and learners can't sign in, and its courses, programs and batches are "
-"deleted from %(deletes)s."
+"The trial for %(name)s ends on %(date)s. After that it can't be used, and "
+"from %(deletes)s its courses and data are deleted."
 msgstr ""
-"تنتهي الفترة التجريبية من Blend-ed لـ %(organisation)s في %(date)s. بعد ذلك "
-"لن يتمكن فريقك ومتعلموك من تسجيل الدخول، وتُحذف مساقاتها وبرامجها ودفعاتها "
-"اعتبارًا من %(deletes)s."
+"تنتهي الفترة التجريبية لـ %(name)s في %(date)s. وبعد ذلك لا يمكن استخدامها، "
+"وتُحذف مساقاتها وبياناتها اعتبارًا من %(deletes)s."
 
-msgid "Contact Blend-ed to upgrade and keep everything."
-msgstr "تواصل مع Blend-ed للترقية والاحتفاظ بكل شيء."
+msgid "Contact %(contact)s to keep everything."
+msgstr "تواصل مع %(contact)s للاحتفاظ بكل شيء."
 
-msgid "Trial ends"
-msgstr "تنتهي الفترة التجريبية"
-
-msgid "Deleted from"
-msgstr "تُحذف اعتبارًا من"
-
-msgid "Contact Blend-ed"
-msgstr "تواصل مع Blend-ed"
-
-msgid ""
-"You got this email because you manage %(organisation)s's Blend-ed trial "
-"(%(email)s)."
-msgstr ""
-"تلقيت هذه الرسالة لأنك تدير الفترة التجريبية من Blend-ed لـ %(organisation)s"
-" (%(email)s)."
+msgid "You got this email because you manage %(name)s."
+msgstr "تلقيت هذه الرسالة لأنك تدير %(name)s."
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
@@ -343,16 +328,6 @@ msgstr ""
 msgid "You're on the %(plan)s plan, with %(credits)s AI credits."
 msgstr "أنت على خطة %(plan)s، مع رصيد AI قدره %(credits)s."
 
-msgid "Your AI Suite trial ends on %(date)s"
-msgstr "تنتهي فترتك التجريبية لـ AI Suite في %(date)s"
-
-msgid ""
-"The free trial for %(tenant)s ends on %(date)s. Export the courses you want "
-"to keep before %(deletes)s, when they are deleted."
-msgstr ""
-"تنتهي الفترة التجريبية المجانية لـ %(tenant)s في %(date)s. صدّر المساقات "
-"التي تريد الاحتفاظ بها قبل %(deletes)s، حين تُحذف."
-
 msgid "Pick up where you left off"
 msgstr "تابع من حيث توقفت"
 
@@ -384,59 +359,6 @@ msgstr "يطلب {who} تعديل المكتبة {library}."
 #. Translators: {library} is the library's title.
 msgid "Access request for {library}"
 msgstr "طلب وصول إلى {library}"
-
-msgid "{count} open response to grade"
-msgid_plural "{count} open responses to grade"
-msgstr[0] "{count} إجابة مفتوحة للتقييم"
-msgstr[1] "{count} إجابات مفتوحة للتقييم"
-msgstr[2] "{count} إجابات مفتوحة للتقييم"
-msgstr[3] "{count} إجابات مفتوحة للتقييم"
-msgstr[4] "{count} إجابات مفتوحة للتقييم"
-msgstr[5] "{count} إجابات مفتوحة للتقييم"
-
-msgid "{count} offline result not entered"
-msgid_plural "{count} offline results not entered"
-msgstr[0] "{count} نتيجة غير متصلة لم تُدخَل"
-msgstr[1] "{count} نتائج غير متصلة لم تُدخَل"
-msgstr[2] "{count} نتائج غير متصلة لم تُدخَل"
-msgstr[3] "{count} نتائج غير متصلة لم تُدخَل"
-msgstr[4] "{count} نتائج غير متصلة لم تُدخَل"
-msgstr[5] "{count} نتائج غير متصلة لم تُدخَل"
-
-#. Translators: {id} is the learner's account number, shown when they have no
-#. name.
-msgid "Learner {id}"
-msgstr "المتعلم {id}"
-
-#. Translators: {names} is a comma-separated list of learner names.
-msgid "{count} learner below the passing grade: {names}"
-msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "{count} متعلم دون درجة النجاح: {names}"
-msgstr[1] "{count} متعلمين دون درجة النجاح: {names}"
-msgstr[2] "{count} متعلمين دون درجة النجاح: {names}"
-msgstr[3] "{count} متعلمين دون درجة النجاح: {names}"
-msgstr[4] "{count} متعلمين دون درجة النجاح: {names}"
-msgstr[5] "{count} متعلمين دون درجة النجاح: {names}"
-
-#. Translators: {line} is the list of learners above; {more} how many more are
-#. not named.
-msgid "{line} and {more} more"
-msgstr "{line} و{more} أخرى"
-
-#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
-#. for a
-#. person who chose no time zone.
-msgid "Your action items for {day}"
-msgstr "مهامك ليوم {day}"
-
-msgid "Certificate expired"
-msgstr "انتهت صلاحية الشهادة"
-
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "انتهت صلاحية شهادتك. خذ المساق مرة أخرى لتجديدها."
-
-msgid "Renew"
-msgstr "جدِّد"
 
 msgid "a deadline"
 msgstr "موعد نهائي"
@@ -502,6 +424,54 @@ msgstr "تغيّرت تواريخ الاستحقاق في {count} من دفعا�
 
 msgid "{actor} changed the due dates of {course}."
 msgstr "غيّر {actor} تواريخ استحقاق {course}."
+
+msgid "Certificate"
+msgstr "شهادة"
+
+msgid "Of Completion"
+msgstr "إتمام"
+
+msgid "Of attendance"
+msgstr "حضور"
+
+msgid "This certificate is presented to:"
+msgstr "تُمنح هذه الشهادة إلى:"
+
+msgid "This certificate is presented to"
+msgstr "تُمنح هذه الشهادة إلى"
+
+msgid "This certificate is given to:"
+msgstr "تُمنح هذه الشهادة إلى:"
+
+msgid "For attending the session below and taking part in its activities."
+msgstr "تقديرًا لحضور الجلسة أدناه والمشاركة في أنشطتها."
+
+msgid "Has successfully completed"
+msgstr "أتمّ بنجاح"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "مع %(organisation)s"
+
+msgid "Date"
+msgstr "التاريخ"
+
+#. Translators: the word on a certificate's seal.
+msgid "Verified"
+msgstr "موثّق"
+
+msgid "Certificate expired"
+msgstr "انتهت صلاحية الشهادة"
+
+msgid "Your certificate has expired. Take the course again to renew it."
+msgstr "انتهت صلاحية شهادتك. خذ المساق مرة أخرى لتجديدها."
+
+msgid "Your certificate has expired."
+msgstr "انتهت صلاحية شهادتك."
+
+msgid "Renew"
+msgstr "جدِّد"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}، لقد حصلت على شهادة البرنامج!"
@@ -781,6 +751,9 @@ msgstr "تم دفع رسوم هذا المساق أو منحه لك، لذا ل�
 msgid "You do not have access to this course."
 msgstr "ليس لديك وصول إلى هذا المساق."
 
+msgid "someone's"
+msgstr "شخص ما"
+
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
 msgid "Crashlytics error report ({timestamp})"
@@ -836,9 +809,6 @@ msgstr "تاريخ الإصدار: %(date)s"
 
 msgid "Programme"
 msgstr "البرنامج"
-
-msgid "Verified"
-msgstr "موثّق"
 
 #. Translators: follows the learner's name, which the certificate shows on its
 #. own line above; the sentence's subject is that name.
@@ -1224,12 +1194,6 @@ msgstr "تحديث المساق"
 msgid "A course update was published from Studio."
 msgstr "نُشر تحديث للمساق من Studio."
 
-msgid "Audit access expiring soon"
-msgstr "وصول الاستماع ينتهي قريبًا"
-
-msgid "An audit learner's access to a course is about to end."
-msgstr "يوشك وصول متعلم مستمع إلى مساق على الانتهاء."
-
 msgid "You're added to a session"
 msgstr "تمت إضافتك إلى جلسة"
 
@@ -1447,6 +1411,18 @@ msgstr ""
 "شخص آخر يغيّر موعدًا نهائيًا في دفعة تديرها: تمديد لمتعلم، أو تواريخ استحقاق"
 " مساق."
 
+msgid "Community — reply to you"
+msgstr "المجتمع — رد عليك"
+
+msgid "Someone replied to your post or your reply in the community."
+msgstr "ردّ أحدهم على منشورك أو على ردّك في المجتمع."
+
+msgid "Community — reply on a post you follow"
+msgstr "المجتمع — رد على منشور تتابعه"
+
+msgid "Someone replied on a community post you follow."
+msgstr "ردّ أحدهم على منشور في المجتمع تتابعه."
+
 msgid "Library access requested"
 msgstr "تم طلب الوصول إلى المكتبة"
 
@@ -1488,12 +1464,20 @@ msgid ""
 msgstr ""
 "تُرسل عندما تفتح Blend-ed مساحة AI Suite لعميل، لإعداد الحساب الذي يديرها."
 
-msgid "AI Suite trial ending"
-msgstr "قرب انتهاء الفترة التجريبية لـ AI Suite"
+msgid "Notification digest"
+msgstr "ملخّص الإشعارات"
 
-msgid "Sent 7 days and 1 day before an AI Suite free trial ends."
+msgid "One email with the notifications you chose to get daily or weekly."
+msgstr "رسالة بريد واحدة تضم الإشعارات التي اخترت تلقيها يوميًا أو أسبوعيًا."
+
+msgid "Trial ending"
+msgstr "اقتراب انتهاء الفترة التجريبية"
+
+msgid ""
+"Sent 7 days and 1 day before a free trial ends, to the people who manage it."
 msgstr ""
-"تُرسل قبل 7 أيام ويوم واحد من انتهاء الفترة التجريبية المجانية لـ AI Suite."
+"تُرسل قبل انتهاء الفترة التجريبية المجانية بـ 7 أيام وبيوم واحد، إلى من "
+"يديرونها."
 
 msgid "Essay assignment grade received"
 msgstr "تم استلام درجة الواجب المقالي"
@@ -1515,6 +1499,25 @@ msgid ""
 "A learner made a submission for an essay assignment that includes a staff "
 "grading step."
 msgstr "قدّم متعلم تسليمًا لواجب مقالي يتضمن خطوة تصحيح من الطاقم."
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post.
+msgid "{name} replied to you on “{title}”."
+msgstr "ردّ {name} عليك في «{title}»."
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post they follow.
+msgid "{name} replied on “{title}”, a post you follow."
+msgstr "ردّ {name} على «{title}»، وهو منشور تتابعه."
+
+#. Translators: %(label)s is the name of one kind of notification, such as
+#. "Discussion — new post".
+msgid "Stop emails about %(label)s"
+msgstr "إيقاف الرسائل عن %(label)s"
+
+#. Translators: {count} is how many notifications the email gathers.
+msgid "Your notifications: {count} new"
+msgstr "إشعاراتك: {count} جديد"
 
 msgid "Platform name"
 msgstr "اسم المنصة"
@@ -1900,23 +1903,68 @@ msgstr "اسم العميل"
 msgid "The plan, its AI credits and its end (a sentence)"
 msgstr "الخطة ورصيد AI الخاص بها وتاريخ انتهائها (جملة)"
 
-msgid "AI Suite — Trial ending"
-msgstr "AI Suite — قرب انتهاء الفترة التجريبية"
+msgid "Your trial ends on {{ ends_on }}"
+msgstr "تنتهي فترتك التجريبية في {{ ends_on }}"
 
-msgid "Your AI Suite trial ends on {{ ends_on }}"
-msgstr "تنتهي فترتك التجريبية لـ AI Suite في {{ ends_on }}"
+msgid "Open Blend-ed"
+msgstr "افتح Blend-ed"
 
-msgid "Export your courses"
-msgstr "صدّر مساقاتك"
+msgid "Name of the organisation or company on trial"
+msgstr "اسم المؤسسة أو الشركة في الفترة التجريبية"
 
 msgid "Date the trial ends"
 msgstr "تاريخ انتهاء الفترة التجريبية"
 
-msgid "Date the trial's courses are deleted"
-msgstr "تاريخ حذف مساقات الفترة التجريبية"
+msgid "Date the trial's data is deleted from"
+msgstr "تاريخ بدء حذف بيانات الفترة التجريبية"
+
+msgid "Who to contact to keep everything"
+msgstr "من تتواصل معه للاحتفاظ بكل شيء"
 
 msgid "Sign-in URL"
 msgstr "عنوان URL لتسجيل الدخول"
+
+msgid ""
+"Sent daily or weekly with the notifications a person chose to get that way."
+msgstr ""
+"تُرسل يوميًا أو أسبوعيًا مع الإشعارات التي اختار الشخص تلقيها بهذه الطريقة."
+
+msgid "Your notifications: {{ notification_count }} new"
+msgstr "إشعاراتك: {{ notification_count }} جديد"
+
+msgid "Open your notifications"
+msgstr "افتح إشعاراتك"
+
+msgid "Recipient full name"
+msgstr "الاسم الكامل للمستلم"
+
+msgid "How many notifications it gathers"
+msgstr "عدد الإشعارات التي يجمعها"
+
+msgid "The notifications, grouped by kind (rendered)"
+msgstr "الإشعارات مجمّعة حسب النوع (بعد العرض)"
+
+msgid "Notifications page URL"
+msgstr "عنوان URL لصفحة الإشعارات"
+
+msgid "Notification settings URL"
+msgstr "عنوان URL لإعدادات الإشعارات"
+
+msgid "Discussion notifications"
+msgstr "إشعارات النقاش"
+
+msgid ""
+"Sent for course discussion and community activity a person gets by email: "
+"replies, new posts they chose to hear of, endorsements and reports."
+msgstr ""
+"تُرسل لنشاط نقاشات المساقات والمجتمع الذي يصل الشخص بالبريد الإلكتروني: "
+"الردود، والمنشورات الجديدة التي اختار متابعتها، والاعتمادات، والبلاغات."
+
+msgid "Open the discussion"
+msgstr "افتح النقاش"
+
+msgid "Discussion link"
+msgstr "رابط النقاش"
 
 msgid "Company account — Active"
 msgstr "حساب الشركة — نشط"
@@ -2382,24 +2430,45 @@ msgstr ""
 " }}."
 
 msgid ""
-"The free trial for {{ tenant_name }} ends on {{ ends_on }}. After that you "
-"can't build or edit courses, and on {{ deletes_on }} its courses are "
-"deleted."
+"The free trial for {{ name }} ends on {{ ends_on }}. After that it can't be "
+"used, and from {{ deletes_on }} its courses and data are deleted."
 msgstr ""
-"تنتهي الفترة التجريبية المجانية لـ {{ tenant_name }} في {{ ends_on }}. بعد "
-"ذلك لا يمكنك بناء المساقات أو تحريرها، وفي {{ deletes_on }} تُحذف مساقاتها."
+"تنتهي الفترة التجريبية المجانية لـ {{ name }} في {{ ends_on }}. وبعد ذلك لا "
+"يمكن استخدامها، وتُحذف مساقاتها وبياناتها اعتبارًا من {{ deletes_on }}."
 
 msgid ""
-"Export the courses you want to keep before then, or contact {{ org_name }} "
-"to keep using AI Suite."
+"Export what you want to keep before then, or contact {{ contact }} to keep "
+"everything."
 msgstr ""
-"صدّر المساقات التي تريد الاحتفاظ بها قبل ذلك، أو تواصل مع {{ org_name }} "
-"لمواصلة استخدام AI Suite."
+"صدّر ما تريد الاحتفاظ به قبل ذلك الموعد، أو تواصل مع {{ contact }} للاحتفاظ "
+"بكل شيء."
+
+msgid "You got this email because you manage {{ name }}."
+msgstr "تلقيت هذه الرسالة لأنك تدير {{ name }}."
+
+msgid "Your notifications"
+msgstr "إشعاراتك"
+
+msgid "Here is what happened since your last email from {{ org_name }}."
+msgstr "إليك ما جرى منذ آخر رسالة وصلتك من {{ org_name }}."
+
+#. Translators: %(link)s is a link with the words "your notification
+#. settings".
+msgid "Choose how often these emails come in %(link)s."
+msgstr "اختر عدد مرات وصول هذه الرسائل في %(link)s."
+
+msgid "your notification settings"
+msgstr "إعدادات الإشعارات الخاصة بك"
 
 msgid ""
-"You got this email because you manage {{ tenant_name }}'s AI Suite space."
-msgstr ""
-"تلقيت هذه الرسالة لأنك تدير مساحة AI Suite الخاصة بـ {{ tenant_name }}."
+"You got this email because you chose to get these notifications daily or "
+"weekly."
+msgstr "تلقيت هذه الرسالة لأنك اخترت تلقي هذه الإشعارات يوميًا أو أسبوعيًا."
+
+msgid ""
+"You got this email because of your discussion notification settings at {{ "
+"org_name }}."
+msgstr "تلقيت هذه الرسالة بسبب إعدادات إشعارات النقاش لديك في {{ org_name }}."
 
 msgid ""
 "{{ org_name }} activated your account. You can have up to {{ learner_limit "
@@ -2507,6 +2576,12 @@ msgstr "تهانينا! لقد اجتزت %(title)s وحصلت على شهادت
 
 msgid "You got this email because of your notification settings."
 msgstr "تلقيت هذه الرسالة بسبب إعدادات الإشعارات لديك."
+
+msgid "Unsubscribe from this Course's announcements"
+msgstr "إلغاء الاشتراك في إعلانات هذا المساق"
+
+msgid "Unsubscribe from these emails"
+msgstr "إلغاء الاشتراك في هذه الرسائل"
 
 msgid "A learner"
 msgstr "متعلم"
@@ -2654,6 +2729,9 @@ msgstr "سُدّدت الفاتورة المتأخرة."
 
 msgid "The reason given:"
 msgstr "السبب المذكور:"
+
+msgid "Announcements from %(course)s"
+msgstr "إعلانات من %(course)s"
 
 msgid "Grades"
 msgstr "الدرجات"
@@ -3020,6 +3098,50 @@ msgstr[5] "يبدأ {title} خلال {count} دقيقة"
 msgid "Your booked date of {title} starts at {when}."
 msgstr "يبدأ موعدك المحجوز في {title} في {when}."
 
+msgid "{count} open response to grade"
+msgid_plural "{count} open responses to grade"
+msgstr[0] "{count} إجابة مفتوحة للتقييم"
+msgstr[1] "{count} إجابات مفتوحة للتقييم"
+msgstr[2] "{count} إجابات مفتوحة للتقييم"
+msgstr[3] "{count} إجابات مفتوحة للتقييم"
+msgstr[4] "{count} إجابات مفتوحة للتقييم"
+msgstr[5] "{count} إجابات مفتوحة للتقييم"
+
+msgid "{count} offline result not entered"
+msgid_plural "{count} offline results not entered"
+msgstr[0] "{count} نتيجة غير متصلة لم تُدخَل"
+msgstr[1] "{count} نتائج غير متصلة لم تُدخَل"
+msgstr[2] "{count} نتائج غير متصلة لم تُدخَل"
+msgstr[3] "{count} نتائج غير متصلة لم تُدخَل"
+msgstr[4] "{count} نتائج غير متصلة لم تُدخَل"
+msgstr[5] "{count} نتائج غير متصلة لم تُدخَل"
+
+#. Translators: {id} is the learner's account number, shown when they have no
+#. name.
+msgid "Learner {id}"
+msgstr "المتعلم {id}"
+
+#. Translators: {names} is a comma-separated list of learner names.
+msgid "{count} learner below the passing grade: {names}"
+msgid_plural "{count} learners below the passing grade: {names}"
+msgstr[0] "{count} متعلم دون درجة النجاح: {names}"
+msgstr[1] "{count} متعلمين دون درجة النجاح: {names}"
+msgstr[2] "{count} متعلمين دون درجة النجاح: {names}"
+msgstr[3] "{count} متعلمين دون درجة النجاح: {names}"
+msgstr[4] "{count} متعلمين دون درجة النجاح: {names}"
+msgstr[5] "{count} متعلمين دون درجة النجاح: {names}"
+
+#. Translators: {line} is the list of learners above; {more} how many more are
+#. not named.
+msgid "{line} and {more} more"
+msgstr "{line} و{more} أخرى"
+
+#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
+#. for a
+#. person who chose no time zone.
+msgid "Your action items for {day}"
+msgstr "مهامك ليوم {day}"
+
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}
 #. its title.
@@ -3051,35 +3173,3 @@ msgstr "علّق {name} على تذكرتك {title}: {comment}"
 
 msgid "New comment on your ticket"
 msgstr "تعليق جديد على تذكرتك"
-
-msgid "Certificate"
-msgstr "شهادة"
-
-msgid "Of Completion"
-msgstr "إتمام"
-
-msgid "Of attendance"
-msgstr "حضور"
-
-msgid "This certificate is presented to:"
-msgstr "تُمنح هذه الشهادة إلى:"
-
-msgid "This certificate is presented to"
-msgstr "تُمنح هذه الشهادة إلى"
-
-msgid "This certificate is given to:"
-msgstr "تُمنح هذه الشهادة إلى:"
-
-msgid "For attending the session below and taking part in its activities."
-msgstr "تقديرًا لحضور الجلسة أدناه والمشاركة في أنشطتها."
-
-msgid "Has successfully completed"
-msgstr "أتمّ بنجاح"
-
-#. Translators: on a certificate, under the course name; %(organisation)s is
-#. the organisation's name.
-msgid "with %(organisation)s"
-msgstr "مع %(organisation)s"
-
-msgid "Date"
-msgstr "التاريخ"

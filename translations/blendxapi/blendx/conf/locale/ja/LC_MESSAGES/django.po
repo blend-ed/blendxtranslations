@@ -17,7 +17,6 @@ msgstr "講師として招待されています"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
-#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "%(name)s様"
 
@@ -91,16 +90,16 @@ msgstr "%(organisation)s であなたのアカウントが作成されました�
 msgid "Choose your password"
 msgstr "パスワードを設定"
 
-#. Translators: %(address)s is the sign-in page's web address.
 msgid ""
-"The link works for %(days)s day and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s day and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgid_plural ""
-"The link works for %(days)s days and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s days and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgstr[0] ""
-"このリンクは%(days)s日間、1回のみ有効です。その後は、サインインページの「パスワードをお忘れですか？」を使用してください: "
-"%(address)s"
+"リンクは%(days)s日間有効で、1回のみ使えます。パスワードを選ぶ前にリンクが無効になった場合は、%(organisation)sの管理者にリンクの再送を依頼してください。"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -207,37 +206,23 @@ msgid ""
 msgstr "このリンクは%(days)s日間有効です。新しいリンクが送信されると、このリンクは無効になります。"
 
 #. Translators: %(date)s is the trial's last day ("31 Dec 2026").
-msgid "Your Blend-ed trial ends on %(date)s"
-msgstr "Blend-ed のトライアルは %(date)s に終了します"
+msgid "Your trial ends on %(date)s"
+msgstr "トライアルは%(date)sに終了します"
 
-#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. Translators: %(name)s is the organisation's or company's name, %(date)s the
 #. trial's last day and
-#. %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. %(deletes)s the day its data is deleted ("8 Jan 2027").
 msgid ""
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
-"team and learners can't sign in, and its courses, programs and batches are "
-"deleted from %(deletes)s."
+"The trial for %(name)s ends on %(date)s. After that it can't be used, and "
+"from %(deletes)s its courses and data are deleted."
 msgstr ""
-"%(organisation)s の Blend-ed トライアルは %(date)s "
-"に終了します。終了後、チームと学習者はサインインできなくなり、講座、プログラム、受講期は %(deletes)s に削除されます。"
+"%(name)sのトライアルは%(date)sに終了します。以降は利用できなくなり、%(deletes)s以降、講座とデータが削除されます。"
 
-msgid "Contact Blend-ed to upgrade and keep everything."
-msgstr "アップグレードしてすべてを維持するには、Blend-ed にお問い合わせください。"
+msgid "Contact %(contact)s to keep everything."
+msgstr "すべてを維持するには、%(contact)sにご連絡ください。"
 
-msgid "Trial ends"
-msgstr "トライアル終了日"
-
-msgid "Deleted from"
-msgstr "削除予定日"
-
-msgid "Contact Blend-ed"
-msgstr "Blend-ed に問い合わせる"
-
-msgid ""
-"You got this email because you manage %(organisation)s's Blend-ed trial "
-"(%(email)s)."
-msgstr ""
-"このメールは、あなたが %(organisation)s の Blend-ed トライアル (%(email)s) を管理しているため送信されました。"
+msgid "You got this email because you manage %(name)s."
+msgstr "%(name)sを管理されているため、このメールをお送りしています。"
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
@@ -297,16 +282,6 @@ msgstr "無料トライアルには %(credits)s の AI クレジットが含ま�
 msgid "You're on the %(plan)s plan, with %(credits)s AI credits."
 msgstr "現在 %(plan)s プランをご利用中で、AI クレジットは %(credits)s です。"
 
-msgid "Your AI Suite trial ends on %(date)s"
-msgstr "AI Suite のトライアルは %(date)s に終了します"
-
-msgid ""
-"The free trial for %(tenant)s ends on %(date)s. Export the courses you want "
-"to keep before %(deletes)s, when they are deleted."
-msgstr ""
-"%(tenant)s の無料トライアルは %(date)s に終了します。残したい講座は、削除される %(deletes)s "
-"より前にエクスポートしてください。"
-
 msgid "Pick up where you left off"
 msgstr "前回の続きから再開"
 
@@ -336,44 +311,6 @@ msgstr "{who} さんがライブラリ {library} の編集をリクエストし�
 #. Translators: {library} is the library's title.
 msgid "Access request for {library}"
 msgstr "{library} へのアクセスリクエスト"
-
-msgid "{count} open response to grade"
-msgid_plural "{count} open responses to grade"
-msgstr[0] "採点待ちの記述式回答 {count} 件"
-
-msgid "{count} offline result not entered"
-msgid_plural "{count} offline results not entered"
-msgstr[0] "未入力のオフライン結果 {count} 件"
-
-#. Translators: {id} is the learner's account number, shown when they have no
-#. name.
-msgid "Learner {id}"
-msgstr "学習者 {id}"
-
-#. Translators: {names} is a comma-separated list of learner names.
-msgid "{count} learner below the passing grade: {names}"
-msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "合格点を下回っている学習者 {count} 人: {names}"
-
-#. Translators: {line} is the list of learners above; {more} how many more are
-#. not named.
-msgid "{line} and {more} more"
-msgstr "{line} ほか {more} 件"
-
-#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
-#. for a
-#. person who chose no time zone.
-msgid "Your action items for {day}"
-msgstr "{day} のアクション項目"
-
-msgid "Certificate expired"
-msgstr "証明書の有効期限切れ"
-
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "証明書の有効期限が切れました。更新するには講座を再受講してください。"
-
-msgid "Renew"
-msgstr "更新"
 
 msgid "a deadline"
 msgstr "期限"
@@ -432,6 +369,54 @@ msgstr "{count}件の受講期で期限が変更されました"
 
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor}さんが{course}の期限を変更しました。"
+
+msgid "Certificate"
+msgstr "証明書"
+
+msgid "Of Completion"
+msgstr "修了"
+
+msgid "Of attendance"
+msgstr "出席"
+
+msgid "This certificate is presented to:"
+msgstr "本証明書を以下の方に授与します："
+
+msgid "This certificate is presented to"
+msgstr "本証明書を以下の方に授与します"
+
+msgid "This certificate is given to:"
+msgstr "本証明書の授与先："
+
+msgid "For attending the session below and taking part in its activities."
+msgstr "以下のセッションへの出席と、その活動への参加に対して。"
+
+msgid "Has successfully completed"
+msgstr "以下の講座を修了しました"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "%(organisation)s提供"
+
+msgid "Date"
+msgstr "日付"
+
+#. Translators: the word on a certificate's seal.
+msgid "Verified"
+msgstr "認証済み"
+
+msgid "Certificate expired"
+msgstr "証明書の有効期限切れ"
+
+msgid "Your certificate has expired. Take the course again to renew it."
+msgstr "証明書の有効期限が切れました。更新するには講座を再受講してください。"
+
+msgid "Your certificate has expired."
+msgstr "証明書の有効期限が切れました。"
+
+msgid "Renew"
+msgstr "更新"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}さん、プログラム証明書を取得しました!"
@@ -696,6 +681,9 @@ msgstr "この講座は支払い済み、または付与されたものである
 msgid "You do not have access to this course."
 msgstr "この講座へのアクセス権がありません。"
 
+msgid "someone's"
+msgstr "誰かの"
+
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
 msgid "Crashlytics error report ({timestamp})"
@@ -751,9 +739,6 @@ msgstr "発行日: %(date)s"
 
 msgid "Programme"
 msgstr "プログラム"
-
-msgid "Verified"
-msgstr "認証済み"
 
 #. Translators: follows the learner's name, which the certificate shows on its
 #. own line above; the sentence's subject is that name.
@@ -1128,12 +1113,6 @@ msgstr "講座の更新"
 msgid "A course update was published from Studio."
 msgstr "Studio から講座の更新が公開されました。"
 
-msgid "Audit access expiring soon"
-msgstr "聴講アクセスの期限が近づいています"
-
-msgid "An audit learner's access to a course is about to end."
-msgstr "聴講学習者の講座へのアクセスがまもなく終了します。"
-
 msgid "You're added to a session"
 msgstr "セッションに追加された場合"
 
@@ -1346,6 +1325,18 @@ msgid ""
 "or a Course's due dates."
 msgstr "管理している受講期で他のユーザーが期限を変更したとき: 学習者の延長、または講座の期限。"
 
+msgid "Community — reply to you"
+msgstr "コミュニティ — あなたへの返信"
+
+msgid "Someone replied to your post or your reply in the community."
+msgstr "コミュニティで、あなたの投稿または返信に返信がありました。"
+
+msgid "Community — reply on a post you follow"
+msgstr "コミュニティ — フォロー中の投稿への返信"
+
+msgid "Someone replied on a community post you follow."
+msgstr "フォロー中のコミュニティの投稿に返信がありました。"
+
 msgid "Library access requested"
 msgstr "ライブラリへのアクセスがリクエストされました"
 
@@ -1384,11 +1375,18 @@ msgid ""
 "account that manages it."
 msgstr "Blend-ed がクライアント向けに AI Suite スペースを開設したときに、それを管理するアカウントを設定するために送信されます。"
 
-msgid "AI Suite trial ending"
-msgstr "AI Suite トライアルの終了"
+msgid "Notification digest"
+msgstr "通知ダイジェスト"
 
-msgid "Sent 7 days and 1 day before an AI Suite free trial ends."
-msgstr "AI Suite の無料トライアル終了の 7 日前と 1 日前に送信されます。"
+msgid "One email with the notifications you chose to get daily or weekly."
+msgstr "毎日または毎週受け取るよう選んだ通知をまとめた1通のメール。"
+
+msgid "Trial ending"
+msgstr "トライアル終了のお知らせ"
+
+msgid ""
+"Sent 7 days and 1 day before a free trial ends, to the people who manage it."
+msgstr "無料トライアル終了の7日前と1日前に、トライアルを管理している方へ送信されます。"
 
 msgid "Essay assignment grade received"
 msgstr "エッセイ課題の成績を受信"
@@ -1410,6 +1408,25 @@ msgid ""
 "A learner made a submission for an essay assignment that includes a staff "
 "grading step."
 msgstr "学習者が、スタッフ採点のステップを含むエッセイ課題を提出しました。"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post.
+msgid "{name} replied to you on “{title}”."
+msgstr "{name}さんが「{title}」であなたに返信しました。"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post they follow.
+msgid "{name} replied on “{title}”, a post you follow."
+msgstr "{name}さんが、フォロー中の投稿「{title}」に返信しました。"
+
+#. Translators: %(label)s is the name of one kind of notification, such as
+#. "Discussion — new post".
+msgid "Stop emails about %(label)s"
+msgstr "%(label)sに関するメールを停止"
+
+#. Translators: {count} is how many notifications the email gathers.
+msgid "Your notifications: {count} new"
+msgstr "通知: 新着{count}件"
 
 msgid "Platform name"
 msgstr "プラットフォーム名"
@@ -1786,23 +1803,65 @@ msgstr "クライアント名"
 msgid "The plan, its AI credits and its end (a sentence)"
 msgstr "プラン、その AI クレジットと終了日（文章）"
 
-msgid "AI Suite — Trial ending"
-msgstr "AI Suite — トライアルの終了"
+msgid "Your trial ends on {{ ends_on }}"
+msgstr "トライアルは{{ ends_on }}に終了します"
 
-msgid "Your AI Suite trial ends on {{ ends_on }}"
-msgstr "AI Suite のトライアルは {{ ends_on }} に終了します"
+msgid "Open Blend-ed"
+msgstr "Blend-ed を開く"
 
-msgid "Export your courses"
-msgstr "講座をエクスポート"
+msgid "Name of the organisation or company on trial"
+msgstr "トライアル中の組織または会社の名前"
 
 msgid "Date the trial ends"
 msgstr "トライアルの終了日"
 
-msgid "Date the trial's courses are deleted"
-msgstr "トライアルの講座が削除される日"
+msgid "Date the trial's data is deleted from"
+msgstr "トライアルのデータが削除される日付"
+
+msgid "Who to contact to keep everything"
+msgstr "すべてを維持するための連絡先"
 
 msgid "Sign-in URL"
 msgstr "サインイン URL"
+
+msgid ""
+"Sent daily or weekly with the notifications a person chose to get that way."
+msgstr "毎日または毎週受け取るよう選んだ通知とともに、日次または週次で送信されます。"
+
+msgid "Your notifications: {{ notification_count }} new"
+msgstr "通知: 新着{{ notification_count }}件"
+
+msgid "Open your notifications"
+msgstr "通知を開く"
+
+msgid "Recipient full name"
+msgstr "受信者の氏名"
+
+msgid "How many notifications it gathers"
+msgstr "まとめる通知の件数"
+
+msgid "The notifications, grouped by kind (rendered)"
+msgstr "通知（種類別にまとめたもの）"
+
+msgid "Notifications page URL"
+msgstr "通知ページの URL"
+
+msgid "Notification settings URL"
+msgstr "通知設定の URL"
+
+msgid "Discussion notifications"
+msgstr "ディスカッション通知"
+
+msgid ""
+"Sent for course discussion and community activity a person gets by email: "
+"replies, new posts they chose to hear of, endorsements and reports."
+msgstr "メールで受け取る講座のディスカッションやコミュニティの活動（返信、フォローしている新規投稿、承認、報告）について送信されます。"
+
+msgid "Open the discussion"
+msgstr "ディスカッションを開く"
+
+msgid "Discussion link"
+msgstr "ディスカッションのリンク"
 
 msgid "Company account — Active"
 msgstr "会社アカウント — 有効"
@@ -2242,22 +2301,43 @@ msgstr ""
 "{{ org_name }} が {{ email_address }} 向けに AI Suite スペースを開設したため、このメールが送信されました。"
 
 msgid ""
-"The free trial for {{ tenant_name }} ends on {{ ends_on }}. After that you "
-"can't build or edit courses, and on {{ deletes_on }} its courses are "
-"deleted."
+"The free trial for {{ name }} ends on {{ ends_on }}. After that it can't be "
+"used, and from {{ deletes_on }} its courses and data are deleted."
 msgstr ""
-"{{ tenant_name }} の無料トライアルは {{ ends_on }} に終了します。その後は講座の作成や編集ができなくなり、{{ "
-"deletes_on }} に講座が削除されます。"
+"{{ name }}の無料トライアルは{{ ends_on }}に終了します。以降は利用できなくなり、{{ deletes_on "
+"}}以降、講座とデータが削除されます。"
 
 msgid ""
-"Export the courses you want to keep before then, or contact {{ org_name }} "
-"to keep using AI Suite."
-msgstr ""
-"それまでに残したい講座をエクスポートするか、AI Suite を引き続き使用する場合は {{ org_name }} にお問い合わせください。"
+"Export what you want to keep before then, or contact {{ contact }} to keep "
+"everything."
+msgstr "それまでに残したいデータをエクスポートするか、{{ contact }}にご連絡のうえ、すべてを維持してください。"
+
+msgid "You got this email because you manage {{ name }}."
+msgstr "{{ name }}を管理されているため、このメールをお送りしています。"
+
+msgid "Your notifications"
+msgstr "通知"
+
+msgid "Here is what happened since your last email from {{ org_name }}."
+msgstr "{{ org_name }}からの前回のメール以降の出来事をお知らせします。"
+
+#. Translators: %(link)s is a link with the words "your notification
+#. settings".
+msgid "Choose how often these emails come in %(link)s."
+msgstr "これらのメールの受信頻度は、%(link)sで選択できます。"
+
+msgid "your notification settings"
+msgstr "通知設定"
 
 msgid ""
-"You got this email because you manage {{ tenant_name }}'s AI Suite space."
-msgstr "{{ tenant_name }} の AI Suite スペースを管理しているため、このメールが送信されました。"
+"You got this email because you chose to get these notifications daily or "
+"weekly."
+msgstr "これらの通知を毎日または毎週受け取るよう選択されたため、このメールをお送りしています。"
+
+msgid ""
+"You got this email because of your discussion notification settings at {{ "
+"org_name }}."
+msgstr "{{ org_name }}でのディスカッション通知設定に基づき、このメールをお送りしています。"
 
 msgid ""
 "{{ org_name }} activated your account. You can have up to {{ learner_limit "
@@ -2360,6 +2440,12 @@ msgstr "おめでとうございます！%(title)s に合格し、証明書を�
 
 msgid "You got this email because of your notification settings."
 msgstr "このメールは、あなたの通知設定に基づいて送信されました。"
+
+msgid "Unsubscribe from this Course's announcements"
+msgstr "この講座のお知らせの配信を停止"
+
+msgid "Unsubscribe from these emails"
+msgstr "これらのメールの配信を停止"
 
 msgid "A learner"
 msgstr "学習者"
@@ -2496,6 +2582,9 @@ msgstr "支払い期限を過ぎた請求書が精算されました。"
 
 msgid "The reason given:"
 msgstr "理由:"
+
+msgid "Announcements from %(course)s"
+msgstr "%(course)s からのお知らせ"
 
 msgid "Grades"
 msgstr "成績"
@@ -2829,6 +2918,35 @@ msgstr[0] "{title} はあと {count} 分で始まります"
 #. time.
 msgid "Your booked date of {title} starts at {when}."
 msgstr "予約した {title} の日程は {when} に始まります。"
+
+msgid "{count} open response to grade"
+msgid_plural "{count} open responses to grade"
+msgstr[0] "採点待ちの記述式回答 {count} 件"
+
+msgid "{count} offline result not entered"
+msgid_plural "{count} offline results not entered"
+msgstr[0] "未入力のオフライン結果 {count} 件"
+
+#. Translators: {id} is the learner's account number, shown when they have no
+#. name.
+msgid "Learner {id}"
+msgstr "学習者 {id}"
+
+#. Translators: {names} is a comma-separated list of learner names.
+msgid "{count} learner below the passing grade: {names}"
+msgid_plural "{count} learners below the passing grade: {names}"
+msgstr[0] "合格点を下回っている学習者 {count} 人: {names}"
+
+#. Translators: {line} is the list of learners above; {more} how many more are
+#. not named.
+msgid "{line} and {more} more"
+msgstr "{line} ほか {more} 件"
+
+#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
+#. for a
+#. person who chose no time zone.
+msgid "Your action items for {day}"
+msgstr "{day} のアクション項目"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

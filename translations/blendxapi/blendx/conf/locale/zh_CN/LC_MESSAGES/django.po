@@ -17,7 +17,6 @@ msgstr "您受邀授课"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
-#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "%(name)s，您好："
 
@@ -91,14 +90,16 @@ msgstr "已在 %(organisation)s 为您创建了一个账户。请设置密码以
 msgid "Choose your password"
 msgstr "设置您的密码"
 
-#. Translators: %(address)s is the sign-in page's web address.
 msgid ""
-"The link works for %(days)s day and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s day and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgid_plural ""
-"The link works for %(days)s days and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
-msgstr[0] "该链接在 %(days)s 天内有效，且只能使用一次。之后，请在登录页面使用“忘记密码”：%(address)s"
+"The link works for %(days)s days and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
+msgstr[0] ""
+"该链接 %(days)s 天内有效，且只能使用一次。如果在您选择密码之前链接失效，请联系 %(organisation)s 的管理员重新发送链接。"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -204,36 +205,22 @@ msgid ""
 msgstr "此链接在 %(days)s 天内有效。如果发送了新链接，此链接将失效。"
 
 #. Translators: %(date)s is the trial's last day ("31 Dec 2026").
-msgid "Your Blend-ed trial ends on %(date)s"
-msgstr "您的 Blend-ed 试用将于 %(date)s 结束"
+msgid "Your trial ends on %(date)s"
+msgstr "您的试用将于 %(date)s 结束"
 
-#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. Translators: %(name)s is the organisation's or company's name, %(date)s the
 #. trial's last day and
-#. %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. %(deletes)s the day its data is deleted ("8 Jan 2027").
 msgid ""
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
-"team and learners can't sign in, and its courses, programs and batches are "
-"deleted from %(deletes)s."
-msgstr ""
-"%(organisation)s 的 Blend-ed 试用将于 %(date)s 结束。此后，您的团队和学员将无法登录，其课程、项目和班期将从 "
-"%(deletes)s 起被删除。"
+"The trial for %(name)s ends on %(date)s. After that it can't be used, and "
+"from %(deletes)s its courses and data are deleted."
+msgstr "%(name)s 的试用将于 %(date)s 结束。此后将无法使用，自 %(deletes)s 起，其课程和数据将被删除。"
 
-msgid "Contact Blend-ed to upgrade and keep everything."
-msgstr "请联系 Blend-ed 升级并保留所有内容。"
+msgid "Contact %(contact)s to keep everything."
+msgstr "请联系 %(contact)s，以保留所有内容。"
 
-msgid "Trial ends"
-msgstr "试用结束日期"
-
-msgid "Deleted from"
-msgstr "删除起始日期"
-
-msgid "Contact Blend-ed"
-msgstr "联系 Blend-ed"
-
-msgid ""
-"You got this email because you manage %(organisation)s's Blend-ed trial "
-"(%(email)s)."
-msgstr "您收到此邮件，是因为您管理 %(organisation)s 的 Blend-ed 试用（%(email)s）。"
+msgid "You got this email because you manage %(name)s."
+msgstr "您收到此邮件，是因为您管理 %(name)s。"
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
@@ -291,14 +278,6 @@ msgstr "您的免费试用包含 %(credits)s AI 额度，有效期至 %(date)s�
 msgid "You're on the %(plan)s plan, with %(credits)s AI credits."
 msgstr "您使用的是 %(plan)s 套餐，包含 %(credits)s AI 额度。"
 
-msgid "Your AI Suite trial ends on %(date)s"
-msgstr "您的 AI Suite 试用将于 %(date)s 结束"
-
-msgid ""
-"The free trial for %(tenant)s ends on %(date)s. Export the courses you want "
-"to keep before %(deletes)s, when they are deleted."
-msgstr "%(tenant)s 的免费试用将于 %(date)s 结束。请在 %(deletes)s 课程被删除之前，导出您想保留的课程。"
-
 msgid "Pick up where you left off"
 msgstr "从上次离开的地方继续"
 
@@ -328,44 +307,6 @@ msgstr "{who} 申请编辑内容库 {library}。"
 #. Translators: {library} is the library's title.
 msgid "Access request for {library}"
 msgstr "{library} 的访问请求"
-
-msgid "{count} open response to grade"
-msgid_plural "{count} open responses to grade"
-msgstr[0] "{count} 份开放式回答待评分"
-
-msgid "{count} offline result not entered"
-msgid_plural "{count} offline results not entered"
-msgstr[0] "{count} 项线下结果未录入"
-
-#. Translators: {id} is the learner's account number, shown when they have no
-#. name.
-msgid "Learner {id}"
-msgstr "学员 {id}"
-
-#. Translators: {names} is a comma-separated list of learner names.
-msgid "{count} learner below the passing grade: {names}"
-msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "{count} 名学员低于及格成绩：{names}"
-
-#. Translators: {line} is the list of learners above; {more} how many more are
-#. not named.
-msgid "{line} and {more} more"
-msgstr "{line}，另有 {more} 项"
-
-#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
-#. for a
-#. person who chose no time zone.
-msgid "Your action items for {day}"
-msgstr "您 {day} 的待办事项"
-
-msgid "Certificate expired"
-msgstr "证书已过期"
-
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "您的证书已过期。重新学习课程即可续期。"
-
-msgid "Renew"
-msgstr "续订"
 
 msgid "a deadline"
 msgstr "截止日期"
@@ -421,6 +362,54 @@ msgstr "您的 {count} 个班期中的截止日期已更改"
 
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} 更改了 {course} 的截止日期。"
+
+msgid "Certificate"
+msgstr "证书"
+
+msgid "Of Completion"
+msgstr "完成"
+
+msgid "Of attendance"
+msgstr "出勤"
+
+msgid "This certificate is presented to:"
+msgstr "本证书颁发给："
+
+msgid "This certificate is presented to"
+msgstr "本证书颁发给"
+
+msgid "This certificate is given to:"
+msgstr "本证书授予："
+
+msgid "For attending the session below and taking part in its activities."
+msgstr "特此证明其已参加下列课堂并参与课堂活动。"
+
+msgid "Has successfully completed"
+msgstr "已成功完成"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "由 %(organisation)s 提供"
+
+msgid "Date"
+msgstr "日期"
+
+#. Translators: the word on a certificate's seal.
+msgid "Verified"
+msgstr "已验证"
+
+msgid "Certificate expired"
+msgstr "证书已过期"
+
+msgid "Your certificate has expired. Take the course again to renew it."
+msgstr "您的证书已过期。重新学习课程即可续期。"
+
+msgid "Your certificate has expired."
+msgstr "您的证书已过期。"
+
+msgid "Renew"
+msgstr "续订"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}，您获得了一张项目证书！"
@@ -681,6 +670,9 @@ msgstr "此课程已付费或是分配给您的，因此无法在此退出。"
 msgid "You do not have access to this course."
 msgstr "您无权访问此课程。"
 
+msgid "someone's"
+msgstr "某人的"
+
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
 msgid "Crashlytics error report ({timestamp})"
@@ -736,9 +728,6 @@ msgstr "颁发日期：%(date)s"
 
 msgid "Programme"
 msgstr "项目"
-
-msgid "Verified"
-msgstr "已验证"
 
 #. Translators: follows the learner's name, which the certificate shows on its
 #. own line above; the sentence's subject is that name.
@@ -1110,12 +1099,6 @@ msgstr "课程更新"
 msgid "A course update was published from Studio."
 msgstr "已从 Studio 发布课程更新。"
 
-msgid "Audit access expiring soon"
-msgstr "旁听访问即将到期"
-
-msgid "An audit learner's access to a course is about to end."
-msgstr "旁听学员对某课程的访问权限即将到期。"
-
 msgid "You're added to a session"
 msgstr "您已被添加到一个课堂"
 
@@ -1328,6 +1311,18 @@ msgid ""
 "or a Course's due dates."
 msgstr "其他人调整了您管理的班期中的截止日期：学员的延期，或课程的截止日期。"
 
+msgid "Community — reply to you"
+msgstr "社区 — 回复您"
+
+msgid "Someone replied to your post or your reply in the community."
+msgstr "有人在社区中回复了您的帖子或您的回复。"
+
+msgid "Community — reply on a post you follow"
+msgstr "社区 — 回复您关注的帖子"
+
+msgid "Someone replied on a community post you follow."
+msgstr "有人在您关注的社区帖子下回复了。"
+
 msgid "Library access requested"
 msgstr "已申请内容库访问权限"
 
@@ -1366,11 +1361,18 @@ msgid ""
 "account that manages it."
 msgstr "在 Blend-ed 为客户开通 AI Suite 空间时发送，用于设置管理该空间的账户。"
 
-msgid "AI Suite trial ending"
-msgstr "AI Suite 试用即将结束"
+msgid "Notification digest"
+msgstr "通知摘要"
 
-msgid "Sent 7 days and 1 day before an AI Suite free trial ends."
-msgstr "在 AI Suite 免费试用结束前 7 天和 1 天发送。"
+msgid "One email with the notifications you chose to get daily or weekly."
+msgstr "一封邮件，汇总您选择每日或每周接收的通知。"
+
+msgid "Trial ending"
+msgstr "试用即将结束"
+
+msgid ""
+"Sent 7 days and 1 day before a free trial ends, to the people who manage it."
+msgstr "在免费试用结束前 7 天和 1 天，发送给负责管理试用的人员。"
 
 msgid "Essay assignment grade received"
 msgstr "收到论述作业成绩"
@@ -1392,6 +1394,25 @@ msgid ""
 "A learner made a submission for an essay assignment that includes a staff "
 "grading step."
 msgstr "一名学员为包含职员评分步骤的论述作业提交了作业。"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post.
+msgid "{name} replied to you on “{title}”."
+msgstr "{name} 在“{title}”中回复了您。"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post they follow.
+msgid "{name} replied on “{title}”, a post you follow."
+msgstr "{name} 回复了您关注的帖子“{title}”。"
+
+#. Translators: %(label)s is the name of one kind of notification, such as
+#. "Discussion — new post".
+msgid "Stop emails about %(label)s"
+msgstr "停止接收有关 %(label)s 的邮件"
+
+#. Translators: {count} is how many notifications the email gathers.
+msgid "Your notifications: {count} new"
+msgstr "您的通知：{count} 条新通知"
 
 msgid "Platform name"
 msgstr "平台名称"
@@ -1767,23 +1788,65 @@ msgstr "客户名称"
 msgid "The plan, its AI credits and its end (a sentence)"
 msgstr "套餐、其 AI 额度及结束日期（一句话）"
 
-msgid "AI Suite — Trial ending"
-msgstr "AI Suite — 试用即将结束"
+msgid "Your trial ends on {{ ends_on }}"
+msgstr "您的试用将于 {{ ends_on }} 结束"
 
-msgid "Your AI Suite trial ends on {{ ends_on }}"
-msgstr "您的 AI Suite 试用将于 {{ ends_on }} 结束"
+msgid "Open Blend-ed"
+msgstr "打开 Blend-ed"
 
-msgid "Export your courses"
-msgstr "导出您的课程"
+msgid "Name of the organisation or company on trial"
+msgstr "试用的组织或公司名称"
 
 msgid "Date the trial ends"
 msgstr "试用结束日期"
 
-msgid "Date the trial's courses are deleted"
-msgstr "试用课程的删除日期"
+msgid "Date the trial's data is deleted from"
+msgstr "试用数据的删除起始日期"
+
+msgid "Who to contact to keep everything"
+msgstr "联系谁以保留所有内容"
 
 msgid "Sign-in URL"
 msgstr "登录 URL"
+
+msgid ""
+"Sent daily or weekly with the notifications a person chose to get that way."
+msgstr "每日或每周发送，汇总个人选择以此方式接收的通知。"
+
+msgid "Your notifications: {{ notification_count }} new"
+msgstr "您的通知：{{ notification_count }} 条新通知"
+
+msgid "Open your notifications"
+msgstr "打开您的通知"
+
+msgid "Recipient full name"
+msgstr "收件人全名"
+
+msgid "How many notifications it gathers"
+msgstr "汇总的通知数量"
+
+msgid "The notifications, grouped by kind (rendered)"
+msgstr "按类型分组的通知（已渲染）"
+
+msgid "Notifications page URL"
+msgstr "通知页面 URL"
+
+msgid "Notification settings URL"
+msgstr "通知设置 URL"
+
+msgid "Discussion notifications"
+msgstr "讨论通知"
+
+msgid ""
+"Sent for course discussion and community activity a person gets by email: "
+"replies, new posts they chose to hear of, endorsements and reports."
+msgstr "针对个人通过邮件接收的课程讨论和社区动态发送：回复、其选择关注的新帖子、认可和举报。"
+
+msgid "Open the discussion"
+msgstr "打开讨论"
+
+msgid "Discussion link"
+msgstr "讨论链接"
 
 msgid "Company account — Active"
 msgstr "公司账户 — 已启用"
@@ -2207,21 +2270,42 @@ msgid ""
 msgstr "您收到此邮件，是因为 {{ org_name }} 为 {{ email_address }} 开通了 AI Suite 空间。"
 
 msgid ""
-"The free trial for {{ tenant_name }} ends on {{ ends_on }}. After that you "
-"can't build or edit courses, and on {{ deletes_on }} its courses are "
-"deleted."
+"The free trial for {{ name }} ends on {{ ends_on }}. After that it can't be "
+"used, and from {{ deletes_on }} its courses and data are deleted."
 msgstr ""
-"{{ tenant_name }} 的免费试用将于 {{ ends_on }} 结束。之后您将无法构建或编辑课程，其课程将于 {{ deletes_on"
-" }} 删除。"
+"{{ name }} 的免费试用将于 {{ ends_on }} 结束。此后将无法使用，自 {{ deletes_on }} 起，其课程和数据将被删除。"
 
 msgid ""
-"Export the courses you want to keep before then, or contact {{ org_name }} "
-"to keep using AI Suite."
-msgstr "请在此之前导出您想保留的课程，或联系 {{ org_name }} 以继续使用 AI Suite。"
+"Export what you want to keep before then, or contact {{ contact }} to keep "
+"everything."
+msgstr "请在此之前导出您想保留的内容，或联系 {{ contact }} 以保留所有内容。"
+
+msgid "You got this email because you manage {{ name }}."
+msgstr "您收到此邮件，是因为您管理 {{ name }}。"
+
+msgid "Your notifications"
+msgstr "您的通知"
+
+msgid "Here is what happened since your last email from {{ org_name }}."
+msgstr "以下是自您上一封来自 {{ org_name }} 的邮件以来发生的情况。"
+
+#. Translators: %(link)s is a link with the words "your notification
+#. settings".
+msgid "Choose how often these emails come in %(link)s."
+msgstr "请在%(link)s中选择接收这些邮件的频率。"
+
+msgid "your notification settings"
+msgstr "您的通知设置"
 
 msgid ""
-"You got this email because you manage {{ tenant_name }}'s AI Suite space."
-msgstr "您收到此邮件，是因为您管理 {{ tenant_name }} 的 AI Suite 空间。"
+"You got this email because you chose to get these notifications daily or "
+"weekly."
+msgstr "您收到此邮件，是因为您选择每日或每周接收这些通知。"
+
+msgid ""
+"You got this email because of your discussion notification settings at {{ "
+"org_name }}."
+msgstr "您收到此邮件，是根据您在 {{ org_name }} 的讨论通知设置。"
 
 msgid ""
 "{{ org_name }} activated your account. You can have up to {{ learner_limit "
@@ -2320,6 +2404,12 @@ msgstr "恭喜！您已通过 %(title)s 并获得证书。"
 
 msgid "You got this email because of your notification settings."
 msgstr "您收到此邮件，是因为您的通知设置。"
+
+msgid "Unsubscribe from this Course's announcements"
+msgstr "取消订阅此课程的公告"
+
+msgid "Unsubscribe from these emails"
+msgstr "取消订阅这些邮件"
 
 msgid "A learner"
 msgstr "一名学员"
@@ -2453,6 +2543,9 @@ msgstr "逾期发票已结清。"
 
 msgid "The reason given:"
 msgstr "给出的原因："
+
+msgid "Announcements from %(course)s"
+msgstr "来自 %(course)s 的公告"
 
 msgid "Grades"
 msgstr "成绩"
@@ -2778,6 +2871,35 @@ msgstr[0] "{title} 将在 {count} 分钟后开始"
 #. time.
 msgid "Your booked date of {title} starts at {when}."
 msgstr "您预约的 {title} 日期将于 {when} 开始。"
+
+msgid "{count} open response to grade"
+msgid_plural "{count} open responses to grade"
+msgstr[0] "{count} 份开放式回答待评分"
+
+msgid "{count} offline result not entered"
+msgid_plural "{count} offline results not entered"
+msgstr[0] "{count} 项线下结果未录入"
+
+#. Translators: {id} is the learner's account number, shown when they have no
+#. name.
+msgid "Learner {id}"
+msgstr "学员 {id}"
+
+#. Translators: {names} is a comma-separated list of learner names.
+msgid "{count} learner below the passing grade: {names}"
+msgid_plural "{count} learners below the passing grade: {names}"
+msgstr[0] "{count} 名学员低于及格成绩：{names}"
+
+#. Translators: {line} is the list of learners above; {more} how many more are
+#. not named.
+msgid "{line} and {more} more"
+msgstr "{line}，另有 {more} 项"
+
+#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
+#. for a
+#. person who chose no time zone.
+msgid "Your action items for {day}"
+msgstr "您 {day} 的待办事项"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}
