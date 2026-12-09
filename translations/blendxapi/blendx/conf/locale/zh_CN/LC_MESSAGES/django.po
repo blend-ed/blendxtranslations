@@ -635,8 +635,8 @@ msgstr "我们无法处理您的订阅付款。"
 msgid "The request is not valid."
 msgstr "请求无效。"
 
-msgid "The page cursor is not valid."
-msgstr "分页标记无效。"
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr "无法打开此页结果。请返回第一页。"
 
 msgid "The time window is not valid."
 msgstr "时间窗口无效。"
@@ -650,8 +650,10 @@ msgstr "请指定课程或项目，或指定班期，但不能同时指定。"
 msgid "The current password is not right."
 msgstr "当前密码不正确。"
 
-msgid "The page cursor belongs to a different list. Start again."
-msgstr "此分页标记属于另一个列表。请重新开始。"
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr "此页属于其他列表、筛选条件或排序。请返回第一页。"
 
 msgid "Sign in to continue."
 msgstr "请登录后继续。"
@@ -805,8 +807,11 @@ msgid ""
 "This competency is archived and can't take new links, staff or learners."
 msgstr "此能力已归档，无法再添加链接、职员或学员。"
 
-msgid "This Course can't back this competency or be linked to it."
-msgstr "此课程不能用于支持此能力，也不能与其关联。"
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
+msgstr "请选择其他课程。同一门课程不能既是某项能力的内容库课程，又是关联课程，也不能同时作为两项能力的内容库课程。"
 
 msgid "This competency's library Course is already set and can't change."
 msgstr "此能力的内容库课程已设置，无法更改。"
@@ -832,8 +837,10 @@ msgstr "此优惠券无法在此处使用。"
 msgid "This isn't on sale right now."
 msgstr "此内容目前未在售。"
 
-msgid "This isn't sold the way this is delivered."
-msgstr "此内容的销售方式与其交付方式不符。"
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr "此方案与该课程或项目当前的开设方式不符。请返回其页面，选择页面上显示的方案。"
 
 msgid "Set up tax before you sell."
 msgstr "销售前请先设置税务。"
@@ -1063,8 +1070,8 @@ msgstr "必修课堂不能为其他学员安排席位。"
 msgid "A required session has no date this batch can book yet."
 msgstr "必修课堂目前没有此班期可预约的日期。"
 
-msgid "There is no active access to book with."
-msgstr "没有可用于预约的有效访问权限。"
+msgid "There is no active access to this course or program."
+msgstr "此课程或项目当前没有有效的访问权限。"
 
 msgid "Staff must confirm who now manages this booking."
 msgstr "职员必须确认现在由谁管理此预约。"
@@ -1105,6 +1112,8 @@ msgid ""
 " Archive it instead."
 msgstr "有课程正在使用此证书模板，或已使用它颁发过证书。请改为归档。"
 
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
 msgid "Another certificate template already uses this slug."
 msgstr "已有其他证书模板使用此别名。"
 
@@ -1180,6 +1189,8 @@ msgstr "此日期尚未开始。"
 msgid "Attendance for this learner is already decided. Correct it instead."
 msgstr "此学员的出勤已确定。请改为更正。"
 
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
 msgid "The roster closes once the last date has ended."
 msgstr "最后一个日期结束后，名单即关闭。"
 
@@ -1202,6 +1213,8 @@ msgstr "此预约无法签核。"
 msgid "This attendance isn't waiting for review."
 msgstr "此出勤记录并未等待审核。"
 
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
 msgid "This Idempotency-Key was used for a different request."
 msgstr "此 Idempotency-Key 已用于另一个请求。"
 
@@ -1214,8 +1227,10 @@ msgstr "此项目已归档，无法更改。"
 msgid "The draft can't be published yet. Check it for problems."
 msgstr "草稿尚无法发布。请检查其中的问题。"
 
-msgid "Another item's gate depends on this item. Change that gate first."
-msgstr "其他条目的解锁条件依赖于此条目。请先更改该解锁条件。"
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
+msgstr "另一个条目会在本条目取得分数后开放。请先更改该条目的开放规则。"
 
 msgid "Groups nest at most three levels deep. Move this one up a level."
 msgstr "分组最多嵌套三层。请将此分组上移一级。"
@@ -1333,6 +1348,8 @@ msgstr "已存在具有相同组织、编号和期次的课程。"
 msgid "A course can have at most four modes on sale. Archive one first."
 msgstr "一门课程最多可有四种在售的学习模式。请先归档其中一种。"
 
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
 msgid "You can keep up to 500 highlights in a course. Delete one first."
 msgstr "一门课程中最多可保留 500 条高亮。请先删除一条。"
 
@@ -1493,9 +1510,8 @@ msgstr "此测验不再接受回答：尝试次数已用完或已关闭。"
 msgid "This poll takes no more answers: you have answered it."
 msgstr "此投票不再接受回答：您已回答。"
 
-msgid ""
-"Open edX refused this answer; `openedx_message` says why, in its own words."
-msgstr "Open edX 拒绝了此答案；`openedx_message` 以其自己的话说明了原因。"
+msgid "Open edX refused this answer."
+msgstr "Open edX 拒绝了此答案。"
 
 msgid "This is a timed or proctored exam: start it before answering."
 msgstr "这是限时或监考考试：请先开始考试，再作答。"
@@ -1592,6 +1608,8 @@ msgstr "此录制并未失败，因此无需重试。"
 msgid "This changed since you loaded it. Reload and try again."
 msgstr "自您加载后此内容已更改。请刷新后重试。"
 
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
 msgid "Send the required Idempotency-Key or If-Match header."
 msgstr "请发送必需的 Idempotency-Key 或 If-Match 请求头。"
 
@@ -2390,11 +2408,11 @@ msgstr "{name} 回复了您关注的帖子“{title}”。"
 msgid "Stop emails about %(label)s"
 msgstr "停止接收有关 %(label)s 的邮件"
 
-#. Translators: {count} is how many notifications the email gathers; the form
-#. follows the number.
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgid_plural "Your notifications: {count} new"
-msgstr[0] "您的通知：{count} 条新通知"
+msgstr "您的通知：{count} 条新通知"
 
 msgid "Platform name"
 msgstr "平台名称"
@@ -3553,24 +3571,24 @@ msgid "The API base has no host."
 msgstr "API 基础地址没有主机。"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"an internal name."
-msgstr "API 基础地址不能指向我们的内部网络或本机：%(host)s 是内部名称。"
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
+msgstr "API 基础地址不能指向 Blend-ed 服务器的私有或内部地址：%(host)s 是内部名称。"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"not a public address."
-msgstr "API 基础地址不能指向我们的内部网络或本机：%(host)s 不是公共地址。"
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
+msgstr "API 基础地址不能指向 Blend-ed 服务器的私有或内部地址：%(host)s 不是公网地址。"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"doesn't resolve to a public address."
-msgstr "API 基础地址不能指向我们的内部网络或本机：%(host)s 无法解析为公共地址。"
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
+msgstr "API 基础地址不能指向 Blend-ed 服务器的私有或内部地址：%(host)s 无法解析为公网地址。"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"resolves to an address that is not public."
-msgstr "API 基础地址不能指向我们的内部网络或本机：%(host)s 解析到的地址不是公共地址。"
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
+msgstr "API 基础地址不能指向 Blend-ed 服务器的私有或内部地址：%(host)s 解析到的地址不是公网地址。"
 
 msgid "The API base is not an address."
 msgstr "API 基础地址不是有效的地址。"
@@ -3859,9 +3877,9 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} 已结束。请确认出勤人员。"
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "{title} 将在 {minutes} 分钟后开始"
 

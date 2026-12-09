@@ -724,8 +724,8 @@ msgstr "हम आपकी सदस्यता का भुगतान स�
 msgid "The request is not valid."
 msgstr "अनुरोध मान्य नहीं है।"
 
-msgid "The page cursor is not valid."
-msgstr "पेज मार्कर मान्य नहीं है।"
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr "परिणामों का यह पेज नहीं खोला जा सकता। पहले पेज पर वापस जाएँ।"
 
 msgid "The time window is not valid."
 msgstr "समय अवधि मान्य नहीं है।"
@@ -740,8 +740,10 @@ msgstr ""
 msgid "The current password is not right."
 msgstr "मौजूदा पासवर्ड सही नहीं है।"
 
-msgid "The page cursor belongs to a different list. Start again."
-msgstr "पेज मार्कर किसी दूसरी सूची का है। फिर से शुरू करें।"
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr "यह पेज किसी दूसरी सूची, फ़िल्टर या क्रम का है। पहले पेज पर वापस जाएँ।"
 
 msgid "Sign in to continue."
 msgstr "जारी रखने के लिए साइन इन करें।"
@@ -919,9 +921,14 @@ msgstr ""
 "यह दक्षता संग्रहित है और इसमें नए लिंक, कर्मचारी या शिक्षार्थी नहीं जोड़े जा"
 " सकते।"
 
-msgid "This Course can't back this competency or be linked to it."
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
 msgstr ""
-"यह पाठ्यक्रम इस दक्षता का आधार नहीं बन सकता और न ही इससे जुड़ सकता है।"
+"दूसरा पाठ्यक्रम चुनें। कोई पाठ्यक्रम एक साथ किसी दक्षता का पुस्तकालय "
+"पाठ्यक्रम और लिंक किया गया पाठ्यक्रम नहीं हो सकता, और वह दो दक्षताओं का "
+"पुस्तकालय पाठ्यक्रम भी नहीं हो सकता।"
 
 msgid "This competency's library Course is already set and can't change."
 msgstr "इस दक्षता का पुस्तकालय पाठ्यक्रम पहले से सेट है और बदला नहीं जा सकता।"
@@ -947,8 +954,12 @@ msgstr "इस कूपन का उपयोग यहाँ नहीं क
 msgid "This isn't on sale right now."
 msgstr "यह अभी बिक्री पर नहीं है।"
 
-msgid "This isn't sold the way this is delivered."
-msgstr "इसे उस तरह नहीं बेचा जाता जिस तरह यह दिया जाता है।"
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr ""
+"यह ऑफ़र इस समय पाठ्यक्रम या कार्यक्रम के संचालन के तरीके से मेल नहीं खाता। "
+"उसके पेज पर वापस जाएँ और वहाँ दिखाए गए ऑफ़र में से कोई चुनें।"
 
 msgid "Set up tax before you sell."
 msgstr "बिक्री करने से पहले कर सेट करें।"
@@ -1216,8 +1227,8 @@ msgstr "अनिवार्य सत्र में किसी और श�
 msgid "A required session has no date this batch can book yet."
 msgstr "अनिवार्य सत्र की अभी कोई ऐसी तारीख नहीं है जिसे यह बैच बुक कर सके।"
 
-msgid "There is no active access to book with."
-msgstr "बुकिंग करने के लिए कोई सक्रिय पहुँच नहीं है।"
+msgid "There is no active access to this course or program."
+msgstr "इस पाठ्यक्रम या कार्यक्रम की कोई सक्रिय पहुँच नहीं है।"
 
 msgid "Staff must confirm who now manages this booking."
 msgstr ""
@@ -1265,6 +1276,8 @@ msgstr ""
 "किसी पाठ्यक्रम में यह प्रमाणपत्र टेम्पलेट उपयोग हो रहा है या इसके साथ "
 "प्रमाणपत्र जारी किए गए हैं। इसके बजाय इसे संग्रहित करें।"
 
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
 msgid "Another certificate template already uses this slug."
 msgstr "इस स्लग का उपयोग पहले से कोई दूसरा प्रमाणपत्र टेम्पलेट कर रहा है।"
 
@@ -1354,6 +1367,8 @@ msgstr ""
 "इस शिक्षार्थी की उपस्थिति पर पहले ही फ़ैसला हो चुका है। इसके बजाय इसमें "
 "सुधार करें।"
 
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
 msgid "The roster closes once the last date has ended."
 msgstr "अंतिम तारीख समाप्त होने के बाद उपस्थिति सूची बंद हो जाती है।"
 
@@ -1379,6 +1394,8 @@ msgstr "इस बुकिंग को स्वीकृत नहीं क�
 msgid "This attendance isn't waiting for review."
 msgstr "यह उपस्थिति समीक्षा की प्रतीक्षा में नहीं है।"
 
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
 msgid "This Idempotency-Key was used for a different request."
 msgstr "यह Idempotency-Key किसी दूसरे अनुरोध के लिए उपयोग की जा चुकी है।"
 
@@ -1391,8 +1408,12 @@ msgstr "यह कार्यक्रम संग्रहित है औ�
 msgid "The draft can't be published yet. Check it for problems."
 msgstr "प्रारूप अभी प्रकाशित नहीं किया जा सकता। उसमें समस्याएँ जाँचें।"
 
-msgid "Another item's gate depends on this item. Change that gate first."
-msgstr "किसी दूसरे आइटम का गेट इस आइटम पर निर्भर है। पहले वह गेट बदलें।"
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
+msgstr ""
+"दूसरा आइटम इस आइटम पर स्कोर मिलने के बाद खुलता है। पहले उस आइटम का खुलने का "
+"नियम बदलें।"
 
 msgid "Groups nest at most three levels deep. Move this one up a level."
 msgstr ""
@@ -1536,6 +1557,8 @@ msgstr ""
 "एक पाठ्यक्रम में बिक्री के लिए अधिकतम चार मोड हो सकते हैं। पहले किसी एक को "
 "संग्रहित करें।"
 
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
 msgid "You can keep up to 500 highlights in a course. Delete one first."
 msgstr ""
 "आप एक पाठ्यक्रम में अधिकतम 500 हाइलाइट रख सकते हैं। पहले कोई एक हटाएँ।"
@@ -1732,11 +1755,8 @@ msgstr ""
 msgid "This poll takes no more answers: you have answered it."
 msgstr "यह पोल अब और उत्तर नहीं लेता: आप इसका उत्तर दे चुके हैं।"
 
-msgid ""
-"Open edX refused this answer; `openedx_message` says why, in its own words."
-msgstr ""
-"Open edX ने इस उत्तर को अस्वीकार कर दिया; `openedx_message` अपने शब्दों में "
-"कारण बताता है।"
+msgid "Open edX refused this answer."
+msgstr "Open edX ने इस उत्तर को अस्वीकार कर दिया।"
 
 msgid "This is a timed or proctored exam: start it before answering."
 msgstr ""
@@ -1855,6 +1875,8 @@ msgstr ""
 msgid "This changed since you loaded it. Reload and try again."
 msgstr "आपके लोड करने के बाद यह बदल गया है। रीलोड करें और फिर प्रयास करें।"
 
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
 msgid "Send the required Idempotency-Key or If-Match header."
 msgstr "आवश्यक Idempotency-Key या If-Match हेडर भेजें।"
 
@@ -2739,12 +2761,11 @@ msgstr ""
 msgid "Stop emails about %(label)s"
 msgstr "%(label)s के बारे में ईमेल बंद करें"
 
-#. Translators: {count} is how many notifications the email gathers; the form
-#. follows the number.
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgid_plural "Your notifications: {count} new"
-msgstr[0] "आपकी सूचनाएँ: {count} नई"
-msgstr[1] "आपकी सूचनाएँ: {count} नई"
+msgstr "आपकी सूचनाएँ: {count} नई"
 
 msgid "Platform name"
 msgstr "प्लेटफ़ॉर्म का नाम"
@@ -4054,32 +4075,32 @@ msgid "The API base has no host."
 msgstr "API बेस में कोई होस्ट नहीं है।"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"an internal name."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
 msgstr ""
-"API बेस हमारे नेटवर्क के भीतर या इस मशीन की ओर इंगित नहीं कर सकता: %(host)s "
-"एक आंतरिक नाम है।"
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: %(host)s एक आंतरिक नाम है।"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"not a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
 msgstr ""
-"API बेस हमारे नेटवर्क के भीतर या इस मशीन की ओर इंगित नहीं कर सकता: %(host)s "
-"सार्वजनिक पता नहीं है।"
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: %(host)s सार्वजनिक पता नहीं है।"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"doesn't resolve to a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
 msgstr ""
-"API बेस हमारे नेटवर्क के भीतर या इस मशीन की ओर इंगित नहीं कर सकता: %(host)s "
-"किसी सार्वजनिक पते पर रिज़ॉल्व नहीं होता।"
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: %(host)s किसी सार्वजनिक पते से नहीं जुड़ता।"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"resolves to an address that is not public."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
 msgstr ""
-"API बेस हमारे नेटवर्क के भीतर या इस मशीन की ओर इंगित नहीं कर सकता: %(host)s "
-"ऐसे पते पर रिज़ॉल्व होता है जो सार्वजनिक नहीं है।"
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: %(host)s ऐसे पते से जुड़ता है जो सार्वजनिक नहीं है।"
 
 msgid "The API base is not an address."
 msgstr "API बेस कोई पता नहीं है।"
@@ -4397,9 +4418,9 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} समाप्त हो गया है। पुष्टि करें कि कौन उपस्थित था।"
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "{title} {minutes} मिनट में शुरू होगा"
 msgstr[1] "{title} {minutes} मिनट में शुरू होगा"

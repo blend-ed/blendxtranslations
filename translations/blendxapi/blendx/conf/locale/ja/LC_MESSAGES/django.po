@@ -646,8 +646,8 @@ msgstr "定期購読の支払いを処理できませんでした。"
 msgid "The request is not valid."
 msgstr "リクエストが正しくありません。"
 
-msgid "The page cursor is not valid."
-msgstr "ページマーカーが正しくありません。"
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr "この結果ページは開けません。最初のページに戻ってください。"
 
 msgid "The time window is not valid."
 msgstr "時間枠が正しくありません。"
@@ -661,8 +661,10 @@ msgstr "講座またはプログラムか、受講期のどちらか一方を指
 msgid "The current password is not right."
 msgstr "現在のパスワードが正しくありません。"
 
-msgid "The page cursor belongs to a different list. Start again."
-msgstr "このページマーカーは別の一覧のものです。最初からやり直してください。"
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr "このページは別のリスト、フィルター、または並び順のものです。最初のページに戻ってください。"
 
 msgid "Sign in to continue."
 msgstr "続行するにはサインインしてください。"
@@ -816,8 +818,12 @@ msgid ""
 "This competency is archived and can't take new links, staff or learners."
 msgstr "このコンピテンシーはアーカイブ済みのため、新しいリンク、スタッフ、学習者を追加できません。"
 
-msgid "This Course can't back this competency or be linked to it."
-msgstr "この講座は、このコンピテンシーの裏付けにも、リンクにも使用できません。"
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
+msgstr ""
+"別の講座を選択してください。同じ講座を、コンピテンシーのライブラリ講座とリンク先の講座の両方にすることはできません。また、2つのコンピテンシーのライブラリ講座にすることもできません。"
 
 msgid "This competency's library Course is already set and can't change."
 msgstr "このコンピテンシーのライブラリ講座はすでに設定済みで、変更できません。"
@@ -843,8 +849,11 @@ msgstr "このクーポンはここでは使用できません。"
 msgid "This isn't on sale right now."
 msgstr "これは現在販売されていません。"
 
-msgid "This isn't sold the way this is delivered."
-msgstr "この実施方法では、この販売方法は利用できません。"
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr ""
+"この提供内容は、この講座またはプログラムの現在の実施方法と一致していません。ページに戻り、そこに表示されている提供内容から選択してください。"
 
 msgid "Set up tax before you sell."
 msgstr "販売する前に税金を設定してください。"
@@ -1075,8 +1084,8 @@ msgstr "必須のセッションは、これ以上学習者を受け入れられ
 msgid "A required session has no date this batch can book yet."
 msgstr "必須のセッションに、この受講期が予約できる日程がまだありません。"
 
-msgid "There is no active access to book with."
-msgstr "予約に使える有効なアクセスがありません。"
+msgid "There is no active access to this course or program."
+msgstr "この講座またはプログラムには、有効なアクセス権がありません。"
 
 msgid "Staff must confirm who now manages this booking."
 msgstr "この予約を今後誰が管理するか、スタッフによる確認が必要です。"
@@ -1117,6 +1126,8 @@ msgid ""
 " Archive it instead."
 msgstr "この証明書テンプレートは講座で使用されているか、これで証明書が発行済みです。代わりにアーカイブしてください。"
 
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
 msgid "Another certificate template already uses this slug."
 msgstr "このスラッグはすでに別の証明書テンプレートで使用されています。"
 
@@ -1192,6 +1203,8 @@ msgstr "この日程はまだ始まっていません。"
 msgid "Attendance for this learner is already decided. Correct it instead."
 msgstr "この学習者の出席はすでに確定しています。代わりに修正してください。"
 
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
 msgid "The roster closes once the last date has ended."
 msgstr "最後の日程が終了すると、名簿は締め切られます。"
 
@@ -1214,6 +1227,8 @@ msgstr "この予約は承認できません。"
 msgid "This attendance isn't waiting for review."
 msgstr "この出席はレビュー待ちではありません。"
 
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
 msgid "This Idempotency-Key was used for a different request."
 msgstr "この Idempotency-Key は別のリクエストで使用されています。"
 
@@ -1226,8 +1241,10 @@ msgstr "このプログラムはアーカイブ済みのため、変更できま
 msgid "The draft can't be published yet. Check it for problems."
 msgstr "下書きはまだ公開できません。問題がないか確認してください。"
 
-msgid "Another item's gate depends on this item. Change that gate first."
-msgstr "別の項目のロック解除の条件がこの項目に依存しています。先にその条件を変更してください。"
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
+msgstr "この項目のスコアを条件に開く項目が他にあります。先にその項目の開放ルールを変更してください。"
 
 msgid "Groups nest at most three levels deep. Move this one up a level."
 msgstr "グループは最大3階層までです。この項目を1つ上の階層に移動してください。"
@@ -1346,6 +1363,8 @@ msgstr "この組織、番号、実施期の講座はすでに存在します。
 msgid "A course can have at most four modes on sale. Archive one first."
 msgstr "販売できる講座モードは、1つの講座につき最大4つです。先にどれかをアーカイブしてください。"
 
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
 msgid "You can keep up to 500 highlights in a course. Delete one first."
 msgstr "1つの講座に保存できるハイライトは最大500件です。先にどれかを削除してください。"
 
@@ -1506,10 +1525,8 @@ msgstr "このクイズには、これ以上回答できません。受験回数
 msgid "This poll takes no more answers: you have answered it."
 msgstr "この投票には、これ以上回答できません。すでに回答済みです。"
 
-msgid ""
-"Open edX refused this answer; `openedx_message` says why, in its own words."
-msgstr ""
-"Open edX がこの回答を受け付けませんでした。理由は `openedx_message` に Open edX の言葉で示されています。"
+msgid "Open edX refused this answer."
+msgstr "Open edX がこの回答を受け付けませんでした。"
 
 msgid "This is a timed or proctored exam: start it before answering."
 msgstr "これは時間制限付きまたは監督付きの試験です。回答する前に開始してください。"
@@ -1606,6 +1623,8 @@ msgstr "この録画は失敗していないため、再試行するものはあ
 msgid "This changed since you loaded it. Reload and try again."
 msgstr "読み込み後にこれが変更されました。再読み込みしてからもう一度お試しください。"
 
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
 msgid "Send the required Idempotency-Key or If-Match header."
 msgstr "必須の Idempotency-Key ヘッダーまたは If-Match ヘッダーを送信してください。"
 
@@ -2407,11 +2426,11 @@ msgstr "{name}さんが、フォロー中の投稿「{title}」に返信しま�
 msgid "Stop emails about %(label)s"
 msgstr "%(label)sに関するメールを停止"
 
-#. Translators: {count} is how many notifications the email gathers; the form
-#. follows the number.
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgid_plural "Your notifications: {count} new"
-msgstr[0] "通知: 新着{count}件"
+msgstr "通知: 新着{count}件"
 
 msgid "Platform name"
 msgstr "プラットフォーム名"
@@ -3597,25 +3616,31 @@ msgid "The API base has no host."
 msgstr "API ベース URL にホストがありません。"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"an internal name."
-msgstr "API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。%(host)s は内部名です。"
-
-msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"not a public address."
-msgstr "API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。%(host)s は公開アドレスではありません。"
-
-msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"doesn't resolve to a public address."
-msgstr "API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。%(host)s が公開アドレスに解決されません。"
-
-msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"resolves to an address that is not public."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
 msgstr ""
-"API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。%(host)s は公開されていないアドレスに解決されます。"
+"API ベース URL には、Blend-ed のサーバーのプライベートアドレスまたは内部アドレスを指定できません。%(host)s は内部名です。"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
+msgstr ""
+"API ベース URL には、Blend-ed のサーバーのプライベートアドレスまたは内部アドレスを指定できません。%(host)s "
+"は公開アドレスではありません。"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
+msgstr ""
+"API ベース URL には、Blend-ed のサーバーのプライベートアドレスまたは内部アドレスを指定できません。%(host)s "
+"は公開アドレスに解決されません。"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
+msgstr ""
+"API ベース URL には、Blend-ed のサーバーのプライベートアドレスまたは内部アドレスを指定できません。%(host)s "
+"は公開されていないアドレスに解決されます。"
 
 msgid "The API base is not an address."
 msgstr "API ベース URL がアドレスになっていません。"
@@ -3920,9 +3945,9 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} が終了しました。出席者を確認してください。"
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "{title} はあと {minutes} 分で始まります"
 

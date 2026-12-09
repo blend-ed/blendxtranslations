@@ -47,8 +47,8 @@ msgstr ""
 msgid "%(count)s seat"
 msgid_plural "%(count)s seats"
 msgstr[0] "Мест: %(count)s"
-msgstr[1] "Мест: %(count)s"
-msgstr[2] "Мест: %(count)s"
+msgstr[1] "%(count)s места"
+msgstr[2] "%(count)s мест"
 
 #. Translators: two seat lists ("20 seats in Fire safety", "5 seats in First
 #. aid"); %(first)s may itself be
@@ -115,13 +115,13 @@ msgstr[0] ""
 "работать до того, как вы выберете пароль, попросите администратора в "
 "%(organisation)s отправить её снова."
 msgstr[1] ""
-"Ссылка действует %(days)s дн. и только один раз. Если она перестанет "
-"работать до того, как вы выберете пароль, попросите администратора в "
-"%(organisation)s отправить её снова."
+"Ссылка действует %(days)s дня и только один раз. Если она перестанет "
+"работать до того, как вы выберете пароль, попросите администратора "
+"%(organisation)s отправить ссылку ещё раз."
 msgstr[2] ""
-"Ссылка действует %(days)s дн. и только один раз. Если она перестанет "
-"работать до того, как вы выберете пароль, попросите администратора в "
-"%(organisation)s отправить её снова."
+"Ссылка действует %(days)s дней и только один раз. Если она перестанет "
+"работать до того, как вы выберете пароль, попросите администратора "
+"%(organisation)s отправить ссылку ещё раз."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -735,8 +735,9 @@ msgstr "Не удалось провести платёж по вашей под
 msgid "The request is not valid."
 msgstr "Запрос недействителен."
 
-msgid "The page cursor is not valid."
-msgstr "Маркер страницы недействителен."
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr ""
+"Эту страницу результатов открыть нельзя. Вернитесь на первую страницу."
 
 msgid "The time window is not valid."
 msgstr "Временной интервал недействителен."
@@ -751,8 +752,12 @@ msgstr ""
 msgid "The current password is not right."
 msgstr "Текущий пароль неверен."
 
-msgid "The page cursor belongs to a different list. Start again."
-msgstr "Маркер страницы относится к другому списку. Начните заново."
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr ""
+"Эта страница относится к другому списку, фильтру или порядку сортировки. "
+"Вернитесь на первую страницу."
 
 msgid "Sign in to continue."
 msgstr "Войдите, чтобы продолжить."
@@ -934,10 +939,14 @@ msgstr ""
 "Эта компетенция в архиве: к ней нельзя добавлять новые связи, сотрудников и "
 "слушателей."
 
-msgid "This Course can't back this competency or be linked to it."
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
 msgstr ""
-"Этот курс не может служить основой для этой компетенции и не может быть с "
-"ней связан."
+"Выберите другой курс. Курс не может одновременно быть курсом из библиотеки "
+"компетенции и связанным курсом, а также не может быть курсом из библиотеки у"
+" двух компетенций."
 
 msgid "This competency's library Course is already set and can't change."
 msgstr ""
@@ -964,8 +973,13 @@ msgstr "Этот купон здесь использовать нельзя."
 msgid "This isn't on sale right now."
 msgstr "Сейчас это не продаётся."
 
-msgid "This isn't sold the way this is delivered."
-msgstr "Способ продажи не соответствует формату проведения."
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr ""
+"Это предложение не соответствует тому, как сейчас проводится этот курс или "
+"программа. Вернитесь на страницу курса или программы и выберите одно из "
+"показанных там предложений."
 
 msgid "Set up tax before you sell."
 msgstr "Настройте налог, прежде чем продавать."
@@ -1237,8 +1251,8 @@ msgstr ""
 "У обязательного занятия пока нет даты, которую может забронировать этот "
 "поток."
 
-msgid "There is no active access to book with."
-msgstr "Нет активного доступа для бронирования."
+msgid "There is no active access to this course or program."
+msgstr "Нет активного доступа к этому курсу или программе."
 
 msgid "Staff must confirm who now manages this booking."
 msgstr "Персонал должен подтвердить, кто теперь управляет этим бронированием."
@@ -1285,6 +1299,8 @@ msgstr ""
 "Этот шаблон сертификата используется в курсе, либо по нему уже выданы "
 "сертификаты. Вместо этого архивируйте его."
 
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
 msgid "Another certificate template already uses this slug."
 msgstr "Этот слаг уже используется другим шаблоном сертификата."
 
@@ -1380,6 +1396,8 @@ msgstr ""
 "Посещаемость этого слушателя уже определена. Вместо этого внесите "
 "корректировку."
 
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
 msgid "The roster closes once the last date has ended."
 msgstr "Список участников закрывается после окончания последней даты."
 
@@ -1405,6 +1423,8 @@ msgstr "Это бронирование нельзя утвердить."
 msgid "This attendance isn't waiting for review."
 msgstr "Эта посещаемость не ожидает проверки."
 
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
 msgid "This Idempotency-Key was used for a different request."
 msgstr "Этот Idempotency-Key уже использовался для другого запроса."
 
@@ -1417,10 +1437,12 @@ msgstr "Эта программа в архиве, её нельзя измен�
 msgid "The draft can't be published yet. Check it for problems."
 msgstr "Черновик пока нельзя опубликовать. Проверьте его на наличие проблем."
 
-msgid "Another item's gate depends on this item. Change that gate first."
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
 msgstr ""
-"Условие доступа другого элемента зависит от этого элемента. Сначала измените"
-" это условие."
+"Другой элемент открывается после получения балла за этот. Сначала измените "
+"правило открытия того элемента."
 
 msgid "Groups nest at most three levels deep. Move this one up a level."
 msgstr ""
@@ -1561,6 +1583,8 @@ msgstr ""
 "В курсе может быть не более четырёх форматов в продаже. Сначала архивируйте "
 "один из них."
 
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
 msgid "You can keep up to 500 highlights in a course. Delete one first."
 msgstr "В курсе можно сохранить до 500 выделений. Сначала удалите одно."
 
@@ -1758,11 +1782,8 @@ msgstr ""
 msgid "This poll takes no more answers: you have answered it."
 msgstr "Этот опрос больше не принимает ответов: вы уже ответили."
 
-msgid ""
-"Open edX refused this answer; `openedx_message` says why, in its own words."
-msgstr ""
-"Open edX отклонил этот ответ; причину его собственными словами объясняет "
-"`openedx_message`."
+msgid "Open edX refused this answer."
+msgstr "Open edX отклонил этот ответ."
 
 msgid "This is a timed or proctored exam: start it before answering."
 msgstr ""
@@ -1877,6 +1898,8 @@ msgstr ""
 "С момента загрузки это изменилось. Перезагрузите страницу и повторите "
 "попытку."
 
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
 msgid "Send the required Idempotency-Key or If-Match header."
 msgstr "Отправьте обязательный заголовок Idempotency-Key или If-Match."
 
@@ -1913,9 +1936,9 @@ msgid_plural ""
 msgstr[0] ""
 "Не удалось сгенерировать компоненты ({count}), требуется ваше внимание."
 msgstr[1] ""
-"Не удалось сгенерировать компоненты ({count}), требуется ваше внимание."
+"{count} компонента не удалось сгенерировать, они требуют вашего внимания."
 msgstr[2] ""
-"Не удалось сгенерировать компоненты ({count}), требуется ваше внимание."
+"{count} компонентов не удалось сгенерировать, они требуют вашего внимания."
 
 #. Translators: {name} is the course's title.
 msgid "Your course {name} is ready"
@@ -2748,13 +2771,11 @@ msgstr "{name}: ответ в публикации «{title}», на котор�
 msgid "Stop emails about %(label)s"
 msgstr "Больше не получать письма: %(label)s"
 
-#. Translators: {count} is how many notifications the email gathers; the form
-#. follows the number.
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgid_plural "Your notifications: {count} new"
-msgstr[0] "Ваши уведомления: новых — {count}"
-msgstr[1] "Ваши уведомления: новых — {count}"
-msgstr[2] "Ваши уведомления: новых — {count}"
+msgstr "Ваши уведомления: новых — {count}"
 
 msgid "Platform name"
 msgstr "Название платформы"
@@ -4023,8 +4044,8 @@ msgstr ""
 msgid "Your %(seats)s is ready to give out."
 msgid_plural "Your %(seats)s are ready to give out."
 msgstr[0] "Ваши места готовы к распределению (%(seats)s)."
-msgstr[1] "Ваши места готовы к распределению (%(seats)s)."
-msgstr[2] "Ваши места готовы к распределению (%(seats)s)."
+msgstr[1] "Ваши %(seats)s готовы к распределению."
+msgstr[2] "Ваши %(seats)s готовы к распределению."
 
 msgid "An invoice is overdue."
 msgstr "Счёт просрочен."
@@ -4068,32 +4089,32 @@ msgid "The API base has no host."
 msgstr "В базовом адресе API нет хоста."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"an internal name."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
 msgstr ""
-"Базовый адрес API не может указывать внутрь нашей сети или на этот "
-"компьютер: %(host)s — внутреннее имя."
+"Базовый адрес API не может указывать на частный или внутренний адрес "
+"серверов Blend-ed: %(host)s — внутреннее имя."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"not a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
 msgstr ""
-"Базовый адрес API не может указывать внутрь нашей сети или на этот "
-"компьютер: %(host)s не является публичным адресом."
+"Базовый адрес API не может указывать на частный или внутренний адрес "
+"серверов Blend-ed: %(host)s — не публичный адрес."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"doesn't resolve to a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
 msgstr ""
-"Базовый адрес API не может указывать внутрь нашей сети или на этот "
-"компьютер: %(host)s не разрешается в публичный адрес."
+"Базовый адрес API не может указывать на частный или внутренний адрес "
+"серверов Blend-ed: %(host)s не разрешается в публичный адрес."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"resolves to an address that is not public."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
 msgstr ""
-"Базовый адрес API не может указывать внутрь нашей сети или на этот "
-"компьютер: %(host)s разрешается в непубличный адрес."
+"Базовый адрес API не может указывать на частный или внутренний адрес "
+"серверов Blend-ed: %(host)s разрешается в непубличный адрес."
 
 msgid "The API base is not an address."
 msgstr "Базовый адрес API не является адресом."
@@ -4416,13 +4437,13 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} завершено. Подтвердите, кто присутствовал."
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
-msgstr[0] "{title} начнётся через {minutes} мин."
-msgstr[1] "{title} начнётся через {minutes} мин."
-msgstr[2] "{title} начнётся через {minutes} мин."
+msgstr[0] "{title} начинается через {minutes} минуту"
+msgstr[1] "{title} начинается через {minutes} минуты"
+msgstr[2] "{title} начинается через {minutes} минут"
 
 #. Translators: {title} is the session's name; {when} its start date and time.
 msgid "{title} starts at {when}."
@@ -4431,22 +4452,22 @@ msgstr "{title} начинается {when}."
 msgid "Tomorrow: {count} session"
 msgid_plural "Tomorrow: {count} sessions"
 msgstr[0] "Завтра занятий: {count}"
-msgstr[1] "Завтра занятий: {count}"
-msgstr[2] "Завтра занятий: {count}"
+msgstr[1] "Завтра: {count} занятия"
+msgstr[2] "Завтра: {count} занятий"
 
 msgid "{count} new submission to review"
 msgid_plural "{count} new submissions to review"
 msgstr[0] "Новых работ на проверку: {count}"
-msgstr[1] "Новых работ на проверку: {count}"
-msgstr[2] "Новых работ на проверку: {count}"
+msgstr[1] "{count} новые работы на проверку"
+msgstr[2] "{count} новых работ на проверку"
 
 #. Translators: {batch} is the batch's name; {count} how many submissions wait
 #. for a grade.
 msgid "{batch}: {count} submission waiting for a grade."
 msgid_plural "{batch}: {count} submissions waiting for a grade."
 msgstr[0] "{batch}: работ, ожидающих оценки: {count}."
-msgstr[1] "{batch}: работ, ожидающих оценки: {count}."
-msgstr[2] "{batch}: работ, ожидающих оценки: {count}."
+msgstr[1] "{batch}: {count} работы ожидают оценки."
+msgstr[2] "{batch}: {count} работ ожидают оценки."
 
 msgid "Weekly review due for {batches}"
 msgstr "Пора провести еженедельный обзор: {batches}"
@@ -4508,8 +4529,8 @@ msgstr "Освободилось место в «{title}», и вы заброн
 msgid "{title} starts in {count} hour"
 msgid_plural "{title} starts in {count} hours"
 msgstr[0] "{title} начнётся через {count} ч."
-msgstr[1] "{title} начнётся через {count} ч."
-msgstr[2] "{title} начнётся через {count} ч."
+msgstr[1] "{title} начинается через {count} часа"
+msgstr[2] "{title} начинается через {count} часов"
 
 #. Translators: {title} is the session's name.
 msgid "{title} starts in 1 hour"
@@ -4524,8 +4545,8 @@ msgstr "{title} начнётся через несколько минут"
 msgid "{title} starts in {count} minute"
 msgid_plural "{title} starts in {count} minutes"
 msgstr[0] "{title} начнётся через {count} мин."
-msgstr[1] "{title} начнётся через {count} мин."
-msgstr[2] "{title} начнётся через {count} мин."
+msgstr[1] "{title} начинается через {count} минуты"
+msgstr[2] "{title} начинается через {count} минут"
 
 #. Translators: {title} is the session's name; {when} is its start date and
 #. time.
@@ -4535,14 +4556,14 @@ msgstr "Забронированная вами дата «{title}» начин�
 msgid "{count} open response to grade"
 msgid_plural "{count} open responses to grade"
 msgstr[0] "Открытых ответов для оценки: {count}"
-msgstr[1] "Открытых ответов для оценки: {count}"
-msgstr[2] "Открытых ответов для оценки: {count}"
+msgstr[1] "{count} открытых ответа ждут оценки"
+msgstr[2] "{count} открытых ответов ждут оценки"
 
 msgid "{count} offline result not entered"
 msgid_plural "{count} offline results not entered"
 msgstr[0] "Не внесено офлайн-результатов: {count}"
-msgstr[1] "Не внесено офлайн-результатов: {count}"
-msgstr[2] "Не внесено офлайн-результатов: {count}"
+msgstr[1] "{count} результата офлайн не внесено"
+msgstr[2] "{count} результатов офлайн не внесено"
 
 #. Translators: {id} is the learner's account number, shown when they have no
 #. name.
@@ -4553,8 +4574,8 @@ msgstr "Слушатель {id}"
 msgid "{count} learner below the passing grade: {names}"
 msgid_plural "{count} learners below the passing grade: {names}"
 msgstr[0] "Слушателей ниже проходного балла: {count}: {names}"
-msgstr[1] "Слушателей ниже проходного балла: {count}: {names}"
-msgstr[2] "Слушателей ниже проходного балла: {count}: {names}"
+msgstr[1] "{count} слушателя с оценкой ниже проходного балла: {names}"
+msgstr[2] "{count} слушателей с оценкой ниже проходного балла: {names}"
 
 #. Translators: {line} is the list of learners above; {more} how many more are
 #. not named.

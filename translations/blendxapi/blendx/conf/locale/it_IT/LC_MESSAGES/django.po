@@ -730,8 +730,9 @@ msgstr "Non è stato possibile elaborare il pagamento del tuo abbonamento."
 msgid "The request is not valid."
 msgstr "La richiesta non è valida."
 
-msgid "The page cursor is not valid."
-msgstr "L’indicatore di pagina non è valido."
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr ""
+"Impossibile aprire questa pagina di risultati. Torna alla prima pagina."
 
 msgid "The time window is not valid."
 msgstr "L’intervallo di tempo non è valido."
@@ -745,8 +746,12 @@ msgstr "Indica un corso o un programma, oppure un’edizione, ma non entrambi."
 msgid "The current password is not right."
 msgstr "La password attuale non è corretta."
 
-msgid "The page cursor belongs to a different list. Start again."
-msgstr "L’indicatore di pagina appartiene a un altro elenco. Ricomincia."
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr ""
+"Questa pagina appartiene a un altro elenco, filtro od ordinamento. Torna "
+"alla prima pagina."
 
 msgid "Sign in to continue."
 msgstr "Accedi per continuare."
@@ -931,9 +936,14 @@ msgstr ""
 "Questa competenza è archiviata e non può ricevere nuovi collegamenti, "
 "personale o studenti."
 
-msgid "This Course can't back this competency or be linked to it."
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
 msgstr ""
-"Questo corso non può sostenere questa competenza né esserle collegato."
+"Scegli un altro Corso. Un Corso non può essere sia il Corso della biblioteca"
+" di una competenza sia un Corso collegato, né il Corso della biblioteca di "
+"due competenze."
 
 msgid "This competency's library Course is already set and can't change."
 msgstr ""
@@ -961,8 +971,12 @@ msgstr "Questo coupon non può essere usato qui."
 msgid "This isn't on sale right now."
 msgstr "Al momento non è in vendita."
 
-msgid "This isn't sold the way this is delivered."
-msgstr "Non è venduto nel modo in cui viene erogato."
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr ""
+"Questa offerta non corrisponde a come viene erogato ora questo corso o "
+"programma. Torna alla sua pagina e scegli una delle offerte mostrate."
 
 msgid "Set up tax before you sell."
 msgstr "Configura le imposte prima di vendere."
@@ -1243,8 +1257,8 @@ msgstr ""
 "Una sessione obbligatoria non ha ancora una data prenotabile da questa "
 "edizione."
 
-msgid "There is no active access to book with."
-msgstr "Non c’è nessun accesso attivo con cui prenotare."
+msgid "There is no active access to this course or program."
+msgstr "Non c’è alcun accesso attivo a questo corso o programma."
 
 msgid "Staff must confirm who now manages this booking."
 msgstr "Il personale deve confermare chi gestisce ora questa prenotazione."
@@ -1292,6 +1306,8 @@ msgstr ""
 "Un corso usa questo modello di certificato oppure sono stati emessi "
 "certificati con esso. Archivialo invece."
 
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
 msgid "Another certificate template already uses this slug."
 msgstr "Un altro modello di certificato usa già questo slug."
 
@@ -1388,6 +1404,8 @@ msgid "Attendance for this learner is already decided. Correct it instead."
 msgstr ""
 "La presenza di questo studente è già stata stabilita. Correggila invece."
 
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
 msgid "The roster closes once the last date has ended."
 msgstr "L’elenco dei partecipanti si chiude al termine dell’ultima data."
 
@@ -1414,6 +1432,8 @@ msgstr "Questa prenotazione non può essere approvata."
 msgid "This attendance isn't waiting for review."
 msgstr "Questa presenza non è in attesa di revisione."
 
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
 msgid "This Idempotency-Key was used for a different request."
 msgstr "Questa Idempotency-Key è stata usata per una richiesta diversa."
 
@@ -1427,10 +1447,12 @@ msgid "The draft can't be published yet. Check it for problems."
 msgstr ""
 "La bozza non può ancora essere pubblicata. Controlla se ci sono problemi."
 
-msgid "Another item's gate depends on this item. Change that gate first."
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
 msgstr ""
-"La condizione di sblocco di un altro elemento dipende da questo. Modifica "
-"prima quella condizione."
+"Un altro elemento si sblocca in base a un punteggio ottenuto in questo. "
+"Modifica prima la regola di sblocco di quell’elemento."
 
 msgid "Groups nest at most three levels deep. Move this one up a level."
 msgstr ""
@@ -1580,6 +1602,8 @@ msgstr ""
 "Un corso può avere al massimo quattro modalità in vendita. Archiviane prima "
 "una."
 
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
 msgid "You can keep up to 500 highlights in a course. Delete one first."
 msgstr ""
 "Puoi conservare fino a 500 evidenziazioni in un corso. Eliminane prima una."
@@ -1785,11 +1809,8 @@ msgstr ""
 msgid "This poll takes no more answers: you have answered it."
 msgstr "Questo sondaggio non accetta altre risposte: hai già risposto."
 
-msgid ""
-"Open edX refused this answer; `openedx_message` says why, in its own words."
-msgstr ""
-"Open edX ha rifiutato questa risposta; `openedx_message` ne spiega il "
-"motivo, con le sue parole."
+msgid "Open edX refused this answer."
+msgstr "Open edX ha rifiutato questa risposta."
 
 msgid "This is a timed or proctored exam: start it before answering."
 msgstr ""
@@ -1915,6 +1936,8 @@ msgid "This changed since you loaded it. Reload and try again."
 msgstr ""
 "Questo elemento è cambiato dopo che lo hai caricato. Ricarica e riprova."
 
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
 msgid "Send the required Idempotency-Key or If-Match header."
 msgstr "Invia l’intestazione obbligatoria Idempotency-Key o If-Match."
 
@@ -2810,12 +2833,11 @@ msgstr "{name} ha risposto a “{title}”, un post che segui."
 msgid "Stop emails about %(label)s"
 msgstr "Smetti di ricevere email su %(label)s"
 
-#. Translators: {count} is how many notifications the email gathers; the form
-#. follows the number.
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgid_plural "Your notifications: {count} new"
-msgstr[0] "Le tue notifiche: {count} nuove"
-msgstr[1] "Le tue notifiche: {count} nuove"
+msgstr "Le tue notifiche: {count} nuove"
 
 msgid "Platform name"
 msgstr "Nome della piattaforma"
@@ -4136,32 +4158,32 @@ msgid "The API base has no host."
 msgstr "L’URL di base non ha un host."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"an internal name."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
 msgstr ""
-"L’URL di base non può puntare all’interno della nostra rete né a questa "
-"macchina: %(host)s è un nome interno."
+"L’URL di base non può puntare a un indirizzo privato o interno dei server di"
+" Blend-ed: %(host)s è un nome interno."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"not a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
 msgstr ""
-"L’URL di base non può puntare all’interno della nostra rete né a questa "
-"macchina: %(host)s non è un indirizzo pubblico."
+"L’URL di base non può puntare a un indirizzo privato o interno dei server di"
+" Blend-ed: %(host)s non è un indirizzo pubblico."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"doesn't resolve to a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
 msgstr ""
-"L’URL di base non può puntare all’interno della nostra rete né a questa "
-"macchina: %(host)s non corrisponde a un indirizzo pubblico."
+"L’URL di base non può puntare a un indirizzo privato o interno dei server di"
+" Blend-ed: %(host)s non viene risolto in un indirizzo pubblico."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"resolves to an address that is not public."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
 msgstr ""
-"L’URL di base non può puntare all’interno della nostra rete né a questa "
-"macchina: %(host)s corrisponde a un indirizzo non pubblico."
+"L’URL di base non può puntare a un indirizzo privato o interno dei server di"
+" Blend-ed: %(host)s viene risolto in un indirizzo non pubblico."
 
 msgid "The API base is not an address."
 msgstr "L’URL di base non è un indirizzo."
@@ -4483,11 +4505,11 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} è terminata. Conferma chi ha partecipato."
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
-msgstr[0] "{title} inizia tra {minutes} minuti"
+msgstr[0] "{title} inizia tra {minutes} minuto"
 msgstr[1] "{title} inizia tra {minutes} minuti"
 
 #. Translators: {title} is the session's name; {when} its start date and time.

@@ -735,8 +735,8 @@ msgstr "သင့်ကြေးပေးသုံးစွဲမှု ငွ�
 msgid "The request is not valid."
 msgstr "တောင်းဆိုချက် မမှန်ကန်ပါ။"
 
-msgid "The page cursor is not valid."
-msgstr "စာမျက်နှာ အမှတ်အသား မမှန်ကန်ပါ။"
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr "ဤရလဒ်စာမျက်နှာကို ဖွင့်၍ မရပါ။ ပထမစာမျက်နှာသို့ ပြန်သွားပါ။"
 
 msgid "The time window is not valid."
 msgstr "အချိန်ကာလ မမှန်ကန်ပါ။"
@@ -752,8 +752,12 @@ msgstr ""
 msgid "The current password is not right."
 msgstr "လက်ရှိ စကားဝှက် မမှန်ပါ။"
 
-msgid "The page cursor belongs to a different list. Start again."
-msgstr "စာမျက်နှာ အမှတ်အသားသည် အခြားစာရင်းတစ်ခုနှင့် သက်ဆိုင်သည်။ ပြန်စတင်ပါ။"
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr ""
+"ဤစာမျက်နှာသည် အခြားစာရင်း၊ စစ်ထုတ်မှု သို့မဟုတ် စီစဉ်မှုနှင့် သက်ဆိုင်ပါသည်။"
+" ပထမစာမျက်နှာသို့ ပြန်သွားပါ။"
 
 msgid "Sign in to continue."
 msgstr "ဆက်လက်ရန် အကောင့်ဝင်ပါ။"
@@ -933,10 +937,14 @@ msgstr ""
 "ဤကျွမ်းကျင်မှုကို မော်ကွန်းတင်ထားသဖြင့် လင့်ခ်အသစ်၊ ဝန်ထမ်း သို့မဟုတ် "
 "သင်ယူသူ လက်မခံနိုင်ပါ။"
 
-msgid "This Course can't back this competency or be linked to it."
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
 msgstr ""
-"ဤသင်တန်းကို ဤကျွမ်းကျင်မှု၏ ထောက်ကူအဖြစ် သတ်မှတ်၍ မရပါ သို့မဟုတ် ၎င်းနှင့် "
-"ချိတ်ဆက်၍ မရပါ။"
+"အခြားသင်တန်းတစ်ခု ရွေးပါ။ သင်တန်းတစ်ခုသည် ကျွမ်းကျင်မှုတစ်ခု၏ "
+"စာကြည့်တိုက်သင်တန်းနှင့် ချိတ်ဆက်ထားသော သင်တန်း နှစ်မျိုးလုံး မဖြစ်နိုင်ပါ၊ "
+"ကျွမ်းကျင်မှု နှစ်ခု၏ စာကြည့်တိုက်သင်တန်းလည်း မဖြစ်နိုင်ပါ။"
 
 msgid "This competency's library Course is already set and can't change."
 msgstr ""
@@ -964,8 +972,13 @@ msgstr "ဤကူပွန်ကို ဤနေရာတွင် သုံး�
 msgid "This isn't on sale right now."
 msgstr "ဤအရာကို ယခု မရောင်းပါ။"
 
-msgid "This isn't sold the way this is delivered."
-msgstr "ဤအရာကို ပို့ချသည့် နည်းလမ်းအတိုင်း မရောင်းချပါ။"
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr ""
+"ဤကမ်းလှမ်းချက်သည် ဤသင်တန်း သို့မဟုတ် ပရိုဂရမ်ကို ယခု လည်ပတ်နေပုံနှင့် "
+"မကိုက်ညီပါ။ ၎င်း၏ စာမျက်နှာသို့ ပြန်သွား၍ ထိုနေရာတွင် ပြထားသော "
+"ကမ်းလှမ်းချက်များထဲမှ တစ်ခုကို ရွေးပါ။"
 
 msgid "Set up tax before you sell."
 msgstr "မရောင်းမီ အခွန်ကို စီစဉ်သတ်မှတ်ပါ။"
@@ -1241,8 +1254,8 @@ msgstr ""
 "မဖြစ်မနေ တက်ရမည့် စာသင်ချိန်တစ်ခုတွင် ဤအသုတ် ကြိုတင်စာရင်းသွင်းနိုင်သော "
 "ရက်စွဲ မရှိသေးပါ။"
 
-msgid "There is no active access to book with."
-msgstr "ကြိုတင်စာရင်းသွင်းရန် လက်ရှိ ဝင်ရောက်ခွင့် မရှိပါ။"
+msgid "There is no active access to this course or program."
+msgstr "ဤသင်တန်း သို့မဟုတ် ပရိုဂရမ်အတွက် အသက်ဝင်နေသော ဝင်ရောက်ခွင့် မရှိပါ။"
 
 msgid "Staff must confirm who now manages this booking."
 msgstr "ဤကြိုတင်စာရင်းကို ယခု မည်သူ စီမံသည်ကို ဝန်ထမ်းများက အတည်ပြုရမည်။"
@@ -1291,6 +1304,8 @@ msgstr ""
 "သင်တန်းတစ်ခုက ဤလက်မှတ် ပုံစံပလိတ်ကို သုံးနေသည် သို့မဟုတ် ၎င်းဖြင့် "
 "လက်မှတ်များ ထုတ်ပေးခဲ့ပြီးဖြစ်သည်။ ၎င်းအစား မော်ကွန်းတင်ပါ။"
 
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
 msgid "Another certificate template already uses this slug."
 msgstr "အခြား လက်မှတ် ပုံစံပလိတ်တစ်ခုက ဤ slug ကို သုံးနေပြီဖြစ်သည်။"
 
@@ -1383,6 +1398,8 @@ msgstr "ဤရက်စွဲ မစတင်ရသေးပါ။"
 msgid "Attendance for this learner is already decided. Correct it instead."
 msgstr "ဤသင်ယူသူအတွက် တက်ရောက်မှုကို ဆုံးဖြတ်ပြီးဖြစ်သည်။ ၎င်းအစား ပြင်ဆင်ပါ။"
 
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
 msgid "The roster closes once the last date has ended."
 msgstr "နောက်ဆုံးရက်စွဲ ပြီးဆုံးသည်နှင့် အမည်စာရင်း ပိတ်မည်။"
 
@@ -1407,6 +1424,8 @@ msgstr "ဤကြိုတင်စာရင်းကို အတည်ပြ�
 msgid "This attendance isn't waiting for review."
 msgstr "ဤတက်ရောက်မှုသည် သုံးသပ်ရန် စောင့်ဆိုင်းနေခြင်း မရှိပါ။"
 
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
 msgid "This Idempotency-Key was used for a different request."
 msgstr ""
 "ဤ Idempotency-Key ကို အခြား တောင်းဆိုချက်တစ်ခုအတွက် အသုံးပြုပြီးဖြစ်သည်။"
@@ -1421,9 +1440,12 @@ msgstr "ဤပရိုဂရမ်ကို မော်ကွန်းတင�
 msgid "The draft can't be published yet. Check it for problems."
 msgstr "မူကြမ်းကို ထုတ်ဝေ၍ မရသေးပါ။ ပြဿနာများ ရှိမရှိ စစ်ဆေးပါ။"
 
-msgid "Another item's gate depends on this item. Change that gate first."
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
 msgstr ""
-"အခြားအရာတစ်ခု၏ ဂိတ်သည် ဤအရာပေါ်တွင် မူတည်နေသည်။ ထိုဂိတ်ကို ဦးစွာ ပြောင်းပါ။"
+"အခြားပစ္စည်းတစ်ခုသည် ဤပစ္စည်းတွင် ရမှတ်ရပြီးမှ ဖွင့်ပါသည်။ ထိုပစ္စည်း၏ "
+"ဖွင့်မည့်စည်းမျဉ်းကို ဦးစွာ ပြောင်းပါ။"
 
 msgid "Groups nest at most three levels deep. Move this one up a level."
 msgstr ""
@@ -1574,6 +1596,8 @@ msgstr ""
 "သင်တန်းတစ်ခုတွင် ရောင်းချနေသော ပုံစံ အများဆုံး လေးခုသာ ရှိနိုင်သည်။ တစ်ခုကို"
 " ဦးစွာ မော်ကွန်းတင်ပါ။"
 
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
 msgid "You can keep up to 500 highlights in a course. Delete one first."
 msgstr ""
 "သင်တန်းတစ်ခုတွင် အရောင်ခြယ်ထားသော စာသား အများဆုံး ၅၀၀ အထိ သိမ်းနိုင်သည်။ "
@@ -1776,11 +1800,8 @@ msgstr ""
 msgid "This poll takes no more answers: you have answered it."
 msgstr "ဤစစ်တမ်းမဲသည် အဖြေများ ထပ်မလက်ခံတော့ပါ- သင် ဖြေပြီးဖြစ်သည်။"
 
-msgid ""
-"Open edX refused this answer; `openedx_message` says why, in its own words."
-msgstr ""
-"Open edX က ဤအဖြေကို ငြင်းပယ်ခဲ့သည်၊ `openedx_message` တွင် ၎င်း၏ "
-"ကိုယ်ပိုင်စကားဖြင့် အကြောင်းရင်းကို ပြောထားသည်။"
+msgid "Open edX refused this answer."
+msgstr "Open edX က ဤအဖြေကို ပယ်ချခဲ့သည်။"
 
 msgid "This is a timed or proctored exam: start it before answering."
 msgstr ""
@@ -1896,6 +1917,8 @@ msgid "This changed since you loaded it. Reload and try again."
 msgstr ""
 "သင်ဖွင့်ပြီးနောက် ဤအရာ ပြောင်းလဲသွားသည်။ ပြန်ဖွင့်ပြီး ထပ်စမ်းကြည့်ပါ။"
 
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
 msgid "Send the required Idempotency-Key or If-Match header."
 msgstr "လိုအပ်သော Idempotency-Key သို့မဟုတ် If-Match header ကို ပို့ပါ။"
 
@@ -2801,11 +2824,11 @@ msgstr "သင်လိုက်ကြည့်သော ပို့စ် “{
 msgid "Stop emails about %(label)s"
 msgstr "%(label)s အကြောင်း အီးမေးလ်များ ရပ်ရန်"
 
-#. Translators: {count} is how many notifications the email gathers; the form
-#. follows the number.
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgid_plural "Your notifications: {count} new"
-msgstr[0] "သင့်အသိပေးချက်များ- အသစ် {count} ခု"
+msgstr "သင့်အသိပေးချက်များ- အသစ် {count} ခု"
 
 msgid "Platform name"
 msgstr "ပလက်ဖောင်းအမည်"
@@ -4147,32 +4170,32 @@ msgid "The API base has no host."
 msgstr "API base တွင် host မရှိပါ။"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"an internal name."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
 msgstr ""
-"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
-"%(host)s သည် အတွင်းပိုင်း အမည်ဖြစ်သည်။"
+"API base သည် Blend-ed ၏ ဆာဗာများ၏ ပုဂ္ဂလိက သို့မဟုတ် အတွင်းပိုင်း လိပ်စာကို "
+"ညွှန်ပြ၍ မရပါ- %(host)s သည် အတွင်းပိုင်း အမည် ဖြစ်သည်။"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"not a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
 msgstr ""
-"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
-"%(host)s သည် အများသုံး လိပ်စာ မဟုတ်ပါ။"
+"API base သည် Blend-ed ၏ ဆာဗာများ၏ ပုဂ္ဂလိက သို့မဟုတ် အတွင်းပိုင်း လိပ်စာကို "
+"ညွှန်ပြ၍ မရပါ- %(host)s သည် အများသုံး လိပ်စာ မဟုတ်ပါ။"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"doesn't resolve to a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
 msgstr ""
-"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
-"%(host)s အတွက် အများသုံး လိပ်စာ ရှာမတွေ့ပါ။"
+"API base သည် Blend-ed ၏ ဆာဗာများ၏ ပုဂ္ဂလိက သို့မဟုတ် အတွင်းပိုင်း လိပ်စာကို "
+"ညွှန်ပြ၍ မရပါ- %(host)s သည် အများသုံး လိပ်စာကို မညွှန်ပြပါ။"
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"resolves to an address that is not public."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
 msgstr ""
-"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
-"%(host)s သည် အများသုံး မဟုတ်သော လိပ်စာကို ညွှန်ပြသည်။"
+"API base သည် Blend-ed ၏ ဆာဗာများ၏ ပုဂ္ဂလိက သို့မဟုတ် အတွင်းပိုင်း လိပ်စာကို "
+"ညွှန်ပြ၍ မရပါ- %(host)s သည် အများသုံး မဟုတ်သော လိပ်စာကို ညွှန်ပြသည်။"
 
 msgid "The API base is not an address."
 msgstr "API base သည် လိပ်စာ မဟုတ်ပါ။"
@@ -4506,9 +4529,9 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} ပြီးဆုံးသွားပါပြီ။ တက်ရောက်သူများကို အတည်ပြုပါ။"
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "{title} သည် {minutes} မိနစ်အတွင်း စတင်ပါမည်"
 

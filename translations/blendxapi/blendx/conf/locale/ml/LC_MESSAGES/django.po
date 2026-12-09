@@ -742,8 +742,8 @@ msgstr ""
 msgid "The request is not valid."
 msgstr "അഭ്യർത്ഥന സാധുവല്ല."
 
-msgid "The page cursor is not valid."
-msgstr "പേജ് മാർക്കർ സാധുവല്ല."
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr "ഫലങ്ങളുടെ ഈ പേജ് തുറക്കാനാകില്ല. ആദ്യ പേജിലേക്ക് മടങ്ങുക."
 
 msgid "The time window is not valid."
 msgstr "സമയ വിൻഡോ സാധുവല്ല."
@@ -759,8 +759,12 @@ msgstr ""
 msgid "The current password is not right."
 msgstr "നിലവിലെ പാസ്‌വേഡ് ശരിയല്ല."
 
-msgid "The page cursor belongs to a different list. Start again."
-msgstr "പേജ് മാർക്കർ മറ്റൊരു പട്ടികയുടേതാണ്. വീണ്ടും തുടങ്ങുക."
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr ""
+"ഈ പേജ് മറ്റൊരു ലിസ്റ്റിനോ ഫിൽട്ടറിനോ ക്രമത്തിനോ ഉള്ളതാണ്. ആദ്യ പേജിലേക്ക് "
+"മടങ്ങുക."
 
 msgid "Sign in to continue."
 msgstr "തുടരാൻ സൈൻ ഇൻ ചെയ്യുക."
@@ -942,9 +946,14 @@ msgstr ""
 "ഈ യോഗ്യത ആർക്കൈവ് ചെയ്തിരിക്കുന്നു, അതിനാൽ പുതിയ ലിങ്കുകളോ സ്റ്റാഫോ "
 "പഠിതാക്കളോ സ്വീകരിക്കില്ല."
 
-msgid "This Course can't back this competency or be linked to it."
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
 msgstr ""
-"ഈ കോഴ്സിന് ഈ യോഗ്യതയെ പിന്തുണയ്ക്കാനോ അതുമായി ബന്ധിപ്പിക്കാനോ കഴിയില്ല."
+"മറ്റൊരു കോഴ്സ് തിരഞ്ഞെടുക്കുക. ഒരു കോഴ്സ് ഒരു യോഗ്യതയുടെ ലൈബ്രറി കോഴ്സും "
+"ലിങ്ക് ചെയ്ത കോഴ്സും ഒരേസമയം ആകരുത്, കൂടാതെ രണ്ട് യോഗ്യതകളുടെ ലൈബ്രറി "
+"കോഴ്സും ആകരുത്."
 
 msgid "This competency's library Course is already set and can't change."
 msgstr ""
@@ -971,8 +980,13 @@ msgstr "ഈ കൂപ്പൺ ഇവിടെ ഉപയോഗിക്കാന
 msgid "This isn't on sale right now."
 msgstr "ഇത് ഇപ്പോൾ വിൽപ്പനയിൽ ഇല്ല."
 
-msgid "This isn't sold the way this is delivered."
-msgstr "ഇത് ഡെലിവർ ചെയ്യുന്ന രീതിക്ക് അനുസരിച്ചല്ല വിൽക്കുന്നത്."
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr ""
+"ഈ ഓഫർ ഈ കോഴ്സോ പ്രോഗ്രാമോ ഇപ്പോൾ നടത്തുന്ന രീതിയുമായി പൊരുത്തപ്പെടുന്നില്ല. "
+"അതിന്റെ പേജിലേക്ക് മടങ്ങി അവിടെ കാണിച്ചിരിക്കുന്ന ഓഫറുകളിൽ ഒന്ന് "
+"തിരഞ്ഞെടുക്കുക."
 
 msgid "Set up tax before you sell."
 msgstr "വിൽക്കുന്നതിന് മുമ്പ് നികുതി സജ്ജീകരിക്കുക."
@@ -1243,8 +1257,8 @@ msgstr "ആവശ്യമായ ഒരു സെഷനിൽ മറ്റൊര
 msgid "A required session has no date this batch can book yet."
 msgstr "ആവശ്യമായ ഒരു സെഷന് ഈ ബാച്ചിന് ഇതുവരെ ബുക്ക് ചെയ്യാവുന്ന തീയതി ഇല്ല."
 
-msgid "There is no active access to book with."
-msgstr "ബുക്ക് ചെയ്യാൻ സജീവമായ ആക്സസ് ഇല്ല."
+msgid "There is no active access to this course or program."
+msgstr "ഈ കോഴ്സിലേക്കോ പ്രോഗ്രാമിലേക്കോ സജീവമായ ആക്സസ് ഇല്ല."
 
 msgid "Staff must confirm who now manages this booking."
 msgstr "ഇനി ഈ ബുക്കിംഗ് ആരാണ് നിയന്ത്രിക്കുന്നതെന്ന് സ്റ്റാഫ് സ്ഥിരീകരിക്കണം."
@@ -1291,6 +1305,8 @@ msgstr ""
 "ഒരു കോഴ്സ് ഈ സർട്ടിഫിക്കറ്റ് ടെംപ്ലേറ്റ് ഉപയോഗിക്കുന്നു, അല്ലെങ്കിൽ "
 "ഇതുപയോഗിച്ച് സർട്ടിഫിക്കറ്റുകൾ നൽകിയിട്ടുണ്ട്. പകരം ഇത് ആർക്കൈവ് ചെയ്യുക."
 
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
 msgid "Another certificate template already uses this slug."
 msgstr "മറ്റൊരു സർട്ടിഫിക്കറ്റ് ടെംപ്ലേറ്റ് ഇതിനകം ഈ സ്ലഗ് ഉപയോഗിക്കുന്നു."
 
@@ -1382,6 +1398,8 @@ msgstr "ഈ തീയതി ഇതുവരെ ആരംഭിച്ചിട്
 msgid "Attendance for this learner is already decided. Correct it instead."
 msgstr "ഈ പഠിതാവിന്റെ ഹാജർ ഇതിനകം തീരുമാനിച്ചിട്ടുണ്ട്. പകരം അത് തിരുത്തുക."
 
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
 msgid "The roster closes once the last date has ended."
 msgstr "അവസാന സെഷൻ തീയതി അവസാനിച്ചാൽ ഹാജർ പട്ടിക അടയ്ക്കും."
 
@@ -1408,6 +1426,8 @@ msgstr "ഈ ബുക്കിംഗ് സൈൻ ഓഫ് ചെയ്യാ�
 msgid "This attendance isn't waiting for review."
 msgstr "ഈ ഹാജർ അവലോകനത്തിനായി കാത്തിരിക്കുന്നില്ല."
 
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
 msgid "This Idempotency-Key was used for a different request."
 msgstr "ഈ Idempotency-Key മറ്റൊരു അഭ്യർത്ഥനയ്ക്ക് ഉപയോഗിച്ചതാണ്."
 
@@ -1424,9 +1444,12 @@ msgstr ""
 "ഡ്രാഫ്റ്റ് ഇതുവരെ പ്രസിദ്ധീകരിക്കാനാകില്ല. പ്രശ്നങ്ങൾക്കായി അത് "
 "പരിശോധിക്കുക."
 
-msgid "Another item's gate depends on this item. Change that gate first."
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
 msgstr ""
-"മറ്റൊരു ഇനത്തിന്റെ ഗേറ്റ് ഈ ഇനത്തെ ആശ്രയിക്കുന്നു. ആദ്യം ആ ഗേറ്റ് മാറ്റുക."
+"ഈ ഇനത്തിലെ സ്കോറിന് ശേഷമാണ് മറ്റൊരു ഇനം തുറക്കുന്നത്. ആദ്യം ആ ഇനത്തിന്റെ "
+"തുറക്കൽ നിയമം മാറ്റുക."
 
 msgid "Groups nest at most three levels deep. Move this one up a level."
 msgstr ""
@@ -1574,6 +1597,8 @@ msgstr ""
 "ഒരു കോഴ്സിന് വിൽപ്പനയിൽ പരമാവധി നാല് മോഡുകളേ ഉണ്ടാകൂ. ആദ്യം ഒന്ന് ആർക്കൈവ് "
 "ചെയ്യുക."
 
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
 msgid "You can keep up to 500 highlights in a course. Delete one first."
 msgstr ""
 "ഒരു കോഴ്സിൽ നിങ്ങൾക്ക് 500 ഹൈലൈറ്റുകൾ വരെ സൂക്ഷിക്കാം. ആദ്യം ഒന്ന് "
@@ -1781,11 +1806,8 @@ msgstr ""
 msgid "This poll takes no more answers: you have answered it."
 msgstr "ഈ പോൾ കൂടുതൽ ഉത്തരങ്ങൾ സ്വീകരിക്കുന്നില്ല: നിങ്ങൾ ഇതിനകം ഉത്തരം നൽകി."
 
-msgid ""
-"Open edX refused this answer; `openedx_message` says why, in its own words."
-msgstr ""
-"Open edX ഈ ഉത്തരം നിരസിച്ചു; എന്തുകൊണ്ടെന്ന് `openedx_message` അതിന്റെ "
-"സ്വന്തം വാക്കുകളിൽ പറയുന്നു."
+msgid "Open edX refused this answer."
+msgstr "Open edX ഈ ഉത്തരം നിരസിച്ചു."
 
 msgid "This is a timed or proctored exam: start it before answering."
 msgstr ""
@@ -1902,6 +1924,8 @@ msgstr ""
 "നിങ്ങൾ ലോഡ് ചെയ്തതിന് ശേഷം ഇത് മാറിയിട്ടുണ്ട്. റീലോഡ് ചെയ്ത് വീണ്ടും "
 "ശ്രമിക്കുക."
 
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
 msgid "Send the required Idempotency-Key or If-Match header."
 msgstr "ആവശ്യമായ Idempotency-Key അല്ലെങ്കിൽ If-Match ഹെഡർ അയയ്ക്കുക."
 
@@ -2786,12 +2810,11 @@ msgstr "നിങ്ങൾ പിന്തുടരുന്ന പോസ്റ�
 msgid "Stop emails about %(label)s"
 msgstr "%(label)s സംബന്ധിച്ച ഇമെയിലുകൾ നിർത്തുക"
 
-#. Translators: {count} is how many notifications the email gathers; the form
-#. follows the number.
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgid_plural "Your notifications: {count} new"
-msgstr[0] "നിങ്ങളുടെ അറിയിപ്പുകൾ: {count} പുതിയത്"
-msgstr[1] "നിങ്ങളുടെ അറിയിപ്പുകൾ: {count} പുതിയത്"
+msgstr "നിങ്ങളുടെ അറിയിപ്പുകൾ: {count} പുതിയത്"
 
 msgid "Platform name"
 msgstr "പ്ലാറ്റ്ഫോമിന്റെ പേര്"
@@ -4135,32 +4158,32 @@ msgid "The API base has no host."
 msgstr "API ബേസിന് ഹോസ്റ്റ് ഇല്ല."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"an internal name."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
 msgstr ""
-"API ബേസിന് ഞങ്ങളുടെ നെറ്റ്‌വർക്കിനുള്ളിലേക്കോ ഈ മെഷീനിലേക്കോ ചൂണ്ടാനാകില്ല: "
+"API ബേസ് Blend-ed-ന്റെ സെർവറുകളുടെ സ്വകാര്യമോ ആന്തരികമോ ആയ വിലാസം ആകരുത്: "
 "%(host)s ഒരു ആന്തരിക പേരാണ്."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s is "
-"not a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
 msgstr ""
-"API ബേസിന് ഞങ്ങളുടെ നെറ്റ്‌വർക്കിനുള്ളിലേക്കോ ഈ മെഷീനിലേക്കോ ചൂണ്ടാനാകില്ല: "
+"API ബേസ് Blend-ed-ന്റെ സെർവറുകളുടെ സ്വകാര്യമോ ആന്തരികമോ ആയ വിലാസം ആകരുത്: "
 "%(host)s ഒരു പൊതു വിലാസമല്ല."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"doesn't resolve to a public address."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
 msgstr ""
-"API ബേസിന് ഞങ്ങളുടെ നെറ്റ്‌വർക്കിനുള്ളിലേക്കോ ഈ മെഷീനിലേക്കോ ചൂണ്ടാനാകില്ല: "
-"%(host)s ഒരു പൊതു വിലാസത്തിലേക്ക് പരിഹരിക്കപ്പെടുന്നില്ല."
+"API ബേസ് Blend-ed-ന്റെ സെർവറുകളുടെ സ്വകാര്യമോ ആന്തരികമോ ആയ വിലാസം ആകരുത്: "
+"%(host)s ഒരു പൊതു വിലാസത്തിലേക്ക് എത്തുന്നില്ല."
 
 msgid ""
-"The API base can't point inside our network or at this machine: %(host)s "
-"resolves to an address that is not public."
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
 msgstr ""
-"API ബേസിന് ഞങ്ങളുടെ നെറ്റ്‌വർക്കിനുള്ളിലേക്കോ ഈ മെഷീനിലേക്കോ ചൂണ്ടാനാകില്ല: "
-"%(host)s പൊതുവല്ലാത്ത ഒരു വിലാസത്തിലേക്ക് പരിഹരിക്കപ്പെടുന്നു."
+"API ബേസ് Blend-ed-ന്റെ സെർവറുകളുടെ സ്വകാര്യമോ ആന്തരികമോ ആയ വിലാസം ആകരുത്: "
+"%(host)s പൊതുവല്ലാത്ത ഒരു വിലാസത്തിലേക്കാണ് എത്തുന്നത്."
 
 msgid "The API base is not an address."
 msgstr "API ബേസ് ഒരു വിലാസമല്ല."
@@ -4485,9 +4508,9 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} അവസാനിച്ചു. ആരൊക്കെ പങ്കെടുത്തുവെന്ന് സ്ഥിരീകരിക്കുക."
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "{title} {minutes} മിനിറ്റിനുള്ളിൽ ആരംഭിക്കും"
 msgstr[1] "{title} {minutes} മിനിറ്റിനുള്ളിൽ ആരംഭിക്കും"
