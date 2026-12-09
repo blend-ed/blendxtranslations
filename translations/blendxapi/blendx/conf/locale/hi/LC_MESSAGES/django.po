@@ -817,14 +817,16 @@ msgstr ""
 msgid "This item is locked until an earlier one is complete."
 msgstr "यह आइटम तब तक लॉक है जब तक पहले वाला पूरा न हो।"
 
-msgid "Tenant full block."
-msgstr "क्लाइंट संगठन पूरी तरह ब्लॉक है।"
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr ""
+"इस कंपनी की पहुँच ब्लॉक है। कंपनी के प्रबंधक या Blend-ed से संपर्क करें।"
 
-msgid "Tenant payment suspended."
-msgstr "क्लाइंट संगठन का भुगतान निलंबित है।"
+msgid "This company's access is paused until its payment is settled."
+msgstr "भुगतान का निपटारा होने तक इस कंपनी की पहुँच रोकी गई है।"
 
-msgid "Tenant contract expired."
-msgstr "क्लाइंट संगठन का अनुबंध समाप्त हो गया।"
+msgid "This company's contract has ended."
+msgstr "इस कंपनी का अनुबंध समाप्त हो चुका है।"
 
 msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
 msgstr ""
@@ -846,8 +848,8 @@ msgstr "आपका ईमेल पता पहले ही पुष्ट 
 msgid "This feature is in use, so it can't be turned off."
 msgstr "यह सुविधा उपयोग में है, इसलिए इसे बंद नहीं किया जा सकता।"
 
-msgid "Tenant pending activation."
-msgstr "क्लाइंट संगठन सक्रियण की प्रतीक्षा में है।"
+msgid "This company isn't active yet."
+msgstr "यह कंपनी अभी सक्रिय नहीं है।"
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."
@@ -857,8 +859,8 @@ msgstr ""
 msgid "This tenant can't take new learners until it is active."
 msgstr "यह क्लाइंट संगठन सक्रिय होने तक नए शिक्षार्थी नहीं ले सकता।"
 
-msgid "Tenant learner limit reached."
-msgstr "क्लाइंट संगठन की शिक्षार्थी सीमा पूरी हो गई।"
+msgid "This company has reached its learner limit."
+msgstr "इस कंपनी की शिक्षार्थी सीमा पूरी हो चुकी है।"
 
 msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
 msgstr ""

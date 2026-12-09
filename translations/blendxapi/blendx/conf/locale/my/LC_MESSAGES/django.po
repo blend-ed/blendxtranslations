@@ -829,14 +829,18 @@ msgstr ""
 msgid "This item is locked until an earlier one is complete."
 msgstr "အရင်အရာ မပြီးမချင်း ဤအရာကို ပိတ်ထားသည်။"
 
-msgid "Tenant full block."
-msgstr "ဖောက်သည်အဖွဲ့အစည်းကို အပြည့်အဝ ပိတ်ဆို့ထားသည်။"
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr ""
+"ဤကုမ္ပဏီ၏ အသုံးပြုခွင့်ကို ပိတ်ဆို့ထားသည်။ ကုမ္ပဏီ၏ မန်နေဂျာ သို့မဟုတ် "
+"Blend-ed ကို ဆက်သွယ်ပါ။"
 
-msgid "Tenant payment suspended."
-msgstr "ဖောက်သည်အဖွဲ့အစည်း၏ ငွေပေးချေမှုကို ဆိုင်းငံ့ထားသည်။"
+msgid "This company's access is paused until its payment is settled."
+msgstr ""
+"ဤကုမ္ပဏီ၏ အသုံးပြုခွင့်ကို ငွေပေးချေမှု ပြီးမြောက်သည်အထိ ခေတ္တရပ်ထားသည်။"
 
-msgid "Tenant contract expired."
-msgstr "ဖောက်သည်အဖွဲ့အစည်း၏ စာချုပ် ပြီးဆုံးသွားပြီ။"
+msgid "This company's contract has ended."
+msgstr "ဤကုမ္ပဏီ၏ စာချုပ် ပြီးဆုံးသွားပြီ။"
 
 msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
 msgstr ""
@@ -858,8 +862,8 @@ msgstr "သင့်အီးမေးလ်လိပ်စာကို အတ�
 msgid "This feature is in use, so it can't be turned off."
 msgstr "ဤလုပ်ဆောင်ချက်ကို အသုံးပြုနေသဖြင့် ပိတ်၍ မရပါ။"
 
-msgid "Tenant pending activation."
-msgstr "ဖောက်သည်အဖွဲ့အစည်းကို အသက်သွင်းရန် စောင့်ဆိုင်းနေသည်။"
+msgid "This company isn't active yet."
+msgstr "ဤကုမ္ပဏီကို မစတင်သေးပါ။"
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."
@@ -870,8 +874,8 @@ msgstr ""
 msgid "This tenant can't take new learners until it is active."
 msgstr "ဤဖောက်သည်အဖွဲ့အစည်းသည် အသက်ဝင်သည်အထိ သင်ယူသူအသစ် လက်မခံနိုင်ပါ။"
 
-msgid "Tenant learner limit reached."
-msgstr "ဖောက်သည်အဖွဲ့အစည်း၏ သင်ယူသူ ကန့်သတ်ချက်သို့ ရောက်ရှိပြီ။"
+msgid "This company has reached its learner limit."
+msgstr "ဤကုမ္ပဏီသည် သင်ယူသူ ကန့်သတ်ချက်သို့ ရောက်ရှိပြီ။"
 
 msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
 msgstr ""

@@ -730,14 +730,15 @@ msgstr "이 초대는 다른 계정용입니다. 초대받은 이메일 주소�
 msgid "This item is locked until an earlier one is complete."
 msgstr "이전 항목을 완료할 때까지 이 항목은 잠겨 있습니다."
 
-msgid "Tenant full block."
-msgstr "테넌트 전체 차단."
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr "이 회사의 접근이 차단되었습니다. 회사 관리자 또는 Blend-ed에 문의하세요."
 
-msgid "Tenant payment suspended."
-msgstr "테넌트 결제가 정지되었습니다."
+msgid "This company's access is paused until its payment is settled."
+msgstr "이 회사의 접근은 결제가 완료될 때까지 일시 중지되었습니다."
 
-msgid "Tenant contract expired."
-msgstr "테넌트 계약이 만료되었습니다."
+msgid "This company's contract has ended."
+msgstr "이 회사의 계약이 종료되었습니다."
 
 msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
 msgstr "체험이 종료되었습니다. 플랫폼을 계속 사용하려면 Blend-ed에 문의하세요."
@@ -757,8 +758,8 @@ msgstr "이메일 주소가 이미 확인되었습니다."
 msgid "This feature is in use, so it can't be turned off."
 msgstr "이 기능은 사용 중이어서 끌 수 없습니다."
 
-msgid "Tenant pending activation."
-msgstr "테넌트 활성화 대기 중."
+msgid "This company isn't active yet."
+msgstr "이 회사는 아직 활성화되지 않았습니다."
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."
@@ -767,8 +768,8 @@ msgstr "이 테넌트는 이미 활성 상태입니다. 한도나 계약을 변�
 msgid "This tenant can't take new learners until it is active."
 msgstr "이 테넌트는 활성화되기 전에는 새 학습자를 받을 수 없습니다."
 
-msgid "Tenant learner limit reached."
-msgstr "테넌트 학습자 한도에 도달했습니다."
+msgid "This company has reached its learner limit."
+msgstr "이 회사는 학습자 한도에 도달했습니다."
 
 msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
 msgstr "체험 한도에 도달했습니다. 업그레이드하려면 Blend-ed에 문의하세요."

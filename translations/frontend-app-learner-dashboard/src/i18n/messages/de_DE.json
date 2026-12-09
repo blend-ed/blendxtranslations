@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "Link zu Ihrem Kompetenzpass",
   "learner.settings.v5.passport.loadError": "Ihre Kompetenzen konnten nicht geladen werden",
   "learner.settings.v5.passport.open": "Öffnen",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "Öffentlicher Kompetenzpass",
   "learner.settings.v5.passport.public.hint": "Aktivieren Sie diese Option, damit jeder Ihren Kompetenzpass über einen teilbaren Link einsehen kann.",
   "learner.settings.v5.passport.skillsEarned": "{earned} von {required, plural, one {# Fähigkeit} other {# Fähigkeiten}} erworben",

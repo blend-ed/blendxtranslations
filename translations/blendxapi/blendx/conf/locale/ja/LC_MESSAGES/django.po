@@ -725,14 +725,15 @@ msgstr "この招待は別のアカウント宛てです。招待されたメー
 msgid "This item is locked until an earlier one is complete."
 msgstr "この項目は、前の項目を完了するまでロックされています。"
 
-msgid "Tenant full block."
-msgstr "テナントが完全にブロックされています。"
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr "この会社のアクセスはブロックされています。会社の管理者または Blend-ed にお問い合わせください。"
 
-msgid "Tenant payment suspended."
-msgstr "テナントは支払いにより停止中です。"
+msgid "This company's access is paused until its payment is settled."
+msgstr "この会社のアクセスは、支払いが完了するまで一時停止されています。"
 
-msgid "Tenant contract expired."
-msgstr "テナントの契約が終了しました。"
+msgid "This company's contract has ended."
+msgstr "この会社の契約は終了しました。"
 
 msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
 msgstr "トライアルは終了しました。引き続きプラットフォームを利用するには、Blend-ed にお問い合わせください。"
@@ -752,8 +753,8 @@ msgstr "メールアドレスはすでに確認済みです。"
 msgid "This feature is in use, so it can't be turned off."
 msgstr "この機能は使用中のため、オフにできません。"
 
-msgid "Tenant pending activation."
-msgstr "テナントは有効化待ちです。"
+msgid "This company isn't active yet."
+msgstr "この会社はまだ有効になっていません。"
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."
@@ -762,8 +763,8 @@ msgstr "このテナントはすでに有効です。上限や契約の変更は
 msgid "This tenant can't take new learners until it is active."
 msgstr "このテナントは、有効になるまで新しい学習者を受け付けられません。"
 
-msgid "Tenant learner limit reached."
-msgstr "テナントの学習者数が上限に達しています。"
+msgid "This company has reached its learner limit."
+msgstr "この会社は学習者数の上限に達しています。"
 
 msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
 msgstr "トライアルの上限に達しました。アップグレードするには、Blend-ed にお問い合わせください。"

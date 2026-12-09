@@ -799,14 +799,15 @@ msgstr ""
 msgid "This item is locked until an earlier one is complete."
 msgstr "هذا العنصر مقفل حتى يكتمل عنصر سابق."
 
-msgid "Tenant full block."
-msgstr "المؤسسة العميلة محظورة بالكامل."
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr "تم حظر وصول هذه الشركة. تواصل مع مدير الشركة أو مع Blend-ed."
 
-msgid "Tenant payment suspended."
-msgstr "المؤسسة العميلة معلّقة بانتظار الدفع."
+msgid "This company's access is paused until its payment is settled."
+msgstr "تم تعليق وصول هذه الشركة إلى حين تسوية الدفعة."
 
-msgid "Tenant contract expired."
-msgstr "انتهى عقد المؤسسة العميلة."
+msgid "This company's contract has ended."
+msgstr "انتهى عقد هذه الشركة."
 
 msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
 msgstr "انتهت فترتك التجريبية. تواصل مع Blend-ed لمواصلة استخدام المنصة."
@@ -826,8 +827,8 @@ msgstr "تم تأكيد عنوان بريدك الإلكتروني بالفعل.
 msgid "This feature is in use, so it can't be turned off."
 msgstr "هذه الميزة قيد الاستخدام، لذا لا يمكن إيقافها."
 
-msgid "Tenant pending activation."
-msgstr "المؤسسة العميلة بانتظار التفعيل."
+msgid "This company isn't active yet."
+msgstr "هذه الشركة غير مفعّلة بعد."
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."
@@ -836,8 +837,8 @@ msgstr "هذه المؤسسة العميلة نشطة بالفعل؛ وتغيي�
 msgid "This tenant can't take new learners until it is active."
 msgstr "لا يمكن لهذه المؤسسة العميلة قبول متعلمين جدد حتى تصبح نشطة."
 
-msgid "Tenant learner limit reached."
-msgstr "بلغت المؤسسة العميلة الحدّ الأقصى للمتعلمين."
+msgid "This company has reached its learner limit."
+msgstr "بلغت هذه الشركة الحدّ الأقصى للمتعلمين."
 
 msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
 msgstr "بلغت فترتك التجريبية حدًّا. تواصل مع Blend-ed للترقية."

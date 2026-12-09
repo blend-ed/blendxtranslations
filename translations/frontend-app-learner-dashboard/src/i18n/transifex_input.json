@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "Link to your passport",
   "learner.settings.v5.passport.loadError": "Your competencies couldn't be loaded",
   "learner.settings.v5.passport.open": "Open",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "Public skill passport",
   "learner.settings.v5.passport.public.hint": "Turn on to let anyone view your skill passport with a shareable link.",
   "learner.settings.v5.passport.skillsEarned": "{earned} of {required, plural, one {# skill} other {# skills}} earned",

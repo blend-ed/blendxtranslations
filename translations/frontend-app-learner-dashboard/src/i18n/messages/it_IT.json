@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "Link al tuo passaporto",
   "learner.settings.v5.passport.loadError": "Impossibile caricare le tue competenze",
   "learner.settings.v5.passport.open": "Apri",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "Passaporto delle competenze pubblico",
   "learner.settings.v5.passport.public.hint": "Attiva questa opzione per consentire a chiunque di visualizzare il tuo passaporto delle competenze tramite un link condivisibile.",
   "learner.settings.v5.passport.skillsEarned": "{earned} di {required, plural, one {# abilità} other {# abilità}} ottenute",

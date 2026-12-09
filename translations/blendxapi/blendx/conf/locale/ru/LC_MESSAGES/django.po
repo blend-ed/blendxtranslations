@@ -830,14 +830,17 @@ msgstr ""
 msgid "This item is locked until an earlier one is complete."
 msgstr "Этот элемент заблокирован, пока не будет завершён предыдущий."
 
-msgid "Tenant full block."
-msgstr "Клиентская организация полностью заблокирована."
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr ""
+"Доступ этой компании заблокирован. Обратитесь к руководителю компании или в "
+"Blend-ed."
 
-msgid "Tenant payment suspended."
-msgstr "Клиентская организация приостановлена из-за неоплаты."
+msgid "This company's access is paused until its payment is settled."
+msgstr "Доступ этой компании приостановлен до погашения платежа."
 
-msgid "Tenant contract expired."
-msgstr "Договор клиентской организации истёк."
+msgid "This company's contract has ended."
+msgstr "Договор этой компании завершён."
 
 msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
 msgstr ""
@@ -859,8 +862,8 @@ msgstr "Ваш адрес электронной почты уже подтве�
 msgid "This feature is in use, so it can't be turned off."
 msgstr "Эта функция используется, поэтому её нельзя отключить."
 
-msgid "Tenant pending activation."
-msgstr "Клиентская организация ожидает активации."
+msgid "This company isn't active yet."
+msgstr "Эта компания ещё не активна."
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."
@@ -873,8 +876,8 @@ msgstr ""
 "Эта клиентская организация не может принимать новых слушателей, пока она не "
 "активирована."
 
-msgid "Tenant learner limit reached."
-msgstr "Достигнут лимит слушателей клиентской организации."
+msgid "This company has reached its learner limit."
+msgstr "Эта компания достигла лимита слушателей."
 
 msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
 msgstr ""

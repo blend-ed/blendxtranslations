@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "നിങ്ങളുടെ പാസ്പോർട്ടിലേക്കുള്ള ലിങ്ക്",
   "learner.settings.v5.passport.loadError": "നിങ്ങളുടെ യോഗ്യതകൾ ലോഡ് ചെയ്യാനായില്ല",
   "learner.settings.v5.passport.open": "തുറക്കുക",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "പബ്ലിക് സ്കിൽ പാസ്‌പോർട്ട്",
   "learner.settings.v5.passport.public.hint": "പങ്കിടാവുന്ന ലിങ്ക് ഉപയോഗിച്ച് നിങ്ങളുടെ സ്‌കിൽ പാസ്‌പോർട്ട് ആർക്കും കാണാൻ അനുവദിക്കുന്നതിന് ഓണാക്കുക.",
   "learner.settings.v5.passport.skillsEarned": "{required, plural, one {# കഴിവിൽ} other {# കഴിവുകളിൽ}} {earned} എണ്ണം നേടി",

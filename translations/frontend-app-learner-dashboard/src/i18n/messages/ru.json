@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "Ссылка на ваш паспорт",
   "learner.settings.v5.passport.loadError": "Не удалось загрузить ваши компетенции",
   "learner.settings.v5.passport.open": "Открыть",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "Публичный паспорт навыков",
   "learner.settings.v5.passport.public.hint": "Включите эту функцию, чтобы любой желающий мог просматривать ваш паспорт навыков по ссылке, которой можно поделиться.",
   "learner.settings.v5.passport.skillsEarned": "Получено {earned} из {required, plural, one {# навыка} few {# навыков} many {# навыков} other {# навыка}}",

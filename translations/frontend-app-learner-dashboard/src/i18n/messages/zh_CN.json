@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "链接到您的护照",
   "learner.settings.v5.passport.loadError": "无法加载您的能力",
   "learner.settings.v5.passport.open": "打开",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "公开技能护照",
   "learner.settings.v5.passport.public.hint": "开启此功能后，任何人都可以通过可分享的链接查看您的技能护照。",
   "learner.settings.v5.passport.skillsEarned": "已获得 {earned} / {required, plural, other {# 项技能}}",

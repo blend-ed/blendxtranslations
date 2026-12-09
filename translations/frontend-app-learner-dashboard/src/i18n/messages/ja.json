@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "パスポートへのリンク",
   "learner.settings.v5.passport.loadError": "コンピテンシーを読み込めませんでした",
   "learner.settings.v5.passport.open": "開く",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "公開スキルパスポート",
   "learner.settings.v5.passport.public.hint": "オンにすると、共有可能なリンクを使って誰でもあなたのスキルパスポートを閲覧できるようになります。",
   "learner.settings.v5.passport.skillsEarned": "{required, plural, other {#件のスキル}}中{earned}件を獲得",

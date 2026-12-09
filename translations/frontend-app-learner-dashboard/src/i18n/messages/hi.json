@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "आपके पासपोर्ट का लिंक",
   "learner.settings.v5.passport.loadError": "आपकी दक्षताएँ लोड नहीं हो सकीं",
   "learner.settings.v5.passport.open": "खोलें",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "सार्वजनिक कौशल पासपोर्ट",
   "learner.settings.v5.passport.public.hint": "इसे चालू करें ताकि कोई भी साझा करने योग्य लिंक के साथ आपका कौशल पासपोर्ट देख सके।",
   "learner.settings.v5.passport.skillsEarned": "{required, plural, one {# कौशल} other {# कौशल}} में से {earned} अर्जित",

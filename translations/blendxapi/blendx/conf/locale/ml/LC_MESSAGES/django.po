@@ -837,14 +837,19 @@ msgstr ""
 msgid "This item is locked until an earlier one is complete."
 msgstr "മുമ്പത്തെ ഒന്ന് പൂർത്തിയാകുന്നതുവരെ ഈ ഇനം ലോക്ക് ചെയ്തിരിക്കുന്നു."
 
-msgid "Tenant full block."
-msgstr "ക്ലയന്റ് സ്ഥാപനം പൂർണ്ണമായി തടഞ്ഞു."
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr ""
+"ഈ കമ്പനിയുടെ ആക്സസ് ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു. കമ്പനിയുടെ മാനേജരെയോ Blend-"
+"ed-നെയോ ബന്ധപ്പെടുക."
 
-msgid "Tenant payment suspended."
-msgstr "ക്ലയന്റ് സ്ഥാപനം പേയ്മെന്റിനായി സസ്പെൻഡ് ചെയ്തു."
+msgid "This company's access is paused until its payment is settled."
+msgstr ""
+"പേയ്മെന്റ് തീർപ്പാക്കുന്നതുവരെ ഈ കമ്പനിയുടെ ആക്സസ് താൽക്കാലികമായി "
+"നിർത്തിവച്ചിരിക്കുന്നു."
 
-msgid "Tenant contract expired."
-msgstr "ക്ലയന്റ് സ്ഥാപനത്തിന്റെ കരാർ കാലഹരണപ്പെട്ടു."
+msgid "This company's contract has ended."
+msgstr "ഈ കമ്പനിയുടെ കരാർ അവസാനിച്ചു."
 
 msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
 msgstr ""
@@ -866,8 +871,8 @@ msgstr "നിങ്ങളുടെ ഇമെയിൽ വിലാസം ഇത
 msgid "This feature is in use, so it can't be turned off."
 msgstr "ഈ ഫീച്ചർ ഉപയോഗത്തിലാണ്, അതിനാൽ ഓഫാക്കാനാകില്ല."
 
-msgid "Tenant pending activation."
-msgstr "ക്ലയന്റ് സ്ഥാപനത്തിന്റെ ആക്റ്റിവേഷൻ തീർപ്പാക്കാനുണ്ട്."
+msgid "This company isn't active yet."
+msgstr "ഈ കമ്പനി ഇതുവരെ സജീവമായിട്ടില്ല."
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."
@@ -879,8 +884,8 @@ msgid "This tenant can't take new learners until it is active."
 msgstr ""
 "ഈ ക്ലയന്റ് സ്ഥാപനം സജീവമാകുന്നതുവരെ പുതിയ പഠിതാക്കളെ സ്വീകരിക്കാനാകില്ല."
 
-msgid "Tenant learner limit reached."
-msgstr "ക്ലയന്റ് സ്ഥാപനത്തിന്റെ പഠിതാക്കളുടെ പരിധിയിലെത്തി."
+msgid "This company has reached its learner limit."
+msgstr "ഈ കമ്പനി പഠിതാക്കളുടെ പരിധിയിലെത്തി."
 
 msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
 msgstr ""

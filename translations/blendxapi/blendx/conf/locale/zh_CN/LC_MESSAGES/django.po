@@ -714,14 +714,15 @@ msgstr "此邀请是发给另一个账户的。请使用受邀的电子邮件地
 msgid "This item is locked until an earlier one is complete."
 msgstr "此条目在完成前一个条目之前处于锁定状态。"
 
-msgid "Tenant full block."
-msgstr "租户已被完全封禁。"
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr "该公司的访问已被封禁。请联系公司管理员或 Blend-ed。"
 
-msgid "Tenant payment suspended."
-msgstr "租户付款已暂停。"
+msgid "This company's access is paused until its payment is settled."
+msgstr "该公司的访问已暂停，直至其付款结清。"
 
-msgid "Tenant contract expired."
-msgstr "租户合同已到期。"
+msgid "This company's contract has ended."
+msgstr "该公司的合同已终止。"
 
 msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
 msgstr "您的试用已结束。请联系 Blend-ed 以继续使用平台。"
@@ -741,8 +742,8 @@ msgstr "您的电子邮件地址已确认。"
 msgid "This feature is in use, so it can't be turned off."
 msgstr "此功能正在使用中，因此无法关闭。"
 
-msgid "Tenant pending activation."
-msgstr "租户待激活。"
+msgid "This company isn't active yet."
+msgstr "该公司尚未激活。"
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."
@@ -751,8 +752,8 @@ msgstr "此租户已激活；更改其上限或合同属于续约。"
 msgid "This tenant can't take new learners until it is active."
 msgstr "此租户在激活之前无法接收新学员。"
 
-msgid "Tenant learner limit reached."
-msgstr "租户已达到学员上限。"
+msgid "This company has reached its learner limit."
+msgstr "该公司已达到学员上限。"
 
 msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
 msgstr "您的试用已达到上限。请联系 Blend-ed 升级。"

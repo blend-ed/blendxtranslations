@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "Enlace a su pasaporte",
   "learner.settings.v5.passport.loadError": "No se pudieron cargar sus competencias",
   "learner.settings.v5.passport.open": "Abierto",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "Pasaporte de habilidades público",
   "learner.settings.v5.passport.public.hint": "Active esta opción para que cualquier persona pueda ver su pasaporte de habilidades mediante un enlace que se puede compartir.",
   "learner.settings.v5.passport.skillsEarned": "{earned} de {required, plural, one {# habilidad obtenida} other {# habilidades obtenidas}}",

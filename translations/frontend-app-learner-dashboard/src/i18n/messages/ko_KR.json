@@ -1251,7 +1251,7 @@
   "learner.settings.v5.passport.link": "내 패스포트 링크",
   "learner.settings.v5.passport.loadError": "역량을 불러오지 못했습니다",
   "learner.settings.v5.passport.open": "열기",
-  "learner.settings.v5.passport.percent": "{value, number, percent}",
+  "learner.settings.v5.passport.percentShare": "{value, number, percent}",
   "learner.settings.v5.passport.public": "공개 스킬 패스포트",
   "learner.settings.v5.passport.public.hint": "공유 가능한 링크를 통해 누구나 스킬 패스포트를 볼 수 있도록 이 기능을 켜세요.",
   "learner.settings.v5.passport.skillsEarned": "{required, plural, other {스킬 #개}} 중 {earned}개 획득",
