@@ -32,11 +32,11 @@ msgstr ""
 msgid "The AI produced invalid problem content: {error}"
 msgstr "AI അസാധുവായ പ്രോബ്ലം ഉള്ളടക്കം സൃഷ്ടിച്ചു: {error}"
 
-msgid "Failed to generate component: {error}"
-msgstr "ഘടകം സൃഷ്ടിക്കാനായില്ല: {error}"
+msgid "Failed to generate component. Please try again."
+msgstr "ഘടകം ജനറേറ്റ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Failed to generate image: {error}"
-msgstr "ചിത്രം സൃഷ്ടിക്കാനായില്ല: {error}"
+msgid "Failed to generate image. Please try again."
+msgstr "ചിത്രം ജനറേറ്റ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid "The AI could not generate an image. Try rephrasing your description."
 msgstr ""
@@ -59,8 +59,8 @@ msgstr ""
 "ഈ ഘടകം എഴുതാൻ, കോഴ്സിലെ course.edit-ന് പുറമേ നിങ്ങളുടെ സ്ഥാപനത്തിൽ "
 "library.edit, library.publish എന്നിവയും ആവശ്യമാണ്."
 
-msgid "Failed to create component: {error}"
-msgstr "ഘടകം സൃഷ്ടിക്കാനായില്ല: {error}"
+msgid "Failed to create component. Please try again."
+msgstr "ഘടകം സൃഷ്ടിക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid "This course is not in your organisation."
 msgstr "ഈ കോഴ്സ് നിങ്ങളുടെ സ്ഥാപനത്തിലില്ല."
@@ -78,11 +78,11 @@ msgstr ""
 "നിങ്ങളുടെ സ്ഥാപനം ഇതുവരെ AI അസിസ്റ്റന്റ് ഫീച്ചറുകൾ കോൺഫിഗർ ചെയ്തിട്ടില്ല. "
 "ദയവായി നിങ്ങളുടെ അഡ്മിനെ ബന്ധപ്പെടുക."
 
-msgid "Failed to read course content: {error}"
-msgstr "കോഴ്സ് ഉള്ളടക്കം വായിക്കാനായില്ല: {error}"
+msgid "Failed to read course content. Please try again."
+msgstr "കോഴ്സ് ഉള്ളടക്കം വായിക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Failed to generate descriptions: {error}"
-msgstr "വിവരണങ്ങൾ സൃഷ്ടിക്കാനായില്ല: {error}"
+msgid "Failed to generate descriptions. Please try again."
+msgstr "വിവരണങ്ങൾ ജനറേറ്റ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid "AI service not configured for this organization"
 msgstr "ഈ സ്ഥാപനത്തിന് AI സേവനം കോൺഫിഗർ ചെയ്തിട്ടില്ല"
@@ -90,32 +90,36 @@ msgstr "ഈ സ്ഥാപനത്തിന് AI സേവനം കോൺഫ
 msgid "Invalid request data: {error}"
 msgstr "അസാധുവായ അഭ്യർത്ഥന ഡാറ്റ: {error}"
 
-msgid "Problem generation failed: {error}"
-msgstr "പ്രോബ്ലം സൃഷ്ടിക്കൽ പരാജയപ്പെട്ടു: {error}"
+msgid "Problem generation failed. Please try again."
+msgstr "പ്രോബ്ലം ജനറേഷൻ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Problem enhancement failed: {error}"
-msgstr "പ്രോബ്ലം മെച്ചപ്പെടുത്തൽ പരാജയപ്പെട്ടു: {error}"
+msgid "Problem enhancement failed. Please try again."
+msgstr "പ്രോബ്ലം മെച്ചപ്പെടുത്തൽ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Problem validation failed: {error}"
-msgstr "പ്രോബ്ലം സാധൂകരണം പരാജയപ്പെട്ടു: {error}"
+msgid "Problem validation failed. Please try again."
+msgstr "പ്രോബ്ലം വാലിഡേഷൻ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Text content generation failed: {error}"
-msgstr "ടെക്സ്റ്റ് ഉള്ളടക്കം സൃഷ്ടിക്കൽ പരാജയപ്പെട്ടു: {error}"
+msgid "Text content generation failed. Please try again."
+msgstr "ടെക്സ്റ്റ് ഉള്ളടക്ക ജനറേഷൻ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Text content enhancement failed: {error}"
-msgstr "ടെക്സ്റ്റ് ഉള്ളടക്കം മെച്ചപ്പെടുത്തൽ പരാജയപ്പെട്ടു: {error}"
+msgid "Text content enhancement failed. Please try again."
+msgstr ""
+"ടെക്സ്റ്റ് ഉള്ളടക്കം മെച്ചപ്പെടുത്തൽ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും "
+"ശ്രമിക്കുക."
 
-msgid "Content analysis failed: {error}"
-msgstr "ഉള്ളടക്ക വിശകലനം പരാജയപ്പെട്ടു: {error}"
+msgid "Content analysis failed. Please try again."
+msgstr "ഉള്ളടക്ക വിശകലനം പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Assessment generation failed: {error}"
-msgstr "മൂല്യനിർണ്ണയം സൃഷ്ടിക്കൽ പരാജയപ്പെട്ടു: {error}"
+msgid "Assessment generation failed. Please try again."
+msgstr ""
+"മൂല്യനിർണ്ണയം സൃഷ്ടിക്കുന്നത് പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Accessibility optimization failed: {error}"
-msgstr "ആക്സസിബിലിറ്റി ഒപ്റ്റിമൈസേഷൻ പരാജയപ്പെട്ടു: {error}"
+msgid "Accessibility optimization failed. Please try again."
+msgstr ""
+"ആക്സസിബിലിറ്റി ഒപ്റ്റിമൈസേഷൻ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Chat processing failed: {error}"
-msgstr "ചാറ്റ് പ്രോസസ്സിംഗ് പരാജയപ്പെട്ടു: {error}"
+msgid "Chat processing failed. Please try again."
+msgstr "ചാറ്റ് പ്രോസസ്സിംഗ് പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid "AI features are disabled for this user"
 msgstr "ഈ ഉപയോക്താവിന് AI ഫീച്ചറുകൾ പ്രവർത്തനരഹിതമാണ്"
@@ -129,8 +133,29 @@ msgstr "ക്വറി വെക്ടറാക്കി മാറ്റുമ�
 msgid "Error occurred while getting similarity search course content"
 msgstr "സമാനതാ തിരയലിനായി കോഴ്സ് ഉള്ളടക്കം ലഭ്യമാക്കുമ്പോൾ പിശക് സംഭവിച്ചു"
 
+msgid "Failed to generate the problem. Please try again."
+msgstr "പ്രോബ്ലം ജനറേറ്റ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Failed to create the problem. Please try again."
+msgstr "പ്രോബ്ലം സൃഷ്ടിക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Failed to update the problem. Please try again."
+msgstr "പ്രോബ്ലം അപ്ഡേറ്റ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
 msgid "Failed to generate OLX"
 msgstr "OLX സൃഷ്ടിക്കാനായില്ല"
+
+msgid "The problem could not be created. Please try again."
+msgstr "പ്രോബ്ലം സൃഷ്ടിക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Failed to generate the problems. Please try again."
+msgstr "പ്രോബ്ലങ്ങൾ ജനറേറ്റ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not list the collections. Please try again."
+msgstr "ശേഖരങ്ങളുടെ പട്ടിക ലഭ്യമാക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Could not list the libraries. Please try again."
+msgstr "ലൈബ്രറികളുടെ പട്ടിക ലഭ്യമാക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid ""
 "Please describe the skill set you want to generate (at least "
@@ -143,8 +168,8 @@ msgid "Prompt is too long (max {max_prompt_length} characters)."
 msgstr ""
 "പ്രോംപ്റ്റ് വളരെ ദൈർഘ്യമേറിയതാണ് (പരമാവധി {max_prompt_length} അക്ഷരങ്ങൾ)."
 
-msgid "Failed to generate taxonomy: {error}"
-msgstr "ടാക്സോണമി സൃഷ്ടിക്കാനായില്ല: {error}"
+msgid "Failed to generate taxonomy. Please try again."
+msgstr "ടാക്സോണമി ജനറേറ്റ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid ""
 "Your Organization has not setup AI Assistant Features Correctly. Please "
@@ -169,9 +194,10 @@ msgstr ""
 "കോഴ്സുകൾ എഡിറ്റ് ചെയ്യാൻ നിങ്ങൾക്ക് അനുമതിയില്ല. ദയവായി നിങ്ങളുടെ "
 "അഡ്മിനിസ്ട്രേറ്ററെ ബന്ധപ്പെടുക."
 
-msgid "An error occurred while processing your request: {error}"
+msgid "An error occurred while processing your request. Please try again."
 msgstr ""
-"നിങ്ങളുടെ അഭ്യർത്ഥന പ്രോസസ്സ് ചെയ്യുമ്പോൾ ഒരു പിശക് സംഭവിച്ചു: {error}"
+"നിങ്ങളുടെ അഭ്യർത്ഥന പ്രോസസ്സ് ചെയ്യുമ്പോൾ ഒരു പിശക് സംഭവിച്ചു. ദയവായി "
+"വീണ്ടും ശ്രമിക്കുക."
 
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
@@ -219,8 +245,8 @@ msgstr "ഘടക ബ്ലോക്ക് സൃഷ്ടിക്കാനാ�
 msgid "Successfully created {component_type} component \"{component_name}\""
 msgstr "{component_type} ഘടകം \"{component_name}\" വിജയകരമായി സൃഷ്ടിച്ചു"
 
-msgid "Failed to create knowledge atom: {error}"
-msgstr "നോളജ് ആറ്റം സൃഷ്ടിക്കാനായില്ല: {error}"
+msgid "The component could not be created. Please try again."
+msgstr "ഘടകം സൃഷ്ടിക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid "Please provide a valid message."
 msgstr "ദയവായി സാധുവായ ഒരു സന്ദേശം നൽകുക."
@@ -322,16 +348,22 @@ msgstr "നിങ്ങളുടെ സ്ഥാപനത്തിന് AI ഫ�
 msgid "Context ID is required"
 msgstr "Context ID ആവശ്യമാണ്"
 
+msgid "Failed to generate suggestions. Please try again."
+msgstr "നിർദ്ദേശങ്ങൾ ജനറേറ്റ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
+
 msgid "User cannot access course outside their organization: {org_name}"
 msgstr ""
 "ഉപയോക്താവിന് അവരുടെ സ്ഥാപനത്തിന് പുറത്തുള്ള കോഴ്സ് ആക്സസ് ചെയ്യാനാവില്ല: "
 "{org_name}"
 
-msgid "Failed to auto-tag course: {error}"
-msgstr "കോഴ്സ് ഓട്ടോ-ടാഗ് ചെയ്യാനായില്ല: {error}"
+msgid "Failed to auto-tag course. Please try again."
+msgstr "കോഴ്സ് ഓട്ടോ-ടാഗ് ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid "Task not found."
 msgstr "ടാസ്ക് കണ്ടെത്തിയില്ല."
+
+msgid "The auto-tagging failed. Please try again."
+msgstr "ഓട്ടോ-ടാഗിംഗ് പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid "No content_tagged data provided"
 msgstr "content_tagged ഡാറ്റ നൽകിയിട്ടില്ല"
@@ -345,23 +377,23 @@ msgstr "content_tagged-ലെ ഓരോ ഇനത്തിനും taxonomy_sug
 msgid "No available taxonomies found for organization"
 msgstr "സ്ഥാപനത്തിന് ലഭ്യമായ ടാക്സോണമികളൊന്നും കണ്ടെത്തിയില്ല"
 
-msgid "Failed to get taxonomies: {error}"
-msgstr "ടാക്സോണമികൾ ലഭ്യമാക്കാനായില്ല: {error}"
+msgid "Failed to get taxonomies. Please try again."
+msgstr "ടാക്സോണമികൾ ലഭ്യമാക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Failed to apply tags: {error}"
-msgstr "ടാഗുകൾ പ്രയോഗിക്കാനായില്ല: {error}"
+msgid "Failed to apply tags. Please try again."
+msgstr "ടാഗുകൾ പ്രയോഗിക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Failed to get course outline: {error}"
-msgstr "കോഴ്സ് രൂപരേഖ ലഭ്യമാക്കാനായില്ല: {error}"
+msgid "Failed to get course outline. Please try again."
+msgstr "കോഴ്സ് രൂപരേഖ ലഭ്യമാക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Failed to build course content list: {error}"
-msgstr "കോഴ്സ് ഉള്ളടക്ക ലിസ്റ്റ് നിർമ്മിക്കാനായില്ല: {error}"
+msgid "Failed to build course content list. Please try again."
+msgstr "കോഴ്സ് ഉള്ളടക്ക പട്ടിക തയ്യാറാക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Failed to get course hierarchy: {error}"
-msgstr "കോഴ്സ് ശ്രേണി ലഭ്യമാക്കാനായില്ല: {error}"
+msgid "Failed to get course hierarchy. Please try again."
+msgstr "കോഴ്സ് ഹൈറാർക്കി ലഭ്യമാക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
-msgid "Failed to remove tags: {error}"
-msgstr "ടാഗുകൾ നീക്കം ചെയ്യാനായില്ല: {error}"
+msgid "Failed to remove tags. Please try again."
+msgstr "ടാഗുകൾ നീക്കം ചെയ്യാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക."
 
 msgid "Error occurred while initializing image LLM"
 msgstr "ഇമേജ് LLM ആരംഭിക്കുമ്പോൾ പിശക് സംഭവിച്ചു"
@@ -374,6 +406,160 @@ msgstr "ഈ ഉപയോക്താവിന് AI ഫീച്ചറുകൾ 
 
 msgid "Error occurred while generating program image"
 msgstr "പ്രോഗ്രാം ചിത്രം സൃഷ്ടിക്കുമ്പോൾ പിശക് സംഭവിച്ചു"
+
+msgid ""
+"%(model)s can't be used for the %(job)s job on an organisation's own "
+"connection (its calls can't be made without following redirects)."
+msgstr ""
+"%(model)s ഒരു സ്ഥാപനത്തിന്റെ സ്വന്തം കണക്ഷനിൽ %(job)s ജോബിന് "
+"ഉപയോഗിക്കാനാകില്ല (അതിന്റെ കോളുകൾ റീഡയറക്റ്റുകൾ പിന്തുടരാതെ ചെയ്യാനാകില്ല)."
+
+msgid ""
+"%(provider)s needs %(param)s in the params (a region name) or an API base on"
+" an organisation's own connection."
+msgstr ""
+"ഒരു സ്ഥാപനത്തിന്റെ സ്വന്തം കണക്ഷനിൽ %(provider)s-ന് പാരാമീറ്ററുകളിൽ "
+"%(param)s (ഒരു റീജിയൻ പേര്) അല്ലെങ്കിൽ ഒരു API ബേസ് ആവശ്യമാണ്."
+
+msgid "%(provider)s needs an API base on an organisation's own connection."
+msgstr ""
+"ഒരു സ്ഥാപനത്തിന്റെ സ്വന്തം കണക്ഷനിൽ %(provider)s-ന് ഒരു API ബേസ് ആവശ്യമാണ്."
+
+msgid "The API base is not an address."
+msgstr "API ബേസ് ഒരു വിലാസമല്ല."
+
+msgid "The API base must be an http or https address."
+msgstr "API ബേസ് ഒരു http അല്ലെങ്കിൽ https വിലാസമായിരിക്കണം."
+
+msgid "The API base has no host."
+msgstr "API ബേസിന് ഹോസ്റ്റ് ഇല്ല."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host is an internal name."
+msgstr ""
+"API ബേസ് Blend-ed-ന്റെ സെർവറുകളുടെ സ്വകാര്യമോ ആന്തരികമോ ആയ വിലാസം ആകരുത്: "
+"അതിന്റെ ഹോസ്റ്റ് ഒരു ആന്തരിക പേരാണ്."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host is not a public address."
+msgstr ""
+"API ബേസ് Blend-ed-ന്റെ സെർവറുകളുടെ സ്വകാര്യമോ ആന്തരികമോ ആയ വിലാസം ആകരുത്: "
+"അതിന്റെ ഹോസ്റ്റ് ഒരു പൊതു വിലാസമല്ല."
+
+msgid ""
+"The API base can't be used: its host doesn't resolve to a public address."
+msgstr ""
+"API ബേസ് ഉപയോഗിക്കാനാകില്ല: അതിന്റെ ഹോസ്റ്റ് ഒരു പൊതു വിലാസത്തിലേക്ക് "
+"പരിഹരിക്കപ്പെടുന്നില്ല."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host resolves to an address that is not public."
+msgstr ""
+"API ബേസ് Blend-ed-ന്റെ സെർവറുകളുടെ സ്വകാര്യമോ ആന്തരികമോ ആയ വിലാസം ആകരുത്: "
+"അതിന്റെ ഹോസ്റ്റ് പൊതുവല്ലാത്ത ഒരു വിലാസത്തിലേക്കാണ് എത്തുന്നത്."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: ഒരു API കീ, "
+"അല്ലെങ്കിൽ സീക്രട്ട് പാരാമീറ്ററുകളിൽ aws_access_key_id, "
+"aws_secret_access_key എന്നിവ രണ്ടും."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: സീക്രട്ട് "
+"പാരാമീറ്ററുകളിൽ vertex_credentials, സർവീസ് അക്കൗണ്ടിന്റെ JSON ഒബ്ജക്റ്റായി "
+"(ഫയൽ പാത്ത് അല്ല)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as a Google service account's "
+"key file (type service_account)."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: സീക്രട്ട് "
+"പാരാമീറ്ററുകളിൽ vertex_credentials, ഒരു Google സർവീസ് അക്കൗണ്ടിന്റെ കീ "
+"ഫയലായി (type service_account)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: നിങ്ങളുടെ "
+"സെർവറിന്റെ API ബേസ് (API കീ ഓപ്ഷണലാണ്)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: ഒരു API കീ."
+
+msgid "%(setting)s is not valid JSON."
+msgstr "%(setting)s സാധുവായ JSON അല്ല."
+
+msgid "%(setting)s must be a JSON object."
+msgstr "%(setting)s ഒരു JSON ഒബ്ജക്റ്റ് ആയിരിക്കണം."
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "സേവ് ചെയ്ത സീക്രട്ട് വായിക്കാനാകില്ല; വീണ്ടും നൽകുക."
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job} ജോബ് ഈ ചാറ്റ് കണക്ഷന്റെ ക്രെഡൻഷ്യലുകൾ ഉപയോഗിക്കുന്നു, സേവ് ചെയ്ത "
+"സീക്രട്ട് വായിക്കാനാകില്ല: അത് വീണ്ടും നൽകുക, അല്ലെങ്കിൽ {job} ജോബിന് "
+"സ്വന്തമായി ഒരു കീ നൽകുക."
+
+msgid ""
+"No model is set: set %(setting)s (organisation or platform) or "
+"%(deployment)s."
+msgstr ""
+"മോഡൽ സജ്ജമാക്കിയിട്ടില്ല: %(setting)s (സ്ഥാപനമോ പ്ലാറ്റ്ഫോമോ) അല്ലെങ്കിൽ "
+"%(deployment)s സജ്ജമാക്കുക."
+
+msgid ""
+"The model %(model)s in %(setting)s must look like <provider>/<model>, for "
+"example azure/gpt-4.1."
+msgstr ""
+"%(setting)s-ലെ %(model)s മോഡൽ <provider>/<model> എന്ന രൂപത്തിലായിരിക്കണം, "
+"ഉദാഹരണത്തിന് azure/gpt-4.1."
+
+msgid ""
+"The server's AWS configuration doesn't allow an organisation's own Bedrock "
+"keys; contact Blend-ed."
+msgstr ""
+"സെർവറിന്റെ AWS കോൺഫിഗറേഷൻ ഒരു സ്ഥാപനത്തിന്റെ സ്വന്തം Bedrock കീകൾ "
+"അനുവദിക്കുന്നില്ല; Blend-ed-നെ ബന്ധപ്പെടുക."
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"ഒരു മൂല്യം സെർവറിന്റെ എൻവയോൺമെന്റിനെയോ ഐഡന്റിറ്റിയെയോ സൂചിപ്പിക്കരുത് "
+"(os.environ/... അല്ലെങ്കിൽ oidc/...); മൂല്യം തന്നെ നൽകുക."
+
+msgid ""
+"%(name)s must be a region name (letters, digits and hyphens, at most 40)."
+msgstr ""
+"%(name)s ഒരു റീജിയൻ പേര് ആയിരിക്കണം (അക്ഷരങ്ങൾ, അക്കങ്ങൾ, ഹൈഫനുകൾ, പരമാവധി "
+"40)."
+
+msgid "Unknown job %(job)r; use one of %(jobs)s."
+msgstr "അജ്ഞാത ജോബ് %(job)r; %(jobs)s-ൽ ഒന്ന് ഉപയോഗിക്കുക."
+
+msgid "No model is set."
+msgstr "മോഡൽ സജ്ജമാക്കിയിട്ടില്ല."
+
+msgid "The %(job)s connection can't be used. %(why)s"
+msgstr "%(job)s കണക്ഷൻ ഉപയോഗിക്കാനാകില്ല. %(why)s"
 
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."

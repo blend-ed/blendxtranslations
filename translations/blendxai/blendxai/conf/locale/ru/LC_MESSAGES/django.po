@@ -31,11 +31,11 @@ msgstr ""
 msgid "The AI produced invalid problem content: {error}"
 msgstr "AI создал некорректное содержимое задачи: {error}"
 
-msgid "Failed to generate component: {error}"
-msgstr "Не удалось сгенерировать компонент: {error}"
+msgid "Failed to generate component. Please try again."
+msgstr "Не удалось сгенерировать компонент. Повторите попытку."
 
-msgid "Failed to generate image: {error}"
-msgstr "Не удалось сгенерировать изображение: {error}"
+msgid "Failed to generate image. Please try again."
+msgstr "Не удалось сгенерировать изображение. Повторите попытку."
 
 msgid "The AI could not generate an image. Try rephrasing your description."
 msgstr ""
@@ -58,8 +58,8 @@ msgstr ""
 "Для записи этого компонента, помимо course.edit в курсе, нужны права "
 "library.edit и library.publish в вашей организации."
 
-msgid "Failed to create component: {error}"
-msgstr "Не удалось создать компонент: {error}"
+msgid "Failed to create component. Please try again."
+msgstr "Не удалось создать компонент. Повторите попытку."
 
 msgid "This course is not in your organisation."
 msgstr "Этот курс не относится к вашей организации."
@@ -77,11 +77,11 @@ msgstr ""
 "Ваша организация ещё не настроила функции AI-ассистента. Обратитесь к "
 "администратору."
 
-msgid "Failed to read course content: {error}"
-msgstr "Не удалось прочитать материалы курса: {error}"
+msgid "Failed to read course content. Please try again."
+msgstr "Не удалось прочитать содержимое курса. Повторите попытку."
 
-msgid "Failed to generate descriptions: {error}"
-msgstr "Не удалось сгенерировать описания: {error}"
+msgid "Failed to generate descriptions. Please try again."
+msgstr "Не удалось сгенерировать описания. Повторите попытку."
 
 msgid "AI service not configured for this organization"
 msgstr "Сервис AI не настроен для этой организации"
@@ -89,32 +89,32 @@ msgstr "Сервис AI не настроен для этой организац
 msgid "Invalid request data: {error}"
 msgstr "Неверные данные запроса: {error}"
 
-msgid "Problem generation failed: {error}"
-msgstr "Не удалось сгенерировать задачу: {error}"
+msgid "Problem generation failed. Please try again."
+msgstr "Не удалось сгенерировать задачу. Повторите попытку."
 
-msgid "Problem enhancement failed: {error}"
-msgstr "Не удалось улучшить задачу: {error}"
+msgid "Problem enhancement failed. Please try again."
+msgstr "Не удалось улучшить задачу. Повторите попытку."
 
-msgid "Problem validation failed: {error}"
-msgstr "Задача не прошла проверку: {error}"
+msgid "Problem validation failed. Please try again."
+msgstr "Не удалось проверить задачу. Повторите попытку."
 
-msgid "Text content generation failed: {error}"
-msgstr "Не удалось сгенерировать текстовые материалы: {error}"
+msgid "Text content generation failed. Please try again."
+msgstr "Не удалось сгенерировать текст. Повторите попытку."
 
-msgid "Text content enhancement failed: {error}"
-msgstr "Не удалось улучшить текстовые материалы: {error}"
+msgid "Text content enhancement failed. Please try again."
+msgstr "Не удалось улучшить текст. Повторите попытку."
 
-msgid "Content analysis failed: {error}"
-msgstr "Не удалось проанализировать материалы: {error}"
+msgid "Content analysis failed. Please try again."
+msgstr "Не удалось проанализировать содержимое. Повторите попытку."
 
-msgid "Assessment generation failed: {error}"
-msgstr "Не удалось сгенерировать задания оценивания: {error}"
+msgid "Assessment generation failed. Please try again."
+msgstr "Не удалось сгенерировать задания оценивания. Повторите попытку."
 
-msgid "Accessibility optimization failed: {error}"
-msgstr "Не удалось оптимизировать доступность: {error}"
+msgid "Accessibility optimization failed. Please try again."
+msgstr "Не удалось оптимизировать доступность. Повторите попытку."
 
-msgid "Chat processing failed: {error}"
-msgstr "Не удалось обработать чат: {error}"
+msgid "Chat processing failed. Please try again."
+msgstr "Не удалось обработать чат. Повторите попытку."
 
 msgid "AI features are disabled for this user"
 msgstr "Функции AI отключены для этого пользователя"
@@ -128,8 +128,29 @@ msgstr "Ошибка при преобразовании запроса в ве�
 msgid "Error occurred while getting similarity search course content"
 msgstr "Ошибка при поиске похожих материалов курса"
 
+msgid "Failed to generate the problem. Please try again."
+msgstr "Не удалось сгенерировать задачу. Повторите попытку."
+
+msgid "Failed to create the problem. Please try again."
+msgstr "Не удалось создать задачу. Повторите попытку."
+
+msgid "Failed to update the problem. Please try again."
+msgstr "Не удалось обновить задачу. Повторите попытку."
+
 msgid "Failed to generate OLX"
 msgstr "Не удалось сгенерировать OLX"
+
+msgid "The problem could not be created. Please try again."
+msgstr "Не удалось создать задачу. Повторите попытку."
+
+msgid "Failed to generate the problems. Please try again."
+msgstr "Не удалось сгенерировать задачи. Повторите попытку."
+
+msgid "Could not list the collections. Please try again."
+msgstr "Не удалось получить список коллекций. Повторите попытку."
+
+msgid "Could not list the libraries. Please try again."
+msgstr "Не удалось получить список библиотек. Повторите попытку."
 
 msgid ""
 "Please describe the skill set you want to generate (at least "
@@ -141,8 +162,8 @@ msgstr ""
 msgid "Prompt is too long (max {max_prompt_length} characters)."
 msgstr "Запрос слишком длинный (не более {max_prompt_length} символов)."
 
-msgid "Failed to generate taxonomy: {error}"
-msgstr "Не удалось сгенерировать таксономию: {error}"
+msgid "Failed to generate taxonomy. Please try again."
+msgstr "Не удалось сгенерировать таксономию. Повторите попытку."
 
 msgid ""
 "Your Organization has not setup AI Assistant Features Correctly. Please "
@@ -165,8 +186,8 @@ msgid ""
 "administrator."
 msgstr "У вас нет прав на редактирование курсов. Обратитесь к администратору."
 
-msgid "An error occurred while processing your request: {error}"
-msgstr "При обработке запроса произошла ошибка: {error}"
+msgid "An error occurred while processing your request. Please try again."
+msgstr "При обработке запроса произошла ошибка. Повторите попытку."
 
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
@@ -213,8 +234,8 @@ msgstr "Не удалось создать блок компонента"
 msgid "Successfully created {component_type} component \"{component_name}\""
 msgstr "Компонент {component_type} «{component_name}» успешно создан"
 
-msgid "Failed to create knowledge atom: {error}"
-msgstr "Не удалось создать атом знаний: {error}"
+msgid "The component could not be created. Please try again."
+msgstr "Не удалось создать компонент. Повторите попытку."
 
 msgid "Please provide a valid message."
 msgstr "Введите корректное сообщение."
@@ -313,16 +334,23 @@ msgstr "Функции AI отключены для вашей организа�
 msgid "Context ID is required"
 msgstr "Требуется Context ID"
 
+msgid "Failed to generate suggestions. Please try again."
+msgstr "Не удалось сгенерировать предложения. Повторите попытку."
+
 msgid "User cannot access course outside their organization: {org_name}"
 msgstr ""
 "Пользователь не может получить доступ к курсу вне своей организации: "
 "{org_name}"
 
-msgid "Failed to auto-tag course: {error}"
-msgstr "Не удалось автоматически расставить теги в курсе: {error}"
+msgid "Failed to auto-tag course. Please try again."
+msgstr "Не удалось автоматически расставить теги в курсе. Повторите попытку."
 
 msgid "Task not found."
 msgstr "Задача не найдена."
+
+msgid "The auto-tagging failed. Please try again."
+msgstr ""
+"Не удалось выполнить автоматическую расстановку тегов. Повторите попытку."
 
 msgid "No content_tagged data provided"
 msgstr "Данные content_tagged не предоставлены"
@@ -336,23 +364,23 @@ msgstr "Каждый элемент content_tagged должен содержат
 msgid "No available taxonomies found for organization"
 msgstr "Для организации не найдено доступных таксономий"
 
-msgid "Failed to get taxonomies: {error}"
-msgstr "Не удалось получить таксономии: {error}"
+msgid "Failed to get taxonomies. Please try again."
+msgstr "Не удалось получить таксономии. Повторите попытку."
 
-msgid "Failed to apply tags: {error}"
-msgstr "Не удалось применить теги: {error}"
+msgid "Failed to apply tags. Please try again."
+msgstr "Не удалось применить теги. Повторите попытку."
 
-msgid "Failed to get course outline: {error}"
-msgstr "Не удалось получить структуру курса: {error}"
+msgid "Failed to get course outline. Please try again."
+msgstr "Не удалось получить структуру курса. Повторите попытку."
 
-msgid "Failed to build course content list: {error}"
-msgstr "Не удалось составить список материалов курса: {error}"
+msgid "Failed to build course content list. Please try again."
+msgstr "Не удалось составить список содержимого курса. Повторите попытку."
 
-msgid "Failed to get course hierarchy: {error}"
-msgstr "Не удалось получить иерархию курса: {error}"
+msgid "Failed to get course hierarchy. Please try again."
+msgstr "Не удалось получить иерархию курса. Повторите попытку."
 
-msgid "Failed to remove tags: {error}"
-msgstr "Не удалось удалить теги: {error}"
+msgid "Failed to remove tags. Please try again."
+msgstr "Не удалось удалить теги. Повторите попытку."
 
 msgid "Error occurred while initializing image LLM"
 msgstr "Ошибка при инициализации LLM для изображений"
@@ -365,6 +393,163 @@ msgstr "Функции AI отключены для этого пользова�
 
 msgid "Error occurred while generating program image"
 msgstr "Ошибка при создании изображения программы"
+
+msgid ""
+"%(model)s can't be used for the %(job)s job on an organisation's own "
+"connection (its calls can't be made without following redirects)."
+msgstr ""
+"%(model)s нельзя использовать для задачи «%(job)s» в собственном подключении"
+" организации (вызовы этой модели невозможны без перехода по "
+"перенаправлениям)."
+
+msgid ""
+"%(provider)s needs %(param)s in the params (a region name) or an API base on"
+" an organisation's own connection."
+msgstr ""
+"Для %(provider)s в собственном подключении организации нужно указать "
+"%(param)s в параметрах (название региона) или базовый адрес API."
+
+msgid "%(provider)s needs an API base on an organisation's own connection."
+msgstr ""
+"Для %(provider)s в собственном подключении организации нужно указать базовый"
+" адрес API."
+
+msgid "The API base is not an address."
+msgstr "Базовый адрес API не является адресом."
+
+msgid "The API base must be an http or https address."
+msgstr "Базовый адрес API должен быть адресом http или https."
+
+msgid "The API base has no host."
+msgstr "В базовом адресе API нет хоста."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host is an internal name."
+msgstr ""
+"Базовый адрес API не может указывать на частный или внутренний адрес "
+"серверов Blend-ed: его хост — внутреннее имя."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host is not a public address."
+msgstr ""
+"Базовый адрес API не может указывать на частный или внутренний адрес "
+"серверов Blend-ed: его хост — не публичный адрес."
+
+msgid ""
+"The API base can't be used: its host doesn't resolve to a public address."
+msgstr ""
+"Базовый адрес API использовать нельзя: его хост не разрешается в публичный "
+"адрес."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host resolves to an address that is not public."
+msgstr ""
+"Базовый адрес API не может указывать на частный или внутренний адрес "
+"серверов Blend-ed: его хост разрешается в непубличный адрес."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"Собственному подключению нужны собственные учётные данные для этого "
+"провайдера: ключ API либо оба параметра aws_access_key_id и "
+"aws_secret_access_key в секретных параметрах."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"Собственному подключению нужны собственные учётные данные для этого "
+"провайдера: vertex_credentials в секретных параметрах — объект JSON "
+"сервисного аккаунта (не путь к файлу)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as a Google service account's "
+"key file (type service_account)."
+msgstr ""
+"Собственному подключению нужны собственные учётные данные для этого "
+"провайдера: vertex_credentials в секретных параметрах — файл ключа "
+"сервисного аккаунта Google (type service_account)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"Собственному подключению нужны собственные учётные данные для этого "
+"провайдера: базовый адрес API вашего сервера (ключ API необязателен)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"Собственному подключению нужны собственные учётные данные для этого "
+"провайдера: ключ API."
+
+msgid "%(setting)s is not valid JSON."
+msgstr "%(setting)s — недопустимый JSON."
+
+msgid "%(setting)s must be a JSON object."
+msgstr "%(setting)s должно быть объектом JSON."
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "Сохранённый секрет не удаётся прочитать; введите его снова."
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"Задача «{job}» использует учётные данные этого подключения чата, но "
+"сохранённый секрет не удаётся прочитать: введите его снова или задайте для "
+"задачи «{job}» собственный ключ."
+
+msgid ""
+"No model is set: set %(setting)s (organisation or platform) or "
+"%(deployment)s."
+msgstr ""
+"Модель не указана: задайте %(setting)s (для организации или платформы) или "
+"%(deployment)s."
+
+msgid ""
+"The model %(model)s in %(setting)s must look like <provider>/<model>, for "
+"example azure/gpt-4.1."
+msgstr ""
+"Модель %(model)s в %(setting)s должна иметь вид <provider>/<model>, например"
+" azure/gpt-4.1."
+
+msgid ""
+"The server's AWS configuration doesn't allow an organisation's own Bedrock "
+"keys; contact Blend-ed."
+msgstr ""
+"Конфигурация AWS на сервере не допускает собственные ключи Bedrock "
+"организации; обратитесь в Blend-ed."
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"Значение не может ссылаться на окружение или идентификацию сервера "
+"(os.environ/... или oidc/...); введите само значение."
+
+msgid ""
+"%(name)s must be a region name (letters, digits and hyphens, at most 40)."
+msgstr ""
+"%(name)s должно быть названием региона (буквы, цифры и дефисы, не более 40 "
+"символов)."
+
+msgid "Unknown job %(job)r; use one of %(jobs)s."
+msgstr "Неизвестная задача %(job)r; используйте одну из: %(jobs)s."
+
+msgid "No model is set."
+msgstr "Модель не указана."
+
+msgid "The %(job)s connection can't be used. %(why)s"
+msgstr "Подключение «%(job)s» использовать нельзя. %(why)s"
 
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."

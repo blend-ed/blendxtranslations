@@ -83,8 +83,8 @@ msgstr "使用键格式无效：{error}"
 msgid "Permission denied: {error}"
 msgstr "权限被拒绝：{error}"
 
-msgid "Invalid block type '{block_type}': {error}"
-msgstr "块类型“{block_type}”无效：{error}"
+msgid "Invalid block type '{block_type}': there is no such block type."
+msgstr "区块类型“{block_type}”无效：不存在这种区块类型。"
 
 msgid ""
 "Cannot add problem directly to {container_type}. Problems can only be added "

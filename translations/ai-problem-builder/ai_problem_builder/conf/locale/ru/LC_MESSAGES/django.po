@@ -92,8 +92,8 @@ msgstr "Неверный формат ключа использования: {er
 msgid "Permission denied: {error}"
 msgstr "Доступ запрещён: {error}"
 
-msgid "Invalid block type '{block_type}': {error}"
-msgstr "Неверный тип блока '{block_type}': {error}"
+msgid "Invalid block type '{block_type}': there is no such block type."
+msgstr "Неверный тип блока «{block_type}»: такого типа блока нет."
 
 msgid ""
 "Cannot add problem directly to {container_type}. Problems can only be added "

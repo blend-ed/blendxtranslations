@@ -17,7 +17,6 @@ msgstr "您受邀授课"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
-#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "%(name)s，您好："
 
@@ -91,14 +90,16 @@ msgstr "已在 %(organisation)s 为您创建了一个账户。请设置密码以
 msgid "Choose your password"
 msgstr "设置您的密码"
 
-#. Translators: %(address)s is the sign-in page's web address.
 msgid ""
-"The link works for %(days)s day and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s day and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgid_plural ""
-"The link works for %(days)s days and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
-msgstr[0] "该链接在 %(days)s 天内有效，且只能使用一次。之后，请在登录页面使用“忘记密码”：%(address)s"
+"The link works for %(days)s days and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
+msgstr[0] ""
+"该链接 %(days)s 天内有效，且只能使用一次。如果在您选择密码之前链接失效，请联系 %(organisation)s 的管理员重新发送链接。"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -204,36 +205,22 @@ msgid ""
 msgstr "此链接在 %(days)s 天内有效。如果发送了新链接，此链接将失效。"
 
 #. Translators: %(date)s is the trial's last day ("31 Dec 2026").
-msgid "Your Blend-ed trial ends on %(date)s"
-msgstr "您的 Blend-ed 试用将于 %(date)s 结束"
+msgid "Your trial ends on %(date)s"
+msgstr "您的试用将于 %(date)s 结束"
 
-#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. Translators: %(name)s is the organisation's or company's name, %(date)s the
 #. trial's last day and
-#. %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. %(deletes)s the day its data is deleted ("8 Jan 2027").
 msgid ""
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
-"team and learners can't sign in, and its courses, programs and batches are "
-"deleted from %(deletes)s."
-msgstr ""
-"%(organisation)s 的 Blend-ed 试用将于 %(date)s 结束。此后，您的团队和学员将无法登录，其课程、项目和班期将从 "
-"%(deletes)s 起被删除。"
+"The trial for %(name)s ends on %(date)s. After that it can't be used, and "
+"from %(deletes)s its courses and data are deleted."
+msgstr "%(name)s 的试用将于 %(date)s 结束。此后将无法使用，自 %(deletes)s 起，其课程和数据将被删除。"
 
-msgid "Contact Blend-ed to upgrade and keep everything."
-msgstr "请联系 Blend-ed 升级并保留所有内容。"
+msgid "Contact %(contact)s to keep everything."
+msgstr "请联系 %(contact)s，以保留所有内容。"
 
-msgid "Trial ends"
-msgstr "试用结束日期"
-
-msgid "Deleted from"
-msgstr "删除起始日期"
-
-msgid "Contact Blend-ed"
-msgstr "联系 Blend-ed"
-
-msgid ""
-"You got this email because you manage %(organisation)s's Blend-ed trial "
-"(%(email)s)."
-msgstr "您收到此邮件，是因为您管理 %(organisation)s 的 Blend-ed 试用（%(email)s）。"
+msgid "You got this email because you manage %(name)s."
+msgstr "您收到此邮件，是因为您管理 %(name)s。"
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
@@ -291,14 +278,6 @@ msgstr "您的免费试用包含 %(credits)s AI 额度，有效期至 %(date)s�
 msgid "You're on the %(plan)s plan, with %(credits)s AI credits."
 msgstr "您使用的是 %(plan)s 套餐，包含 %(credits)s AI 额度。"
 
-msgid "Your AI Suite trial ends on %(date)s"
-msgstr "您的 AI Suite 试用将于 %(date)s 结束"
-
-msgid ""
-"The free trial for %(tenant)s ends on %(date)s. Export the courses you want "
-"to keep before %(deletes)s, when they are deleted."
-msgstr "%(tenant)s 的免费试用将于 %(date)s 结束。请在 %(deletes)s 课程被删除之前，导出您想保留的课程。"
-
 msgid "Pick up where you left off"
 msgstr "从上次离开的地方继续"
 
@@ -328,44 +307,6 @@ msgstr "{who} 申请编辑内容库 {library}。"
 #. Translators: {library} is the library's title.
 msgid "Access request for {library}"
 msgstr "{library} 的访问请求"
-
-msgid "{count} open response to grade"
-msgid_plural "{count} open responses to grade"
-msgstr[0] "{count} 份开放式回答待评分"
-
-msgid "{count} offline result not entered"
-msgid_plural "{count} offline results not entered"
-msgstr[0] "{count} 项线下结果未录入"
-
-#. Translators: {id} is the learner's account number, shown when they have no
-#. name.
-msgid "Learner {id}"
-msgstr "学员 {id}"
-
-#. Translators: {names} is a comma-separated list of learner names.
-msgid "{count} learner below the passing grade: {names}"
-msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "{count} 名学员低于及格成绩：{names}"
-
-#. Translators: {line} is the list of learners above; {more} how many more are
-#. not named.
-msgid "{line} and {more} more"
-msgstr "{line}，另有 {more} 项"
-
-#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
-#. for a
-#. person who chose no time zone.
-msgid "Your action items for {day}"
-msgstr "您 {day} 的待办事项"
-
-msgid "Certificate expired"
-msgstr "证书已过期"
-
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "您的证书已过期。重新学习课程即可续期。"
-
-msgid "Renew"
-msgstr "续订"
 
 msgid "a deadline"
 msgstr "截止日期"
@@ -421,6 +362,54 @@ msgstr "您的 {count} 个班期中的截止日期已更改"
 
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} 更改了 {course} 的截止日期。"
+
+msgid "Certificate"
+msgstr "证书"
+
+msgid "Of Completion"
+msgstr "完成"
+
+msgid "Of attendance"
+msgstr "出勤"
+
+msgid "This certificate is presented to:"
+msgstr "本证书颁发给："
+
+msgid "This certificate is presented to"
+msgstr "本证书颁发给"
+
+msgid "This certificate is given to:"
+msgstr "本证书授予："
+
+msgid "For attending the session below and taking part in its activities."
+msgstr "特此证明其已参加下列课堂并参与课堂活动。"
+
+msgid "Has successfully completed"
+msgstr "已成功完成"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "由 %(organisation)s 提供"
+
+msgid "Date"
+msgstr "日期"
+
+#. Translators: the word on a certificate's seal.
+msgid "Verified"
+msgstr "已验证"
+
+msgid "Certificate expired"
+msgstr "证书已过期"
+
+msgid "Your certificate has expired. Take the course again to renew it."
+msgstr "您的证书已过期。重新学习课程即可续期。"
+
+msgid "Your certificate has expired."
+msgstr "您的证书已过期。"
+
+msgid "Renew"
+msgstr "续订"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}，您获得了一张项目证书！"
@@ -643,6 +632,994 @@ msgstr "您的 %(name)s 付款无法处理"
 msgid "We couldn't process your subscription payment."
 msgstr "我们无法处理您的订阅付款。"
 
+msgid "The request is not valid."
+msgstr "请求无效。"
+
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr "无法打开此页结果。请返回第一页。"
+
+msgid "The time window is not valid."
+msgstr "时间窗口无效。"
+
+msgid "The time zone is not valid."
+msgstr "时区无效。"
+
+msgid "Name a course or program, or a batch, but not both."
+msgstr "请指定课程或项目，或指定班期，但不能同时指定。"
+
+msgid "The current password is not right."
+msgstr "当前密码不正确。"
+
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr "此页属于其他列表、筛选条件或排序。请返回第一页。"
+
+msgid "Sign in to continue."
+msgstr "请登录后继续。"
+
+msgid "Only learners who took this course or program can review it."
+msgstr "只有学过此课程或项目的学员才能评价。"
+
+msgid "You do not have permission to do this."
+msgstr "您没有执行此操作的权限。"
+
+msgid ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+msgstr "报名在 Blend-ed 中管理。请在 Blend-ed 中为学员办理报名或发送邀请。"
+
+msgid "Manage this course's team in Blend-ed."
+msgstr "请在 Blend-ed 中管理此课程的团队。"
+
+msgid "AI features are turned off for your account."
+msgstr "您的账户已关闭 AI 功能。"
+
+msgid "This feature is turned off for your organisation."
+msgstr "贵组织已关闭此功能。"
+
+msgid "This site does not run batches."
+msgstr "此站点不开设班期。"
+
+msgid ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+msgstr "此功能由 Blend-ed 为贵组织管理。请联系 Blend-ed 进行更改。"
+
+msgid "This account is blocked."
+msgstr "此账户已被封禁。"
+
+msgid "This booking is managed by your organisation's manager."
+msgstr "此预约由您所在组织的管理员管理。"
+
+msgid "Only the one who enrolled you can take you off this course."
+msgstr "只有为您办理报名的人才能将您从此课程中移除。"
+
+msgid "Staff manage the teams in this group, so only they can change them."
+msgstr "此分组中的团队由职员管理，因此只有职员才能更改。"
+
+msgid "Your trainer set this date for your batch. Contact them to change it."
+msgstr "讲师为您的班期设定了此日期。如需更改，请联系讲师。"
+
+msgid "This access is read only."
+msgstr "此访问权限为只读。"
+
+msgid "Verify your email address, then try again."
+msgstr "请验证您的电子邮件地址，然后重试。"
+
+msgid ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+msgstr "此邀请是发给另一个账户的。请使用受邀的电子邮件地址登录。"
+
+msgid "This item is locked until an earlier one is complete."
+msgstr "此条目在完成前一个条目之前处于锁定状态。"
+
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr "该公司的访问已被封禁。请联系公司管理员或 Blend-ed。"
+
+msgid "This company's access is paused until its payment is settled."
+msgstr "该公司的访问已暂停，直至其付款结清。"
+
+msgid "This company's contract has ended."
+msgstr "该公司的合同已终止。"
+
+msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
+msgstr "您的试用已结束。请联系 Blend-ed 以继续使用平台。"
+
+msgid "Not found."
+msgstr "未找到。"
+
+msgid "This export has expired. Export it again."
+msgstr "此导出已过期。请重新导出。"
+
+msgid "This unsubscribe link has expired."
+msgstr "此退订链接已过期。"
+
+msgid "Your email address is already confirmed."
+msgstr "您的电子邮件地址已确认。"
+
+msgid "This feature is in use, so it can't be turned off."
+msgstr "此功能正在使用中，因此无法关闭。"
+
+msgid "This company isn't active yet."
+msgstr "该公司尚未激活。"
+
+msgid ""
+"This tenant is already active; changing its limit or contract is a renewal."
+msgstr "此租户已激活；更改其上限或合同属于续约。"
+
+msgid "This tenant can't take new learners until it is active."
+msgstr "此租户在激活之前无法接收新学员。"
+
+msgid "This company has reached its learner limit."
+msgstr "该公司已达到学员上限。"
+
+msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
+msgstr "您的试用已达到上限。请联系 Blend-ed 升级。"
+
+msgid "This trial was converted or torn down, so it can't be changed."
+msgstr "此试用已转为付费或已被清除，因此无法更改。"
+
+msgid "This account belongs to several organisations. Choose one to continue."
+msgstr "此账户属于多个组织。请选择一个以继续。"
+
+msgid "You don't belong to this organisation."
+msgstr "您不属于此组织。"
+
+msgid ""
+"The new learner limit is below the active learners. Choose who keeps access."
+msgstr "新的学员上限低于活跃学员数。请选择保留访问权限的人员。"
+
+msgid "This account already manages another tenant."
+msgstr "此账户已在管理另一个租户。"
+
+msgid "The organisation must keep at least one platform manager."
+msgstr "组织必须至少保留一名平台管理员。"
+
+msgid "The company must keep at least one manager."
+msgstr "公司必须至少保留一名管理员。"
+
+msgid "You cannot widen your own access."
+msgstr "您无法扩大自己的访问权限。"
+
+msgid "This role is still assigned. Revoke its assignments first."
+msgstr "此角色仍被分配。请先撤销其分配。"
+
+msgid "Another role already has this name."
+msgstr "已有其他角色使用此名称。"
+
+msgid "Another organisation already uses this short name."
+msgstr "已有其他组织使用此简称。"
+
+msgid "Another team of this owner already has this name."
+msgstr "此所有者的另一个团队已使用此名称。"
+
+msgid "This team is archived and can't be changed."
+msgstr "此团队已归档，无法更改。"
+
+msgid "This client's trial data was deleted; it can't be changed."
+msgstr "此客户的试用数据已被删除，无法更改。"
+
+msgid "Archive or move this team's sub-teams first."
+msgstr "请先归档或移走此团队的子团队。"
+
+msgid ""
+"This competency is archived and can't take new links, staff or learners."
+msgstr "此能力已归档，无法再添加链接、职员或学员。"
+
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
+msgstr "请选择其他课程。同一门课程不能既是某项能力的内容库课程，又是关联课程，也不能同时作为两项能力的内容库课程。"
+
+msgid "This competency's library Course is already set and can't change."
+msgstr "此能力的内容库课程已设置，无法更改。"
+
+msgid "Set this competency's library Course first."
+msgstr "请先设置此能力的内容库课程。"
+
+msgid "This change would remove your own role management."
+msgstr "此更改将使您失去对自己角色的管理权限。"
+
+msgid "This account cannot be given this role."
+msgstr "无法为此账户分配此角色。"
+
+msgid "There are no seats left on this date."
+msgstr "此日期已无剩余席位。"
+
+msgid "The quote has expired. Ask for a new one."
+msgstr "报价单已过期。请重新申请。"
+
+msgid "This coupon can't be used here."
+msgstr "此优惠券无法在此处使用。"
+
+msgid "This isn't on sale right now."
+msgstr "此内容目前未在售。"
+
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr "此方案与该课程或项目当前的开设方式不符。请返回其页面，选择页面上显示的方案。"
+
+msgid "Set up tax before you sell."
+msgstr "销售前请先设置税务。"
+
+msgid "This order can't be paid now."
+msgstr "此订单目前无法付款。"
+
+msgid "This invoice is void."
+msgstr "此发票已作废。"
+
+msgid "This invoice has payments, so it can't be voided. Refund them instead."
+msgstr "此发票已有付款，因此无法作废。请改为退款。"
+
+msgid "This invoice has no billing email to send it to."
+msgstr "此发票没有可发送的账单电子邮件地址。"
+
+msgid "This item is already resolved."
+msgstr "此条目已处理。"
+
+msgid ""
+"You already have this course. Choose one of the upgrades your mode offers."
+msgstr "您已拥有此课程。请选择您的学习模式提供的升级选项之一。"
+
+msgid "Already enrolled in this course or program."
+msgstr "已报名此课程或项目。"
+
+msgid "It's too late to upgrade in this Batch."
+msgstr "已过此班期升级的时限。"
+
+msgid "Publish these sales terms before putting the offer on sale."
+msgstr "将其上架销售前，请先发布这些销售条款。"
+
+msgid "This sales terms version is already published with other text."
+msgstr "此销售条款版本已用其他文本发布。"
+
+msgid "Another coupon already uses this code."
+msgstr "已有其他优惠券使用此代码。"
+
+msgid "This coupon has been used. You can only switch it off or on."
+msgstr "此优惠券已被使用。您只能将其停用或启用。"
+
+msgid "This invitation link has expired. Ask for a new one."
+msgstr "此邀请链接已过期。请重新申请。"
+
+msgid "This invitation was withdrawn."
+msgstr "此邀请已被撤回。"
+
+msgid "This invitation has already been accepted."
+msgstr "此邀请已被接受。"
+
+msgid "This platform has no setup guide."
+msgstr "此平台没有设置指南。"
+
+msgid "This platform is already live."
+msgstr "此平台已上线。"
+
+msgid ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+msgstr "此组织不接受发票付款。请改用银行卡付款。"
+
+msgid "This account is blocked. Unblock it first."
+msgstr "此账户已被封禁。请先解除封禁。"
+
+msgid "An account already uses this email address."
+msgstr "已有账户使用此电子邮件地址。"
+
+msgid "This account is turned off. Turn it on first."
+msgstr "此账户已停用。请先重新激活。"
+
+msgid ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+msgstr "此人已设置密码。可使用“忘记密码”重置。"
+
+msgid ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+msgstr "只有由本组织创建、仍保持创建时状态（未设置密码、未被运营方停用）且不属于其他组织的账户，才能在此获取设置密码链接。"
+
+msgid ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+msgstr "此组织已关闭电子邮件登录，因此设置密码也无法让其登录。"
+
+msgid "Someone already has this username. Pick another."
+msgstr "已有其他人使用此用户名。请另选一个。"
+
+msgid ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+msgstr "支付提供商拒绝了此笔付款。请稍后重试或联系支持团队。"
+
+msgid ""
+"The payment provider didn't accept these keys. Check them and try again."
+msgstr "支付提供商不接受这些密钥。请检查后重试。"
+
+msgid "There is no saved card to pay with. Add a card first."
+msgstr "没有可用于付款的已保存银行卡。请先添加银行卡。"
+
+msgid "You already subscribe to this."
+msgstr "您已订阅此内容。"
+
+msgid "This subscription can't be cancelled now."
+msgstr "此订阅现在无法取消。"
+
+msgid "This is more than can still be refunded on this purchase."
+msgstr "超过了此购买仍可退款的金额。"
+
+msgid "This purchase can't be cancelled or refunded this way."
+msgstr "无法以此方式取消此购买或为其退款。"
+
+msgid ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+msgstr "无法通过支付提供商为此购买退款。请手动退款。"
+
+msgid ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+msgstr "这些席位已分配给学员。请先释放它们；释放席位不会退款。"
+
+msgid "Close the batch to new enrolments before cancelling its purchases."
+msgstr "取消购买前，请先关闭此班期的新报名。"
+
+msgid ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+msgstr "无法以此方式转移此购买。学员保留其当前席位。"
+
+msgid ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+msgstr "购买只能转到同一课程或项目的班期。请将其取消并转为额度，然后重新购买。"
+
+msgid "A higher mode is bought as an upgrade, not moved to."
+msgstr "更高的学习模式只能通过升级购买，不能直接转入。"
+
+msgid "This credit can't be used on this order."
+msgstr "此额度无法用于此订单。"
+
+msgid "This mode doesn't belong to this batch's course or program."
+msgstr "此学习模式不属于此班期所属的课程或项目。"
+
+msgid "This batch isn't published yet."
+msgstr "此班期尚未发布。"
+
+msgid "Enrolment for this batch has closed."
+msgstr "此班期的报名已截止。"
+
+msgid "This course isn't sold to companies."
+msgstr "此课程不向公司销售。"
+
+msgid "There are no seats left in this batch."
+msgstr "此班期已无剩余席位。"
+
+msgid "Enrolment hasn't opened yet."
+msgstr "报名尚未开始。"
+
+msgid "Enrolment in this course has closed."
+msgstr "此课程的报名已截止。"
+
+msgid "This course has no places left."
+msgstr "此课程已无剩余席位。"
+
+msgid "This course is by invitation only."
+msgstr "此课程仅限受邀者参加。"
+
+msgid "A course in this program can't take new learners now."
+msgstr "此项目中的某门课程目前无法接收新学员。"
+
+msgid "This mode isn't published."
+msgstr "此学习模式尚未发布。"
+
+msgid "This tenant has no funded seats for this batch and mode."
+msgstr "此租户没有为此班期和学习模式出资的席位。"
+
+msgid "All of this tenant's seats for this batch are in use."
+msgstr "此租户在此班期的所有席位均已被占用。"
+
+msgid ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+msgstr "此学员在此班期已有席位。确认以添加另一位赞助方。"
+
+msgid "This learner is not an active member of the tenant."
+msgstr "此学员不是该租户的活跃成员。"
+
+msgid ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+msgstr "此学员在此课程或项目中已有这种类型的报名：来自此赞助方，或免费。"
+
+msgid "This import was already confirmed."
+msgstr "此导入已确认。"
+
+msgid "Booking for this date is closed."
+msgstr "此日期的预约已关闭。"
+
+msgid "This date is not offered to this learner."
+msgstr "此日期不向此学员提供。"
+
+msgid "This learner already has a booking for this session."
+msgstr "此学员已预约此课堂。"
+
+msgid "A missed booking already used this seat. Ask staff to rebook."
+msgstr "一次缺席的预约已占用此席位。请联系职员重新预约。"
+
+msgid "This date is no longer running."
+msgstr "此日期已不再开设。"
+
+msgid "This batch ends before the date does, so its learners couldn't attend."
+msgstr "此班期早于该日期结束，其学员将无法参加。"
+
+msgid ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+msgstr "学员自行选择此课堂的日期，因此无需为班期指定日期。"
+
+msgid "Attendance is already recorded for this booking."
+msgstr "此预约的出勤已记录。"
+
+msgid "This date isn't offered in that delivery channel."
+msgstr "此日期未以该授课方式提供。"
+
+msgid "A required session can't seat another learner."
+msgstr "必修课堂不能为其他学员安排席位。"
+
+msgid "A required session has no date this batch can book yet."
+msgstr "必修课堂目前没有此班期可预约的日期。"
+
+msgid "There is no active access to this course or program."
+msgstr "此课程或项目当前没有有效的访问权限。"
+
+msgid "Staff must confirm who now manages this booking."
+msgstr "职员必须确认现在由谁管理此预约。"
+
+msgid "This course's cohorts or discussion groups are already in use."
+msgstr "此课程的群组或讨论组已在使用中。"
+
+msgid ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+msgstr "此课程没有班期，因此无法按班期分隔其讨论。请先创建班期。"
+
+msgid "You have already reviewed this."
+msgstr "您已评价过此内容。"
+
+msgid "This review was hidden by staff and can't be deleted."
+msgstr "此评价已被职员隐藏，无法删除。"
+
+msgid "This course doesn't take reviews."
+msgstr "此课程不接受评价。"
+
+msgid "Someone has answered this ticket. Close it instead."
+msgstr "已有人回复此工单。请改为关闭它。"
+
+msgid "This broadcast is already being sent, sent or cancelled."
+msgstr "此广播正在发送、已发送或已取消。"
+
+msgid ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+msgstr "此广播正在发送、已发送或已取消，因此无法编辑。"
+
+msgid "Another saved template already uses this key."
+msgstr "已有其他已保存模板使用此键名。"
+
+msgid ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+msgstr "有课程正在使用此证书模板，或已使用它颁发过证书。请改为归档。"
+
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
+msgid "Another certificate template already uses this slug."
+msgstr "已有其他证书模板使用此别名。"
+
+msgid ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+msgstr "已使用此证书模板颁发过证书，因此无法更改其设计。请改为复制它。"
+
+msgid "This session is archived and can't be changed."
+msgstr "此课堂已归档，无法更改。"
+
+msgid "This session already has dates, so its kind and parts can't change."
+msgstr "此课堂已有日期，因此其类型和组成部分无法更改。"
+
+msgid "Cancel this session's upcoming dates before archiving it."
+msgstr "归档前，请先取消此课堂即将举行的日期。"
+
+msgid "This session doesn't ask learners for feedback."
+msgstr "此课堂不向学员征求反馈。"
+
+msgid ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+msgstr "此课堂有日期、学员、预约或其他记录，或已用于某门课程或某个项目，因此无法删除。"
+
+msgid ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+msgstr "此课程有使用它的学员、销售、项目、课堂或横幅，因此无法删除。请改为归档。"
+
+msgid ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+msgstr "此项目有使用它的学员、销售、班期、证书或横幅，因此无法删除。请改为归档。"
+
+msgid "Publish this session before giving anyone access to it."
+msgstr "在为任何人开放访问权限之前，请先发布此课堂。"
+
+msgid "Only a repeating session has repeats."
+msgstr "只有重复课堂才有重复项。"
+
+msgid ""
+"This session or part already has a date. Change or cancel that one instead."
+msgstr "此课堂或其组成部分已有日期。请改为更改或取消该日期。"
+
+msgid "More learners are booked or waiting than this capacity allows."
+msgstr "已预约或候补的学员人数超过此容量。"
+
+msgid "A meeting already ran for this date, so it can't move."
+msgstr "此日期的会议已举行，因此无法改期。"
+
+msgid "No meeting tool connection has room on every one of these dates."
+msgstr "没有任何会议工具连接在所有这些日期都有空余容量。"
+
+msgid "The chosen meeting tool connection has no room on these dates."
+msgstr "所选的会议工具连接在这些日期没有空余容量。"
+
+msgid "Another connection already uses this name."
+msgstr "已有其他连接使用此名称。"
+
+msgid "This meeting tool has no hosts to add."
+msgstr "此会议工具没有可添加的主持人。"
+
+msgid "This account user is already a host of this connection."
+msgstr "此账户用户已是此连接的主持人。"
+
+msgid "You can't mark your own attendance."
+msgstr "您不能标记自己的出勤。"
+
+msgid "This date hasn't started yet."
+msgstr "此日期尚未开始。"
+
+msgid "Attendance for this learner is already decided. Correct it instead."
+msgstr "此学员的出勤已确定。请改为更正。"
+
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
+msgid "The roster closes once the last date has ended."
+msgstr "最后一个日期结束后，名单即关闭。"
+
+msgid "The meeting's attendance report hasn't arrived yet. Try again shortly."
+msgstr "会议的出勤报告尚未送达。请稍后重试。"
+
+msgid "It's too late to correct this attendance."
+msgstr "已过更正此出勤记录的时限。"
+
+msgid ""
+"A result built on this attendance has already been used, so it can't change."
+msgstr "基于此出勤记录得出的结果已被使用，因此无法更改。"
+
+msgid "Check-in for this date isn't open."
+msgstr "此日期的签到尚未开放。"
+
+msgid "This booking can't be signed off."
+msgstr "此预约无法签核。"
+
+msgid "This attendance isn't waiting for review."
+msgstr "此出勤记录并未等待审核。"
+
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
+msgid "This Idempotency-Key was used for a different request."
+msgstr "此 Idempotency-Key 已用于另一个请求。"
+
+msgid "The same request is still being processed. Try again shortly."
+msgstr "相同的请求仍在处理中。请稍后重试。"
+
+msgid "This program is archived and can't be changed."
+msgstr "此项目已归档，无法更改。"
+
+msgid "The draft can't be published yet. Check it for problems."
+msgstr "草稿尚无法发布。请检查其中的问题。"
+
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
+msgstr "另一个条目会在本条目取得分数后开放。请先更改该条目的开放规则。"
+
+msgid "Groups nest at most three levels deep. Move this one up a level."
+msgstr "分组最多嵌套三层。请将此分组上移一级。"
+
+msgid "This session can't unlock after that item."
+msgstr "此课堂无法在该条目之后解锁。"
+
+msgid ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+msgstr "此处无法放置。凡有章节、小节或单元的地方，该层级的所有内容都必须放在其中某一个内。"
+
+msgid ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+msgstr "此处无法放置。本课程的大纲结构在此层级放置的是其他内容。"
+
+msgid "The entrance exam's section and its subsection stay where they are."
+msgstr "入学考试的章节及其小节保持原位。"
+
+msgid ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+msgstr "此条目位于与内容库链接的章节、小节或单元中，其内容来自内容库。请在内容库中更改，或先取消链接。"
+
+msgid "This platform's courses can't use that outline structure."
+msgstr "此平台的课程无法使用该大纲结构。"
+
+msgid ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+msgstr "大纲尚不符合该结构。请先移动或删除造成冲突的条目。"
+
+msgid "Library items can't be placed in a course yet."
+msgstr "内容库条目目前还不能放入课程。"
+
+msgid ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+msgstr "学员通过此课程预约了此课堂。请先取消其预约。"
+
+msgid ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+msgstr "此课程已对某个课堂类型按权重计分。请先将其权重设为 0。"
+
+msgid "This course isn't self-paced, so it has no relative due dates."
+msgstr "此课程不是自定进度的，因此没有相对截止日期。"
+
+msgid "Set up this organisation's video provider and its keys first."
+msgstr "请先设置此组织的视频提供商及其密钥。"
+
+msgid "Automatic captions aren't set up for this organisation."
+msgstr "此组织尚未设置自动字幕。"
+
+msgid "This video couldn't be encoded, so it can't be captioned."
+msgstr "此视频无法编码，因此无法添加字幕。"
+
+msgid "This collection was already sold as a course."
+msgstr "此合集已作为课程出售。"
+
+msgid "Another library already uses this code."
+msgstr "已有其他内容库使用此代码。"
+
+msgid "This library is archived. Unarchive it to change it."
+msgstr "此内容库已归档。请取消归档后再更改。"
+
+msgid "This library is not archived."
+msgstr "此内容库未归档。"
+
+msgid "A course uses this material. Remove it from the course first."
+msgstr "有课程正在使用此材料。请先将其从课程中移除。"
+
+msgid "This material is deleted. Undo the delete to change it."
+msgstr "此材料已删除。请撤销删除后再更改。"
+
+msgid "This material is not deleted."
+msgstr "此材料未被删除。"
+
+msgid "This material has no changes to publish."
+msgstr "此材料没有可发布的更改。"
+
+msgid "A library needs at least one admin."
+msgstr "内容库至少需要一名管理员。"
+
+msgid "You can already edit this library."
+msgstr "您已可以编辑此内容库。"
+
+msgid "This library has no admin to ask. Ask a platform manager to add you."
+msgstr "此内容库没有可联系的管理员。请联系平台管理员将您添加进来。"
+
+msgid ""
+"A file is already being imported into this library. Wait for it to finish."
+msgstr "此内容库正在导入文件。请等待导入完成。"
+
+msgid "Materials use tags in this group."
+msgstr "此分组中的标签已被材料使用。"
+
+msgid "Prices are set in this currency. Contact Blend-ed to change it."
+msgstr "价格以此币种设定。如需更改，请联系 Blend-ed。"
+
+msgid "This material is not complete enough to publish."
+msgstr "此材料尚不够完整，无法发布。"
+
+msgid "Add materials to the collection first."
+msgstr "请先向合集添加材料。"
+
+msgid "Publish every material in the collection first."
+msgstr "请先发布合集中的所有材料。"
+
+msgid "A course with this organisation, number and run already exists."
+msgstr "已存在具有相同组织、编号和期次的课程。"
+
+msgid "A course can have at most four modes on sale. Archive one first."
+msgstr "一门课程最多可有四种在售的学习模式。请先归档其中一种。"
+
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
+msgid "You can keep up to 500 highlights in a course. Delete one first."
+msgstr "一门课程中最多可保留 500 条高亮。请先删除一条。"
+
+msgid "A published program gives this mode. Change the program first."
+msgstr "已发布的项目提供此学习模式。请先修改该项目。"
+
+msgid "Another mode of this course already uses this track."
+msgstr "此课程的另一个学习模式已使用此轨道。"
+
+msgid "A mode's track is fixed once a learner holds it."
+msgstr "学员一旦持有某学习模式，该模式的轨道即不可更改。"
+
+msgid "Every course mode needs an Open edX track."
+msgstr "每个课程模式都需要一个 Open edX 轨道。"
+
+msgid ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+msgstr ""
+"此价格与学习模式的轨道不符：verified、professional 和 no-id-professional 的价格至少为 1，audit "
+"免费，honor 除非是课程唯一的学习模式，否则免费。"
+
+msgid "Map this mode on every course and publish the program first."
+msgstr "请先在每门课程上映射此学习模式，并发布该项目。"
+
+msgid "Another batch already uses this code."
+msgstr "已有其他班期使用此代码。"
+
+msgid "This batch's code can't change any more."
+msgstr "此班期的代码不能再更改。"
+
+msgid ""
+"This batch's dates can't change now that it has started or holds seats."
+msgstr "此班期已开始或已有席位，其日期无法更改。"
+
+msgid "This batch needs a start and an end date."
+msgstr "此班期需要开始和结束日期。"
+
+msgid "Choose what this batch runs first."
+msgstr "请先选择此班期开设的内容。"
+
+msgid "Only a draft batch can be published."
+msgstr "只有草稿班期才能发布。"
+
+msgid "Only a published batch can be ended."
+msgstr "只有已发布的班期才能结束。"
+
+msgid "Only a draft that nothing refers to can be deleted."
+msgstr "只有未被任何内容引用的草稿才能删除。"
+
+msgid "This batch's target can't change once it holds seats."
+msgstr "此班期已有席位，其开设的课程或项目无法更改。"
+
+msgid ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+msgstr "此班期已在销售，或已向其提供课堂日期。请先停止销售并撤回这些日期，再将其转到其他课程或项目。"
+
+msgid "This course or program isn't published."
+msgstr "此课程或项目未发布。"
+
+msgid "The limit can't be below the seats already taken."
+msgstr "上限不能低于已占用的席位数。"
+
+msgid ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+msgstr "此考试已作为监考考试向学员发布，因此其类型已锁定。"
+
+msgid "There is nothing to paste. Copy an item first."
+msgstr "没有可粘贴的内容。请先复制一个条目。"
+
+msgid "Pacing can't be changed after the Course is published."
+msgstr "课程发布后，无法更改进度安排。"
+
+msgid ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+msgstr "此课程有开放的班期，因此无法设为仅开设一次。请先关闭这些班期。"
+
+msgid "A section can only wait on graded work in an earlier section."
+msgstr "章节只能以更早章节中的计分作业作为解锁条件。"
+
+msgid "This step needs other steps done first."
+msgstr "此步骤需要先完成其他步骤。"
+
+msgid "Finish the checklist's required steps before publishing."
+msgstr "发布前，请先完成清单中的必做步骤。"
+
+msgid "This course is set to run once, so it can't have another batch."
+msgstr "此课程设置为仅开设一次，因此不能再有其他班期。"
+
+msgid "This team is full."
+msgstr "此团队已满员。"
+
+msgid "You're already on a team in this group. Leave it first."
+msgstr "您已在此分组的一个团队中。请先退出它。"
+
+msgid "You aren't on this team."
+msgstr "您不在此团队中。"
+
+msgid "Your dates are set by your batch or course, so they can't be shifted."
+msgstr "您的日期由班期或课程设定，因此无法顺延。"
+
+msgid ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+msgstr "此课程正在单独销售。请先结束该销售，再分班期开设。"
+
+msgid ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+msgstr "此课程或项目按班期开设，因此按班期销售，而不是单独销售。"
+
+msgid ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+msgstr "此项目有开放的班期，因此无法设为仅开设一次。请先关闭它们。"
+
+msgid "This program is set to run once, so it can't have another batch."
+msgstr "此项目设置为仅开设一次，因此不能再有其他班期。"
+
+msgid "This runs in batches: each batch has its own enrollment window."
+msgstr "此项按班期开设：每个班期有各自的报名期。"
+
+msgid ""
+"This program has been published, so it can't switch back to running once."
+msgstr "此项目已发布，因此无法改回仅开设一次。"
+
+msgid ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+msgstr "草稿班期已有学员、课堂或邀请，因此无法设为仅开设一次。请先删除该班期。"
+
+msgid ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+msgstr "此项目不接受受邀学员报名。请先开启“通过邀请报名”。"
+
+msgid ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+msgstr "此项目正在单独销售。请先结束该销售，再分班期开设。"
+
+msgid "This course is already being imported. Wait for that import to finish."
+msgstr "此课程正在导入。请等待导入完成。"
+
+msgid "This response already has a grade."
+msgstr "此回答已有成绩。"
+
+msgid "This assessment hasn't opened yet."
+msgstr "此评估尚未开放。"
+
+msgid "This quiz takes no more answers: its tries are used or it has closed."
+msgstr "此测验不再接受回答：尝试次数已用完或已关闭。"
+
+msgid "This poll takes no more answers: you have answered it."
+msgstr "此投票不再接受回答：您已回答。"
+
+msgid "Open edX refused this answer."
+msgstr "Open edX 拒绝了此答案。"
+
+msgid "This is a timed or proctored exam: start it before answering."
+msgstr "这是限时或监考考试：请先开始考试，再作答。"
+
+msgid "Agree to the honor code before answering this quiz."
+msgstr "请先同意诚信守则，再作答此测验。"
+
+msgid "This review isn't open for you now."
+msgstr "此评价目前对您不开放。"
+
+msgid ""
+"This answer can no longer change: it is handed in, or past its due date."
+msgstr "此答案已无法更改：已提交，或已过截止日期。"
+
+msgid "This course has no discussions."
+msgstr "此课程没有讨论。"
+
+msgid "Scheduled reports already go to 50 people. Remove someone first."
+msgstr "定期报告已发送给 50 人。请先移除一些人。"
+
+msgid "This discussion is closed to new replies."
+msgstr "此讨论已关闭，不再接受新回复。"
+
+msgid "Posting is closed in this course's discussions for now."
+msgstr "此课程的讨论区暂时关闭发帖。"
+
+msgid "This certificate is already revoked."
+msgstr "此证书已被撤销。"
+
+msgid "This person is already on the course team."
+msgstr "此人已在课程团队中。"
+
+msgid "The Course already offers this language."
+msgstr "该课程已提供此语言。"
+
+msgid "This announcement is already being sent or has been sent."
+msgstr "此公告正在发送或已发送。"
+
+msgid ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+msgstr "只有职员才能指导学员组。请先为此人分配职员角色。"
+
+msgid "This Session isn't set up to be evaluated."
+msgstr "此课堂未设置为需要评估。"
+
+msgid "This weekly review is finished and can't be changed."
+msgstr "此每周回顾已完成，无法更改。"
+
+msgid ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+msgstr "只有具有讲师角色的人员才能负责某个日期的授课。请先在“团队”页面为其分配该角色。"
+
+msgid "This learner hasn't finished the courses this course requires first."
+msgstr "此学员尚未完成此课程要求先修的课程。"
+
+msgid "This account's skill passport can't be made public."
+msgstr "此账户的技能护照无法设为公开。"
+
+msgid ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+msgstr "贵组织的 AI 额度已用完。请联系管理员获取更多。"
+
+msgid "There aren't that many AI credits left to give."
+msgstr "可分配的 AI 额度没有那么多了。"
+
+msgid ""
+"This learner's mode comes with their company seat. The company changes it."
+msgstr "此学员的学习模式随其公司席位而定。由公司更改。"
+
+msgid "This seat can't be moved. A company's seat is moved by that company."
+msgstr "无法转移此席位。公司的席位由该公司转移。"
+
+msgid "This learner has finished, so their seat stays in this batch."
+msgstr "此学员已完成学习，因此其席位保留在此班期。"
+
+msgid "Another sponsor also pays for this seat, so it can't be moved."
+msgstr "另一位赞助方也为此席位付款，因此无法转移。"
+
+msgid "A deadline can't be later than the learner's access end."
+msgstr "截止日期不能晚于学员的访问结束时间。"
+
+msgid "This has no due date in the course, so there's nothing to move."
+msgstr "此项在课程中没有截止日期，因此没有可调整的内容。"
+
+msgid ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+msgstr "请选择晚于课程截止日期的日期。Open edX 只能将截止日期推后。"
+
+msgid "This recording didn't fail, so there's nothing to try again."
+msgstr "此录制并未失败，因此无需重试。"
+
+msgid "This changed since you loaded it. Reload and try again."
+msgstr "自您加载后此内容已更改。请刷新后重试。"
+
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
+msgid "Send the required Idempotency-Key or If-Match header."
+msgstr "请发送必需的 Idempotency-Key 或 If-Match 请求头。"
+
+msgid "Too many requests. Try again later."
+msgstr "请求过多。请稍后重试。"
+
+msgid "This service is not available right now."
+msgstr "此服务目前不可用。"
+
 #. Translators: shown after a time written in UTC because the person chose no
 #. time zone; {url} is the link
 #. to their Settings page.
@@ -680,6 +1657,20 @@ msgstr "此课程已付费或是分配给您的，因此无法在此退出。"
 
 msgid "You do not have access to this course."
 msgstr "您无权访问此课程。"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> 评论了某人对您的帖子 <strong>{post_title}</strong> "
+"的回复</p>"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> 评论了某人在您关注的帖子 "
+"<strong>{post_title}</strong> 中的回复</p>"
 
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
@@ -736,9 +1727,6 @@ msgstr "颁发日期：%(date)s"
 
 msgid "Programme"
 msgstr "项目"
-
-msgid "Verified"
-msgstr "已验证"
 
 #. Translators: follows the learner's name, which the certificate shows on its
 #. own line above; the sentence's subject is that name.
@@ -1110,12 +2098,6 @@ msgstr "课程更新"
 msgid "A course update was published from Studio."
 msgstr "已从 Studio 发布课程更新。"
 
-msgid "Audit access expiring soon"
-msgstr "旁听访问即将到期"
-
-msgid "An audit learner's access to a course is about to end."
-msgstr "旁听学员对某课程的访问权限即将到期。"
-
 msgid "You're added to a session"
 msgstr "您已被添加到一个课堂"
 
@@ -1328,6 +2310,18 @@ msgid ""
 "or a Course's due dates."
 msgstr "其他人调整了您管理的班期中的截止日期：学员的延期，或课程的截止日期。"
 
+msgid "Community — reply to you"
+msgstr "社区 — 回复您"
+
+msgid "Someone replied to your post or your reply in the community."
+msgstr "有人在社区中回复了您的帖子或您的回复。"
+
+msgid "Community — reply on a post you follow"
+msgstr "社区 — 回复您关注的帖子"
+
+msgid "Someone replied on a community post you follow."
+msgstr "有人在您关注的社区帖子下回复了。"
+
 msgid "Library access requested"
 msgstr "已申请内容库访问权限"
 
@@ -1366,11 +2360,18 @@ msgid ""
 "account that manages it."
 msgstr "在 Blend-ed 为客户开通 AI Suite 空间时发送，用于设置管理该空间的账户。"
 
-msgid "AI Suite trial ending"
-msgstr "AI Suite 试用即将结束"
+msgid "Notification digest"
+msgstr "通知摘要"
 
-msgid "Sent 7 days and 1 day before an AI Suite free trial ends."
-msgstr "在 AI Suite 免费试用结束前 7 天和 1 天发送。"
+msgid "One email with the notifications you chose to get daily or weekly."
+msgstr "一封邮件，汇总您选择每日或每周接收的通知。"
+
+msgid "Trial ending"
+msgstr "试用即将结束"
+
+msgid ""
+"Sent 7 days and 1 day before a free trial ends, to the people who manage it."
+msgstr "在免费试用结束前 7 天和 1 天，发送给负责管理试用的人员。"
 
 msgid "Essay assignment grade received"
 msgstr "收到论述作业成绩"
@@ -1392,6 +2393,27 @@ msgid ""
 "A learner made a submission for an essay assignment that includes a staff "
 "grading step."
 msgstr "一名学员为包含职员评分步骤的论述作业提交了作业。"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post.
+msgid "{name} replied to you on “{title}”."
+msgstr "{name} 在“{title}”中回复了您。"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post they follow.
+msgid "{name} replied on “{title}”, a post you follow."
+msgstr "{name} 回复了您关注的帖子“{title}”。"
+
+#. Translators: %(label)s is the name of one kind of notification, such as
+#. "Discussion — new post".
+msgid "Stop emails about %(label)s"
+msgstr "停止接收有关 %(label)s 的邮件"
+
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
+msgid "Your notifications: {count} new"
+msgstr "您的通知：{count} 条新通知"
 
 msgid "Platform name"
 msgstr "平台名称"
@@ -1767,23 +2789,65 @@ msgstr "客户名称"
 msgid "The plan, its AI credits and its end (a sentence)"
 msgstr "套餐、其 AI 额度及结束日期（一句话）"
 
-msgid "AI Suite — Trial ending"
-msgstr "AI Suite — 试用即将结束"
+msgid "Your trial ends on {{ ends_on }}"
+msgstr "您的试用将于 {{ ends_on }} 结束"
 
-msgid "Your AI Suite trial ends on {{ ends_on }}"
-msgstr "您的 AI Suite 试用将于 {{ ends_on }} 结束"
+msgid "Open Blend-ed"
+msgstr "打开 Blend-ed"
 
-msgid "Export your courses"
-msgstr "导出您的课程"
+msgid "Name of the organisation or company on trial"
+msgstr "试用的组织或公司名称"
 
 msgid "Date the trial ends"
 msgstr "试用结束日期"
 
-msgid "Date the trial's courses are deleted"
-msgstr "试用课程的删除日期"
+msgid "Date the trial's data is deleted from"
+msgstr "试用数据的删除起始日期"
+
+msgid "Who to contact to keep everything"
+msgstr "联系谁以保留所有内容"
 
 msgid "Sign-in URL"
 msgstr "登录 URL"
+
+msgid ""
+"Sent daily or weekly with the notifications a person chose to get that way."
+msgstr "每日或每周发送，汇总个人选择以此方式接收的通知。"
+
+msgid "Your notifications: {{ notification_count }} new"
+msgstr "您的通知：{{ notification_count }} 条新通知"
+
+msgid "Open your notifications"
+msgstr "打开您的通知"
+
+msgid "Recipient full name"
+msgstr "收件人全名"
+
+msgid "How many notifications it gathers"
+msgstr "汇总的通知数量"
+
+msgid "The notifications, grouped by kind (rendered)"
+msgstr "按类型分组的通知（已渲染）"
+
+msgid "Notifications page URL"
+msgstr "通知页面 URL"
+
+msgid "Notification settings URL"
+msgstr "通知设置 URL"
+
+msgid "Discussion notifications"
+msgstr "讨论通知"
+
+msgid ""
+"Sent for course discussion and community activity a person gets by email: "
+"replies, new posts they chose to hear of, endorsements and reports."
+msgstr "针对个人通过邮件接收的课程讨论和社区动态发送：回复、其选择关注的新帖子、认可和举报。"
+
+msgid "Open the discussion"
+msgstr "打开讨论"
+
+msgid "Discussion link"
+msgstr "讨论链接"
 
 msgid "Company account — Active"
 msgstr "公司账户 — 已启用"
@@ -2207,21 +3271,42 @@ msgid ""
 msgstr "您收到此邮件，是因为 {{ org_name }} 为 {{ email_address }} 开通了 AI Suite 空间。"
 
 msgid ""
-"The free trial for {{ tenant_name }} ends on {{ ends_on }}. After that you "
-"can't build or edit courses, and on {{ deletes_on }} its courses are "
-"deleted."
+"The free trial for {{ name }} ends on {{ ends_on }}. After that it can't be "
+"used, and from {{ deletes_on }} its courses and data are deleted."
 msgstr ""
-"{{ tenant_name }} 的免费试用将于 {{ ends_on }} 结束。之后您将无法构建或编辑课程，其课程将于 {{ deletes_on"
-" }} 删除。"
+"{{ name }} 的免费试用将于 {{ ends_on }} 结束。此后将无法使用，自 {{ deletes_on }} 起，其课程和数据将被删除。"
 
 msgid ""
-"Export the courses you want to keep before then, or contact {{ org_name }} "
-"to keep using AI Suite."
-msgstr "请在此之前导出您想保留的课程，或联系 {{ org_name }} 以继续使用 AI Suite。"
+"Export what you want to keep before then, or contact {{ contact }} to keep "
+"everything."
+msgstr "请在此之前导出您想保留的内容，或联系 {{ contact }} 以保留所有内容。"
+
+msgid "You got this email because you manage {{ name }}."
+msgstr "您收到此邮件，是因为您管理 {{ name }}。"
+
+msgid "Your notifications"
+msgstr "您的通知"
+
+msgid "Here is what happened since your last email from {{ org_name }}."
+msgstr "以下是自您上一封来自 {{ org_name }} 的邮件以来发生的情况。"
+
+#. Translators: %(link)s is a link with the words "your notification
+#. settings".
+msgid "Choose how often these emails come in %(link)s."
+msgstr "请在%(link)s中选择接收这些邮件的频率。"
+
+msgid "your notification settings"
+msgstr "您的通知设置"
 
 msgid ""
-"You got this email because you manage {{ tenant_name }}'s AI Suite space."
-msgstr "您收到此邮件，是因为您管理 {{ tenant_name }} 的 AI Suite 空间。"
+"You got this email because you chose to get these notifications daily or "
+"weekly."
+msgstr "您收到此邮件，是因为您选择每日或每周接收这些通知。"
+
+msgid ""
+"You got this email because of your discussion notification settings at {{ "
+"org_name }}."
+msgstr "您收到此邮件，是根据您在 {{ org_name }} 的讨论通知设置。"
 
 msgid ""
 "{{ org_name }} activated your account. You can have up to {{ learner_limit "
@@ -2320,6 +3405,12 @@ msgstr "恭喜！您已通过 %(title)s 并获得证书。"
 
 msgid "You got this email because of your notification settings."
 msgstr "您收到此邮件，是因为您的通知设置。"
+
+msgid "Unsubscribe from this Course's announcements"
+msgstr "取消订阅此课程的公告"
+
+msgid "Unsubscribe from these emails"
+msgstr "取消订阅这些邮件"
 
 msgid "A learner"
 msgstr "一名学员"
@@ -2453,6 +3544,116 @@ msgstr "逾期发票已结清。"
 
 msgid "The reason given:"
 msgstr "给出的原因："
+
+msgid "Announcements from %(course)s"
+msgstr "来自 %(course)s 的公告"
+
+msgid ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+msgstr ""
+"名称包含 key、secret、token、password、credential、auth、cookie 或 session 的参数应放在机密参数中。"
+
+msgid "This value is not valid for this field."
+msgstr "此值对此字段无效。"
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "无法读取已保存的机密；请重新输入。"
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr "{job} 任务使用此聊天连接的凭据，而已保存的机密无法读取：请重新输入，或为 {job} 任务提供它自己的密钥。"
+
+msgid "This job uses Blend-ed's connection; connect your own to test it."
+msgstr "此任务使用 Blend-ed 的连接；如需测试，请先连接您自己的提供商。"
+
+msgid "The API base has no host."
+msgstr "API 基础地址没有主机。"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
+msgstr "API 基础地址不能指向 Blend-ed 服务器的私有或内部地址：%(host)s 是内部名称。"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
+msgstr "API 基础地址不能指向 Blend-ed 服务器的私有或内部地址：%(host)s 不是公网地址。"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
+msgstr "API 基础地址不能指向 Blend-ed 服务器的私有或内部地址：%(host)s 无法解析为公网地址。"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
+msgstr "API 基础地址不能指向 Blend-ed 服务器的私有或内部地址：%(host)s 解析到的地址不是公网地址。"
+
+msgid "The API base is not an address."
+msgstr "API 基础地址不是有效的地址。"
+
+msgid "The API base must be an http or https address."
+msgstr "API 基础地址必须是 http 或 https 地址。"
+
+msgid "The secret parameters must be a JSON object."
+msgstr "机密参数必须是 JSON 对象。"
+
+msgid "The parameters must be a JSON object."
+msgstr "参数必须是 JSON 对象。"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+msgstr ""
+"组织不允许使用这些参数：%(names)s。此处只能设置提供商凭据和额外请求头：%(allowed)s。%(misplaced)s 应填入普通参数。"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+msgstr "组织不允许使用这些参数：%(names)s。此处只能设置提供商凭据和额外请求头：%(allowed)s。"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+msgstr "组织不允许使用这些参数：%(names)s。此处只能设置生成设置：%(allowed)s。%(misplaced)s 应填入机密参数。"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+msgstr "组织不允许使用这些参数：%(names)s。此处只能设置生成设置：%(allowed)s。"
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr "值不能引用服务器的环境或身份（os.environ/... 或 oidc/...）；请输入值本身。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"自有连接需要此提供商自己的凭据：API 密钥，或在机密参数中同时提供 aws_access_key_id 和 "
+"aws_secret_access_key。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr "自有连接需要此提供商自己的凭据：机密参数中的 vertex_credentials，内容为服务账号的 JSON 对象（不是文件路径）。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr "自有连接需要此提供商自己的凭据：您服务器的 API 基础地址（API 密钥为可选）。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr "自有连接需要此提供商自己的凭据：API 密钥。"
 
 msgid "Grades"
 msgstr "成绩"
@@ -2677,9 +3878,9 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} 已结束。请确认出勤人员。"
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "{title} 将在 {minutes} 分钟后开始"
 
@@ -2778,6 +3979,35 @@ msgstr[0] "{title} 将在 {count} 分钟后开始"
 #. time.
 msgid "Your booked date of {title} starts at {when}."
 msgstr "您预约的 {title} 日期将于 {when} 开始。"
+
+msgid "{count} open response to grade"
+msgid_plural "{count} open responses to grade"
+msgstr[0] "{count} 份开放式回答待评分"
+
+msgid "{count} offline result not entered"
+msgid_plural "{count} offline results not entered"
+msgstr[0] "{count} 项线下结果未录入"
+
+#. Translators: {id} is the learner's account number, shown when they have no
+#. name.
+msgid "Learner {id}"
+msgstr "学员 {id}"
+
+#. Translators: {names} is a comma-separated list of learner names.
+msgid "{count} learner below the passing grade: {names}"
+msgid_plural "{count} learners below the passing grade: {names}"
+msgstr[0] "{count} 名学员低于及格成绩：{names}"
+
+#. Translators: {line} is the list of learners above; {more} how many more are
+#. not named.
+msgid "{line} and {more} more"
+msgstr "{line}，另有 {more} 项"
+
+#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
+#. for a
+#. person who chose no time zone.
+msgid "Your action items for {day}"
+msgstr "您 {day} 的待办事项"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

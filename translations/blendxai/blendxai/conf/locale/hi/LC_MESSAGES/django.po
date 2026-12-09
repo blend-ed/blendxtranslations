@@ -32,11 +32,11 @@ msgstr ""
 msgid "The AI produced invalid problem content: {error}"
 msgstr "AI ने अमान्य समस्या सामग्री बनाई: {error}"
 
-msgid "Failed to generate component: {error}"
-msgstr "कंपोनेंट जनरेट करने में विफल: {error}"
+msgid "Failed to generate component. Please try again."
+msgstr "कंपोनेंट जनरेट नहीं हो सका। कृपया फिर से प्रयास करें।"
 
-msgid "Failed to generate image: {error}"
-msgstr "छवि जनरेट करने में विफल: {error}"
+msgid "Failed to generate image. Please try again."
+msgstr "छवि जनरेट नहीं हो सकी। कृपया फिर से प्रयास करें।"
 
 msgid "The AI could not generate an image. Try rephrasing your description."
 msgstr "AI छवि जनरेट नहीं कर सका। अपने विवरण को दूसरे शब्दों में लिखकर देखें।"
@@ -57,8 +57,8 @@ msgstr ""
 "इस कंपोनेंट को लिखने के लिए पाठ्यक्रम पर course.edit के अलावा आपके संगठन पर "
 "library.edit और library.publish आवश्यक हैं।"
 
-msgid "Failed to create component: {error}"
-msgstr "कंपोनेंट बनाने में विफल: {error}"
+msgid "Failed to create component. Please try again."
+msgstr "कंपोनेंट नहीं बन सका। कृपया फिर से प्रयास करें।"
 
 msgid "This course is not in your organisation."
 msgstr "यह पाठ्यक्रम आपके संगठन में नहीं है।"
@@ -76,11 +76,11 @@ msgstr ""
 "आपके संगठन ने अभी तक AI सहायक सुविधाएँ कॉन्फ़िगर नहीं की हैं। कृपया अपने "
 "व्यवस्थापक से संपर्क करें।"
 
-msgid "Failed to read course content: {error}"
-msgstr "पाठ्यक्रम सामग्री पढ़ने में विफल: {error}"
+msgid "Failed to read course content. Please try again."
+msgstr "पाठ्यक्रम की सामग्री पढ़ी नहीं जा सकी। कृपया फिर से प्रयास करें।"
 
-msgid "Failed to generate descriptions: {error}"
-msgstr "विवरण जनरेट करने में विफल: {error}"
+msgid "Failed to generate descriptions. Please try again."
+msgstr "विवरण जनरेट नहीं हो सके। कृपया फिर से प्रयास करें।"
 
 msgid "AI service not configured for this organization"
 msgstr "इस संगठन के लिए AI सेवा कॉन्फ़िगर नहीं है"
@@ -88,32 +88,32 @@ msgstr "इस संगठन के लिए AI सेवा कॉन्फ�
 msgid "Invalid request data: {error}"
 msgstr "अमान्य अनुरोध डेटा: {error}"
 
-msgid "Problem generation failed: {error}"
-msgstr "समस्या जनरेशन विफल: {error}"
+msgid "Problem generation failed. Please try again."
+msgstr "समस्या जनरेशन विफल रहा। कृपया फिर से प्रयास करें।"
 
-msgid "Problem enhancement failed: {error}"
-msgstr "समस्या सुधार विफल: {error}"
+msgid "Problem enhancement failed. Please try again."
+msgstr "समस्या में सुधार विफल रहा। कृपया फिर से प्रयास करें।"
 
-msgid "Problem validation failed: {error}"
-msgstr "समस्या सत्यापन विफल: {error}"
+msgid "Problem validation failed. Please try again."
+msgstr "समस्या का सत्यापन विफल रहा। कृपया फिर से प्रयास करें।"
 
-msgid "Text content generation failed: {error}"
-msgstr "टेक्स्ट सामग्री जनरेशन विफल: {error}"
+msgid "Text content generation failed. Please try again."
+msgstr "टेक्स्ट सामग्री जनरेशन विफल रहा। कृपया फिर से प्रयास करें।"
 
-msgid "Text content enhancement failed: {error}"
-msgstr "टेक्स्ट सामग्री सुधार विफल: {error}"
+msgid "Text content enhancement failed. Please try again."
+msgstr "टेक्स्ट सामग्री में सुधार विफल रहा। कृपया फिर से प्रयास करें।"
 
-msgid "Content analysis failed: {error}"
-msgstr "सामग्री विश्लेषण विफल: {error}"
+msgid "Content analysis failed. Please try again."
+msgstr "सामग्री विश्लेषण विफल रहा। कृपया फिर से प्रयास करें।"
 
-msgid "Assessment generation failed: {error}"
-msgstr "आकलन जनरेशन विफल: {error}"
+msgid "Assessment generation failed. Please try again."
+msgstr "आकलन जनरेशन विफल रहा। कृपया फिर से प्रयास करें।"
 
-msgid "Accessibility optimization failed: {error}"
-msgstr "सुगम्यता अनुकूलन विफल: {error}"
+msgid "Accessibility optimization failed. Please try again."
+msgstr "एक्सेसिबिलिटी ऑप्टिमाइज़ेशन विफल रहा। कृपया फिर से प्रयास करें।"
 
-msgid "Chat processing failed: {error}"
-msgstr "चैट प्रोसेसिंग विफल: {error}"
+msgid "Chat processing failed. Please try again."
+msgstr "चैट प्रोसेसिंग विफल रही। कृपया फिर से प्रयास करें।"
 
 msgid "AI features are disabled for this user"
 msgstr "इस उपयोगकर्ता के लिए AI सुविधाएँ अक्षम हैं"
@@ -127,8 +127,29 @@ msgstr "क्वेरी को वेक्टर में बदलते �
 msgid "Error occurred while getting similarity search course content"
 msgstr "पाठ्यक्रम सामग्री की समानता खोज प्राप्त करते समय त्रुटि हुई"
 
+msgid "Failed to generate the problem. Please try again."
+msgstr "समस्या जनरेट नहीं हो सकी। कृपया फिर से प्रयास करें।"
+
+msgid "Failed to create the problem. Please try again."
+msgstr "समस्या नहीं बन सकी। कृपया फिर से प्रयास करें।"
+
+msgid "Failed to update the problem. Please try again."
+msgstr "समस्या अपडेट नहीं हो सकी। कृपया फिर से प्रयास करें।"
+
 msgid "Failed to generate OLX"
 msgstr "OLX जनरेट करने में विफल"
+
+msgid "The problem could not be created. Please try again."
+msgstr "समस्या नहीं बनाई जा सकी। कृपया फिर से प्रयास करें।"
+
+msgid "Failed to generate the problems. Please try again."
+msgstr "समस्याएँ जनरेट नहीं हो सकीं। कृपया फिर से प्रयास करें।"
+
+msgid "Could not list the collections. Please try again."
+msgstr "संग्रहों की सूची नहीं मिल सकी। कृपया फिर से प्रयास करें।"
+
+msgid "Could not list the libraries. Please try again."
+msgstr "पुस्तकालयों की सूची नहीं मिल सकी। कृपया फिर से प्रयास करें।"
 
 msgid ""
 "Please describe the skill set you want to generate (at least "
@@ -140,8 +161,8 @@ msgstr ""
 msgid "Prompt is too long (max {max_prompt_length} characters)."
 msgstr "प्रॉम्प्ट बहुत लंबा है (अधिकतम {max_prompt_length} वर्ण)।"
 
-msgid "Failed to generate taxonomy: {error}"
-msgstr "टैक्सोनॉमी जनरेट करने में विफल: {error}"
+msgid "Failed to generate taxonomy. Please try again."
+msgstr "टैक्सोनॉमी जनरेट नहीं हो सकी। कृपया फिर से प्रयास करें।"
 
 msgid ""
 "Your Organization has not setup AI Assistant Features Correctly. Please "
@@ -166,8 +187,9 @@ msgstr ""
 "आपके पास पाठ्यक्रम संपादित करने की अनुमति नहीं है। कृपया अपने व्यवस्थापक से "
 "संपर्क करें।"
 
-msgid "An error occurred while processing your request: {error}"
-msgstr "आपके अनुरोध को संसाधित करते समय एक त्रुटि हुई: {error}"
+msgid "An error occurred while processing your request. Please try again."
+msgstr ""
+"आपके अनुरोध को संसाधित करते समय एक त्रुटि हुई। कृपया पुनः प्रयास करें।"
 
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
@@ -214,8 +236,8 @@ msgstr "कंपोनेंट ब्लॉक बनाने में व�
 msgid "Successfully created {component_type} component \"{component_name}\""
 msgstr "{component_type} कंपोनेंट \"{component_name}\" सफलतापूर्वक बनाया गया"
 
-msgid "Failed to create knowledge atom: {error}"
-msgstr "नॉलेज एटम बनाने में विफल: {error}"
+msgid "The component could not be created. Please try again."
+msgstr "कंपोनेंट नहीं बनाया जा सका। कृपया फिर से प्रयास करें।"
 
 msgid "Please provide a valid message."
 msgstr "कृपया एक मान्य संदेश दें।"
@@ -316,15 +338,21 @@ msgstr "आपके संगठन के लिए AI सुविधाए�
 msgid "Context ID is required"
 msgstr "संदर्भ ID आवश्यक है"
 
+msgid "Failed to generate suggestions. Please try again."
+msgstr "सुझाव जनरेट नहीं हो सके। कृपया फिर से प्रयास करें।"
+
 msgid "User cannot access course outside their organization: {org_name}"
 msgstr ""
 "उपयोगकर्ता अपने संगठन के बाहर के पाठ्यक्रम तक नहीं पहुँच सकता: {org_name}"
 
-msgid "Failed to auto-tag course: {error}"
-msgstr "पाठ्यक्रम को स्वतः टैग करने में विफल: {error}"
+msgid "Failed to auto-tag course. Please try again."
+msgstr "पाठ्यक्रम को ऑटो-टैग नहीं किया जा सका। कृपया फिर से प्रयास करें।"
 
 msgid "Task not found."
 msgstr "कार्य नहीं मिला।"
+
+msgid "The auto-tagging failed. Please try again."
+msgstr "ऑटो-टैगिंग विफल रही। कृपया फिर से प्रयास करें।"
 
 msgid "No content_tagged data provided"
 msgstr "कोई content_tagged डेटा प्रदान नहीं किया गया"
@@ -338,23 +366,23 @@ msgstr "content_tagged के प्रत्येक आइटम में ta
 msgid "No available taxonomies found for organization"
 msgstr "संगठन के लिए कोई उपलब्ध टैक्सोनॉमी नहीं मिली"
 
-msgid "Failed to get taxonomies: {error}"
-msgstr "टैक्सोनॉमी प्राप्त करने में विफल: {error}"
+msgid "Failed to get taxonomies. Please try again."
+msgstr "टैक्सोनॉमी नहीं मिल सकीं। कृपया फिर से प्रयास करें।"
 
-msgid "Failed to apply tags: {error}"
-msgstr "टैग लागू करने में विफल: {error}"
+msgid "Failed to apply tags. Please try again."
+msgstr "टैग लागू नहीं हो सके। कृपया फिर से प्रयास करें।"
 
-msgid "Failed to get course outline: {error}"
-msgstr "पाठ्यक्रम रूपरेखा प्राप्त करने में विफल: {error}"
+msgid "Failed to get course outline. Please try again."
+msgstr "पाठ्यक्रम की रूपरेखा नहीं मिल सकी। कृपया फिर से प्रयास करें।"
 
-msgid "Failed to build course content list: {error}"
-msgstr "पाठ्यक्रम सामग्री सूची बनाने में विफल: {error}"
+msgid "Failed to build course content list. Please try again."
+msgstr "पाठ्यक्रम की सामग्री सूची नहीं बन सकी। कृपया फिर से प्रयास करें।"
 
-msgid "Failed to get course hierarchy: {error}"
-msgstr "पाठ्यक्रम पदानुक्रम प्राप्त करने में विफल: {error}"
+msgid "Failed to get course hierarchy. Please try again."
+msgstr "पाठ्यक्रम का पदानुक्रम नहीं मिल सका। कृपया फिर से प्रयास करें।"
 
-msgid "Failed to remove tags: {error}"
-msgstr "टैग हटाने में विफल: {error}"
+msgid "Failed to remove tags. Please try again."
+msgstr "टैग हटाए नहीं जा सके। कृपया फिर से प्रयास करें।"
 
 msgid "Error occurred while initializing image LLM"
 msgstr "इमेज LLM को प्रारंभ करते समय त्रुटि हुई"
@@ -367,6 +395,155 @@ msgstr "इस उपयोगकर्ता के लिए AI सुवि�
 
 msgid "Error occurred while generating program image"
 msgstr "कार्यक्रम की छवि जनरेट करते समय त्रुटि हुई"
+
+msgid ""
+"%(model)s can't be used for the %(job)s job on an organisation's own "
+"connection (its calls can't be made without following redirects)."
+msgstr ""
+"%(model)s को किसी संगठन के अपने कनेक्शन पर %(job)s जॉब के लिए उपयोग नहीं "
+"किया जा सकता (इसके कॉल रीडायरेक्ट का पालन किए बिना नहीं किए जा सकते)।"
+
+msgid ""
+"%(provider)s needs %(param)s in the params (a region name) or an API base on"
+" an organisation's own connection."
+msgstr ""
+"किसी संगठन के अपने कनेक्शन पर %(provider)s को पैरामीटर में %(param)s "
+"(क्षेत्र का नाम) या API बेस चाहिए।"
+
+msgid "%(provider)s needs an API base on an organisation's own connection."
+msgstr "किसी संगठन के अपने कनेक्शन पर %(provider)s को API बेस चाहिए।"
+
+msgid "The API base is not an address."
+msgstr "API बेस कोई पता नहीं है।"
+
+msgid "The API base must be an http or https address."
+msgstr "API बेस http या https पता होना चाहिए।"
+
+msgid "The API base has no host."
+msgstr "API बेस में कोई होस्ट नहीं है।"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host is an internal name."
+msgstr ""
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: इसका होस्ट एक आंतरिक नाम है।"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host is not a public address."
+msgstr ""
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: इसका होस्ट सार्वजनिक पता नहीं है।"
+
+msgid ""
+"The API base can't be used: its host doesn't resolve to a public address."
+msgstr ""
+"API बेस का उपयोग नहीं किया जा सकता: उसका होस्ट किसी सार्वजनिक पते पर "
+"रिज़ॉल्व नहीं होता।"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: its host resolves to an address that is not public."
+msgstr ""
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: इसका होस्ट ऐसे पते से जुड़ता है जो सार्वजनिक नहीं है।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: एक API कुंजी,"
+" या सीक्रेट पैरामीटर में aws_access_key_id और aws_secret_access_key दोनों।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: सीक्रेट "
+"पैरामीटर में vertex_credentials, सेवा खाते के JSON ऑब्जेक्ट के रूप में "
+"(फ़ाइल पाथ नहीं)।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as a Google service account's "
+"key file (type service_account)."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: सीक्रेट "
+"पैरामीटर में vertex_credentials, Google सेवा खाते की कुंजी फ़ाइल (type "
+"service_account) के रूप में।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: आपके सर्वर का"
+" API बेस (API कुंजी वैकल्पिक है)।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: एक API कुंजी।"
+
+msgid "%(setting)s is not valid JSON."
+msgstr "%(setting)s मान्य JSON नहीं है।"
+
+msgid "%(setting)s must be a JSON object."
+msgstr "%(setting)s एक JSON ऑब्जेक्ट होना चाहिए।"
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "सहेजा गया सीक्रेट पढ़ा नहीं जा सकता; उसे दोबारा दर्ज करें।"
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job} जॉब इस चैट कनेक्शन के क्रेडेंशियल उपयोग करता है, और सहेजा गया सीक्रेट "
+"पढ़ा नहीं जा सकता: उसे दोबारा दर्ज करें, या {job} जॉब को अपनी कुंजी दें।"
+
+msgid ""
+"No model is set: set %(setting)s (organisation or platform) or "
+"%(deployment)s."
+msgstr ""
+"कोई मॉडल सेट नहीं है: %(setting)s (संगठन या प्लेटफ़ॉर्म) या %(deployment)s "
+"सेट करें।"
+
+msgid ""
+"The model %(model)s in %(setting)s must look like <provider>/<model>, for "
+"example azure/gpt-4.1."
+msgstr ""
+"%(setting)s में मॉडल %(model)s <provider>/<model> जैसा दिखना चाहिए, जैसे "
+"azure/gpt-4.1।"
+
+msgid ""
+"The server's AWS configuration doesn't allow an organisation's own Bedrock "
+"keys; contact Blend-ed."
+msgstr ""
+"सर्वर का AWS कॉन्फ़िगरेशन किसी संगठन की अपनी Bedrock कुंजियों की अनुमति नहीं"
+" देता; Blend-ed से संपर्क करें।"
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"कोई मान सर्वर के एनवायरनमेंट या आइडेंटिटी का संदर्भ नहीं दे सकता "
+"(os.environ/... या oidc/...); स्वयं मान दर्ज करें।"
+
+msgid ""
+"%(name)s must be a region name (letters, digits and hyphens, at most 40)."
+msgstr "%(name)s क्षेत्र का नाम होना चाहिए (अक्षर, अंक और हाइफ़न, अधिकतम 40)।"
+
+msgid "Unknown job %(job)r; use one of %(jobs)s."
+msgstr "अज्ञात जॉब %(job)r; %(jobs)s में से कोई एक उपयोग करें।"
+
+msgid "No model is set."
+msgstr "कोई मॉडल सेट नहीं है।"
+
+msgid "The %(job)s connection can't be used. %(why)s"
+msgstr "%(job)s कनेक्शन का उपयोग नहीं किया जा सकता। %(why)s"
 
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."

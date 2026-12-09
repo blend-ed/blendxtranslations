@@ -17,7 +17,6 @@ msgstr "Sei invitato a insegnare"
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
-#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "Ciao %(name)s,"
 
@@ -101,19 +100,22 @@ msgstr ""
 msgid "Choose your password"
 msgstr "Scegli la tua password"
 
-#. Translators: %(address)s is the sign-in page's web address.
 msgid ""
-"The link works for %(days)s day and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s day and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgid_plural ""
-"The link works for %(days)s days and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s days and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgstr[0] ""
-"Il link è valido per %(days)s giorno e una sola volta. Dopodiché, usa "
-"\"Password dimenticata\" nella pagina di accesso: %(address)s"
+"Il link funziona per %(days)s giorno e una sola volta. Se smette di "
+"funzionare prima che tu scelga la password, chiedi a un amministratore di "
+"%(organisation)s di inviarlo di nuovo."
 msgstr[1] ""
-"Il link è valido per %(days)s giorni e una sola volta. Dopodiché, usa "
-"\"Password dimenticata\" nella pagina di accesso: %(address)s"
+"Il link funziona per %(days)s giorni e una sola volta. Se smette di "
+"funzionare prima che tu scelga la password, chiedi a un amministratore di "
+"%(organisation)s di inviarlo di nuovo."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -239,40 +241,24 @@ msgstr ""
 "smette di funzionare."
 
 #. Translators: %(date)s is the trial's last day ("31 Dec 2026").
-msgid "Your Blend-ed trial ends on %(date)s"
-msgstr "La tua prova di Blend-ed termina il %(date)s"
+msgid "Your trial ends on %(date)s"
+msgstr "La tua prova termina il %(date)s"
 
-#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. Translators: %(name)s is the organisation's or company's name, %(date)s the
 #. trial's last day and
-#. %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. %(deletes)s the day its data is deleted ("8 Jan 2027").
 msgid ""
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
-"team and learners can't sign in, and its courses, programs and batches are "
-"deleted from %(deletes)s."
+"The trial for %(name)s ends on %(date)s. After that it can't be used, and "
+"from %(deletes)s its courses and data are deleted."
 msgstr ""
-"La prova di Blend-ed per %(organisation)s termina il %(date)s. Dopo questa "
-"data il tuo team e i tuoi studenti non potranno più accedere, e i corsi, i "
-"programmi e le edizioni dell'organizzazione verranno eliminati dal "
-"%(deletes)s."
+"La prova di %(name)s termina il %(date)s. Dopo non potrà più essere usata e "
+"dal %(deletes)s i suoi corsi e dati vengono eliminati."
 
-msgid "Contact Blend-ed to upgrade and keep everything."
-msgstr "Contatta Blend-ed per passare a un piano superiore e mantenere tutto."
+msgid "Contact %(contact)s to keep everything."
+msgstr "Contatta %(contact)s per conservare tutto."
 
-msgid "Trial ends"
-msgstr "Fine della prova"
-
-msgid "Deleted from"
-msgstr "Eliminazione dal"
-
-msgid "Contact Blend-ed"
-msgstr "Contatta Blend-ed"
-
-msgid ""
-"You got this email because you manage %(organisation)s's Blend-ed trial "
-"(%(email)s)."
-msgstr ""
-"Hai ricevuto questa email perché gestisci la prova di Blend-ed di "
-"%(organisation)s (%(email)s)."
+msgid "You got this email because you manage %(name)s."
+msgstr "Hai ricevuto questa email perché gestisci %(name)s."
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
@@ -344,16 +330,6 @@ msgstr ""
 msgid "You're on the %(plan)s plan, with %(credits)s AI credits."
 msgstr "Hai il piano %(plan)s, con %(credits)s crediti AI."
 
-msgid "Your AI Suite trial ends on %(date)s"
-msgstr "La tua prova AI Suite termina il %(date)s"
-
-msgid ""
-"The free trial for %(tenant)s ends on %(date)s. Export the courses you want "
-"to keep before %(deletes)s, when they are deleted."
-msgstr ""
-"La prova gratuita per %(tenant)s termina il %(date)s. Esporta i corsi che "
-"vuoi conservare prima del %(deletes)s, quando verranno eliminati."
-
 msgid "Pick up where you left off"
 msgstr "Riprendi da dove avevi interrotto"
 
@@ -387,47 +363,6 @@ msgstr "{who} chiede di modificare la biblioteca {library}."
 #. Translators: {library} is the library's title.
 msgid "Access request for {library}"
 msgstr "Richiesta di accesso a {library}"
-
-msgid "{count} open response to grade"
-msgid_plural "{count} open responses to grade"
-msgstr[0] "{count} risposta aperta da valutare"
-msgstr[1] "{count} risposte aperte da valutare"
-
-msgid "{count} offline result not entered"
-msgid_plural "{count} offline results not entered"
-msgstr[0] "{count} risultato offline non inserito"
-msgstr[1] "{count} risultati offline non inseriti"
-
-#. Translators: {id} is the learner's account number, shown when they have no
-#. name.
-msgid "Learner {id}"
-msgstr "Studente {id}"
-
-#. Translators: {names} is a comma-separated list of learner names.
-msgid "{count} learner below the passing grade: {names}"
-msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "{count} studente sotto la soglia di superamento: {names}"
-msgstr[1] "{count} studenti sotto la soglia di superamento: {names}"
-
-#. Translators: {line} is the list of learners above; {more} how many more are
-#. not named.
-msgid "{line} and {more} more"
-msgstr "{line} e altri {more}"
-
-#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
-#. for a
-#. person who chose no time zone.
-msgid "Your action items for {day}"
-msgstr "Le tue attività per {day}"
-
-msgid "Certificate expired"
-msgstr "Certificato scaduto"
-
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "Il tuo certificato è scaduto. Segui di nuovo il corso per rinnovarlo."
-
-msgid "Renew"
-msgstr "Rinnova"
 
 msgid "a deadline"
 msgstr "una scadenza"
@@ -494,6 +429,54 @@ msgstr "Scadenze modificate in {count} delle tue Edizioni"
 
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} ha modificato le scadenze di {course}."
+
+msgid "Certificate"
+msgstr "Certificato"
+
+msgid "Of Completion"
+msgstr "di completamento"
+
+msgid "Of attendance"
+msgstr "di partecipazione"
+
+msgid "This certificate is presented to:"
+msgstr "Questo certificato è conferito a:"
+
+msgid "This certificate is presented to"
+msgstr "Questo certificato è conferito a"
+
+msgid "This certificate is given to:"
+msgstr "Questo certificato viene rilasciato a:"
+
+msgid "For attending the session below and taking part in its activities."
+msgstr "Per aver partecipato alla sessione qui sotto e alle sue attività."
+
+msgid "Has successfully completed"
+msgstr "Ha completato con successo"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "con %(organisation)s"
+
+msgid "Date"
+msgstr "Data"
+
+#. Translators: the word on a certificate's seal.
+msgid "Verified"
+msgstr "Verificato"
+
+msgid "Certificate expired"
+msgstr "Certificato scaduto"
+
+msgid "Your certificate has expired. Take the course again to renew it."
+msgstr "Il tuo certificato è scaduto. Segui di nuovo il corso per rinnovarlo."
+
+msgid "Your certificate has expired."
+msgstr "Il tuo certificato è scaduto."
+
+msgid "Renew"
+msgstr "Rinnova"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}, hai ottenuto un certificato del programma!"
@@ -744,6 +727,1229 @@ msgstr "Non è stato possibile elaborare il pagamento di %(name)s"
 msgid "We couldn't process your subscription payment."
 msgstr "Non è stato possibile elaborare il pagamento del tuo abbonamento."
 
+msgid "The request is not valid."
+msgstr "La richiesta non è valida."
+
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr ""
+"Impossibile aprire questa pagina di risultati. Torna alla prima pagina."
+
+msgid "The time window is not valid."
+msgstr "L’intervallo di tempo non è valido."
+
+msgid "The time zone is not valid."
+msgstr "Il fuso orario non è valido."
+
+msgid "Name a course or program, or a batch, but not both."
+msgstr "Indica un corso o un programma, oppure un’edizione, ma non entrambi."
+
+msgid "The current password is not right."
+msgstr "La password attuale non è corretta."
+
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr ""
+"Questa pagina appartiene a un altro elenco, filtro od ordinamento. Torna "
+"alla prima pagina."
+
+msgid "Sign in to continue."
+msgstr "Accedi per continuare."
+
+msgid "Only learners who took this course or program can review it."
+msgstr ""
+"Solo gli studenti che hanno seguito questo corso o programma possono "
+"recensirlo."
+
+msgid "You do not have permission to do this."
+msgstr "Non hai l’autorizzazione per farlo."
+
+msgid ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+msgstr ""
+"Le iscrizioni sono gestite in Blend-ed. Iscrivi o invita gli studenti da "
+"Blend-ed."
+
+msgid "Manage this course's team in Blend-ed."
+msgstr "Gestisci il team di questo corso in Blend-ed."
+
+msgid "AI features are turned off for your account."
+msgstr "Le funzioni AI sono disattivate per il tuo account."
+
+msgid "This feature is turned off for your organisation."
+msgstr "Questa funzione è disattivata per la tua organizzazione."
+
+msgid "This site does not run batches."
+msgstr "Questo sito non gestisce edizioni."
+
+msgid ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+msgstr ""
+"Blend-ed gestisce questa funzione per la tua organizzazione. Chiedi a Blend-"
+"ed di modificarla."
+
+msgid "This account is blocked."
+msgstr "Questo account è bloccato."
+
+msgid "This booking is managed by your organisation's manager."
+msgstr ""
+"Questa prenotazione è gestita dal responsabile della tua organizzazione."
+
+msgid "Only the one who enrolled you can take you off this course."
+msgstr "Solo chi ti ha iscritto può toglierti da questo corso."
+
+msgid "Staff manage the teams in this group, so only they can change them."
+msgstr ""
+"Il personale gestisce i team di questo gruppo, quindi solo il personale può "
+"modificarli."
+
+msgid "Your trainer set this date for your batch. Contact them to change it."
+msgstr ""
+"Il tuo formatore ha fissato questa data per la tua edizione. Contattalo per "
+"modificarla."
+
+msgid "This access is read only."
+msgstr "Questo accesso è di sola lettura."
+
+msgid "Verify your email address, then try again."
+msgstr "Verifica il tuo indirizzo email, poi riprova."
+
+msgid ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+msgstr ""
+"Questo invito è destinato a un altro account. Accedi con l’indirizzo email "
+"invitato."
+
+msgid "This item is locked until an earlier one is complete."
+msgstr ""
+"Questo elemento è bloccato finché non ne viene completato uno precedente."
+
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr ""
+"L’accesso di questa azienda è bloccato. Contatta il responsabile "
+"dell’azienda o Blend-ed."
+
+msgid "This company's access is paused until its payment is settled."
+msgstr "L’accesso di questa azienda è sospeso fino al saldo del pagamento."
+
+msgid "This company's contract has ended."
+msgstr "Il contratto di questa azienda è terminato."
+
+msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
+msgstr ""
+"La tua prova è terminata. Contatta Blend-ed per continuare a usare la "
+"piattaforma."
+
+msgid "Not found."
+msgstr "Non trovato."
+
+msgid "This export has expired. Export it again."
+msgstr "Questa esportazione è scaduta. Esportala di nuovo."
+
+msgid "This unsubscribe link has expired."
+msgstr "Questo link per disiscriversi è scaduto."
+
+msgid "Your email address is already confirmed."
+msgstr "Il tuo indirizzo email è già confermato."
+
+msgid "This feature is in use, so it can't be turned off."
+msgstr "Questa funzione è in uso, quindi non può essere disattivata."
+
+msgid "This company isn't active yet."
+msgstr "Questa azienda non è ancora attiva."
+
+msgid ""
+"This tenant is already active; changing its limit or contract is a renewal."
+msgstr ""
+"Questa organizzazione cliente è già attiva; modificarne il limite o il "
+"contratto è un rinnovo."
+
+msgid "This tenant can't take new learners until it is active."
+msgstr ""
+"Questa organizzazione cliente non può accettare nuovi studenti finché non è "
+"attiva."
+
+msgid "This company has reached its learner limit."
+msgstr "Questa azienda ha raggiunto il limite di studenti."
+
+msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
+msgstr ""
+"La tua prova ha raggiunto un limite. Contatta Blend-ed per passare a un "
+"piano superiore."
+
+msgid "This trial was converted or torn down, so it can't be changed."
+msgstr ""
+"Questa prova è stata convertita o eliminata, quindi non può essere "
+"modificata."
+
+msgid "This account belongs to several organisations. Choose one to continue."
+msgstr ""
+"Questo account appartiene a più organizzazioni. Scegline una per continuare."
+
+msgid "You don't belong to this organisation."
+msgstr "Non appartieni a questa organizzazione."
+
+msgid ""
+"The new learner limit is below the active learners. Choose who keeps access."
+msgstr ""
+"Il nuovo limite di studenti è inferiore agli studenti attivi. Scegli chi "
+"mantiene l’accesso."
+
+msgid "This account already manages another tenant."
+msgstr "Questo account gestisce già un’altra organizzazione cliente."
+
+msgid "The organisation must keep at least one platform manager."
+msgstr "L’organizzazione deve avere almeno un gestore della piattaforma."
+
+msgid "The company must keep at least one manager."
+msgstr "L’azienda deve avere almeno un responsabile."
+
+msgid "You cannot widen your own access."
+msgstr "Non puoi ampliare il tuo stesso accesso."
+
+msgid "This role is still assigned. Revoke its assignments first."
+msgstr "Questo ruolo è ancora assegnato. Revoca prima le sue assegnazioni."
+
+msgid "Another role already has this name."
+msgstr "Un altro ruolo ha già questo nome."
+
+msgid "Another organisation already uses this short name."
+msgstr "Un’altra organizzazione usa già questo nome breve."
+
+msgid "Another team of this owner already has this name."
+msgstr "Un altro team dello stesso proprietario ha già questo nome."
+
+msgid "This team is archived and can't be changed."
+msgstr "Questo team è archiviato e non può essere modificato."
+
+msgid "This client's trial data was deleted; it can't be changed."
+msgstr ""
+"I dati della prova di questo cliente sono stati eliminati: il cliente non "
+"può essere modificato."
+
+msgid "Archive or move this team's sub-teams first."
+msgstr "Archivia o sposta prima i sottoteam di questo team."
+
+msgid ""
+"This competency is archived and can't take new links, staff or learners."
+msgstr ""
+"Questa competenza è archiviata e non può ricevere nuovi collegamenti, "
+"personale o studenti."
+
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
+msgstr ""
+"Scegli un altro Corso. Un Corso non può essere sia il Corso della biblioteca"
+" di una competenza sia un Corso collegato, né il Corso della biblioteca di "
+"due competenze."
+
+msgid "This competency's library Course is already set and can't change."
+msgstr ""
+"Il corso della biblioteca di questa competenza è già impostato e non può "
+"cambiare."
+
+msgid "Set this competency's library Course first."
+msgstr "Imposta prima il corso della biblioteca di questa competenza."
+
+msgid "This change would remove your own role management."
+msgstr "Questa modifica ti toglierebbe la gestione dei ruoli."
+
+msgid "This account cannot be given this role."
+msgstr "A questo account non si può assegnare questo ruolo."
+
+msgid "There are no seats left on this date."
+msgstr "Non ci sono più posti in questa data."
+
+msgid "The quote has expired. Ask for a new one."
+msgstr "Il preventivo è scaduto. Richiedine uno nuovo."
+
+msgid "This coupon can't be used here."
+msgstr "Questo coupon non può essere usato qui."
+
+msgid "This isn't on sale right now."
+msgstr "Al momento non è in vendita."
+
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr ""
+"Questa offerta non corrisponde a come viene erogato ora questo corso o "
+"programma. Torna alla sua pagina e scegli una delle offerte mostrate."
+
+msgid "Set up tax before you sell."
+msgstr "Configura le imposte prima di vendere."
+
+msgid "This order can't be paid now."
+msgstr "Questo ordine non può essere pagato ora."
+
+msgid "This invoice is void."
+msgstr "Questa fattura è annullata."
+
+msgid "This invoice has payments, so it can't be voided. Refund them instead."
+msgstr ""
+"Questa fattura ha dei pagamenti, quindi non può essere annullata. Rimborsali"
+" invece."
+
+msgid "This invoice has no billing email to send it to."
+msgstr ""
+"Questa fattura non ha un indirizzo email di fatturazione a cui inviarla."
+
+msgid "This item is already resolved."
+msgstr "Questo elemento è già stato risolto."
+
+msgid ""
+"You already have this course. Choose one of the upgrades your mode offers."
+msgstr ""
+"Hai già questo corso. Scegli uno degli upgrade offerti dalla tua modalità."
+
+msgid "Already enrolled in this course or program."
+msgstr "Iscrizione a questo corso o programma già presente."
+
+msgid "It's too late to upgrade in this Batch."
+msgstr "È troppo tardi per l’upgrade in questa edizione."
+
+msgid "Publish these sales terms before putting the offer on sale."
+msgstr ""
+"Pubblica queste condizioni di vendita prima di mettere l’offerta in vendita."
+
+msgid "This sales terms version is already published with other text."
+msgstr ""
+"Questa versione delle condizioni di vendita è già pubblicata con un altro "
+"testo."
+
+msgid "Another coupon already uses this code."
+msgstr "Un altro coupon usa già questo codice."
+
+msgid "This coupon has been used. You can only switch it off or on."
+msgstr "Questo coupon è stato usato. Puoi solo disattivarlo o attivarlo."
+
+msgid "This invitation link has expired. Ask for a new one."
+msgstr "Questo link di invito è scaduto. Richiedine uno nuovo."
+
+msgid "This invitation was withdrawn."
+msgstr "Questo invito è stato ritirato."
+
+msgid "This invitation has already been accepted."
+msgstr "Questo invito è già stato accettato."
+
+msgid "This platform has no setup guide."
+msgstr "Questa piattaforma non ha una guida di configurazione."
+
+msgid "This platform is already live."
+msgstr "Questa piattaforma è già attiva."
+
+msgid ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+msgstr ""
+"Questa organizzazione non accetta il pagamento con fattura. Paga con carta."
+
+msgid "This account is blocked. Unblock it first."
+msgstr "Questo account è bloccato. Sbloccalo prima."
+
+msgid "An account already uses this email address."
+msgstr "Esiste già un account con questo indirizzo email."
+
+msgid "This account is turned off. Turn it on first."
+msgstr "Questo account è disattivato. Attivalo prima."
+
+msgid ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+msgstr ""
+"Questa persona ha già una password. Può usare Password dimenticata per "
+"reimpostarla."
+
+msgid ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+msgstr ""
+"Solo un account creato da questa organizzazione, ancora com’era alla "
+"creazione (nessuna password scelta, non disattivato da un operatore) e che "
+"non appartiene a nessun’altra organizzazione, può ricevere qui un link per "
+"impostare la password."
+
+msgid ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+msgstr ""
+"In questa organizzazione l’accesso con email è disattivato, quindi una "
+"password non consentirebbe di accedere."
+
+msgid "Someone already has this username. Pick another."
+msgstr "Qualcuno ha già questo nome utente. Scegline un altro."
+
+msgid ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+msgstr ""
+"Il fornitore di pagamento ha rifiutato questo pagamento. Riprova più tardi o"
+" contatta l’assistenza."
+
+msgid ""
+"The payment provider didn't accept these keys. Check them and try again."
+msgstr ""
+"Il fornitore di pagamento non ha accettato queste chiavi. Controllale e "
+"riprova."
+
+msgid "There is no saved card to pay with. Add a card first."
+msgstr ""
+"Non c’è nessuna carta salvata con cui pagare. Aggiungi prima una carta."
+
+msgid "You already subscribe to this."
+msgstr "Hai già questo abbonamento."
+
+msgid "This subscription can't be cancelled now."
+msgstr "Questo abbonamento non può essere annullato ora."
+
+msgid "This is more than can still be refunded on this purchase."
+msgstr "È più di quanto si possa ancora rimborsare per questo acquisto."
+
+msgid "This purchase can't be cancelled or refunded this way."
+msgstr ""
+"Questo acquisto non può essere annullato né rimborsato in questo modo."
+
+msgid ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+msgstr ""
+"Questo acquisto non può essere rimborsato tramite il fornitore di pagamento."
+" Rimborsalo manualmente."
+
+msgid ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+msgstr ""
+"Questi posti sono assegnati a studenti. Liberali prima; liberare un posto "
+"non lo rimborsa mai."
+
+msgid "Close the batch to new enrolments before cancelling its purchases."
+msgstr ""
+"Chiudi l’edizione alle nuove iscrizioni prima di annullarne gli acquisti."
+
+msgid ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+msgstr ""
+"Questo acquisto non può essere spostato in questo modo. Lo studente mantiene"
+" il posto attuale."
+
+msgid ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+msgstr ""
+"Un acquisto può essere spostato solo su un’edizione dello stesso corso o "
+"programma. Annullalo come credito ed effettua un nuovo acquisto."
+
+msgid "A higher mode is bought as an upgrade, not moved to."
+msgstr ""
+"Una modalità superiore si acquista come upgrade, non vi si passa "
+"direttamente."
+
+msgid "This credit can't be used on this order."
+msgstr "Questo credito non può essere usato per questo ordine."
+
+msgid "This mode doesn't belong to this batch's course or program."
+msgstr ""
+"Questa modalità non appartiene al corso o al programma di questa edizione."
+
+msgid "This batch isn't published yet."
+msgstr "Questa edizione non è ancora pubblicata."
+
+msgid "Enrolment for this batch has closed."
+msgstr "Le iscrizioni a questa edizione sono chiuse."
+
+msgid "This course isn't sold to companies."
+msgstr "Questo corso non è venduto alle aziende."
+
+msgid "There are no seats left in this batch."
+msgstr "Non ci sono più posti in questa edizione."
+
+msgid "Enrolment hasn't opened yet."
+msgstr "Le iscrizioni non sono ancora aperte."
+
+msgid "Enrolment in this course has closed."
+msgstr "Le iscrizioni a questo corso sono chiuse."
+
+msgid "This course has no places left."
+msgstr "Questo corso non ha più posti."
+
+msgid "This course is by invitation only."
+msgstr "Questo corso è solo su invito."
+
+msgid "A course in this program can't take new learners now."
+msgstr ""
+"Un corso di questo programma non può accettare nuovi studenti al momento."
+
+msgid "This mode isn't published."
+msgstr "Questa modalità non è pubblicata."
+
+msgid "This tenant has no funded seats for this batch and mode."
+msgstr ""
+"Questa organizzazione cliente non ha posti finanziati per questa edizione e "
+"questa modalità."
+
+msgid "All of this tenant's seats for this batch are in use."
+msgstr ""
+"Tutti i posti di questa organizzazione cliente per questa edizione sono in "
+"uso."
+
+msgid ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+msgstr ""
+"Questo studente ha già un posto in questa edizione. Conferma per aggiungere "
+"un altro sponsor."
+
+msgid "This learner is not an active member of the tenant."
+msgstr "Questo studente non è un membro attivo dell’organizzazione cliente."
+
+msgid ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+msgstr ""
+"Questo studente ha già questo tipo di iscrizione a questo corso o programma:"
+" da questo sponsor, oppure gratuita."
+
+msgid "This import was already confirmed."
+msgstr "Questa importazione è già stata confermata."
+
+msgid "Booking for this date is closed."
+msgstr "Le prenotazioni per questa data sono chiuse."
+
+msgid "This date is not offered to this learner."
+msgstr "Questa data non è offerta a questo studente."
+
+msgid "This learner already has a booking for this session."
+msgstr "Questo studente ha già una prenotazione per questa sessione."
+
+msgid "A missed booking already used this seat. Ask staff to rebook."
+msgstr ""
+"Una prenotazione saltata ha già usato questo posto. Chiedi al personale di "
+"prenotare di nuovo."
+
+msgid "This date is no longer running."
+msgstr "Questa data non è più in corso."
+
+msgid "This batch ends before the date does, so its learners couldn't attend."
+msgstr ""
+"Questa edizione termina prima della data, quindi i suoi studenti non "
+"potrebbero partecipare."
+
+msgid ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+msgstr ""
+"Gli studenti scelgono la propria data per questa sessione, quindi non "
+"richiede una data per l’edizione."
+
+msgid "Attendance is already recorded for this booking."
+msgstr "La presenza è già registrata per questa prenotazione."
+
+msgid "This date isn't offered in that delivery channel."
+msgstr "Questa data non è offerta in quel canale di erogazione."
+
+msgid "A required session can't seat another learner."
+msgstr "Una sessione obbligatoria non può accogliere un altro studente."
+
+msgid "A required session has no date this batch can book yet."
+msgstr ""
+"Una sessione obbligatoria non ha ancora una data prenotabile da questa "
+"edizione."
+
+msgid "There is no active access to this course or program."
+msgstr "Non c’è alcun accesso attivo a questo corso o programma."
+
+msgid "Staff must confirm who now manages this booking."
+msgstr "Il personale deve confermare chi gestisce ora questa prenotazione."
+
+msgid "This course's cohorts or discussion groups are already in use."
+msgstr "Le coorti o i gruppi di discussione di questo corso sono già in uso."
+
+msgid ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+msgstr ""
+"Questo corso non ha edizioni, quindi le sue discussioni non possono essere "
+"separate per edizione. Crea prima un’edizione."
+
+msgid "You have already reviewed this."
+msgstr "Hai già lasciato una recensione."
+
+msgid "This review was hidden by staff and can't be deleted."
+msgstr ""
+"Questa recensione è stata nascosta dal personale e non può essere eliminata."
+
+msgid "This course doesn't take reviews."
+msgstr "Questo corso non accetta recensioni."
+
+msgid "Someone has answered this ticket. Close it instead."
+msgstr "Qualcuno ha già risposto a questo ticket. Chiudilo invece."
+
+msgid "This broadcast is already being sent, sent or cancelled."
+msgstr "Questa comunicazione è già in invio, inviata o annullata."
+
+msgid ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+msgstr ""
+"Questa comunicazione è già in invio, inviata o annullata, quindi non può "
+"essere modificata."
+
+msgid "Another saved template already uses this key."
+msgstr "Un altro modello salvato usa già questa chiave."
+
+msgid ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+msgstr ""
+"Un corso usa questo modello di certificato oppure sono stati emessi "
+"certificati con esso. Archivialo invece."
+
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
+msgid "Another certificate template already uses this slug."
+msgstr "Un altro modello di certificato usa già questo slug."
+
+msgid ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+msgstr ""
+"Sono stati emessi certificati con questo modello di certificato, quindi il "
+"suo design non può cambiare. Duplicalo invece."
+
+msgid "This session is archived and can't be changed."
+msgstr "Questa sessione è archiviata e non può essere modificata."
+
+msgid "This session already has dates, so its kind and parts can't change."
+msgstr ""
+"Questa sessione ha già delle date, quindi il suo tipo e le sue parti non "
+"possono cambiare."
+
+msgid "Cancel this session's upcoming dates before archiving it."
+msgstr "Annulla le prossime date di questa sessione prima di archiviarla."
+
+msgid "This session doesn't ask learners for feedback."
+msgstr "Questa sessione non chiede feedback agli studenti."
+
+msgid ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+msgstr ""
+"Questa sessione ha date, studenti, prenotazioni o altri dati, oppure è usata"
+" in un corso o programma, quindi non può essere eliminata."
+
+msgid ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+msgstr ""
+"Questo corso ha studenti, vendite, programmi, sessioni o banner che lo "
+"usano, quindi non può essere eliminato. Archivialo invece."
+
+msgid ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+msgstr ""
+"Questo programma ha studenti, vendite, edizioni, certificati o banner che lo"
+" usano, quindi non può essere eliminato. Archivialo invece."
+
+msgid "Publish this session before giving anyone access to it."
+msgstr "Pubblica questa sessione prima di darne accesso a qualcuno."
+
+msgid "Only a repeating session has repeats."
+msgstr "Solo una sessione ricorrente ha ripetizioni."
+
+msgid ""
+"This session or part already has a date. Change or cancel that one instead."
+msgstr ""
+"Questa sessione o parte ha già una data. Modifica o annulla quella invece."
+
+msgid "More learners are booked or waiting than this capacity allows."
+msgstr ""
+"Gli studenti prenotati o in attesa sono più di quanti questa capienza "
+"consenta."
+
+msgid "A meeting already ran for this date, so it can't move."
+msgstr ""
+"Per questa data si è già svolta una riunione, quindi non può essere "
+"spostata."
+
+msgid "No meeting tool connection has room on every one of these dates."
+msgstr ""
+"Nessuna connessione a uno strumento per riunioni è disponibile in tutte "
+"queste date."
+
+msgid "The chosen meeting tool connection has no room on these dates."
+msgstr ""
+"La connessione allo strumento per riunioni scelta non è disponibile in "
+"queste date."
+
+msgid "Another connection already uses this name."
+msgstr "Un’altra connessione usa già questo nome."
+
+msgid "This meeting tool has no hosts to add."
+msgstr "Questo strumento per riunioni non ha organizzatori da aggiungere."
+
+msgid "This account user is already a host of this connection."
+msgstr ""
+"Questo utente dell’account è già un organizzatore di questa connessione."
+
+msgid "You can't mark your own attendance."
+msgstr "Non puoi registrare la tua presenza."
+
+msgid "This date hasn't started yet."
+msgstr "Questa data non è ancora iniziata."
+
+msgid "Attendance for this learner is already decided. Correct it instead."
+msgstr ""
+"La presenza di questo studente è già stata stabilita. Correggila invece."
+
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
+msgid "The roster closes once the last date has ended."
+msgstr "L’elenco dei partecipanti si chiude al termine dell’ultima data."
+
+msgid "The meeting's attendance report hasn't arrived yet. Try again shortly."
+msgstr ""
+"Il report delle presenze della riunione non è ancora arrivato. Riprova tra "
+"poco."
+
+msgid "It's too late to correct this attendance."
+msgstr "È troppo tardi per correggere questa presenza."
+
+msgid ""
+"A result built on this attendance has already been used, so it can't change."
+msgstr ""
+"Un risultato basato su questa presenza è già stato utilizzato, quindi non "
+"può cambiare."
+
+msgid "Check-in for this date isn't open."
+msgstr "Il check-in per questa data non è aperto."
+
+msgid "This booking can't be signed off."
+msgstr "Questa prenotazione non può essere approvata."
+
+msgid "This attendance isn't waiting for review."
+msgstr "Questa presenza non è in attesa di revisione."
+
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
+msgid "This Idempotency-Key was used for a different request."
+msgstr "Questa Idempotency-Key è stata usata per una richiesta diversa."
+
+msgid "The same request is still being processed. Try again shortly."
+msgstr "La stessa richiesta è ancora in elaborazione. Riprova tra poco."
+
+msgid "This program is archived and can't be changed."
+msgstr "Questo programma è archiviato e non può essere modificato."
+
+msgid "The draft can't be published yet. Check it for problems."
+msgstr ""
+"La bozza non può ancora essere pubblicata. Controlla se ci sono problemi."
+
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
+msgstr ""
+"Un altro elemento si sblocca in base a un punteggio ottenuto in questo. "
+"Modifica prima la regola di sblocco di quell’elemento."
+
+msgid "Groups nest at most three levels deep. Move this one up a level."
+msgstr ""
+"I gruppi possono avere al massimo tre livelli di annidamento. Sposta questo "
+"gruppo di un livello più in alto."
+
+msgid "This session can't unlock after that item."
+msgstr "Questa sessione non può sbloccarsi dopo quell’elemento."
+
+msgid ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+msgstr ""
+"Non è possibile inserirlo qui. Dove ci sono sezioni, sottosezioni o unità, "
+"tutto ciò che si trova a quel livello va inserito in una di esse."
+
+msgid ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+msgstr ""
+"Non è possibile inserirlo qui. La struttura di questo corso prevede un altro"
+" elemento a questo livello."
+
+msgid "The entrance exam's section and its subsection stay where they are."
+msgstr ""
+"La sezione dell’esame di ammissione e la sua sottosezione restano dove sono."
+
+msgid ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+msgstr ""
+"Questo elemento si trova in una sezione, sottosezione o unità collegata a "
+"una biblioteca, il cui contenuto proviene dalla biblioteca. Modificalo nella"
+" biblioteca, oppure scollegalo prima."
+
+msgid "This platform's courses can't use that outline structure."
+msgstr ""
+"I corsi di questa piattaforma non possono usare quel tipo di struttura."
+
+msgid ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+msgstr ""
+"La struttura non è ancora compatibile con quel tipo di struttura. Sposta o "
+"elimina prima gli elementi che sono d’intralcio."
+
+msgid "Library items can't be placed in a course yet."
+msgstr ""
+"Gli elementi della biblioteca non possono ancora essere inseriti in un "
+"corso."
+
+msgid ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+msgstr ""
+"Gli studenti sono prenotati a questa sessione tramite questo corso. Annulla "
+"prima le loro prenotazioni."
+
+msgid ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+msgstr ""
+"Questo corso valuta già un tipo di sessione con un peso. Imposta prima il "
+"suo peso a 0."
+
+msgid "This course isn't self-paced, so it has no relative due dates."
+msgstr ""
+"Questo corso non è ad apprendimento autonomo, quindi non ha scadenze "
+"relative."
+
+msgid "Set up this organisation's video provider and its keys first."
+msgstr ""
+"Configura prima il fornitore video di questa organizzazione e le sue chiavi."
+
+msgid "Automatic captions aren't set up for this organisation."
+msgstr ""
+"I sottotitoli automatici non sono configurati per questa organizzazione."
+
+msgid "This video couldn't be encoded, so it can't be captioned."
+msgstr ""
+"Impossibile codificare questo video, quindi non può essere sottotitolato."
+
+msgid "This collection was already sold as a course."
+msgstr "Questa raccolta è già stata venduta come corso."
+
+msgid "Another library already uses this code."
+msgstr "Un’altra biblioteca usa già questo codice."
+
+msgid "This library is archived. Unarchive it to change it."
+msgstr ""
+"Questa biblioteca è archiviata. Ripristinala dall’archivio per modificarla."
+
+msgid "This library is not archived."
+msgstr "Questa biblioteca non è archiviata."
+
+msgid "A course uses this material. Remove it from the course first."
+msgstr "Un corso usa questo materiale. Rimuovilo prima dal corso."
+
+msgid "This material is deleted. Undo the delete to change it."
+msgstr "Questo materiale è eliminato. Annulla l’eliminazione per modificarlo."
+
+msgid "This material is not deleted."
+msgstr "Questo materiale non è eliminato."
+
+msgid "This material has no changes to publish."
+msgstr "Questo materiale non ha modifiche da pubblicare."
+
+msgid "A library needs at least one admin."
+msgstr "Una biblioteca ha bisogno di almeno un amministratore."
+
+msgid "You can already edit this library."
+msgstr "Puoi già modificare questa biblioteca."
+
+msgid "This library has no admin to ask. Ask a platform manager to add you."
+msgstr ""
+"Questa biblioteca non ha un amministratore a cui chiedere. Chiedi a un "
+"gestore della piattaforma di aggiungerti."
+
+msgid ""
+"A file is already being imported into this library. Wait for it to finish."
+msgstr ""
+"Un file è già in corso di importazione in questa biblioteca. Attendi che "
+"finisca."
+
+msgid "Materials use tags in this group."
+msgstr "I materiali usano i tag di questo gruppo."
+
+msgid "Prices are set in this currency. Contact Blend-ed to change it."
+msgstr ""
+"I prezzi sono impostati in questa valuta. Contatta Blend-ed per cambiarla."
+
+msgid "This material is not complete enough to publish."
+msgstr "Questo materiale non è abbastanza completo per essere pubblicato."
+
+msgid "Add materials to the collection first."
+msgstr "Aggiungi prima dei materiali alla raccolta."
+
+msgid "Publish every material in the collection first."
+msgstr "Pubblica prima tutti i materiali della raccolta."
+
+msgid "A course with this organisation, number and run already exists."
+msgstr "Esiste già un corso con questa organizzazione, numero e ciclo."
+
+msgid "A course can have at most four modes on sale. Archive one first."
+msgstr ""
+"Un corso può avere al massimo quattro modalità in vendita. Archiviane prima "
+"una."
+
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
+msgid "You can keep up to 500 highlights in a course. Delete one first."
+msgstr ""
+"Puoi conservare fino a 500 evidenziazioni in un corso. Eliminane prima una."
+
+msgid "A published program gives this mode. Change the program first."
+msgstr ""
+"Un programma pubblicato assegna questa modalità. Modifica prima il "
+"programma."
+
+msgid "Another mode of this course already uses this track."
+msgstr "Un’altra modalità di questo corso usa già questo percorso."
+
+msgid "A mode's track is fixed once a learner holds it."
+msgstr ""
+"Il percorso di una modalità non si può cambiare quando uno studente la "
+"possiede."
+
+msgid "Every course mode needs an Open edX track."
+msgstr "Ogni modalità del corso richiede un percorso Open edX."
+
+msgid ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+msgstr ""
+"Questo prezzo non è adatto al percorso della modalità: verified, "
+"professional e no-id-professional richiedono un prezzo di almeno 1, audit è "
+"gratuito e honor è gratuito a meno che non sia l’unica modalità del corso."
+
+msgid "Map this mode on every course and publish the program first."
+msgstr "Prima associa questa modalità in ogni corso e pubblica il programma."
+
+msgid "Another batch already uses this code."
+msgstr "Un’altra edizione usa già questo codice."
+
+msgid "This batch's code can't change any more."
+msgstr "Il codice di questa edizione non può più cambiare."
+
+msgid ""
+"This batch's dates can't change now that it has started or holds seats."
+msgstr ""
+"Le date di questa edizione non possono cambiare ora che è iniziata o ha "
+"posti assegnati."
+
+msgid "This batch needs a start and an end date."
+msgstr "Questa edizione ha bisogno di una data di inizio e di una di fine."
+
+msgid "Choose what this batch runs first."
+msgstr "Scegli prima che cosa eroga questa edizione."
+
+msgid "Only a draft batch can be published."
+msgstr "Solo un’edizione in bozza può essere pubblicata."
+
+msgid "Only a published batch can be ended."
+msgstr "Solo un’edizione pubblicata può essere terminata."
+
+msgid "Only a draft that nothing refers to can be deleted."
+msgstr "Solo una bozza a cui nulla fa riferimento può essere eliminata."
+
+msgid "This batch's target can't change once it holds seats."
+msgstr ""
+"Il corso o programma di questa edizione non può cambiare quando ha posti "
+"assegnati."
+
+msgid ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+msgstr ""
+"Questa edizione è in vendita oppure ha date di sessione offerte. Interrompi "
+"la vendita e ritira quelle offerte prima di spostarla su un altro corso o "
+"programma."
+
+msgid "This course or program isn't published."
+msgstr "Questo corso o programma non è pubblicato."
+
+msgid "The limit can't be below the seats already taken."
+msgstr "Il limite non può essere inferiore ai posti già occupati."
+
+msgid ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+msgstr ""
+"Questo esame è stato reso disponibile agli studenti come esame "
+"supervisionato, quindi il suo tipo è bloccato."
+
+msgid "There is nothing to paste. Copy an item first."
+msgstr "Non c’è niente da incollare. Copia prima un elemento."
+
+msgid "Pacing can't be changed after the Course is published."
+msgstr "Il ritmo non può essere modificato dopo la pubblicazione del corso."
+
+msgid ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"Questo corso ha edizioni aperte, quindi non può essere impostato per essere "
+"erogato una sola volta. Chiudile prima."
+
+msgid "A section can only wait on graded work in an earlier section."
+msgstr ""
+"Una sezione può dipendere solo da lavori valutati di una sezione precedente."
+
+msgid "This step needs other steps done first."
+msgstr "Questo passaggio richiede che prima siano completati altri passaggi."
+
+msgid "Finish the checklist's required steps before publishing."
+msgstr "Completa i passaggi obbligatori della checklist prima di pubblicare."
+
+msgid "This course is set to run once, so it can't have another batch."
+msgstr ""
+"Questo corso è impostato per essere erogato una sola volta, quindi non può "
+"avere un’altra edizione."
+
+msgid "This team is full."
+msgstr "Questo team è al completo."
+
+msgid "You're already on a team in this group. Leave it first."
+msgstr "Fai già parte di un team di questo gruppo. Lascialo prima."
+
+msgid "You aren't on this team."
+msgstr "Non fai parte di questo team."
+
+msgid "Your dates are set by your batch or course, so they can't be shifted."
+msgstr ""
+"Le tue date sono stabilite dalla tua edizione o dal tuo corso, quindi non "
+"possono essere spostate."
+
+msgid ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"Questo corso è in vendita singolarmente. Termina quella vendita prima di "
+"erogarlo in edizioni."
+
+msgid ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+msgstr ""
+"Questo corso o programma è erogato in edizioni, quindi si vende per "
+"edizione, non singolarmente."
+
+msgid ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"Questo programma ha edizioni aperte, quindi non può essere impostato per "
+"essere erogato una sola volta. Chiudile prima."
+
+msgid "This program is set to run once, so it can't have another batch."
+msgstr ""
+"Questo programma è impostato per essere erogato una sola volta, quindi non "
+"può avere un’altra edizione."
+
+msgid "This runs in batches: each batch has its own enrollment window."
+msgstr ""
+"Questo viene erogato in edizioni: ogni edizione ha il proprio periodo di "
+"iscrizione."
+
+msgid ""
+"This program has been published, so it can't switch back to running once."
+msgstr ""
+"Questo programma è stato pubblicato, quindi non può tornare a essere erogato"
+" una sola volta."
+
+msgid ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+msgstr ""
+"Un’edizione in bozza ha già studenti, sessioni o inviti, quindi non può "
+"essere impostata per essere erogata una sola volta. Elimina prima "
+"quell’edizione."
+
+msgid ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+msgstr ""
+"Questo programma non accetta studenti su invito. Attiva prima Iscrivi "
+"tramite invito."
+
+msgid ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"Questo programma è in vendita singolarmente. Termina quella vendita prima di"
+" erogarlo in edizioni."
+
+msgid "This course is already being imported. Wait for that import to finish."
+msgstr ""
+"Questo corso è già in corso di importazione. Attendi che l’importazione "
+"finisca."
+
+msgid "This response already has a grade."
+msgstr "Questa risposta ha già un voto."
+
+msgid "This assessment hasn't opened yet."
+msgstr "Questa valutazione non è ancora aperta."
+
+msgid "This quiz takes no more answers: its tries are used or it has closed."
+msgstr ""
+"Questo quiz non accetta altre risposte: i tentativi sono esauriti oppure è "
+"chiuso."
+
+msgid "This poll takes no more answers: you have answered it."
+msgstr "Questo sondaggio non accetta altre risposte: hai già risposto."
+
+msgid "Open edX refused this answer."
+msgstr "Open edX ha rifiutato questa risposta."
+
+msgid "This is a timed or proctored exam: start it before answering."
+msgstr ""
+"Questo è un esame a tempo o supervisionato: avvialo prima di rispondere."
+
+msgid "Agree to the honor code before answering this quiz."
+msgstr "Accetta il codice d’onore prima di rispondere a questo quiz."
+
+msgid "This review isn't open for you now."
+msgstr "Questa revisione non è disponibile per te al momento."
+
+msgid ""
+"This answer can no longer change: it is handed in, or past its due date."
+msgstr ""
+"Questa risposta non può più cambiare: è stata consegnata o la scadenza è "
+"passata."
+
+msgid "This course has no discussions."
+msgstr "Questo corso non ha discussioni."
+
+msgid "Scheduled reports already go to 50 people. Remove someone first."
+msgstr ""
+"I report pianificati vengono già inviati a 50 persone. Rimuovi prima "
+"qualcuno."
+
+msgid "This discussion is closed to new replies."
+msgstr "Questa discussione è chiusa a nuove risposte."
+
+msgid "Posting is closed in this course's discussions for now."
+msgstr "Per ora non è possibile pubblicare nelle discussioni di questo corso."
+
+msgid "This certificate is already revoked."
+msgstr "Questo certificato è già stato revocato."
+
+msgid "This person is already on the course team."
+msgstr "Questa persona fa già parte del team del corso."
+
+msgid "The Course already offers this language."
+msgstr "Il corso offre già questa lingua."
+
+msgid "This announcement is already being sent or has been sent."
+msgstr "Questo annuncio è già in invio o è già stato inviato."
+
+msgid ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+msgstr ""
+"Solo il personale può fare da mentore a un gruppo di studenti. Assegna prima"
+" un ruolo del personale a questa persona."
+
+msgid "This Session isn't set up to be evaluated."
+msgstr "Questa sessione non è impostata per essere valutata."
+
+msgid "This weekly review is finished and can't be changed."
+msgstr "Questa revisione settimanale è conclusa e non può essere modificata."
+
+msgid ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+msgstr ""
+"Solo le persone con il ruolo Docente possono condurre una data. Assegna loro"
+" prima il ruolo nella pagina Team."
+
+msgid "This learner hasn't finished the courses this course requires first."
+msgstr ""
+"Questo studente non ha terminato i corsi propedeutici richiesti da questo "
+"corso."
+
+msgid "This account's skill passport can't be made public."
+msgstr ""
+"Il passaporto delle competenze di questo account non può essere reso "
+"pubblico."
+
+msgid ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+msgstr ""
+"I crediti AI della tua organizzazione sono esauriti. Chiedine altri al tuo "
+"amministratore."
+
+msgid "There aren't that many AI credits left to give."
+msgstr "Non restano tanti crediti AI da assegnare."
+
+msgid ""
+"This learner's mode comes with their company seat. The company changes it."
+msgstr ""
+"La modalità di questo studente è inclusa nel suo posto aziendale. È "
+"l’azienda a modificarla."
+
+msgid "This seat can't be moved. A company's seat is moved by that company."
+msgstr ""
+"Questo posto non può essere spostato. Il posto di un’azienda viene spostato "
+"da quell’azienda."
+
+msgid "This learner has finished, so their seat stays in this batch."
+msgstr ""
+"Questo studente ha terminato, quindi il suo posto resta in questa edizione."
+
+msgid "Another sponsor also pays for this seat, so it can't be moved."
+msgstr ""
+"Anche un altro sponsor paga questo posto, quindi non può essere spostato."
+
+msgid "A deadline can't be later than the learner's access end."
+msgstr ""
+"Una scadenza non può essere successiva alla fine dell’accesso dello "
+"studente."
+
+msgid "This has no due date in the course, so there's nothing to move."
+msgstr ""
+"Questo elemento non ha una scadenza nel corso, quindi non c’è nulla da "
+"spostare."
+
+msgid ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+msgstr ""
+"Scegli una data successiva alla scadenza del corso. Open edX sposta le "
+"scadenze solo in avanti."
+
+msgid "This recording didn't fail, so there's nothing to try again."
+msgstr ""
+"Questa registrazione non è fallita, quindi non c’è nulla da riprovare."
+
+msgid "This changed since you loaded it. Reload and try again."
+msgstr ""
+"Questo elemento è cambiato dopo che lo hai caricato. Ricarica e riprova."
+
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
+msgid "Send the required Idempotency-Key or If-Match header."
+msgstr "Invia l’intestazione obbligatoria Idempotency-Key o If-Match."
+
+msgid "Too many requests. Try again later."
+msgstr "Troppe richieste. Riprova più tardi."
+
+msgid "This service is not available right now."
+msgstr "Questo servizio non è disponibile al momento."
+
 #. Translators: shown after a time written in UTC because the person chose no
 #. time zone; {url} is the link
 #. to their Settings page.
@@ -788,6 +1994,20 @@ msgstr ""
 
 msgid "You do not have access to this course."
 msgstr "Non hai accesso a questo corso."
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> ha commentato la risposta di qualcuno al "
+"tuo post <strong>{post_title}</strong></p>"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> ha commentato la risposta di qualcuno in "
+"un post che segui <strong>{post_title}</strong></p>"
 
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
@@ -846,9 +2066,6 @@ msgstr "Data di rilascio: %(date)s"
 
 msgid "Programme"
 msgstr "Programma"
-
-msgid "Verified"
-msgstr "Verificato"
 
 #. Translators: follows the learner's name, which the certificate shows on its
 #. own line above; the sentence's subject is that name.
@@ -1262,12 +2479,6 @@ msgstr "Aggiornamento del corso"
 msgid "A course update was published from Studio."
 msgstr "È stato pubblicato un aggiornamento del corso da Studio."
 
-msgid "Audit access expiring soon"
-msgstr "Accesso da uditore in scadenza"
-
-msgid "An audit learner's access to a course is about to end."
-msgstr "L'accesso di uno studente uditore a un corso sta per scadere."
-
 msgid "You're added to a session"
 msgstr "Vieni aggiunto a una sessione"
 
@@ -1506,6 +2717,18 @@ msgstr ""
 "Qualcun altro sposta una scadenza in un'Edizione che gestisci: la proroga di"
 " uno studente o le scadenze di un Corso."
 
+msgid "Community — reply to you"
+msgstr "Community — risposta per te"
+
+msgid "Someone replied to your post or your reply in the community."
+msgstr "Qualcuno ha risposto al tuo post o alla tua risposta nella community."
+
+msgid "Community — reply on a post you follow"
+msgstr "Community — risposta a un post che segui"
+
+msgid "Someone replied on a community post you follow."
+msgstr "Qualcuno ha risposto a un post della community che segui."
+
 msgid "Library access requested"
 msgstr "Accesso alla biblioteca richiesto"
 
@@ -1554,13 +2777,22 @@ msgstr ""
 "Inviata quando Blend-ed apre uno spazio AI Suite per un cliente, per "
 "configurare l’account che lo gestisce."
 
-msgid "AI Suite trial ending"
-msgstr "Fine della prova AI Suite"
+msgid "Notification digest"
+msgstr "Riepilogo delle notifiche"
 
-msgid "Sent 7 days and 1 day before an AI Suite free trial ends."
+msgid "One email with the notifications you chose to get daily or weekly."
 msgstr ""
-"Inviata 7 giorni e 1 giorno prima della fine di una prova gratuita di AI "
-"Suite."
+"Un’email con le notifiche che hai scelto di ricevere ogni giorno o ogni "
+"settimana."
+
+msgid "Trial ending"
+msgstr "Prova in scadenza"
+
+msgid ""
+"Sent 7 days and 1 day before a free trial ends, to the people who manage it."
+msgstr ""
+"Inviata 7 giorni e 1 giorno prima della fine di una prova gratuita, alle "
+"persone che la gestiscono."
 
 msgid "Essay assignment grade received"
 msgstr "Voto ricevuto per l’elaborato scritto"
@@ -1588,6 +2820,27 @@ msgid ""
 msgstr ""
 "Uno studente ha effettuato una consegna per un elaborato scritto che include"
 " una fase di valutazione da parte del personale."
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post.
+msgid "{name} replied to you on “{title}”."
+msgstr "{name} ti ha risposto in “{title}”."
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post they follow.
+msgid "{name} replied on “{title}”, a post you follow."
+msgstr "{name} ha risposto a “{title}”, un post che segui."
+
+#. Translators: %(label)s is the name of one kind of notification, such as
+#. "Discussion — new post".
+msgid "Stop emails about %(label)s"
+msgstr "Smetti di ricevere email su %(label)s"
+
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
+msgid "Your notifications: {count} new"
+msgstr "Le tue notifiche nuove: {count}"
 
 msgid "Platform name"
 msgstr "Nome della piattaforma"
@@ -1987,23 +3240,70 @@ msgstr "Nome del cliente"
 msgid "The plan, its AI credits and its end (a sentence)"
 msgstr "Il piano, i suoi crediti AI e la sua scadenza (una frase)"
 
-msgid "AI Suite — Trial ending"
-msgstr "AI Suite — Fine della prova"
+msgid "Your trial ends on {{ ends_on }}"
+msgstr "La tua prova termina il {{ ends_on }}"
 
-msgid "Your AI Suite trial ends on {{ ends_on }}"
-msgstr "La tua prova AI Suite termina il {{ ends_on }}"
+msgid "Open Blend-ed"
+msgstr "Apri Blend-ed"
 
-msgid "Export your courses"
-msgstr "Esporta i tuoi corsi"
+msgid "Name of the organisation or company on trial"
+msgstr "Nome dell’organizzazione o azienda in prova"
 
 msgid "Date the trial ends"
 msgstr "Data di fine della prova"
 
-msgid "Date the trial's courses are deleted"
-msgstr "Data di eliminazione dei corsi della prova"
+msgid "Date the trial's data is deleted from"
+msgstr "Data da cui i dati della prova vengono eliminati"
+
+msgid "Who to contact to keep everything"
+msgstr "Chi contattare per conservare tutto"
 
 msgid "Sign-in URL"
 msgstr "URL di accesso"
+
+msgid ""
+"Sent daily or weekly with the notifications a person chose to get that way."
+msgstr ""
+"Inviata ogni giorno o ogni settimana con le notifiche che una persona ha "
+"scelto di ricevere in questo modo."
+
+msgid "Your notifications: {{ notification_count }} new"
+msgstr "Le tue notifiche: {{ notification_count }} nuove"
+
+msgid "Open your notifications"
+msgstr "Apri le tue notifiche"
+
+msgid "Recipient full name"
+msgstr "Nome completo del destinatario"
+
+msgid "How many notifications it gathers"
+msgstr "Quante notifiche raccoglie"
+
+msgid "The notifications, grouped by kind (rendered)"
+msgstr "Le notifiche, raggruppate per tipo (generato)"
+
+msgid "Notifications page URL"
+msgstr "URL della pagina delle notifiche"
+
+msgid "Notification settings URL"
+msgstr "URL delle impostazioni di notifica"
+
+msgid "Discussion notifications"
+msgstr "Notifiche delle discussioni"
+
+msgid ""
+"Sent for course discussion and community activity a person gets by email: "
+"replies, new posts they chose to hear of, endorsements and reports."
+msgstr ""
+"Inviata per le discussioni dei corsi e l’attività della community che una "
+"persona riceve via email: risposte, nuovi post di cui ha scelto di essere "
+"informata, approvazioni e segnalazioni."
+
+msgid "Open the discussion"
+msgstr "Apri la discussione"
+
+msgid "Discussion link"
+msgstr "Link alla discussione"
 
 msgid "Company account — Active"
 msgstr "Account aziendale — Attivo"
@@ -2509,26 +3809,49 @@ msgstr ""
 "Suite per {{ email_address }}."
 
 msgid ""
-"The free trial for {{ tenant_name }} ends on {{ ends_on }}. After that you "
-"can't build or edit courses, and on {{ deletes_on }} its courses are "
-"deleted."
+"The free trial for {{ name }} ends on {{ ends_on }}. After that it can't be "
+"used, and from {{ deletes_on }} its courses and data are deleted."
 msgstr ""
-"La prova gratuita per {{ tenant_name }} termina il {{ ends_on }}. Dopo tale "
-"data non potrai creare né modificare corsi, e il {{ deletes_on }} i suoi "
-"corsi verranno eliminati."
+"La prova gratuita di {{ name }} termina il {{ ends_on }}. Dopo non potrà più"
+" essere usata e dal {{ deletes_on }} i suoi corsi e dati vengono eliminati."
 
 msgid ""
-"Export the courses you want to keep before then, or contact {{ org_name }} "
-"to keep using AI Suite."
+"Export what you want to keep before then, or contact {{ contact }} to keep "
+"everything."
 msgstr ""
-"Esporta i corsi che vuoi conservare prima di allora, oppure contatta {{ "
-"org_name }} per continuare a usare AI Suite."
+"Esporta ciò che vuoi conservare prima di quella data, oppure contatta {{ "
+"contact }} per conservare tutto."
+
+msgid "You got this email because you manage {{ name }}."
+msgstr "Hai ricevuto questa email perché gestisci {{ name }}."
+
+msgid "Your notifications"
+msgstr "Le tue notifiche"
+
+msgid "Here is what happened since your last email from {{ org_name }}."
+msgstr "Ecco cosa è successo dalla tua ultima email di {{ org_name }}."
+
+#. Translators: %(link)s is a link with the words "your notification
+#. settings".
+msgid "Choose how often these emails come in %(link)s."
+msgstr "Scegli con quale frequenza ricevere queste email qui: %(link)s."
+
+msgid "your notification settings"
+msgstr "le tue impostazioni di notifica"
 
 msgid ""
-"You got this email because you manage {{ tenant_name }}'s AI Suite space."
+"You got this email because you chose to get these notifications daily or "
+"weekly."
 msgstr ""
-"Hai ricevuto questa email perché gestisci lo spazio AI Suite di {{ "
-"tenant_name }}."
+"Hai ricevuto questa email perché hai scelto di ricevere queste notifiche "
+"ogni giorno o ogni settimana."
+
+msgid ""
+"You got this email because of your discussion notification settings at {{ "
+"org_name }}."
+msgstr ""
+"Hai ricevuto questa email a causa delle tue impostazioni di notifica delle "
+"discussioni su {{ org_name }}."
 
 msgid ""
 "{{ org_name }} activated your account. You can have up to {{ learner_limit "
@@ -2644,6 +3967,12 @@ msgstr ""
 
 msgid "You got this email because of your notification settings."
 msgstr "Hai ricevuto questa email in base alle tue impostazioni di notifica."
+
+msgid "Unsubscribe from this Course's announcements"
+msgstr "Disiscriviti dagli annunci di questo Corso"
+
+msgid "Unsubscribe from these emails"
+msgstr "Disiscriviti da queste email"
 
 msgid "A learner"
 msgstr "Uno studente"
@@ -2798,6 +4127,150 @@ msgstr "La fattura scaduta è stata saldata."
 
 msgid "The reason given:"
 msgstr "Il motivo indicato:"
+
+msgid "Announcements from %(course)s"
+msgstr "Annunci da %(course)s"
+
+msgid ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+msgstr ""
+"Un parametro il cui nome contiene key, secret, token, password, credential, "
+"auth, cookie o session va nei parametri segreti."
+
+msgid "This value is not valid for this field."
+msgstr "Questo valore non è valido per questo campo."
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "Il segreto salvato non può essere letto; inseriscilo di nuovo."
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"La funzione {job} usa le credenziali di questa connessione della chat e il "
+"segreto salvato non può essere letto: inseriscilo di nuovo, oppure assegna "
+"alla funzione {job} una chiave propria."
+
+msgid "This job uses Blend-ed's connection; connect your own to test it."
+msgstr ""
+"Questa funzione usa la connessione di Blend-ed; collega la tua per "
+"verificarla."
+
+msgid "The API base has no host."
+msgstr "L’URL di base non ha un host."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
+msgstr ""
+"L’URL di base non può puntare a un indirizzo privato o interno dei server di"
+" Blend-ed: %(host)s è un nome interno."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
+msgstr ""
+"L’URL di base non può puntare a un indirizzo privato o interno dei server di"
+" Blend-ed: %(host)s non è un indirizzo pubblico."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
+msgstr ""
+"L’URL di base non può puntare a un indirizzo privato o interno dei server di"
+" Blend-ed: %(host)s non viene risolto in un indirizzo pubblico."
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
+msgstr ""
+"L’URL di base non può puntare a un indirizzo privato o interno dei server di"
+" Blend-ed: %(host)s viene risolto in un indirizzo non pubblico."
+
+msgid "The API base is not an address."
+msgstr "L’URL di base non è un indirizzo."
+
+msgid "The API base must be an http or https address."
+msgstr "L’URL di base deve essere un indirizzo http o https."
+
+msgid "The secret parameters must be a JSON object."
+msgstr "I parametri segreti devono essere un oggetto JSON."
+
+msgid "The parameters must be a JSON object."
+msgstr "I parametri devono essere un oggetto JSON."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+msgstr ""
+"Questi parametri non sono consentiti per un’organizzazione: %(names)s. Qui "
+"si possono impostare solo le credenziali del fornitore e le intestazioni "
+"extra: %(allowed)s. %(misplaced)s va nei parametri semplici."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+msgstr ""
+"Questi parametri non sono consentiti per un’organizzazione: %(names)s. Qui "
+"si possono impostare solo le credenziali del fornitore e le intestazioni "
+"extra: %(allowed)s."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+msgstr ""
+"Questi parametri non sono consentiti per un’organizzazione: %(names)s. Qui "
+"si possono impostare solo le impostazioni di generazione: %(allowed)s. "
+"%(misplaced)s va nei parametri segreti."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+msgstr ""
+"Questi parametri non sono consentiti per un’organizzazione: %(names)s. Qui "
+"si possono impostare solo le impostazioni di generazione: %(allowed)s."
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"Un valore non può fare riferimento all’ambiente o all’identità del server "
+"(os.environ/... o oidc/...); inserisci il valore vero e proprio."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"Una connessione propria richiede credenziali proprie per questo fornitore: "
+"una chiave API, oppure sia aws_access_key_id sia aws_secret_access_key nei "
+"parametri segreti."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"Una connessione propria richiede credenziali proprie per questo fornitore: "
+"vertex_credentials nei parametri segreti, come oggetto JSON dell’account di "
+"servizio (non un percorso di file)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"Una connessione propria richiede credenziali proprie per questo fornitore: "
+"l’URL di base del tuo server (la chiave API è facoltativa)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"Una connessione propria richiede credenziali proprie per questo fornitore: "
+"una chiave API."
 
 msgid "Grades"
 msgstr "Voti"
@@ -3035,11 +4508,11 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} è terminata. Conferma chi ha partecipato."
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
-msgstr[0] "{title} inizia tra {minutes} minuti"
+msgstr[0] "{title} inizia tra {minutes} minuto"
 msgstr[1] "{title} inizia tra {minutes} minuti"
 
 #. Translators: {title} is the session's name; {when} its start date and time.
@@ -3144,6 +4617,38 @@ msgstr[1] "{title} inizia tra {count} minuti"
 #. time.
 msgid "Your booked date of {title} starts at {when}."
 msgstr "La data che hai prenotato per {title} inizia il {when}."
+
+msgid "{count} open response to grade"
+msgid_plural "{count} open responses to grade"
+msgstr[0] "{count} risposta aperta da valutare"
+msgstr[1] "{count} risposte aperte da valutare"
+
+msgid "{count} offline result not entered"
+msgid_plural "{count} offline results not entered"
+msgstr[0] "{count} risultato offline non inserito"
+msgstr[1] "{count} risultati offline non inseriti"
+
+#. Translators: {id} is the learner's account number, shown when they have no
+#. name.
+msgid "Learner {id}"
+msgstr "Studente {id}"
+
+#. Translators: {names} is a comma-separated list of learner names.
+msgid "{count} learner below the passing grade: {names}"
+msgid_plural "{count} learners below the passing grade: {names}"
+msgstr[0] "{count} studente sotto la soglia di superamento: {names}"
+msgstr[1] "{count} studenti sotto la soglia di superamento: {names}"
+
+#. Translators: {line} is the list of learners above; {more} how many more are
+#. not named.
+msgid "{line} and {more} more"
+msgstr "{line} e altri {more}"
+
+#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
+#. for a
+#. person who chose no time zone.
+msgid "Your action items for {day}"
+msgstr "Le tue attività per {day}"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

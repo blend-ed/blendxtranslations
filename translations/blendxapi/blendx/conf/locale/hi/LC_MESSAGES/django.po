@@ -17,7 +17,6 @@ msgstr "आपको पढ़ाने के लिए आमंत्रि�
 
 #. Translators: %(name)s is the invitee's first name; "Hi there," is the
 #. greeting without one.
-#. Translators: %(name)s is the person's first name.
 msgid "Hi %(name)s,"
 msgstr "नमस्ते %(name)s,"
 
@@ -101,19 +100,22 @@ msgstr ""
 msgid "Choose your password"
 msgstr "अपना पासवर्ड चुनें"
 
-#. Translators: %(address)s is the sign-in page's web address.
 msgid ""
-"The link works for %(days)s day and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s day and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgid_plural ""
-"The link works for %(days)s days and only once. After that, use \"Forgot "
-"password\" on the sign-in page: %(address)s"
+"The link works for %(days)s days and only once. If it stops working before "
+"you choose your password, ask an admin at %(organisation)s to send the link "
+"again."
 msgstr[0] ""
-"यह लिंक %(days)s दिन के लिए और केवल एक बार काम करता है। उसके बाद, साइन-इन "
-"पेज पर \"पासवर्ड भूल गए\" का उपयोग करें: %(address)s"
+"यह लिंक %(days)s दिन तक और केवल एक बार काम करता है। यदि पासवर्ड चुनने से "
+"पहले यह काम करना बंद कर दे, तो %(organisation)s के किसी व्यवस्थापक से लिंक "
+"दोबारा भेजने को कहें।"
 msgstr[1] ""
-"यह लिंक %(days)s दिनों के लिए और केवल एक बार काम करता है। उसके बाद, साइन-इन "
-"पेज पर \"पासवर्ड भूल गए\" का उपयोग करें: %(address)s"
+"यह लिंक %(days)s दिन तक और केवल एक बार काम करता है। यदि पासवर्ड चुनने से "
+"पहले यह काम करना बंद कर दे, तो %(organisation)s के किसी व्यवस्थापक से लिंक "
+"दोबारा भेजने को कहें।"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -237,39 +239,24 @@ msgstr ""
 "करना बंद कर देगा।"
 
 #. Translators: %(date)s is the trial's last day ("31 Dec 2026").
-msgid "Your Blend-ed trial ends on %(date)s"
-msgstr "आपका Blend-ed परीक्षण %(date)s को समाप्त होता है"
+msgid "Your trial ends on %(date)s"
+msgstr "आपका परीक्षण %(date)s को समाप्त हो रहा है"
 
-#. Translators: %(organisation)s is the organisation's name, %(date)s the
+#. Translators: %(name)s is the organisation's or company's name, %(date)s the
 #. trial's last day and
-#. %(deletes)s the day its data is deleted ("7 Jan 2027").
+#. %(deletes)s the day its data is deleted ("8 Jan 2027").
 msgid ""
-"The Blend-ed trial for %(organisation)s ends on %(date)s. After that your "
-"team and learners can't sign in, and its courses, programs and batches are "
-"deleted from %(deletes)s."
+"The trial for %(name)s ends on %(date)s. After that it can't be used, and "
+"from %(deletes)s its courses and data are deleted."
 msgstr ""
-"%(organisation)s के लिए Blend-ed परीक्षण %(date)s को समाप्त होता है। उसके "
-"बाद आपकी टीम और शिक्षार्थी साइन इन नहीं कर सकते, और इसके पाठ्यक्रम, "
-"कार्यक्रम और बैच %(deletes)s से हटा दिए जाएँगे।"
+"%(name)s का परीक्षण %(date)s को समाप्त हो रहा है। उसके बाद इसका उपयोग नहीं "
+"किया जा सकेगा, और %(deletes)s से इसके पाठ्यक्रम और डेटा हटा दिए जाएँगे।"
 
-msgid "Contact Blend-ed to upgrade and keep everything."
-msgstr "अपग्रेड करने और सब कुछ बनाए रखने के लिए Blend-ed से संपर्क करें।"
+msgid "Contact %(contact)s to keep everything."
+msgstr "सब कुछ बनाए रखने के लिए %(contact)s से संपर्क करें।"
 
-msgid "Trial ends"
-msgstr "परीक्षण समाप्ति"
-
-msgid "Deleted from"
-msgstr "इस तारीख से हटाया जाएगा"
-
-msgid "Contact Blend-ed"
-msgstr "Blend-ed से संपर्क करें"
-
-msgid ""
-"You got this email because you manage %(organisation)s's Blend-ed trial "
-"(%(email)s)."
-msgstr ""
-"आपको यह ईमेल इसलिए मिला क्योंकि आप %(organisation)s का Blend-ed परीक्षण "
-"(%(email)s) प्रबंधित करते हैं।"
+msgid "You got this email because you manage %(name)s."
+msgstr "आपको यह ईमेल इसलिए मिला है क्योंकि आप %(name)s का प्रबंधन करते हैं।"
 
 #. Translators: {date} is the day the link stops working ("19 November 2026
 #. UTC": the address has no account to
@@ -338,17 +325,6 @@ msgstr ""
 msgid "You're on the %(plan)s plan, with %(credits)s AI credits."
 msgstr "आप %(plan)s प्लान पर हैं, जिसमें %(credits)s AI क्रेडिट हैं।"
 
-msgid "Your AI Suite trial ends on %(date)s"
-msgstr "आपका AI Suite परीक्षण %(date)s को समाप्त होगा"
-
-msgid ""
-"The free trial for %(tenant)s ends on %(date)s. Export the courses you want "
-"to keep before %(deletes)s, when they are deleted."
-msgstr ""
-"%(tenant)s का निःशुल्क परीक्षण %(date)s को समाप्त होगा। जिन पाठ्यक्रमों को "
-"आप रखना चाहते हैं, उन्हें %(deletes)s से पहले एक्सपोर्ट करें, उस दिन वे हटा "
-"दिए जाएँगे।"
-
 msgid "Pick up where you left off"
 msgstr "जहाँ छोड़ा था वहीं से जारी रखें"
 
@@ -383,49 +359,6 @@ msgstr "{who} पुस्तकालय {library} को संपादित
 #. Translators: {library} is the library's title.
 msgid "Access request for {library}"
 msgstr "{library} के लिए पहुँच अनुरोध"
-
-msgid "{count} open response to grade"
-msgid_plural "{count} open responses to grade"
-msgstr[0] "ग्रेड करने के लिए {count} खुला उत्तर"
-msgstr[1] "ग्रेड करने के लिए {count} खुले उत्तर"
-
-msgid "{count} offline result not entered"
-msgid_plural "{count} offline results not entered"
-msgstr[0] "{count} ऑफ़लाइन परिणाम दर्ज नहीं किया गया"
-msgstr[1] "{count} ऑफ़लाइन परिणाम दर्ज नहीं किए गए"
-
-#. Translators: {id} is the learner's account number, shown when they have no
-#. name.
-msgid "Learner {id}"
-msgstr "शिक्षार्थी {id}"
-
-#. Translators: {names} is a comma-separated list of learner names.
-msgid "{count} learner below the passing grade: {names}"
-msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "उत्तीर्ण ग्रेड से नीचे {count} शिक्षार्थी: {names}"
-msgstr[1] "उत्तीर्ण ग्रेड से नीचे {count} शिक्षार्थी: {names}"
-
-#. Translators: {line} is the list of learners above; {more} how many more are
-#. not named.
-msgid "{line} and {more} more"
-msgstr "{line} और {more} अन्य"
-
-#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
-#. for a
-#. person who chose no time zone.
-msgid "Your action items for {day}"
-msgstr "{day} के लिए आपके कार्य आइटम"
-
-msgid "Certificate expired"
-msgstr "प्रमाणपत्र की अवधि समाप्त"
-
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr ""
-"आपके प्रमाणपत्र की अवधि समाप्त हो गई है। इसे नवीनीकृत करने के लिए पाठ्यक्रम "
-"फिर से करें।"
-
-msgid "Renew"
-msgstr "नवीनीकृत करें"
 
 msgid "a deadline"
 msgstr "एक समय-सीमा"
@@ -492,6 +425,57 @@ msgstr "आपके {count} बैच में नियत तारीखे
 
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} ने {course} की नियत तारीखें बदलीं।"
+
+msgid "Certificate"
+msgstr "प्रमाणपत्र"
+
+msgid "Of Completion"
+msgstr "पूर्णता हेतु"
+
+msgid "Of attendance"
+msgstr "उपस्थिति हेतु"
+
+msgid "This certificate is presented to:"
+msgstr "यह प्रमाणपत्र इन्हें प्रदान किया जाता है:"
+
+msgid "This certificate is presented to"
+msgstr "यह प्रमाणपत्र इन्हें प्रदान किया जाता है"
+
+msgid "This certificate is given to:"
+msgstr "यह प्रमाणपत्र इन्हें दिया जाता है:"
+
+msgid "For attending the session below and taking part in its activities."
+msgstr ""
+"नीचे दिए गए सत्र में उपस्थित होने और उसकी गतिविधियों में भाग लेने के लिए।"
+
+msgid "Has successfully completed"
+msgstr "ने सफलतापूर्वक पूरा किया"
+
+#. Translators: on a certificate, under the course name; %(organisation)s is
+#. the organisation's name.
+msgid "with %(organisation)s"
+msgstr "%(organisation)s के साथ"
+
+msgid "Date"
+msgstr "तारीख"
+
+#. Translators: the word on a certificate's seal.
+msgid "Verified"
+msgstr "सत्यापित"
+
+msgid "Certificate expired"
+msgstr "प्रमाणपत्र की अवधि समाप्त"
+
+msgid "Your certificate has expired. Take the course again to renew it."
+msgstr ""
+"आपके प्रमाणपत्र की अवधि समाप्त हो गई है। इसे नवीनीकृत करने के लिए पाठ्यक्रम "
+"फिर से करें।"
+
+msgid "Your certificate has expired."
+msgstr "आपका प्रमाणपत्र समाप्त हो गया है।"
+
+msgid "Renew"
+msgstr "नवीनीकृत करें"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}, आपने एक कार्यक्रम प्रमाणपत्र अर्जित किया है!"
@@ -737,6 +721,1173 @@ msgstr "आपका %(name)s भुगतान संसाधित नही
 msgid "We couldn't process your subscription payment."
 msgstr "हम आपकी सदस्यता का भुगतान संसाधित नहीं कर सके।"
 
+msgid "The request is not valid."
+msgstr "अनुरोध मान्य नहीं है।"
+
+msgid "This page of results can't be opened. Go back to the first page."
+msgstr "परिणामों का यह पेज नहीं खोला जा सकता। पहले पेज पर वापस जाएँ।"
+
+msgid "The time window is not valid."
+msgstr "समय अवधि मान्य नहीं है।"
+
+msgid "The time zone is not valid."
+msgstr "समय क्षेत्र मान्य नहीं है।"
+
+msgid "Name a course or program, or a batch, but not both."
+msgstr ""
+"किसी पाठ्यक्रम या कार्यक्रम का नाम दें, या किसी बैच का, दोनों का नहीं।"
+
+msgid "The current password is not right."
+msgstr "मौजूदा पासवर्ड सही नहीं है।"
+
+msgid ""
+"This page belongs to a different list, filter or order. Go back to the first"
+" page."
+msgstr "यह पेज किसी दूसरी सूची, फ़िल्टर या क्रम का है। पहले पेज पर वापस जाएँ।"
+
+msgid "Sign in to continue."
+msgstr "जारी रखने के लिए साइन इन करें।"
+
+msgid "Only learners who took this course or program can review it."
+msgstr ""
+"केवल वे शिक्षार्थी इसकी समीक्षा कर सकते हैं जिन्होंने यह पाठ्यक्रम या "
+"कार्यक्रम लिया है।"
+
+msgid "You do not have permission to do this."
+msgstr "आपको यह करने की अनुमति नहीं है।"
+
+msgid ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+msgstr ""
+"नामांकन Blend-ed में प्रबंधित होते हैं। Blend-ed से शिक्षार्थियों का नामांकन"
+" करें या उन्हें आमंत्रित करें।"
+
+msgid "Manage this course's team in Blend-ed."
+msgstr "इस पाठ्यक्रम की टीम का प्रबंधन Blend-ed में करें।"
+
+msgid "AI features are turned off for your account."
+msgstr "आपके खाते के लिए AI सुविधाएँ बंद हैं।"
+
+msgid "This feature is turned off for your organisation."
+msgstr "यह सुविधा आपके संगठन के लिए बंद है।"
+
+msgid "This site does not run batches."
+msgstr "यह साइट बैच नहीं चलाती।"
+
+msgid ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+msgstr ""
+"Blend-ed आपके संगठन के लिए इस सुविधा का प्रबंधन करता है। इसे बदलने के लिए "
+"Blend-ed से कहें।"
+
+msgid "This account is blocked."
+msgstr "यह खाता ब्लॉक है।"
+
+msgid "This booking is managed by your organisation's manager."
+msgstr "इस बुकिंग का प्रबंधन आपके संगठन का प्रबंधक करता है।"
+
+msgid "Only the one who enrolled you can take you off this course."
+msgstr ""
+"केवल वही व्यक्ति आपको इस पाठ्यक्रम से हटा सकता है जिसने आपका नामांकन किया "
+"था।"
+
+msgid "Staff manage the teams in this group, so only they can change them."
+msgstr ""
+"इस ग्रुप की टीमों का प्रबंधन कर्मचारी करते हैं, इसलिए केवल वही उन्हें बदल "
+"सकते हैं।"
+
+msgid "Your trainer set this date for your batch. Contact them to change it."
+msgstr ""
+"आपके प्रशिक्षक ने यह तारीख आपके बैच के लिए तय की है। इसे बदलने के लिए उनसे "
+"संपर्क करें।"
+
+msgid "This access is read only."
+msgstr "यह पहुँच केवल पढ़ने के लिए है।"
+
+msgid "Verify your email address, then try again."
+msgstr "अपना ईमेल पता सत्यापित करें, फिर प्रयास करें।"
+
+msgid ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+msgstr ""
+"यह आमंत्रण किसी दूसरे खाते के लिए है। आमंत्रित ईमेल पते से साइन इन करें।"
+
+msgid "This item is locked until an earlier one is complete."
+msgstr "यह आइटम तब तक लॉक है जब तक पहले वाला पूरा न हो।"
+
+msgid ""
+"This company's access is blocked. Contact the company's manager or Blend-ed."
+msgstr ""
+"इस कंपनी की पहुँच ब्लॉक है। कंपनी के प्रबंधक या Blend-ed से संपर्क करें।"
+
+msgid "This company's access is paused until its payment is settled."
+msgstr "भुगतान का निपटारा होने तक इस कंपनी की पहुँच रोकी गई है।"
+
+msgid "This company's contract has ended."
+msgstr "इस कंपनी का अनुबंध समाप्त हो चुका है।"
+
+msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
+msgstr ""
+"आपका परीक्षण समाप्त हो गया है। प्लेटफ़ॉर्म का उपयोग जारी रखने के लिए Blend-"
+"ed से संपर्क करें।"
+
+msgid "Not found."
+msgstr "नहीं मिला।"
+
+msgid "This export has expired. Export it again."
+msgstr "यह एक्सपोर्ट समाप्त हो चुका है। इसे फिर से एक्सपोर्ट करें।"
+
+msgid "This unsubscribe link has expired."
+msgstr "सदस्यता समाप्त करने वाले इस लिंक की अवधि समाप्त हो गई है।"
+
+msgid "Your email address is already confirmed."
+msgstr "आपका ईमेल पता पहले ही पुष्ट हो चुका है।"
+
+msgid "This feature is in use, so it can't be turned off."
+msgstr "यह सुविधा उपयोग में है, इसलिए इसे बंद नहीं किया जा सकता।"
+
+msgid "This company isn't active yet."
+msgstr "यह कंपनी अभी सक्रिय नहीं है।"
+
+msgid ""
+"This tenant is already active; changing its limit or contract is a renewal."
+msgstr ""
+"यह क्लाइंट संगठन पहले से सक्रिय है; इसकी सीमा या अनुबंध बदलना नवीनीकरण है।"
+
+msgid "This tenant can't take new learners until it is active."
+msgstr "यह क्लाइंट संगठन सक्रिय होने तक नए शिक्षार्थी नहीं ले सकता।"
+
+msgid "This company has reached its learner limit."
+msgstr "इस कंपनी की शिक्षार्थी सीमा पूरी हो चुकी है।"
+
+msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
+msgstr ""
+"आपका परीक्षण एक सीमा तक पहुँच गया है। अपग्रेड के लिए Blend-ed से संपर्क "
+"करें।"
+
+msgid "This trial was converted or torn down, so it can't be changed."
+msgstr ""
+"इस परीक्षण को सशुल्क में बदल दिया गया था या हटा दिया गया था, इसलिए इसे बदला "
+"नहीं जा सकता।"
+
+msgid "This account belongs to several organisations. Choose one to continue."
+msgstr "यह खाता कई संगठनों का है। जारी रखने के लिए एक चुनें।"
+
+msgid "You don't belong to this organisation."
+msgstr "आप इस संगठन के सदस्य नहीं हैं।"
+
+msgid ""
+"The new learner limit is below the active learners. Choose who keeps access."
+msgstr ""
+"नई शिक्षार्थी सीमा सक्रिय शिक्षार्थियों से कम है। चुनें कि किनकी पहुँच बनी "
+"रहेगी।"
+
+msgid "This account already manages another tenant."
+msgstr "यह खाता पहले से किसी दूसरे क्लाइंट संगठन का प्रबंधन करता है।"
+
+msgid "The organisation must keep at least one platform manager."
+msgstr "संगठन में कम से कम एक प्लेटफ़ॉर्म प्रबंधक बना रहना चाहिए।"
+
+msgid "The company must keep at least one manager."
+msgstr "कंपनी में कम से कम एक प्रबंधक बना रहना चाहिए।"
+
+msgid "You cannot widen your own access."
+msgstr "आप अपनी पहुँच स्वयं नहीं बढ़ा सकते।"
+
+msgid "This role is still assigned. Revoke its assignments first."
+msgstr "यह भूमिका अब भी सौंपी हुई है। पहले इसके असाइनमेंट रद्द करें।"
+
+msgid "Another role already has this name."
+msgstr "इस नाम की कोई दूसरी भूमिका पहले से है।"
+
+msgid "Another organisation already uses this short name."
+msgstr "इस संक्षिप्त नाम का उपयोग पहले से कोई दूसरा संगठन कर रहा है।"
+
+msgid "Another team of this owner already has this name."
+msgstr "इस स्वामी की किसी दूसरी टीम का यही नाम पहले से है।"
+
+msgid "This team is archived and can't be changed."
+msgstr "यह टीम संग्रहित है और इसे बदला नहीं जा सकता।"
+
+msgid "This client's trial data was deleted; it can't be changed."
+msgstr "इस क्लाइंट का परीक्षण डेटा हटा दिया गया था; इसे बदला नहीं जा सकता।"
+
+msgid "Archive or move this team's sub-teams first."
+msgstr "पहले इस टीम की उप-टीमों को संग्रहित करें या स्थानांतरित करें।"
+
+msgid ""
+"This competency is archived and can't take new links, staff or learners."
+msgstr ""
+"यह दक्षता संग्रहित है और इसमें नए लिंक, कर्मचारी या शिक्षार्थी नहीं जोड़े जा"
+" सकते।"
+
+msgid ""
+"Choose a different Course. A Course can't be both a competency's library "
+"Course and a linked Course, and it can't be the library Course of two "
+"competencies."
+msgstr ""
+"दूसरा पाठ्यक्रम चुनें। कोई पाठ्यक्रम एक साथ किसी दक्षता का पुस्तकालय "
+"पाठ्यक्रम और लिंक किया गया पाठ्यक्रम नहीं हो सकता, और वह दो दक्षताओं का "
+"पुस्तकालय पाठ्यक्रम भी नहीं हो सकता।"
+
+msgid "This competency's library Course is already set and can't change."
+msgstr "इस दक्षता का पुस्तकालय पाठ्यक्रम पहले से सेट है और बदला नहीं जा सकता।"
+
+msgid "Set this competency's library Course first."
+msgstr "पहले इस दक्षता का पुस्तकालय पाठ्यक्रम सेट करें।"
+
+msgid "This change would remove your own role management."
+msgstr "इस बदलाव से भूमिकाएँ प्रबंधित करने का आपका अपना अधिकार हट जाएगा।"
+
+msgid "This account cannot be given this role."
+msgstr "इस खाते को यह भूमिका नहीं दी जा सकती।"
+
+msgid "There are no seats left on this date."
+msgstr "इस तारीख पर कोई सीट नहीं बची।"
+
+msgid "The quote has expired. Ask for a new one."
+msgstr "कोटेशन की अवधि समाप्त हो गई है। नया कोटेशन माँगें।"
+
+msgid "This coupon can't be used here."
+msgstr "इस कूपन का उपयोग यहाँ नहीं किया जा सकता।"
+
+msgid "This isn't on sale right now."
+msgstr "यह अभी बिक्री पर नहीं है।"
+
+msgid ""
+"This offer doesn't match how this course or program is run now. Go back to "
+"its page and choose one of the offers shown there."
+msgstr ""
+"यह ऑफ़र इस समय पाठ्यक्रम या कार्यक्रम के संचालन के तरीके से मेल नहीं खाता। "
+"उसके पेज पर वापस जाएँ और वहाँ दिखाए गए ऑफ़र में से कोई चुनें।"
+
+msgid "Set up tax before you sell."
+msgstr "बिक्री करने से पहले कर सेट करें।"
+
+msgid "This order can't be paid now."
+msgstr "इस ऑर्डर का भुगतान अभी नहीं किया जा सकता।"
+
+msgid "This invoice is void."
+msgstr "यह चालान रद्द है।"
+
+msgid "This invoice has payments, so it can't be voided. Refund them instead."
+msgstr ""
+"इस चालान पर भुगतान हो चुके हैं, इसलिए इसे रद्द नहीं किया जा सकता। इसके बजाय "
+"उनकी धनवापसी करें।"
+
+msgid "This invoice has no billing email to send it to."
+msgstr "इस चालान को भेजने के लिए कोई बिलिंग ईमेल नहीं है।"
+
+msgid "This item is already resolved."
+msgstr "यह आइटम पहले ही निपटाया जा चुका है।"
+
+msgid ""
+"You already have this course. Choose one of the upgrades your mode offers."
+msgstr ""
+"यह पाठ्यक्रम आपके पास पहले से है। अपने मोड द्वारा दिए गए अपग्रेड में से कोई "
+"एक चुनें।"
+
+msgid "Already enrolled in this course or program."
+msgstr "आप इस पाठ्यक्रम या कार्यक्रम में पहले से नामांकित हैं।"
+
+msgid "It's too late to upgrade in this Batch."
+msgstr "इस बैच में अपग्रेड करने में बहुत देर हो चुकी है।"
+
+msgid "Publish these sales terms before putting the offer on sale."
+msgstr "ऑफ़र को बिक्री पर रखने से पहले ये बिक्री शर्तें प्रकाशित करें।"
+
+msgid "This sales terms version is already published with other text."
+msgstr ""
+"बिक्री शर्तों का यह संस्करण पहले से किसी दूसरे टेक्स्ट के साथ प्रकाशित है।"
+
+msgid "Another coupon already uses this code."
+msgstr "इस कोड का उपयोग पहले से कोई दूसरा कूपन कर रहा है।"
+
+msgid "This coupon has been used. You can only switch it off or on."
+msgstr "यह कूपन उपयोग हो चुका है। आप इसे केवल बंद या चालू कर सकते हैं।"
+
+msgid "This invitation link has expired. Ask for a new one."
+msgstr "इस आमंत्रण लिंक की अवधि समाप्त हो गई है। नया लिंक माँगें।"
+
+msgid "This invitation was withdrawn."
+msgstr "यह आमंत्रण वापस ले लिया गया था।"
+
+msgid "This invitation has already been accepted."
+msgstr "यह आमंत्रण पहले ही स्वीकार किया जा चुका है।"
+
+msgid "This platform has no setup guide."
+msgstr "इस प्लेटफ़ॉर्म में कोई सेटअप गाइड नहीं है।"
+
+msgid "This platform is already live."
+msgstr "यह प्लेटफ़ॉर्म पहले से लाइव है।"
+
+msgid ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+msgstr ""
+"यह संगठन चालान से भुगतान स्वीकार नहीं करता। इसके बजाय कार्ड से भुगतान करें।"
+
+msgid "This account is blocked. Unblock it first."
+msgstr "यह खाता ब्लॉक है। पहले इसे अनब्लॉक करें।"
+
+msgid "An account already uses this email address."
+msgstr "इस ईमेल पते का उपयोग पहले से कोई खाता कर रहा है।"
+
+msgid "This account is turned off. Turn it on first."
+msgstr "यह खाता बंद है। पहले इसे चालू करें।"
+
+msgid ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+msgstr ""
+"इस व्यक्ति के पास पहले से पासवर्ड है। वे “पासवर्ड भूल गए” का उपयोग करके उसे "
+"रीसेट कर सकते हैं।"
+
+msgid ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+msgstr ""
+"यहाँ पासवर्ड सेट करने का लिंक केवल ऐसे खाते को मिल सकता है जिसे इस संगठन ने "
+"बनाया हो, जो अब भी वैसा ही हो जैसा बनाया गया था (कोई पासवर्ड नहीं चुना गया, "
+"ऑपरेटर द्वारा बंद नहीं किया गया) और जो किसी दूसरे संगठन का न हो।"
+
+msgid ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+msgstr ""
+"इस संगठन में ईमेल साइन-इन बंद है, इसलिए पासवर्ड से वे प्रवेश नहीं कर पाएँगे।"
+
+msgid "Someone already has this username. Pick another."
+msgstr "यह उपयोगकर्ता नाम पहले से किसी का है। कोई दूसरा चुनें।"
+
+msgid ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+msgstr ""
+"भुगतान प्रदाता ने यह भुगतान अस्वीकार कर दिया। बाद में फिर प्रयास करें या "
+"सहायता से संपर्क करें।"
+
+msgid ""
+"The payment provider didn't accept these keys. Check them and try again."
+msgstr ""
+"भुगतान प्रदाता ने ये कुंजियाँ स्वीकार नहीं कीं। उन्हें जाँचें और फिर प्रयास "
+"करें।"
+
+msgid "There is no saved card to pay with. Add a card first."
+msgstr "भुगतान के लिए कोई सहेजा गया कार्ड नहीं है। पहले कार्ड जोड़ें।"
+
+msgid "You already subscribe to this."
+msgstr "आप पहले से इसकी सदस्यता ले चुके हैं।"
+
+msgid "This subscription can't be cancelled now."
+msgstr "इस सदस्यता को अभी रद्द नहीं किया जा सकता।"
+
+msgid "This is more than can still be refunded on this purchase."
+msgstr "यह इस खरीद पर लौटाई जा सकने वाली राशि से अधिक है।"
+
+msgid "This purchase can't be cancelled or refunded this way."
+msgstr ""
+"इस खरीद को इस तरह रद्द नहीं किया जा सकता, न ही इसकी धनवापसी की जा सकती है।"
+
+msgid ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+msgstr ""
+"इस खरीद की धनवापसी भुगतान प्रदाता के माध्यम से नहीं की जा सकती। इसकी धनवापसी"
+" मैन्युअल रूप से करें।"
+
+msgid ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+msgstr ""
+"ये सीटें शिक्षार्थियों को सौंपी गई हैं। पहले इन्हें छोड़ें; सीट छोड़ने पर "
+"कभी धनवापसी नहीं होती।"
+
+msgid "Close the batch to new enrolments before cancelling its purchases."
+msgstr "इसकी खरीद रद्द करने से पहले बैच में नए नामांकन बंद करें।"
+
+msgid ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+msgstr ""
+"इस खरीद को इस तरह स्थानांतरित नहीं किया जा सकता। शिक्षार्थी की मौजूदा सीट "
+"बनी रहती है।"
+
+msgid ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+msgstr ""
+"खरीद केवल उसी पाठ्यक्रम या कार्यक्रम के बैच में स्थानांतरित की जा सकती है। "
+"इसके बजाय इसे क्रेडिट के रूप में रद्द करें और नई खरीद करें।"
+
+msgid "A higher mode is bought as an upgrade, not moved to."
+msgstr ""
+"उच्च मोड अपग्रेड के रूप में खरीदा जाता है, उसमें स्थानांतरित नहीं किया जाता।"
+
+msgid "This credit can't be used on this order."
+msgstr "इस क्रेडिट का उपयोग इस ऑर्डर पर नहीं किया जा सकता।"
+
+msgid "This mode doesn't belong to this batch's course or program."
+msgstr "यह मोड इस बैच के पाठ्यक्रम या कार्यक्रम का नहीं है।"
+
+msgid "This batch isn't published yet."
+msgstr "यह बैच अभी प्रकाशित नहीं हुआ है।"
+
+msgid "Enrolment for this batch has closed."
+msgstr "इस बैच में नामांकन बंद हो चुका है।"
+
+msgid "This course isn't sold to companies."
+msgstr "यह पाठ्यक्रम कंपनियों को नहीं बेचा जाता।"
+
+msgid "There are no seats left in this batch."
+msgstr "इस बैच में कोई सीट नहीं बची।"
+
+msgid "Enrolment hasn't opened yet."
+msgstr "नामांकन अभी शुरू नहीं हुआ है।"
+
+msgid "Enrolment in this course has closed."
+msgstr "इस पाठ्यक्रम में नामांकन बंद हो चुका है।"
+
+msgid "This course has no places left."
+msgstr "इस पाठ्यक्रम में कोई सीट नहीं बची।"
+
+msgid "This course is by invitation only."
+msgstr "यह पाठ्यक्रम केवल आमंत्रण पर है।"
+
+msgid "A course in this program can't take new learners now."
+msgstr ""
+"इस कार्यक्रम का एक पाठ्यक्रम अभी नए शिक्षार्थियों को स्वीकार नहीं कर सकता।"
+
+msgid "This mode isn't published."
+msgstr "यह मोड प्रकाशित नहीं है।"
+
+msgid "This tenant has no funded seats for this batch and mode."
+msgstr ""
+"इस क्लाइंट संगठन के पास इस बैच और मोड के लिए कोई वित्तपोषित सीट नहीं है।"
+
+msgid "All of this tenant's seats for this batch are in use."
+msgstr "इस बैच के लिए इस क्लाइंट संगठन की सभी सीटें उपयोग में हैं।"
+
+msgid ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+msgstr ""
+"इस शिक्षार्थी के पास इस बैच में पहले से एक सीट है। एक और प्रायोजक जोड़ने के "
+"लिए पुष्टि करें।"
+
+msgid "This learner is not an active member of the tenant."
+msgstr "यह शिक्षार्थी क्लाइंट संगठन का सक्रिय सदस्य नहीं है।"
+
+msgid ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+msgstr ""
+"इस शिक्षार्थी का इस पाठ्यक्रम या कार्यक्रम में इस प्रकार का नामांकन पहले से "
+"है: इसी प्रायोजक से, या निःशुल्क।"
+
+msgid "This import was already confirmed."
+msgstr "इस इम्पोर्ट की पुष्टि पहले ही हो चुकी है।"
+
+msgid "Booking for this date is closed."
+msgstr "इस तारीख के लिए बुकिंग बंद है।"
+
+msgid "This date is not offered to this learner."
+msgstr "यह तारीख इस शिक्षार्थी को नहीं दी गई है।"
+
+msgid "This learner already has a booking for this session."
+msgstr "इस शिक्षार्थी की इस सत्र के लिए पहले से बुकिंग है।"
+
+msgid "A missed booking already used this seat. Ask staff to rebook."
+msgstr ""
+"छूटी हुई बुकिंग इस सीट का पहले ही उपयोग कर चुकी है। कर्मचारियों से दोबारा "
+"बुकिंग करने को कहें।"
+
+msgid "This date is no longer running."
+msgstr "यह तारीख अब चल नहीं रही।"
+
+msgid "This batch ends before the date does, so its learners couldn't attend."
+msgstr ""
+"यह बैच तारीख से पहले समाप्त हो जाता है, इसलिए इसके शिक्षार्थी उपस्थित नहीं "
+"हो पाएँगे।"
+
+msgid ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+msgstr ""
+"शिक्षार्थी इस सत्र के लिए अपनी तारीख खुद चुनते हैं, इसलिए बैच के लिए इसमें "
+"कोई तारीख नहीं लगती।"
+
+msgid "Attendance is already recorded for this booking."
+msgstr "इस बुकिंग की उपस्थिति पहले से दर्ज है।"
+
+msgid "This date isn't offered in that delivery channel."
+msgstr "यह तारीख उस डिलीवरी चैनल में उपलब्ध नहीं है।"
+
+msgid "A required session can't seat another learner."
+msgstr "अनिवार्य सत्र में किसी और शिक्षार्थी के लिए सीट नहीं बची।"
+
+msgid "A required session has no date this batch can book yet."
+msgstr "अनिवार्य सत्र की अभी कोई ऐसी तारीख नहीं है जिसे यह बैच बुक कर सके।"
+
+msgid "There is no active access to this course or program."
+msgstr "इस पाठ्यक्रम या कार्यक्रम की कोई सक्रिय पहुँच नहीं है।"
+
+msgid "Staff must confirm who now manages this booking."
+msgstr ""
+"कर्मचारियों को पुष्टि करनी होगी कि अब इस बुकिंग का प्रबंधन कौन करता है।"
+
+msgid "This course's cohorts or discussion groups are already in use."
+msgstr "इस पाठ्यक्रम के समूह या चर्चा ग्रुप पहले से उपयोग में हैं।"
+
+msgid ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+msgstr ""
+"इस पाठ्यक्रम में कोई बैच नहीं है, इसलिए इसकी चर्चाएँ बैच के अनुसार अलग नहीं "
+"की जा सकतीं। पहले एक बैच बनाएँ।"
+
+msgid "You have already reviewed this."
+msgstr "आप इसकी समीक्षा पहले ही कर चुके हैं।"
+
+msgid "This review was hidden by staff and can't be deleted."
+msgstr "इस समीक्षा को कर्मचारियों ने छिपाया है और इसे हटाया नहीं जा सकता।"
+
+msgid "This course doesn't take reviews."
+msgstr "यह पाठ्यक्रम समीक्षाएँ स्वीकार नहीं करता।"
+
+msgid "Someone has answered this ticket. Close it instead."
+msgstr "किसी ने इस टिकट का उत्तर दे दिया है। इसके बजाय इसे बंद करें।"
+
+msgid "This broadcast is already being sent, sent or cancelled."
+msgstr "यह प्रसारण पहले से भेजा जा रहा है, भेजा जा चुका है या रद्द है।"
+
+msgid ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+msgstr ""
+"यह प्रसारण पहले से भेजा जा रहा है, भेजा जा चुका है या रद्द है, इसलिए इसे "
+"संपादित नहीं किया जा सकता।"
+
+msgid "Another saved template already uses this key."
+msgstr "इस कुंजी का उपयोग पहले से कोई दूसरा सहेजा गया टेम्पलेट कर रहा है।"
+
+msgid ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+msgstr ""
+"किसी पाठ्यक्रम में यह प्रमाणपत्र टेम्पलेट उपयोग हो रहा है या इसके साथ "
+"प्रमाणपत्र जारी किए गए हैं। इसके बजाय इसे संग्रहित करें।"
+
+#. Translators: a slug is the template's short identifier (lowercase letters,
+#. numbers, hyphens, underscores).
+msgid "Another certificate template already uses this slug."
+msgstr "इस स्लग का उपयोग पहले से कोई दूसरा प्रमाणपत्र टेम्पलेट कर रहा है।"
+
+msgid ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+msgstr ""
+"इस प्रमाणपत्र टेम्पलेट के साथ प्रमाणपत्र जारी किए गए हैं, इसलिए इसका डिज़ाइन"
+" बदला नहीं जा सकता। इसके बजाय इसकी प्रति बनाएँ।"
+
+msgid "This session is archived and can't be changed."
+msgstr "यह सत्र संग्रहित है और इसे बदला नहीं जा सकता।"
+
+msgid "This session already has dates, so its kind and parts can't change."
+msgstr ""
+"इस सत्र की तारीखें पहले से हैं, इसलिए इसका प्रकार और भाग बदले नहीं जा सकते।"
+
+msgid "Cancel this session's upcoming dates before archiving it."
+msgstr "इस सत्र को संग्रहित करने से पहले इसकी आने वाली तारीखें रद्द करें।"
+
+msgid "This session doesn't ask learners for feedback."
+msgstr "यह सत्र शिक्षार्थियों से फ़ीडबैक नहीं माँगता।"
+
+msgid ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+msgstr ""
+"इस सत्र में तारीखें, शिक्षार्थी, बुकिंग या अन्य रिकॉर्ड हैं, या यह किसी "
+"पाठ्यक्रम या कार्यक्रम में उपयोग हो रहा है, इसलिए इसे हटाया नहीं जा सकता।"
+
+msgid ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+msgstr ""
+"इस पाठ्यक्रम का उपयोग शिक्षार्थी, बिक्री, कार्यक्रम, सत्र या बैनर कर रहे "
+"हैं, इसलिए इसे हटाया नहीं जा सकता। इसके बजाय इसे संग्रहित करें।"
+
+msgid ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+msgstr ""
+"इस कार्यक्रम का उपयोग शिक्षार्थी, बिक्री, बैच, प्रमाणपत्र या बैनर कर रहे "
+"हैं, इसलिए इसे हटाया नहीं जा सकता। इसके बजाय इसे संग्रहित करें।"
+
+msgid "Publish this session before giving anyone access to it."
+msgstr "किसी को इस सत्र की पहुँच देने से पहले इसे प्रकाशित करें।"
+
+msgid "Only a repeating session has repeats."
+msgstr "केवल दोहराव वाले सत्र की पुनरावृत्तियाँ होती हैं।"
+
+msgid ""
+"This session or part already has a date. Change or cancel that one instead."
+msgstr ""
+"इस सत्र या भाग की पहले से एक तारीख है। इसके बजाय उसे बदलें या रद्द करें।"
+
+msgid "More learners are booked or waiting than this capacity allows."
+msgstr "बुक किए गए या प्रतीक्षा में शिक्षार्थी इस क्षमता से अधिक हैं।"
+
+msgid "A meeting already ran for this date, so it can't move."
+msgstr ""
+"इस तारीख की मीटिंग पहले ही हो चुकी है, इसलिए इसे स्थानांतरित नहीं किया जा "
+"सकता।"
+
+msgid "No meeting tool connection has room on every one of these dates."
+msgstr "किसी मीटिंग टूल कनेक्शन में इन सभी तारीखों पर जगह नहीं है।"
+
+msgid "The chosen meeting tool connection has no room on these dates."
+msgstr "चुने गए मीटिंग टूल कनेक्शन में इन तारीखों पर जगह नहीं है।"
+
+msgid "Another connection already uses this name."
+msgstr "इस नाम का उपयोग पहले से कोई दूसरा कनेक्शन कर रहा है।"
+
+msgid "This meeting tool has no hosts to add."
+msgstr "इस मीटिंग टूल में जोड़ने के लिए कोई होस्ट नहीं है।"
+
+msgid "This account user is already a host of this connection."
+msgstr "यह खाता उपयोगकर्ता पहले से इस कनेक्शन का होस्ट है।"
+
+msgid "You can't mark your own attendance."
+msgstr "आप अपनी उपस्थिति स्वयं दर्ज नहीं कर सकते।"
+
+msgid "This date hasn't started yet."
+msgstr "यह तारीख अभी शुरू नहीं हुई है।"
+
+msgid "Attendance for this learner is already decided. Correct it instead."
+msgstr ""
+"इस शिक्षार्थी की उपस्थिति पर पहले ही फ़ैसला हो चुका है। इसके बजाय इसमें "
+"सुधार करें।"
+
+#. Translators: the roster is the list of people booked on a session date, the
+#. word the Sessions screen uses for it.
+msgid "The roster closes once the last date has ended."
+msgstr "अंतिम तारीख समाप्त होने के बाद उपस्थिति सूची बंद हो जाती है।"
+
+msgid "The meeting's attendance report hasn't arrived yet. Try again shortly."
+msgstr ""
+"मीटिंग की उपस्थिति रिपोर्ट अभी नहीं आई है। थोड़ी देर बाद फिर प्रयास करें।"
+
+msgid "It's too late to correct this attendance."
+msgstr "इस उपस्थिति में सुधार करने में बहुत देर हो चुकी है।"
+
+msgid ""
+"A result built on this attendance has already been used, so it can't change."
+msgstr ""
+"इस उपस्थिति पर आधारित एक परिणाम का पहले ही उपयोग हो चुका है, इसलिए इसे बदला "
+"नहीं जा सकता।"
+
+msgid "Check-in for this date isn't open."
+msgstr "इस तारीख के लिए चेक-इन खुला नहीं है।"
+
+msgid "This booking can't be signed off."
+msgstr "इस बुकिंग को स्वीकृत नहीं किया जा सकता।"
+
+msgid "This attendance isn't waiting for review."
+msgstr "यह उपस्थिति समीक्षा की प्रतीक्षा में नहीं है।"
+
+#. Translators: Idempotency-Key is the name of an HTTP header; keep it in
+#. English.
+msgid "This Idempotency-Key was used for a different request."
+msgstr "यह Idempotency-Key किसी दूसरे अनुरोध के लिए उपयोग की जा चुकी है।"
+
+msgid "The same request is still being processed. Try again shortly."
+msgstr "वही अनुरोध अभी प्रोसेस हो रहा है। थोड़ी देर बाद फिर प्रयास करें।"
+
+msgid "This program is archived and can't be changed."
+msgstr "यह कार्यक्रम संग्रहित है और इसे बदला नहीं जा सकता।"
+
+msgid "The draft can't be published yet. Check it for problems."
+msgstr "प्रारूप अभी प्रकाशित नहीं किया जा सकता। उसमें समस्याएँ जाँचें।"
+
+msgid ""
+"Another item opens after a score on this one. Change that item's opening "
+"rule first."
+msgstr ""
+"दूसरा आइटम इस आइटम पर स्कोर मिलने के बाद खुलता है। पहले उस आइटम का खुलने का "
+"नियम बदलें।"
+
+msgid "Groups nest at most three levels deep. Move this one up a level."
+msgstr ""
+"ग्रुप अधिकतम तीन स्तर तक एक के भीतर एक हो सकते हैं। इसे एक स्तर ऊपर ले जाएँ।"
+
+msgid "This session can't unlock after that item."
+msgstr "यह सत्र उस आइटम के बाद अनलॉक नहीं हो सकता।"
+
+msgid ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+msgstr ""
+"यह यहाँ नहीं आ सकता। जहाँ अनुभाग, उपखंड या इकाइयाँ हों, वहाँ उस स्तर की हर "
+"चीज़ उनमें से किसी एक के भीतर जाती है।"
+
+msgid ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+msgstr ""
+"यह यहाँ नहीं आ सकता। इस पाठ्यक्रम की रूपरेखा की संरचना इस स्तर पर कुछ और "
+"रखती है।"
+
+msgid "The entrance exam's section and its subsection stay where they are."
+msgstr "प्रवेश परीक्षा का अनुभाग और उसका उपखंड जहाँ हैं वहीं रहते हैं।"
+
+msgid ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+msgstr ""
+"यह किसी ऐसे अनुभाग, उपखंड या इकाई में है जो पुस्तकालय से जुड़ा है, जिसकी "
+"सामग्री पुस्तकालय से आती है। इसे पुस्तकालय में बदलें, या पहले इसे अनलिंक "
+"करें।"
+
+msgid "This platform's courses can't use that outline structure."
+msgstr "इस प्लेटफ़ॉर्म के पाठ्यक्रम उस रूपरेखा संरचना का उपयोग नहीं कर सकते।"
+
+msgid ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+msgstr ""
+"रूपरेखा अभी उस संरचना में फ़िट नहीं होती। पहले रास्ते में आने वाले आइटम "
+"स्थानांतरित करें या हटाएँ।"
+
+msgid "Library items can't be placed in a course yet."
+msgstr "पुस्तकालय के आइटम अभी किसी पाठ्यक्रम में नहीं रखे जा सकते।"
+
+msgid ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+msgstr ""
+"शिक्षार्थी इस पाठ्यक्रम के माध्यम से इस सत्र में बुक हैं। पहले उनकी बुकिंग "
+"रद्द करें।"
+
+msgid ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+msgstr ""
+"यह पाठ्यक्रम पहले से किसी सत्र प्रकार को वज़न के साथ ग्रेड करता है। पहले "
+"उसका वज़न 0 करें।"
+
+msgid "This course isn't self-paced, so it has no relative due dates."
+msgstr ""
+"यह पाठ्यक्रम स्व-गति वाला नहीं है, इसलिए इसमें सापेक्ष नियत तारीखें नहीं "
+"हैं।"
+
+msgid "Set up this organisation's video provider and its keys first."
+msgstr "पहले इस संगठन का वीडियो प्रदाता और उसकी कुंजियाँ सेट करें।"
+
+msgid "Automatic captions aren't set up for this organisation."
+msgstr "इस संगठन के लिए स्वचालित कैप्शन सेट नहीं हैं।"
+
+msgid "This video couldn't be encoded, so it can't be captioned."
+msgstr ""
+"इस वीडियो को एन्कोड नहीं किया जा सका, इसलिए इसमें कैप्शन नहीं जोड़े जा सकते।"
+
+msgid "This collection was already sold as a course."
+msgstr "यह संग्रह पहले ही पाठ्यक्रम के रूप में बेचा जा चुका है।"
+
+msgid "Another library already uses this code."
+msgstr "इस कोड का उपयोग पहले से कोई दूसरा पुस्तकालय कर रहा है।"
+
+msgid "This library is archived. Unarchive it to change it."
+msgstr "यह पुस्तकालय संग्रहित है। इसे बदलने के लिए इसे असंग्रहित करें।"
+
+msgid "This library is not archived."
+msgstr "यह पुस्तकालय संग्रहित नहीं है।"
+
+msgid "A course uses this material. Remove it from the course first."
+msgstr ""
+"किसी पाठ्यक्रम में यह सामग्री उपयोग हो रही है। पहले इसे पाठ्यक्रम से हटाएँ।"
+
+msgid "This material is deleted. Undo the delete to change it."
+msgstr "यह सामग्री हटा दी गई है। इसे बदलने के लिए हटाना पूर्ववत करें।"
+
+msgid "This material is not deleted."
+msgstr "यह सामग्री हटाई नहीं गई है।"
+
+msgid "This material has no changes to publish."
+msgstr "इस सामग्री में प्रकाशित करने के लिए कोई बदलाव नहीं है।"
+
+msgid "A library needs at least one admin."
+msgstr "पुस्तकालय में कम से कम एक व्यवस्थापक होना चाहिए।"
+
+msgid "You can already edit this library."
+msgstr "आप इस पुस्तकालय को पहले से संपादित कर सकते हैं।"
+
+msgid "This library has no admin to ask. Ask a platform manager to add you."
+msgstr ""
+"इस पुस्तकालय में अनुरोध भेजने के लिए कोई व्यवस्थापक नहीं है। किसी "
+"प्लेटफ़ॉर्म प्रबंधक से आपको जोड़ने को कहें।"
+
+msgid ""
+"A file is already being imported into this library. Wait for it to finish."
+msgstr ""
+"इस पुस्तकालय में पहले से एक फ़ाइल इम्पोर्ट हो रही है। उसके पूरा होने की "
+"प्रतीक्षा करें।"
+
+msgid "Materials use tags in this group."
+msgstr "इस ग्रुप के टैग सामग्रियों में उपयोग हो रहे हैं।"
+
+msgid "Prices are set in this currency. Contact Blend-ed to change it."
+msgstr ""
+"कीमतें इसी मुद्रा में तय की गई हैं। इसे बदलने के लिए Blend-ed से संपर्क "
+"करें।"
+
+msgid "This material is not complete enough to publish."
+msgstr "यह सामग्री प्रकाशित करने के लिए पर्याप्त पूर्ण नहीं है।"
+
+msgid "Add materials to the collection first."
+msgstr "पहले संग्रह में सामग्री जोड़ें।"
+
+msgid "Publish every material in the collection first."
+msgstr "पहले संग्रह की हर सामग्री प्रकाशित करें।"
+
+msgid "A course with this organisation, number and run already exists."
+msgstr "इस संगठन, संख्या और रन वाला पाठ्यक्रम पहले से मौजूद है।"
+
+msgid "A course can have at most four modes on sale. Archive one first."
+msgstr ""
+"एक पाठ्यक्रम में बिक्री के लिए अधिकतम चार मोड हो सकते हैं। पहले किसी एक को "
+"संग्रहित करें।"
+
+#. Translators: a highlight is a passage of lesson text a learner marks while
+#. reading, to find again later.
+msgid "You can keep up to 500 highlights in a course. Delete one first."
+msgstr ""
+"आप एक पाठ्यक्रम में अधिकतम 500 हाइलाइट रख सकते हैं। पहले कोई एक हटाएँ।"
+
+msgid "A published program gives this mode. Change the program first."
+msgstr "एक प्रकाशित कार्यक्रम यह मोड देता है। पहले कार्यक्रम बदलें।"
+
+msgid "Another mode of this course already uses this track."
+msgstr "इस पाठ्यक्रम का कोई दूसरा मोड पहले से इस ट्रैक का उपयोग कर रहा है।"
+
+msgid "A mode's track is fixed once a learner holds it."
+msgstr ""
+"किसी शिक्षार्थी के पास मोड का ट्रैक होने के बाद उसे बदला नहीं जा सकता।"
+
+msgid "Every course mode needs an Open edX track."
+msgstr "हर पाठ्यक्रम मोड को एक Open edX ट्रैक चाहिए।"
+
+msgid ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+msgstr ""
+"यह कीमत मोड के ट्रैक से मेल नहीं खाती: verified, professional और no-id-"
+"professional के लिए कम से कम 1 की कीमत चाहिए, audit निःशुल्क है, और honor "
+"निःशुल्क है जब तक कि वह पाठ्यक्रम का एकमात्र मोड न हो।"
+
+msgid "Map this mode on every course and publish the program first."
+msgstr "पहले इस मोड को हर पाठ्यक्रम पर मैप करें और कार्यक्रम प्रकाशित करें।"
+
+msgid "Another batch already uses this code."
+msgstr "इस कोड का उपयोग पहले से कोई दूसरा बैच कर रहा है।"
+
+msgid "This batch's code can't change any more."
+msgstr "इस बैच का कोड अब बदला नहीं जा सकता।"
+
+msgid ""
+"This batch's dates can't change now that it has started or holds seats."
+msgstr ""
+"इस बैच की तारीखें अब बदली नहीं जा सकतीं, क्योंकि यह शुरू हो चुका है या इसकी "
+"सीटें ली जा चुकी हैं।"
+
+msgid "This batch needs a start and an end date."
+msgstr "इस बैच को शुरू और समाप्ति की तारीख चाहिए।"
+
+msgid "Choose what this batch runs first."
+msgstr "पहले चुनें कि यह बैच क्या चलाता है।"
+
+msgid "Only a draft batch can be published."
+msgstr "केवल प्रारूप बैच प्रकाशित किया जा सकता है।"
+
+msgid "Only a published batch can be ended."
+msgstr "केवल प्रकाशित बैच को समाप्त किया जा सकता है।"
+
+msgid "Only a draft that nothing refers to can be deleted."
+msgstr "केवल वही प्रारूप हटाया जा सकता है जिसका कहीं कोई संदर्भ न हो।"
+
+msgid "This batch's target can't change once it holds seats."
+msgstr "इस बैच की सीटें ली जाने के बाद इसका लक्ष्य बदला नहीं जा सकता।"
+
+msgid ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+msgstr ""
+"यह बैच बेचा जा रहा है या इसे सत्र की तारीखें दी गई हैं। इसे किसी दूसरे "
+"पाठ्यक्रम या कार्यक्रम में ले जाने से पहले इसकी बिक्री रोकें और वे ऑफ़र वापस"
+" लें।"
+
+msgid "This course or program isn't published."
+msgstr "यह पाठ्यक्रम या कार्यक्रम प्रकाशित नहीं है।"
+
+msgid "The limit can't be below the seats already taken."
+msgstr "सीमा पहले से ली जा चुकी सीटों से कम नहीं हो सकती।"
+
+msgid ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+msgstr ""
+"इस परीक्षा को शिक्षार्थियों के लिए प्रॉक्टर्ड परीक्षा के रूप में जारी किया "
+"गया था, इसलिए इसका प्रकार लॉक है।"
+
+msgid "There is nothing to paste. Copy an item first."
+msgstr "पेस्ट करने के लिए कुछ नहीं है। पहले कोई आइटम कॉपी करें।"
+
+msgid "Pacing can't be changed after the Course is published."
+msgstr "पाठ्यक्रम प्रकाशित होने के बाद गति बदली नहीं जा सकती।"
+
+msgid ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"इस पाठ्यक्रम के बैच खुले हैं, इसलिए इसे केवल एक बार चलने वाला नहीं बनाया जा "
+"सकता। पहले उन्हें बंद करें।"
+
+msgid "A section can only wait on graded work in an earlier section."
+msgstr ""
+"कोई अनुभाग केवल पहले के किसी अनुभाग के ग्रेड किए गए कार्य की प्रतीक्षा कर "
+"सकता है।"
+
+msgid "This step needs other steps done first."
+msgstr "इस चरण के लिए पहले दूसरे चरण पूरे होने चाहिए।"
+
+msgid "Finish the checklist's required steps before publishing."
+msgstr "प्रकाशित करने से पहले चेकलिस्ट के आवश्यक चरण पूरे करें।"
+
+msgid "This course is set to run once, so it can't have another batch."
+msgstr ""
+"यह पाठ्यक्रम एक बार चलने के लिए सेट है, इसलिए इसमें कोई और बैच नहीं हो सकता।"
+
+msgid "This team is full."
+msgstr "यह टीम भरी हुई है।"
+
+msgid "You're already on a team in this group. Leave it first."
+msgstr "आप इस ग्रुप की किसी टीम में पहले से हैं। पहले उसे छोड़ें।"
+
+msgid "You aren't on this team."
+msgstr "आप इस टीम में नहीं हैं।"
+
+msgid "Your dates are set by your batch or course, so they can't be shifted."
+msgstr ""
+"आपकी तारीखें आपके बैच या पाठ्यक्रम द्वारा तय होती हैं, इसलिए उन्हें आगे-पीछे"
+" नहीं किया जा सकता।"
+
+msgid ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"यह पाठ्यक्रम अलग से बिक्री पर है। इसे बैच में चलाने से पहले वह बिक्री समाप्त"
+" करें।"
+
+msgid ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+msgstr ""
+"यह पाठ्यक्रम या कार्यक्रम बैच में चलता है, इसलिए यह हर बैच के अनुसार बेचा "
+"जाता है, अलग से नहीं।"
+
+msgid ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"इस कार्यक्रम के बैच खुले हैं, इसलिए इसे केवल एक बार चलने वाला नहीं बनाया जा "
+"सकता। पहले उन्हें बंद करें।"
+
+msgid "This program is set to run once, so it can't have another batch."
+msgstr ""
+"यह कार्यक्रम एक बार चलने के लिए सेट है, इसलिए इसमें कोई और बैच नहीं हो सकता।"
+
+msgid "This runs in batches: each batch has its own enrollment window."
+msgstr "यह बैच में चलता है: हर बैच की अपनी नामांकन अवधि होती है।"
+
+msgid ""
+"This program has been published, so it can't switch back to running once."
+msgstr ""
+"यह कार्यक्रम प्रकाशित हो चुका है, इसलिए यह वापस एक बार चलने वाला नहीं बन "
+"सकता।"
+
+msgid ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+msgstr ""
+"किसी प्रारूप बैच में पहले से शिक्षार्थी, सत्र या आमंत्रण हैं, इसलिए इसे एक "
+"बार चलने वाला नहीं बनाया जा सकता। पहले उस बैच को हटाएँ।"
+
+msgid ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+msgstr ""
+"यह कार्यक्रम आमंत्रण पर शिक्षार्थी नहीं लेता। पहले आमंत्रण द्वारा नामांकन "
+"चालू करें।"
+
+msgid ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"यह कार्यक्रम अलग से बिक्री पर है। इसे बैच में चलाने से पहले वह बिक्री समाप्त"
+" करें।"
+
+msgid "This course is already being imported. Wait for that import to finish."
+msgstr ""
+"यह पाठ्यक्रम पहले से इम्पोर्ट हो रहा है। उस इम्पोर्ट के पूरा होने की "
+"प्रतीक्षा करें।"
+
+msgid "This response already has a grade."
+msgstr "इस जवाब को पहले से ग्रेड मिल चुका है।"
+
+msgid "This assessment hasn't opened yet."
+msgstr "यह आकलन अभी शुरू नहीं हुआ है।"
+
+msgid "This quiz takes no more answers: its tries are used or it has closed."
+msgstr ""
+"यह क्विज़ अब और उत्तर नहीं लेता: इसके प्रयास उपयोग हो चुके हैं या यह बंद हो "
+"चुका है।"
+
+msgid "This poll takes no more answers: you have answered it."
+msgstr "यह पोल अब और उत्तर नहीं लेता: आप इसका उत्तर दे चुके हैं।"
+
+msgid "Open edX refused this answer."
+msgstr "Open edX ने इस उत्तर को अस्वीकार कर दिया।"
+
+msgid "This is a timed or proctored exam: start it before answering."
+msgstr ""
+"यह समयबद्ध या प्रॉक्टर्ड परीक्षा है: उत्तर देने से पहले इसे शुरू करें।"
+
+msgid "Agree to the honor code before answering this quiz."
+msgstr "इस क्विज़ का उत्तर देने से पहले ऑनर कोड से सहमत हों।"
+
+msgid "This review isn't open for you now."
+msgstr "यह समीक्षा अभी आपके लिए खुली नहीं है।"
+
+msgid ""
+"This answer can no longer change: it is handed in, or past its due date."
+msgstr ""
+"यह उत्तर अब बदला नहीं जा सकता: यह जमा किया जा चुका है, या इसकी नियत तारीख "
+"बीत चुकी है।"
+
+msgid "This course has no discussions."
+msgstr "इस पाठ्यक्रम में कोई चर्चा नहीं है।"
+
+msgid "Scheduled reports already go to 50 people. Remove someone first."
+msgstr "निर्धारित रिपोर्ट पहले से 50 लोगों को जाती हैं। पहले किसी को हटाएँ।"
+
+msgid "This discussion is closed to new replies."
+msgstr "यह चर्चा नए जवाबों के लिए बंद है।"
+
+msgid "Posting is closed in this course's discussions for now."
+msgstr "इस पाठ्यक्रम की चर्चाओं में अभी पोस्ट करना बंद है।"
+
+msgid "This certificate is already revoked."
+msgstr "यह प्रमाणपत्र पहले ही रद्द किया जा चुका है।"
+
+msgid "This person is already on the course team."
+msgstr "यह व्यक्ति पहले से पाठ्यक्रम टीम में है।"
+
+msgid "The Course already offers this language."
+msgstr "पाठ्यक्रम यह भाषा पहले से उपलब्ध कराता है।"
+
+msgid "This announcement is already being sent or has been sent."
+msgstr "यह घोषणा पहले से भेजी जा रही है या भेजी जा चुकी है।"
+
+msgid ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+msgstr ""
+"केवल कर्मचारी ही किसी शिक्षार्थी ग्रुप के मेंटर बन सकते हैं। पहले इस व्यक्ति"
+" को कोई कर्मचारी भूमिका दें।"
+
+msgid "This Session isn't set up to be evaluated."
+msgstr "यह सत्र मूल्यांकन के लिए सेट नहीं है।"
+
+msgid "This weekly review is finished and can't be changed."
+msgstr "यह साप्ताहिक समीक्षा पूरी हो चुकी है और बदली नहीं जा सकती।"
+
+msgid ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+msgstr ""
+"केवल प्रशिक्षक भूमिका वाले लोग ही किसी तारीख का संचालन कर सकते हैं। पहले "
+"उन्हें टीम पेज पर यह भूमिका दें।"
+
+msgid "This learner hasn't finished the courses this course requires first."
+msgstr ""
+"इस शिक्षार्थी ने वे पाठ्यक्रम पूरे नहीं किए हैं जो इस पाठ्यक्रम से पहले "
+"ज़रूरी हैं।"
+
+msgid "This account's skill passport can't be made public."
+msgstr "इस खाते का कौशल पासपोर्ट सार्वजनिक नहीं किया जा सकता।"
+
+msgid ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+msgstr ""
+"आपके संगठन के AI क्रेडिट समाप्त हो चुके हैं। और क्रेडिट के लिए अपने "
+"व्यवस्थापक से कहें।"
+
+msgid "There aren't that many AI credits left to give."
+msgstr "देने के लिए इतने AI क्रेडिट शेष नहीं हैं।"
+
+msgid ""
+"This learner's mode comes with their company seat. The company changes it."
+msgstr ""
+"इस शिक्षार्थी का मोड उसकी कंपनी की सीट के साथ आता है। उसे कंपनी बदलती है।"
+
+msgid "This seat can't be moved. A company's seat is moved by that company."
+msgstr ""
+"इस सीट को स्थानांतरित नहीं किया जा सकता। कंपनी की सीट वही कंपनी स्थानांतरित "
+"करती है।"
+
+msgid "This learner has finished, so their seat stays in this batch."
+msgstr ""
+"इस शिक्षार्थी ने पूरा कर लिया है, इसलिए उसकी सीट इस बैच में बनी रहती है।"
+
+msgid "Another sponsor also pays for this seat, so it can't be moved."
+msgstr ""
+"कोई दूसरा प्रायोजक भी इस सीट का भुगतान करता है, इसलिए इसे स्थानांतरित नहीं "
+"किया जा सकता।"
+
+msgid "A deadline can't be later than the learner's access end."
+msgstr "समय-सीमा शिक्षार्थी की पहुँच की समाप्ति के बाद की नहीं हो सकती।"
+
+msgid "This has no due date in the course, so there's nothing to move."
+msgstr ""
+"पाठ्यक्रम में इसकी कोई नियत तारीख नहीं है, इसलिए आगे बढ़ाने के लिए कुछ नहीं "
+"है।"
+
+msgid ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+msgstr ""
+"पाठ्यक्रम की नियत तारीख के बाद की तारीख चुनें। Open edX नियत तारीखों को केवल"
+" आगे बढ़ाता है।"
+
+msgid "This recording didn't fail, so there's nothing to try again."
+msgstr ""
+"यह रिकॉर्डिंग विफल नहीं हुई थी, इसलिए दोबारा प्रयास करने के लिए कुछ नहीं है।"
+
+msgid "This changed since you loaded it. Reload and try again."
+msgstr "आपके लोड करने के बाद यह बदल गया है। रीलोड करें और फिर प्रयास करें।"
+
+#. Translators: Idempotency-Key and If-Match are names of HTTP headers; keep
+#. them in English.
+msgid "Send the required Idempotency-Key or If-Match header."
+msgstr "आवश्यक Idempotency-Key या If-Match हेडर भेजें।"
+
+msgid "Too many requests. Try again later."
+msgstr "बहुत अधिक अनुरोध। बाद में फिर प्रयास करें।"
+
+msgid "This service is not available right now."
+msgstr "यह सेवा अभी उपलब्ध नहीं है।"
+
 #. Translators: shown after a time written in UTC because the person chose no
 #. time zone; {url} is the link
 #. to their Settings page.
@@ -778,6 +1929,20 @@ msgstr ""
 
 msgid "You do not have access to this course."
 msgstr "आपको इस पाठ्यक्रम तक पहुँच नहीं है।"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> ने आपकी पोस्ट "
+"<strong>{post_title}</strong> पर किसी के जवाब पर टिप्पणी की</p>"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> ने आपके द्वारा फ़ॉलो की जा रही पोस्ट "
+"<strong>{post_title}</strong> में किसी के जवाब पर टिप्पणी की</p>"
 
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
@@ -837,9 +2002,6 @@ msgstr "जारी करने की तिथि: %(date)s"
 
 msgid "Programme"
 msgstr "कार्यक्रम"
-
-msgid "Verified"
-msgstr "सत्यापित"
 
 #. Translators: follows the learner's name, which the certificate shows on its
 #. own line above; the sentence's subject is that name.
@@ -1249,12 +2411,6 @@ msgstr "पाठ्यक्रम अपडेट"
 msgid "A course update was published from Studio."
 msgstr "Studio से एक पाठ्यक्रम अपडेट प्रकाशित किया गया।"
 
-msgid "Audit access expiring soon"
-msgstr "ऑडिट पहुँच जल्द समाप्त हो रही है"
-
-msgid "An audit learner's access to a course is about to end."
-msgstr "ऑडिट शिक्षार्थी की पाठ्यक्रम तक पहुँच समाप्त होने वाली है।"
-
 msgid "You're added to a session"
 msgstr "आपको एक सत्र में जोड़ा गया है"
 
@@ -1490,6 +2646,18 @@ msgstr ""
 "आपके प्रबंधित किसी बैच में कोई और समय-सीमा बदलता है: किसी शिक्षार्थी का "
 "विस्तार, या किसी पाठ्यक्रम की नियत तारीखें।"
 
+msgid "Community — reply to you"
+msgstr "समुदाय — आपको जवाब"
+
+msgid "Someone replied to your post or your reply in the community."
+msgstr "किसी ने समुदाय में आपके पोस्ट या आपके जवाब पर जवाब दिया।"
+
+msgid "Community — reply on a post you follow"
+msgstr "समुदाय — आपके फ़ॉलो किए गए पोस्ट पर जवाब"
+
+msgid "Someone replied on a community post you follow."
+msgstr "किसी ने आपके फ़ॉलो किए गए समुदाय पोस्ट पर जवाब दिया।"
+
 msgid "Library access requested"
 msgstr "पुस्तकालय पहुँच का अनुरोध किया गया"
 
@@ -1538,12 +2706,21 @@ msgstr ""
 "जब Blend-ed किसी क्लाइंट के लिए AI Suite स्पेस खोलता है, तब उसे प्रबंधित "
 "करने वाला खाता सेट करने के लिए भेजा जाता है।"
 
-msgid "AI Suite trial ending"
-msgstr "AI Suite परीक्षण समाप्त हो रहा है"
+msgid "Notification digest"
+msgstr "सूचना डाइजेस्ट"
 
-msgid "Sent 7 days and 1 day before an AI Suite free trial ends."
+msgid "One email with the notifications you chose to get daily or weekly."
 msgstr ""
-"AI Suite निःशुल्क परीक्षण समाप्त होने से 7 दिन और 1 दिन पहले भेजा जाता है।"
+"आपके द्वारा रोज़ाना या साप्ताहिक पाने के लिए चुनी गई सूचनाओं वाला एक ईमेल।"
+
+msgid "Trial ending"
+msgstr "परीक्षण समाप्त हो रहा है"
+
+msgid ""
+"Sent 7 days and 1 day before a free trial ends, to the people who manage it."
+msgstr ""
+"निःशुल्क परीक्षण समाप्त होने से 7 दिन और 1 दिन पहले, उसे प्रबंधित करने वाले "
+"लोगों को भेजा जाता है।"
 
 msgid "Essay assignment grade received"
 msgstr "निबंध असाइनमेंट का ग्रेड मिला"
@@ -1569,6 +2746,28 @@ msgid ""
 msgstr ""
 "किसी शिक्षार्थी ने ऐसे निबंध असाइनमेंट के लिए सबमिशन किया है जिसमें कर्मचारी"
 " द्वारा ग्रेडिंग का चरण है।"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post.
+msgid "{name} replied to you on “{title}”."
+msgstr "{name} ने “{title}” पर आपको जवाब दिया।"
+
+#. Translators: {name} is the person who replied; {title} is the title of the
+#. community post they follow.
+msgid "{name} replied on “{title}”, a post you follow."
+msgstr ""
+"{name} ने “{title}” पर जवाब दिया, जो एक ऐसा पोस्ट है जिसे आप फ़ॉलो करते हैं।"
+
+#. Translators: %(label)s is the name of one kind of notification, such as
+#. "Discussion — new post".
+msgid "Stop emails about %(label)s"
+msgstr "%(label)s के बारे में ईमेल बंद करें"
+
+#. Translators: {count} is how many notifications the email gathers. The same
+#. words as the template's default
+#. subject (email_catalogue.py), which an organisation may edit.
+msgid "Your notifications: {count} new"
+msgstr "आपकी सूचनाएँ: {count} नई"
 
 msgid "Platform name"
 msgstr "प्लेटफ़ॉर्म का नाम"
@@ -1964,23 +3163,70 @@ msgstr "क्लाइंट का नाम"
 msgid "The plan, its AI credits and its end (a sentence)"
 msgstr "प्लान, उसके AI क्रेडिट और उसकी समाप्ति (एक वाक्य)"
 
-msgid "AI Suite — Trial ending"
-msgstr "AI Suite — परीक्षण समाप्त हो रहा है"
+msgid "Your trial ends on {{ ends_on }}"
+msgstr "आपका परीक्षण {{ ends_on }} को समाप्त हो रहा है"
 
-msgid "Your AI Suite trial ends on {{ ends_on }}"
-msgstr "आपका AI Suite परीक्षण {{ ends_on }} को समाप्त होगा"
+msgid "Open Blend-ed"
+msgstr "Blend-ed खोलें"
 
-msgid "Export your courses"
-msgstr "अपने पाठ्यक्रम एक्सपोर्ट करें"
+msgid "Name of the organisation or company on trial"
+msgstr "परीक्षण पर चल रहे संगठन या कंपनी का नाम"
 
 msgid "Date the trial ends"
 msgstr "परीक्षण समाप्त होने की तारीख"
 
-msgid "Date the trial's courses are deleted"
-msgstr "परीक्षण के पाठ्यक्रम हटाए जाने की तारीख"
+msgid "Date the trial's data is deleted from"
+msgstr "वह तारीख जिससे परीक्षण का डेटा हटाया जाता है"
+
+msgid "Who to contact to keep everything"
+msgstr "सब कुछ बनाए रखने के लिए किससे संपर्क करें"
 
 msgid "Sign-in URL"
 msgstr "साइन-इन URL"
+
+msgid ""
+"Sent daily or weekly with the notifications a person chose to get that way."
+msgstr ""
+"रोज़ाना या साप्ताहिक भेजा जाता है, उन सूचनाओं के साथ जिन्हें किसी व्यक्ति ने"
+" इस तरह पाने के लिए चुना हो।"
+
+msgid "Your notifications: {{ notification_count }} new"
+msgstr "आपकी सूचनाएँ: {{ notification_count }} नई"
+
+msgid "Open your notifications"
+msgstr "अपनी सूचनाएँ खोलें"
+
+msgid "Recipient full name"
+msgstr "प्राप्तकर्ता का पूरा नाम"
+
+msgid "How many notifications it gathers"
+msgstr "यह कितनी सूचनाएँ इकट्ठा करता है"
+
+msgid "The notifications, grouped by kind (rendered)"
+msgstr "प्रकार के अनुसार समूहित सूचनाएँ (रेंडर की हुई)"
+
+msgid "Notifications page URL"
+msgstr "सूचनाएँ पेज का URL"
+
+msgid "Notification settings URL"
+msgstr "सूचना सेटिंग्स का URL"
+
+msgid "Discussion notifications"
+msgstr "चर्चा सूचनाएँ"
+
+msgid ""
+"Sent for course discussion and community activity a person gets by email: "
+"replies, new posts they chose to hear of, endorsements and reports."
+msgstr ""
+"पाठ्यक्रम की चर्चा और समुदाय की उस गतिविधि के लिए भेजा जाता है जो किसी "
+"व्यक्ति को ईमेल से मिलती है: जवाब, नए पोस्ट जिनके बारे में वे जानना चाहते "
+"थे, समर्थन और रिपोर्ट।"
+
+msgid "Open the discussion"
+msgstr "चर्चा खोलें"
+
+msgid "Discussion link"
+msgstr "चर्चा का लिंक"
 
 msgid "Company account — Active"
 msgstr "कंपनी खाता — सक्रिय"
@@ -2486,26 +3732,49 @@ msgstr ""
 " एक AI Suite स्पेस खोला है।"
 
 msgid ""
-"The free trial for {{ tenant_name }} ends on {{ ends_on }}. After that you "
-"can't build or edit courses, and on {{ deletes_on }} its courses are "
-"deleted."
+"The free trial for {{ name }} ends on {{ ends_on }}. After that it can't be "
+"used, and from {{ deletes_on }} its courses and data are deleted."
 msgstr ""
-"{{ tenant_name }} का निःशुल्क परीक्षण {{ ends_on }} को समाप्त होगा। उसके बाद"
-" आप पाठ्यक्रम बना या संपादित नहीं कर सकेंगे, और {{ deletes_on }} को इसके "
-"पाठ्यक्रम हटा दिए जाएँगे।"
+"{{ name }} का निःशुल्क परीक्षण {{ ends_on }} को समाप्त हो रहा है। उसके बाद "
+"इसका उपयोग नहीं किया जा सकेगा, और {{ deletes_on }} से इसके पाठ्यक्रम और डेटा"
+" हटा दिए जाएँगे।"
 
 msgid ""
-"Export the courses you want to keep before then, or contact {{ org_name }} "
-"to keep using AI Suite."
+"Export what you want to keep before then, or contact {{ contact }} to keep "
+"everything."
 msgstr ""
-"जिन पाठ्यक्रमों को आप रखना चाहते हैं, उन्हें उससे पहले एक्सपोर्ट करें, या AI"
-" Suite का उपयोग जारी रखने के लिए {{ org_name }} से संपर्क करें।"
+"जो रखना चाहते हैं उसे तब तक एक्सपोर्ट कर लें, या सब कुछ बनाए रखने के लिए {{ "
+"contact }} से संपर्क करें।"
+
+msgid "You got this email because you manage {{ name }}."
+msgstr "आपको यह ईमेल इसलिए मिला है क्योंकि आप {{ name }} का प्रबंधन करते हैं।"
+
+msgid "Your notifications"
+msgstr "आपकी सूचनाएँ"
+
+msgid "Here is what happened since your last email from {{ org_name }}."
+msgstr "{{ org_name }} के आपके पिछले ईमेल के बाद से यह सब हुआ।"
+
+#. Translators: %(link)s is a link with the words "your notification
+#. settings".
+msgid "Choose how often these emails come in %(link)s."
+msgstr "%(link)s में चुनें कि ये ईमेल कितनी बार आएँ।"
+
+msgid "your notification settings"
+msgstr "आपकी सूचना सेटिंग्स"
 
 msgid ""
-"You got this email because you manage {{ tenant_name }}'s AI Suite space."
+"You got this email because you chose to get these notifications daily or "
+"weekly."
 msgstr ""
-"आपको यह ईमेल इसलिए मिला क्योंकि आप {{ tenant_name }} का AI Suite स्पेस "
-"प्रबंधित करते हैं।"
+"आपको यह ईमेल इसलिए मिला है क्योंकि आपने ये सूचनाएँ रोज़ाना या साप्ताहिक पाने"
+" का विकल्प चुना था।"
+
+msgid ""
+"You got this email because of your discussion notification settings at {{ "
+"org_name }}."
+msgstr ""
+"आपको यह ईमेल {{ org_name }} में आपकी चर्चा सूचना सेटिंग्स के कारण मिला है।"
 
 msgid ""
 "{{ org_name }} activated your account. You can have up to {{ learner_limit "
@@ -2619,6 +3888,12 @@ msgstr "बधाई हो! आपने %(title)s उत्तीर्ण क
 
 msgid "You got this email because of your notification settings."
 msgstr "आपको यह ईमेल आपकी सूचना सेटिंग्स के कारण मिला।"
+
+msgid "Unsubscribe from this Course's announcements"
+msgstr "इस पाठ्यक्रम की घोषणाओं की सदस्यता समाप्त करें"
+
+msgid "Unsubscribe from these emails"
+msgstr "इन ईमेल की सदस्यता समाप्त करें"
 
 msgid "A learner"
 msgstr "एक शिक्षार्थी"
@@ -2769,6 +4044,146 @@ msgstr "अतिदेय चालान का निपटान हो ग�
 
 msgid "The reason given:"
 msgstr "दिया गया कारण:"
+
+msgid "Announcements from %(course)s"
+msgstr "%(course)s की घोषणाएँ"
+
+msgid ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+msgstr ""
+"जिस पैरामीटर के नाम में key, secret, token, password, credential, auth, "
+"cookie या session हो, वह सीक्रेट पैरामीटर में जाना चाहिए।"
+
+msgid "This value is not valid for this field."
+msgstr "यह मान इस फ़ील्ड के लिए मान्य नहीं है।"
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "सहेजा गया सीक्रेट पढ़ा नहीं जा सकता; उसे दोबारा दर्ज करें।"
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job} जॉब इस चैट कनेक्शन के क्रेडेंशियल उपयोग करता है, और सहेजा गया सीक्रेट "
+"पढ़ा नहीं जा सकता: उसे दोबारा दर्ज करें, या {job} जॉब को अपनी कुंजी दें।"
+
+msgid "This job uses Blend-ed's connection; connect your own to test it."
+msgstr ""
+"यह जॉब Blend-ed का कनेक्शन उपयोग करता है; इसे जाँचने के लिए अपना कनेक्शन "
+"जोड़ें।"
+
+msgid "The API base has no host."
+msgstr "API बेस में कोई होस्ट नहीं है।"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is an internal name."
+msgstr ""
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: %(host)s एक आंतरिक नाम है।"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s is not a public address."
+msgstr ""
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: %(host)s सार्वजनिक पता नहीं है।"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s doesn't resolve to a public address."
+msgstr ""
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: %(host)s किसी सार्वजनिक पते से नहीं जुड़ता।"
+
+msgid ""
+"The API base can't point to a private or internal address of Blend-ed's "
+"servers: %(host)s resolves to an address that is not public."
+msgstr ""
+"API बेस Blend-ed के सर्वरों के किसी निजी या आंतरिक पते की ओर संकेत नहीं कर "
+"सकता: %(host)s ऐसे पते से जुड़ता है जो सार्वजनिक नहीं है।"
+
+msgid "The API base is not an address."
+msgstr "API बेस कोई पता नहीं है।"
+
+msgid "The API base must be an http or https address."
+msgstr "API बेस http या https पता होना चाहिए।"
+
+msgid "The secret parameters must be a JSON object."
+msgstr "सीक्रेट पैरामीटर JSON ऑब्जेक्ट होने चाहिए।"
+
+msgid "The parameters must be a JSON object."
+msgstr "पैरामीटर JSON ऑब्जेक्ट होने चाहिए।"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+msgstr ""
+"किसी संगठन के लिए ये पैरामीटर अनुमत नहीं हैं: %(names)s। यहाँ केवल प्रदाता "
+"के क्रेडेंशियल और एक्स्ट्रा हेडर सेट किए जा सकते हैं: %(allowed)s। "
+"%(misplaced)s सामान्य पैरामीटर में जाता है।"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+msgstr ""
+"किसी संगठन के लिए ये पैरामीटर अनुमत नहीं हैं: %(names)s। यहाँ केवल प्रदाता "
+"के क्रेडेंशियल और एक्स्ट्रा हेडर सेट किए जा सकते हैं: %(allowed)s।"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+msgstr ""
+"किसी संगठन के लिए ये पैरामीटर अनुमत नहीं हैं: %(names)s। यहाँ केवल जनरेशन "
+"सेटिंग्स सेट की जा सकती हैं: %(allowed)s। %(misplaced)s सीक्रेट पैरामीटर में"
+" जाता है।"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+msgstr ""
+"किसी संगठन के लिए ये पैरामीटर अनुमत नहीं हैं: %(names)s। यहाँ केवल जनरेशन "
+"सेटिंग्स सेट की जा सकती हैं: %(allowed)s।"
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"कोई मान सर्वर के एनवायरनमेंट या आइडेंटिटी का संदर्भ नहीं दे सकता "
+"(os.environ/... या oidc/...); स्वयं मान दर्ज करें।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: एक API कुंजी,"
+" या सीक्रेट पैरामीटर में aws_access_key_id और aws_secret_access_key दोनों।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: सीक्रेट "
+"पैरामीटर में vertex_credentials, सेवा खाते के JSON ऑब्जेक्ट के रूप में "
+"(फ़ाइल पाथ नहीं)।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: आपके सर्वर का"
+" API बेस (API कुंजी वैकल्पिक है)।"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"आपके अपने कनेक्शन को इस प्रदाता के लिए अपने क्रेडेंशियल चाहिए: एक API कुंजी।"
 
 msgid "Grades"
 msgstr "ग्रेड"
@@ -3005,9 +4420,9 @@ msgid "{title} has ended. Confirm who attended."
 msgstr "{title} समाप्त हो गया है। पुष्टि करें कि कौन उपस्थित था।"
 
 #. Translators: {title} is the session's name; {minutes} how many minutes
-#. until it starts. English keeps
-#. "minutes" even for 1.
-msgid "{title} starts in {minutes} minutes"
+#. until it starts; the form
+#. follows the number.
+msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "{title} {minutes} मिनट में शुरू होगा"
 msgstr[1] "{title} {minutes} मिनट में शुरू होगा"
@@ -3114,6 +4529,38 @@ msgstr[1] "{title} {count} मिनट में शुरू होगा"
 #. time.
 msgid "Your booked date of {title} starts at {when}."
 msgstr "{title} की आपकी बुक की गई तारीख {when} पर शुरू होती है।"
+
+msgid "{count} open response to grade"
+msgid_plural "{count} open responses to grade"
+msgstr[0] "ग्रेड करने के लिए {count} खुला उत्तर"
+msgstr[1] "ग्रेड करने के लिए {count} खुले उत्तर"
+
+msgid "{count} offline result not entered"
+msgid_plural "{count} offline results not entered"
+msgstr[0] "{count} ऑफ़लाइन परिणाम दर्ज नहीं किया गया"
+msgstr[1] "{count} ऑफ़लाइन परिणाम दर्ज नहीं किए गए"
+
+#. Translators: {id} is the learner's account number, shown when they have no
+#. name.
+msgid "Learner {id}"
+msgstr "शिक्षार्थी {id}"
+
+#. Translators: {names} is a comma-separated list of learner names.
+msgid "{count} learner below the passing grade: {names}"
+msgid_plural "{count} learners below the passing grade: {names}"
+msgstr[0] "उत्तीर्ण ग्रेड से नीचे {count} शिक्षार्थी: {names}"
+msgstr[1] "उत्तीर्ण ग्रेड से नीचे {count} शिक्षार्थी: {names}"
+
+#. Translators: {line} is the list of learners above; {more} how many more are
+#. not named.
+msgid "{line} and {more} more"
+msgstr "{line} और {more} अन्य"
+
+#. Translators: {day} is a day and month ("19 November"), "19 November UTC"
+#. for a
+#. person who chose no time zone.
+msgid "Your action items for {day}"
+msgstr "{day} के लिए आपके कार्य आइटम"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}
