@@ -2596,7 +2596,7 @@ msgstr "إيقاف الرسائل عن %(label)s"
 #. words as the template's default
 #. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgstr "إشعاراتك: {count} جديد"
+msgstr "إشعاراتك الجديدة: {count}"
 
 msgid "Platform name"
 msgstr "اسم المنصة"

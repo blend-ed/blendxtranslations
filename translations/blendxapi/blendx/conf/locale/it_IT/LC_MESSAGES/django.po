@@ -2840,7 +2840,7 @@ msgstr "Smetti di ricevere email su %(label)s"
 #. words as the template's default
 #. subject (email_catalogue.py), which an organisation may edit.
 msgid "Your notifications: {count} new"
-msgstr "Le tue notifiche: {count} nuove"
+msgstr "Le tue notifiche nuove: {count}"
 
 msgid "Platform name"
 msgstr "Nome della piattaforma"

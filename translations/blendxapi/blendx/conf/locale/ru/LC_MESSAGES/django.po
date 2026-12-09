@@ -46,7 +46,7 @@ msgstr ""
 
 msgid "%(count)s seat"
 msgid_plural "%(count)s seats"
-msgstr[0] "Мест: %(count)s"
+msgstr[0] "%(count)s место"
 msgstr[1] "%(count)s места"
 msgstr[2] "%(count)s мест"
 
@@ -833,7 +833,7 @@ msgstr "Этот элемент заблокирован, пока не буде
 msgid ""
 "This company's access is blocked. Contact the company's manager or Blend-ed."
 msgstr ""
-"Доступ этой компании заблокирован. Обратитесь к руководителю компании или в "
+"Доступ этой компании заблокирован. Обратитесь к менеджеру компании или в "
 "Blend-ed."
 
 msgid "This company's access is paused until its payment is settled."
@@ -3938,7 +3938,7 @@ msgstr "курс"
 #. Translators: %(seats)s is a number of seats ("3 seats"); %(where)s what
 #. they are for.
 msgid "%(seats)s in %(where)s not given out yet"
-msgstr "%(seats)s в %(where)s ещё не распределены"
+msgstr "Ещё не распределено в %(where)s: %(seats)s"
 
 msgid ""
 "%(tenant)s still has %(seats)s to give out in %(where)s. Enrollment closes "

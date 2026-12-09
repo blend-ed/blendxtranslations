@@ -727,7 +727,7 @@ msgstr "この項目は、前の項目を完了するまでロックされてい
 
 msgid ""
 "This company's access is blocked. Contact the company's manager or Blend-ed."
-msgstr "この会社のアクセスはブロックされています。会社の管理者または Blend-ed にお問い合わせください。"
+msgstr "この会社のアクセスはブロックされています。会社のマネージャーまたは Blend-ed にお問い合わせください。"
 
 msgid "This company's access is paused until its payment is settled."
 msgstr "この会社のアクセスは、支払いが完了するまで一時停止されています。"

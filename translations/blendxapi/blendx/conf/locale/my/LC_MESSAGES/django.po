@@ -863,7 +863,7 @@ msgid "This feature is in use, so it can't be turned off."
 msgstr "ဤလုပ်ဆောင်ချက်ကို အသုံးပြုနေသဖြင့် ပိတ်၍ မရပါ။"
 
 msgid "This company isn't active yet."
-msgstr "ဤကုမ္ပဏီကို မစတင်သေးပါ။"
+msgstr "ဤကုမ္ပဏီသည် အသက်မဝင်သေးပါ။"
 
 msgid ""
 "This tenant is already active; changing its limit or contract is a renewal."

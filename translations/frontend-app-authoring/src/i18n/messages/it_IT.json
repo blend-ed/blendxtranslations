@@ -8800,7 +8800,7 @@
   "v5.courses.structure.change.checking": "Verifica delle modifiche…",
   "v5.courses.structure.change.doesnt.fit": "La tua struttura ha più livelli di questo tipo di struttura. Prima sposta o elimina ciò che è d’intralcio: rimuovere livelli unirebbe pagine, voti e date.",
   "v5.courses.structure.change.done": "Tipo di struttura cambiato in {name}.",
-  "v5.courses.structure.change.gates": "{count, plural, one {# sessione perde} other {# sessioni perdono}} l’impostazione «Si sblocca dopo»: funziona solo all’inizio della struttura o direttamente in un elemento ({partLower}).",
+  "v5.courses.structure.change.gates": "{count, plural, one {# sessione perde} other {# sessioni perdono}} l’impostazione «Si sblocca dopo»: funziona solo al livello più alto della struttura o direttamente in un elemento ({partLower}).",
   "v5.courses.structure.change.keeps": "Ogni materiale mantiene contenuto, valutazione, date e pagina. Un nuovo elemento ({moduleLower}) parte con le impostazioni del materiale che contiene.",
   "v5.courses.structure.change.line": "Cambiare struttura capita di rado. Scegli una struttura con più livelli per aggiungere quelli mancanti attorno a ciò che hai; non viene eliminato nulla.",
   "v5.courses.structure.change.not.allowed": "La tua piattaforma non offre più questa struttura.",
