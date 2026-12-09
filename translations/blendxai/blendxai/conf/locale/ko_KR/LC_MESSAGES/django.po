@@ -28,11 +28,11 @@ msgstr "조직에서 아직 AI 기능을 구성하지 않았습니다. 관리자
 msgid "The AI produced invalid problem content: {error}"
 msgstr "AI가 잘못된 문제 콘텐츠를 생성했습니다: {error}"
 
-msgid "Failed to generate component: {error}"
-msgstr "구성 요소 생성 실패: {error}"
+msgid "Failed to generate component. Please try again."
+msgstr "구성 요소를 생성하지 못했습니다. 다시 시도하세요."
 
-msgid "Failed to generate image: {error}"
-msgstr "이미지 생성 실패: {error}"
+msgid "Failed to generate image. Please try again."
+msgstr "이미지를 생성하지 못했습니다. 다시 시도하세요."
 
 msgid "The AI could not generate an image. Try rephrasing your description."
 msgstr "AI가 이미지를 생성하지 못했습니다. 설명을 다르게 작성해 보세요."
@@ -53,8 +53,8 @@ msgstr ""
 "이 구성 요소를 작성하려면 강의에 대한 course.edit 외에도 조직에 대한 library.edit 및 library.publish "
 "권한이 필요합니다."
 
-msgid "Failed to create component: {error}"
-msgstr "구성 요소 생성 실패: {error}"
+msgid "Failed to create component. Please try again."
+msgstr "구성 요소를 만들지 못했습니다. 다시 시도하세요."
 
 msgid "This course is not in your organisation."
 msgstr "이 강의는 소속 조직에 없습니다."
@@ -70,11 +70,11 @@ msgid ""
 "contact your admin."
 msgstr "조직에서 아직 AI 어시스턴트 기능을 구성하지 않았습니다. 관리자에게 문의하세요."
 
-msgid "Failed to read course content: {error}"
-msgstr "강의 콘텐츠 읽기 실패: {error}"
+msgid "Failed to read course content. Please try again."
+msgstr "강의 콘텐츠를 읽지 못했습니다. 다시 시도하세요."
 
-msgid "Failed to generate descriptions: {error}"
-msgstr "설명 생성 실패: {error}"
+msgid "Failed to generate descriptions. Please try again."
+msgstr "설명을 생성하지 못했습니다. 다시 시도하세요."
 
 msgid "AI service not configured for this organization"
 msgstr "이 조직에 AI 서비스가 구성되지 않았습니다"
@@ -82,32 +82,32 @@ msgstr "이 조직에 AI 서비스가 구성되지 않았습니다"
 msgid "Invalid request data: {error}"
 msgstr "잘못된 요청 데이터: {error}"
 
-msgid "Problem generation failed: {error}"
-msgstr "문제 생성 실패: {error}"
+msgid "Problem generation failed. Please try again."
+msgstr "문제 생성에 실패했습니다. 다시 시도하세요."
 
-msgid "Problem enhancement failed: {error}"
-msgstr "문제 개선 실패: {error}"
+msgid "Problem enhancement failed. Please try again."
+msgstr "문제 개선에 실패했습니다. 다시 시도하세요."
 
-msgid "Problem validation failed: {error}"
-msgstr "문제 유효성 검사 실패: {error}"
+msgid "Problem validation failed. Please try again."
+msgstr "문제 검증에 실패했습니다. 다시 시도하세요."
 
-msgid "Text content generation failed: {error}"
-msgstr "텍스트 콘텐츠 생성 실패: {error}"
+msgid "Text content generation failed. Please try again."
+msgstr "텍스트 콘텐츠 생성에 실패했습니다. 다시 시도하세요."
 
-msgid "Text content enhancement failed: {error}"
-msgstr "텍스트 콘텐츠 개선 실패: {error}"
+msgid "Text content enhancement failed. Please try again."
+msgstr "텍스트 콘텐츠 개선에 실패했습니다. 다시 시도하세요."
 
-msgid "Content analysis failed: {error}"
-msgstr "콘텐츠 분석 실패: {error}"
+msgid "Content analysis failed. Please try again."
+msgstr "콘텐츠 분석에 실패했습니다. 다시 시도하세요."
 
-msgid "Assessment generation failed: {error}"
-msgstr "평가 생성 실패: {error}"
+msgid "Assessment generation failed. Please try again."
+msgstr "평가 생성에 실패했습니다. 다시 시도하세요."
 
-msgid "Accessibility optimization failed: {error}"
-msgstr "접근성 최적화 실패: {error}"
+msgid "Accessibility optimization failed. Please try again."
+msgstr "접근성 최적화에 실패했습니다. 다시 시도하세요."
 
-msgid "Chat processing failed: {error}"
-msgstr "채팅 처리 실패: {error}"
+msgid "Chat processing failed. Please try again."
+msgstr "채팅 처리에 실패했습니다. 다시 시도하세요."
 
 msgid "AI features are disabled for this user"
 msgstr "이 사용자는 AI 기능을 사용할 수 없습니다"
@@ -121,8 +121,29 @@ msgstr "쿼리를 벡터로 변환하는 중 오류가 발생했습니다"
 msgid "Error occurred while getting similarity search course content"
 msgstr "유사도 검색용 강의 콘텐츠를 가져오는 중 오류가 발생했습니다"
 
+msgid "Failed to generate the problem. Please try again."
+msgstr "문제를 생성하지 못했습니다. 다시 시도하세요."
+
+msgid "Failed to create the problem. Please try again."
+msgstr "문제를 만들지 못했습니다. 다시 시도하세요."
+
+msgid "Failed to update the problem. Please try again."
+msgstr "문제를 업데이트하지 못했습니다. 다시 시도하세요."
+
 msgid "Failed to generate OLX"
 msgstr "OLX를 생성하지 못했습니다"
+
+msgid "The problem could not be created. Please try again."
+msgstr "문제를 만들 수 없습니다. 다시 시도하세요."
+
+msgid "Failed to generate the problems. Please try again."
+msgstr "문제를 생성하지 못했습니다. 다시 시도하세요."
+
+msgid "Could not list the collections. Please try again."
+msgstr "컬렉션 목록을 불러오지 못했습니다. 다시 시도하세요."
+
+msgid "Could not list the libraries. Please try again."
+msgstr "라이브러리 목록을 불러오지 못했습니다. 다시 시도하세요."
 
 msgid ""
 "Please describe the skill set you want to generate (at least "
@@ -132,8 +153,8 @@ msgstr "생성할 기술 세트를 설명해 주세요({min_prompt_length}자 �
 msgid "Prompt is too long (max {max_prompt_length} characters)."
 msgstr "프롬프트가 너무 깁니다(최대 {max_prompt_length}자)."
 
-msgid "Failed to generate taxonomy: {error}"
-msgstr "분류 체계 생성 실패: {error}"
+msgid "Failed to generate taxonomy. Please try again."
+msgstr "분류 체계를 생성하지 못했습니다. 다시 시도하세요."
 
 msgid ""
 "Your Organization has not setup AI Assistant Features Correctly. Please "
@@ -154,8 +175,8 @@ msgid ""
 "administrator."
 msgstr "강의를 편집할 권한이 없습니다. 관리자에게 문의하세요."
 
-msgid "An error occurred while processing your request: {error}"
-msgstr "요청을 처리하는 중 오류가 발생했습니다: {error}"
+msgid "An error occurred while processing your request. Please try again."
+msgstr "요청을 처리하는 중 오류가 발생했습니다. 다시 시도하세요."
 
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
@@ -197,8 +218,8 @@ msgstr "구성 요소 블록을 만들지 못했습니다"
 msgid "Successfully created {component_type} component \"{component_name}\""
 msgstr "{component_type} 구성 요소 \"{component_name}\"을(를) 만들었습니다"
 
-msgid "Failed to create knowledge atom: {error}"
-msgstr "지식 단위 생성 실패: {error}"
+msgid "Failed to create knowledge atom. Please try again."
+msgstr "지식 단위를 만들지 못했습니다. 다시 시도하세요."
 
 msgid "Please provide a valid message."
 msgstr "유효한 메시지를 입력하세요."
@@ -292,14 +313,20 @@ msgstr "조직의 AI 기능이 비활성화되었습니다."
 msgid "Context ID is required"
 msgstr "컨텍스트 ID가 필요합니다"
 
+msgid "Failed to generate suggestions. Please try again."
+msgstr "추천 항목을 생성하지 못했습니다. 다시 시도하세요."
+
 msgid "User cannot access course outside their organization: {org_name}"
 msgstr "사용자는 소속 조직 외부의 강의에 액세스할 수 없습니다: {org_name}"
 
-msgid "Failed to auto-tag course: {error}"
-msgstr "강의 자동 태그 지정 실패: {error}"
+msgid "Failed to auto-tag course. Please try again."
+msgstr "강의 자동 태그 지정에 실패했습니다. 다시 시도하세요."
 
 msgid "Task not found."
 msgstr "작업을 찾을 수 없습니다."
+
+msgid "The auto-tagging failed. Please try again."
+msgstr "자동 태그 지정에 실패했습니다. 다시 시도하세요."
 
 msgid "No content_tagged data provided"
 msgstr "content_tagged 데이터가 제공되지 않았습니다"
@@ -313,23 +340,23 @@ msgstr "content_tagged의 각 항목에는 taxonomy_suggestions가 있어야 합
 msgid "No available taxonomies found for organization"
 msgstr "조직에서 사용 가능한 분류 체계를 찾을 수 없습니다"
 
-msgid "Failed to get taxonomies: {error}"
-msgstr "분류 체계 가져오기 실패: {error}"
+msgid "Failed to get taxonomies. Please try again."
+msgstr "분류 체계를 가져오지 못했습니다. 다시 시도하세요."
 
-msgid "Failed to apply tags: {error}"
-msgstr "태그 적용 실패: {error}"
+msgid "Failed to apply tags. Please try again."
+msgstr "태그를 적용하지 못했습니다. 다시 시도하세요."
 
-msgid "Failed to get course outline: {error}"
-msgstr "강의 개요 가져오기 실패: {error}"
+msgid "Failed to get course outline. Please try again."
+msgstr "강의 개요를 가져오지 못했습니다. 다시 시도하세요."
 
-msgid "Failed to build course content list: {error}"
-msgstr "강의 콘텐츠 목록 생성 실패: {error}"
+msgid "Failed to build course content list. Please try again."
+msgstr "강의 콘텐츠 목록을 만들지 못했습니다. 다시 시도하세요."
 
-msgid "Failed to get course hierarchy: {error}"
-msgstr "강의 계층 구조 가져오기 실패: {error}"
+msgid "Failed to get course hierarchy. Please try again."
+msgstr "강의 계층 구조를 가져오지 못했습니다. 다시 시도하세요."
 
-msgid "Failed to remove tags: {error}"
-msgstr "태그 제거 실패: {error}"
+msgid "Failed to remove tags. Please try again."
+msgstr "태그를 제거하지 못했습니다. 다시 시도하세요."
 
 msgid "Error occurred while initializing image LLM"
 msgstr "이미지 LLM을 초기화하는 중 오류가 발생했습니다"
@@ -342,6 +369,134 @@ msgstr "이 사용자는 AI 기능을 사용할 수 없습니다."
 
 msgid "Error occurred while generating program image"
 msgstr "프로그램 이미지를 생성하는 중 오류가 발생했습니다"
+
+msgid ""
+"%(model)s can't be used for the %(job)s job on an organisation's own "
+"connection (its calls can't be made without following redirects)."
+msgstr ""
+"조직의 자체 연결에서는 %(model)s을(를) %(job)s 작업에 사용할 수 없습니다(리디렉션을 따르지 않고는 호출할 수 없습니다)."
+
+msgid ""
+"%(provider)s needs %(param)s in the params (a region name) or an API base on"
+" an organisation's own connection."
+msgstr ""
+"조직의 자체 연결에서 %(provider)s에는 매개변수의 %(param)s(리전 이름) 또는 API 기본 주소가 필요합니다."
+
+msgid "%(provider)s needs an API base on an organisation's own connection."
+msgstr "조직의 자체 연결에서 %(provider)s에는 API 기본 주소가 필요합니다."
+
+msgid "The API base is not an address."
+msgstr "API 기본 주소가 올바른 주소가 아닙니다."
+
+msgid "The API base must be an http or https address."
+msgstr "API 기본 주소는 http 또는 https 주소여야 합니다."
+
+msgid "The API base has no host."
+msgstr "API 기본 주소에 호스트가 없습니다."
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host is "
+"an internal name."
+msgstr "API 기본 주소는 내부 네트워크나 이 서버를 가리킬 수 없습니다. 호스트가 내부 이름입니다."
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host is "
+"not a public address."
+msgstr "API 기본 주소는 내부 네트워크나 이 서버를 가리킬 수 없습니다. 호스트가 공개 주소가 아닙니다."
+
+msgid ""
+"The API base can't be used: its host doesn't resolve to a public address."
+msgstr "API 기본 주소를 사용할 수 없습니다. 호스트가 공개 주소로 확인되지 않습니다."
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host "
+"resolves to an address that is not public."
+msgstr "API 기본 주소는 내부 네트워크나 이 서버를 가리킬 수 없습니다. 호스트가 공개 주소가 아닌 주소로 확인됩니다."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"자체 연결에는 이 제공업체의 자체 자격 증명이 필요합니다. API 키 또는 비밀 매개변수의 aws_access_key_id와 "
+"aws_secret_access_key를 모두 입력하세요."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"자체 연결에는 이 제공업체의 자체 자격 증명이 필요합니다. 비밀 매개변수에 서비스 계정의 JSON 객체(파일 경로 아님) 형식으로 "
+"vertex_credentials를 입력하세요."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as a Google service account's "
+"key file (type service_account)."
+msgstr ""
+"자체 연결에는 이 제공업체의 자체 자격 증명이 필요합니다. 비밀 매개변수에 Google 서비스 계정의 키 파일(type "
+"service_account) 형식으로 vertex_credentials를 입력하세요."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr "자체 연결에는 이 제공업체의 자체 자격 증명이 필요합니다. 서버의 API 기본 주소를 입력하세요(API 키는 선택 사항)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr "자체 연결에는 이 제공업체의 자체 자격 증명이 필요합니다. API 키를 입력하세요."
+
+msgid "%(setting)s is not valid JSON."
+msgstr "%(setting)s이(가) 올바른 JSON이 아닙니다."
+
+msgid "%(setting)s must be a JSON object."
+msgstr "%(setting)s은(는) JSON 객체여야 합니다."
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "저장된 시크릿을 읽을 수 없습니다. 다시 입력하세요."
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job} 작업은 이 채팅 연결의 자격 증명을 사용하는데 저장된 시크릿을 읽을 수 없습니다. 다시 입력하거나 {job} 작업에 별도의 "
+"키를 지정하세요."
+
+msgid ""
+"No model is set: set %(setting)s (organisation or platform) or "
+"%(deployment)s."
+msgstr "모델이 설정되지 않았습니다. %(setting)s(조직 또는 플랫폼) 또는 %(deployment)s을(를) 설정하세요."
+
+msgid ""
+"The model %(model)s in %(setting)s must look like <provider>/<model>, for "
+"example azure/gpt-4.1."
+msgstr ""
+"%(setting)s의 모델 %(model)s은(는) <provider>/<model> 형식이어야 합니다. 예: "
+"azure/gpt-4.1."
+
+msgid ""
+"The server's AWS configuration doesn't allow an organisation's own Bedrock "
+"keys; contact Blend-ed."
+msgstr "서버의 AWS 설정에서 조직의 자체 Bedrock 키를 허용하지 않습니다. Blend-ed에 문의하세요."
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr "값은 서버의 환경이나 ID를 참조할 수 없습니다(os.environ/... 또는 oidc/...). 값 자체를 입력하세요."
+
+msgid ""
+"%(name)s must be a region name (letters, digits and hyphens, at most 40)."
+msgstr "%(name)s은(는) 리전 이름이어야 합니다(영문자, 숫자, 하이픈, 최대 40자)."
+
+msgid "Unknown job %(job)r; use one of %(jobs)s."
+msgstr "알 수 없는 작업 %(job)r입니다. %(jobs)s 중 하나를 사용하세요."
+
+msgid "No model is set."
+msgstr "모델이 설정되지 않았습니다."
+
+msgid "The %(job)s connection can't be used. %(why)s"
+msgstr "%(job)s 연결을 사용할 수 없습니다. %(why)s"
 
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."

@@ -704,6 +704,1072 @@ msgstr "Your %(name)s payment couldn't be processed"
 msgid "We couldn't process your subscription payment."
 msgstr "We couldn't process your subscription payment."
 
+msgid "The request is not valid."
+msgstr "The request is not valid."
+
+msgid "The page cursor is not valid."
+msgstr "The page cursor is not valid."
+
+msgid "The time window is not valid."
+msgstr "The time window is not valid."
+
+msgid "The time zone is not valid."
+msgstr "The time zone is not valid."
+
+msgid "Name a course or program, or a batch, but not both."
+msgstr "Name a course or program, or a batch, but not both."
+
+msgid "The current password is not right."
+msgstr "The current password is not right."
+
+msgid "The page cursor belongs to a different list. Start again."
+msgstr "The page cursor belongs to a different list. Start again."
+
+msgid "Sign in to continue."
+msgstr "Sign in to continue."
+
+msgid "Only learners who took this course or program can review it."
+msgstr "Only learners who took this course or program can review it."
+
+msgid "You do not have permission to do this."
+msgstr "You do not have permission to do this."
+
+msgid ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+msgstr ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+
+msgid "Manage this course's team in Blend-ed."
+msgstr "Manage this course's team in Blend-ed."
+
+msgid "AI features are turned off for your account."
+msgstr "AI features are turned off for your account."
+
+msgid "This feature is turned off for your organisation."
+msgstr "This feature is turned off for your organisation."
+
+msgid "This site does not run batches."
+msgstr "This site does not run batches."
+
+msgid ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+msgstr ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+
+msgid "This account is blocked."
+msgstr "This account is blocked."
+
+msgid "This booking is managed by your organisation's manager."
+msgstr "This booking is managed by your organisation's manager."
+
+msgid "Only the one who enrolled you can take you off this course."
+msgstr "Only the one who enrolled you can take you off this course."
+
+msgid "Staff manage the teams in this group, so only they can change them."
+msgstr "Staff manage the teams in this group, so only they can change them."
+
+msgid "Your trainer set this date for your batch. Contact them to change it."
+msgstr "Your trainer set this date for your batch. Contact them to change it."
+
+msgid "This access is read only."
+msgstr "This access is read only."
+
+msgid "Verify your email address, then try again."
+msgstr "Verify your email address, then try again."
+
+msgid ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+msgstr ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+
+msgid "This item is locked until an earlier one is complete."
+msgstr "This item is locked until an earlier one is complete."
+
+msgid "Tenant full block."
+msgstr "Tenant full block."
+
+msgid "Tenant payment suspended."
+msgstr "Tenant payment suspended."
+
+msgid "Tenant contract expired."
+msgstr "Tenant contract expired."
+
+msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
+msgstr "Your trial has ended. Contact Blend-ed to keep using the platform."
+
+msgid "Not found."
+msgstr "Not found."
+
+msgid "This export has expired. Export it again."
+msgstr "This export has expired. Export it again."
+
+msgid "This unsubscribe link has expired."
+msgstr "This unsubscribe link has expired."
+
+msgid "Your email address is already confirmed."
+msgstr "Your email address is already confirmed."
+
+msgid "This feature is in use, so it can't be turned off."
+msgstr "This feature is in use, so it can't be turned off."
+
+msgid "Tenant pending activation."
+msgstr "Tenant pending activation."
+
+msgid ""
+"This tenant is already active; changing its limit or contract is a renewal."
+msgstr ""
+"This tenant is already active; changing its limit or contract is a renewal."
+
+msgid "This tenant can't take new learners until it is active."
+msgstr "This tenant can't take new learners until it is active."
+
+msgid "Tenant learner limit reached."
+msgstr "Tenant learner limit reached."
+
+msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
+msgstr "Your trial has reached a limit. Contact Blend-ed to upgrade."
+
+msgid "This trial was converted or torn down, so it can't be changed."
+msgstr "This trial was converted or torn down, so it can't be changed."
+
+msgid "This account belongs to several organisations. Choose one to continue."
+msgstr ""
+"This account belongs to several organisations. Choose one to continue."
+
+msgid "You don't belong to this organisation."
+msgstr "You don't belong to this organisation."
+
+msgid ""
+"The new learner limit is below the active learners. Choose who keeps access."
+msgstr ""
+"The new learner limit is below the active learners. Choose who keeps access."
+
+msgid "This account already manages another tenant."
+msgstr "This account already manages another tenant."
+
+msgid "The organisation must keep at least one platform manager."
+msgstr "The organisation must keep at least one platform manager."
+
+msgid "The company must keep at least one manager."
+msgstr "The company must keep at least one manager."
+
+msgid "You cannot widen your own access."
+msgstr "You cannot widen your own access."
+
+msgid "This role is still assigned. Revoke its assignments first."
+msgstr "This role is still assigned. Revoke its assignments first."
+
+msgid "Another role already has this name."
+msgstr "Another role already has this name."
+
+msgid "Another organisation already uses this short name."
+msgstr "Another organisation already uses this short name."
+
+msgid "Another team of this owner already has this name."
+msgstr "Another team of this owner already has this name."
+
+msgid "This team is archived and can't be changed."
+msgstr "This team is archived and can't be changed."
+
+msgid "This client's trial data was deleted; it can't be changed."
+msgstr "This client's trial data was deleted; it can't be changed."
+
+msgid "Archive or move this team's sub-teams first."
+msgstr "Archive or move this team's sub-teams first."
+
+msgid ""
+"This competency is archived and can't take new links, staff or learners."
+msgstr ""
+"This competency is archived and can't take new links, staff or learners."
+
+msgid "This Course can't back this competency or be linked to it."
+msgstr "This Course can't back this competency or be linked to it."
+
+msgid "This competency's library Course is already set and can't change."
+msgstr "This competency's library Course is already set and can't change."
+
+msgid "Set this competency's library Course first."
+msgstr "Set this competency's library Course first."
+
+msgid "This change would remove your own role management."
+msgstr "This change would remove your own role management."
+
+msgid "This account cannot be given this role."
+msgstr "This account cannot be given this role."
+
+msgid "There are no seats left on this date."
+msgstr "There are no seats left on this date."
+
+msgid "The quote has expired. Ask for a new one."
+msgstr "The quote has expired. Ask for a new one."
+
+msgid "This coupon can't be used here."
+msgstr "This coupon can't be used here."
+
+msgid "This isn't on sale right now."
+msgstr "This isn't on sale right now."
+
+msgid "This isn't sold the way this is delivered."
+msgstr "This isn't sold the way this is delivered."
+
+msgid "Set up tax before you sell."
+msgstr "Set up tax before you sell."
+
+msgid "This order can't be paid now."
+msgstr "This order can't be paid now."
+
+msgid "This invoice is void."
+msgstr "This invoice is void."
+
+msgid "This invoice has payments, so it can't be voided. Refund them instead."
+msgstr ""
+"This invoice has payments, so it can't be voided. Refund them instead."
+
+msgid "This invoice has no billing email to send it to."
+msgstr "This invoice has no billing email to send it to."
+
+msgid "This item is already resolved."
+msgstr "This item is already resolved."
+
+msgid ""
+"You already have this course. Choose one of the upgrades your mode offers."
+msgstr ""
+"You already have this course. Choose one of the upgrades your mode offers."
+
+msgid "Already enrolled in this course or program."
+msgstr "Already enrolled in this course or program."
+
+msgid "It's too late to upgrade in this Batch."
+msgstr "It's too late to upgrade in this Batch."
+
+msgid "Publish these sales terms before putting the offer on sale."
+msgstr "Publish these sales terms before putting the offer on sale."
+
+msgid "This sales terms version is already published with other text."
+msgstr "This sales terms version is already published with other text."
+
+msgid "Another coupon already uses this code."
+msgstr "Another coupon already uses this code."
+
+msgid "This coupon has been used. You can only switch it off or on."
+msgstr "This coupon has been used. You can only switch it off or on."
+
+msgid "This invitation link has expired. Ask for a new one."
+msgstr "This invitation link has expired. Ask for a new one."
+
+msgid "This invitation was withdrawn."
+msgstr "This invitation was withdrawn."
+
+msgid "This invitation has already been accepted."
+msgstr "This invitation has already been accepted."
+
+msgid "This platform has no setup guide."
+msgstr "This platform has no setup guide."
+
+msgid "This platform is already live."
+msgstr "This platform is already live."
+
+msgid ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+msgstr ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+
+msgid "This account is blocked. Unblock it first."
+msgstr "This account is blocked. Unblock it first."
+
+msgid "An account already uses this email address."
+msgstr "An account already uses this email address."
+
+msgid "This account is turned off. Turn it on first."
+msgstr "This account is turned off. Turn it on first."
+
+msgid ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+msgstr ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+
+msgid ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+msgstr ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+
+msgid ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+msgstr ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+
+msgid "Someone already has this username. Pick another."
+msgstr "Someone already has this username. Pick another."
+
+msgid ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+msgstr ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+
+msgid ""
+"The payment provider didn't accept these keys. Check them and try again."
+msgstr ""
+"The payment provider didn't accept these keys. Check them and try again."
+
+msgid "There is no saved card to pay with. Add a card first."
+msgstr "There is no saved card to pay with. Add a card first."
+
+msgid "You already subscribe to this."
+msgstr "You already subscribe to this."
+
+msgid "This subscription can't be cancelled now."
+msgstr "This subscription can't be cancelled now."
+
+msgid "This is more than can still be refunded on this purchase."
+msgstr "This is more than can still be refunded on this purchase."
+
+msgid "This purchase can't be cancelled or refunded this way."
+msgstr "This purchase can't be cancelled or refunded this way."
+
+msgid ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+msgstr ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+
+msgid ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+msgstr ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+
+msgid "Close the batch to new enrolments before cancelling its purchases."
+msgstr "Close the batch to new enrolments before cancelling its purchases."
+
+msgid ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+msgstr ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+
+msgid ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+msgstr ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+
+msgid "A higher mode is bought as an upgrade, not moved to."
+msgstr "A higher mode is bought as an upgrade, not moved to."
+
+msgid "This credit can't be used on this order."
+msgstr "This credit can't be used on this order."
+
+msgid "This mode doesn't belong to this batch's course or program."
+msgstr "This mode doesn't belong to this batch's course or program."
+
+msgid "This batch isn't published yet."
+msgstr "This batch isn't published yet."
+
+msgid "Enrolment for this batch has closed."
+msgstr "Enrolment for this batch has closed."
+
+msgid "This course isn't sold to companies."
+msgstr "This course isn't sold to companies."
+
+msgid "There are no seats left in this batch."
+msgstr "There are no seats left in this batch."
+
+msgid "Enrolment hasn't opened yet."
+msgstr "Enrolment hasn't opened yet."
+
+msgid "Enrolment in this course has closed."
+msgstr "Enrolment in this course has closed."
+
+msgid "This course has no places left."
+msgstr "This course has no places left."
+
+msgid "This course is by invitation only."
+msgstr "This course is by invitation only."
+
+msgid "A course in this program can't take new learners now."
+msgstr "A course in this program can't take new learners now."
+
+msgid "This mode isn't published."
+msgstr "This mode isn't published."
+
+msgid "This tenant has no funded seats for this batch and mode."
+msgstr "This tenant has no funded seats for this batch and mode."
+
+msgid "All of this tenant's seats for this batch are in use."
+msgstr "All of this tenant's seats for this batch are in use."
+
+msgid ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+msgstr ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+
+msgid "This learner is not an active member of the tenant."
+msgstr "This learner is not an active member of the tenant."
+
+msgid ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+msgstr ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+
+msgid "This import was already confirmed."
+msgstr "This import was already confirmed."
+
+msgid "Booking for this date is closed."
+msgstr "Booking for this date is closed."
+
+msgid "This date is not offered to this learner."
+msgstr "This date is not offered to this learner."
+
+msgid "This learner already has a booking for this session."
+msgstr "This learner already has a booking for this session."
+
+msgid "A missed booking already used this seat. Ask staff to rebook."
+msgstr "A missed booking already used this seat. Ask staff to rebook."
+
+msgid "This date is no longer running."
+msgstr "This date is no longer running."
+
+msgid "This batch ends before the date does, so its learners couldn't attend."
+msgstr ""
+"This batch ends before the date does, so its learners couldn't attend."
+
+msgid ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+msgstr ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+
+msgid "Attendance is already recorded for this booking."
+msgstr "Attendance is already recorded for this booking."
+
+msgid "This date isn't offered in that delivery channel."
+msgstr "This date isn't offered in that delivery channel."
+
+msgid "A required session can't seat another learner."
+msgstr "A required session can't seat another learner."
+
+msgid "A required session has no date this batch can book yet."
+msgstr "A required session has no date this batch can book yet."
+
+msgid "There is no active access to book with."
+msgstr "There is no active access to book with."
+
+msgid "Staff must confirm who now manages this booking."
+msgstr "Staff must confirm who now manages this booking."
+
+msgid "This course's cohorts or discussion groups are already in use."
+msgstr "This course's cohorts or discussion groups are already in use."
+
+msgid ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+msgstr ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+
+msgid "You have already reviewed this."
+msgstr "You have already reviewed this."
+
+msgid "This review was hidden by staff and can't be deleted."
+msgstr "This review was hidden by staff and can't be deleted."
+
+msgid "This course doesn't take reviews."
+msgstr "This course doesn't take reviews."
+
+msgid "Someone has answered this ticket. Close it instead."
+msgstr "Someone has answered this ticket. Close it instead."
+
+msgid "This broadcast is already being sent, sent or cancelled."
+msgstr "This broadcast is already being sent, sent or cancelled."
+
+msgid ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+msgstr ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+
+msgid "Another saved template already uses this key."
+msgstr "Another saved template already uses this key."
+
+msgid ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+msgstr ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+
+msgid "Another certificate template already uses this slug."
+msgstr "Another certificate template already uses this slug."
+
+msgid ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+msgstr ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+
+msgid "This session is archived and can't be changed."
+msgstr "This session is archived and can't be changed."
+
+msgid "This session already has dates, so its kind and parts can't change."
+msgstr "This session already has dates, so its kind and parts can't change."
+
+msgid "Cancel this session's upcoming dates before archiving it."
+msgstr "Cancel this session's upcoming dates before archiving it."
+
+msgid "This session doesn't ask learners for feedback."
+msgstr "This session doesn't ask learners for feedback."
+
+msgid ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+msgstr ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+
+msgid ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+msgstr ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+
+msgid ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+msgstr ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+
+msgid "Publish this session before giving anyone access to it."
+msgstr "Publish this session before giving anyone access to it."
+
+msgid "Only a repeating session has repeats."
+msgstr "Only a repeating session has repeats."
+
+msgid ""
+"This session or part already has a date. Change or cancel that one instead."
+msgstr ""
+"This session or part already has a date. Change or cancel that one instead."
+
+msgid "More learners are booked or waiting than this capacity allows."
+msgstr "More learners are booked or waiting than this capacity allows."
+
+msgid "A meeting already ran for this date, so it can't move."
+msgstr "A meeting already ran for this date, so it can't move."
+
+msgid "No meeting tool connection has room on every one of these dates."
+msgstr "No meeting tool connection has room on every one of these dates."
+
+msgid "The chosen meeting tool connection has no room on these dates."
+msgstr "The chosen meeting tool connection has no room on these dates."
+
+msgid "Another connection already uses this name."
+msgstr "Another connection already uses this name."
+
+msgid "This meeting tool has no hosts to add."
+msgstr "This meeting tool has no hosts to add."
+
+msgid "This account user is already a host of this connection."
+msgstr "This account user is already a host of this connection."
+
+msgid "You can't mark your own attendance."
+msgstr "You can't mark your own attendance."
+
+msgid "This date hasn't started yet."
+msgstr "This date hasn't started yet."
+
+msgid "Attendance for this learner is already decided. Correct it instead."
+msgstr "Attendance for this learner is already decided. Correct it instead."
+
+msgid "The roster closes once the last date has ended."
+msgstr "The roster closes once the last date has ended."
+
+msgid "The meeting's attendance report hasn't arrived yet. Try again shortly."
+msgstr ""
+"The meeting's attendance report hasn't arrived yet. Try again shortly."
+
+msgid "It's too late to correct this attendance."
+msgstr "It's too late to correct this attendance."
+
+msgid ""
+"A result built on this attendance has already been used, so it can't change."
+msgstr ""
+"A result built on this attendance has already been used, so it can't change."
+
+msgid "Check-in for this date isn't open."
+msgstr "Check-in for this date isn't open."
+
+msgid "This booking can't be signed off."
+msgstr "This booking can't be signed off."
+
+msgid "This attendance isn't waiting for review."
+msgstr "This attendance isn't waiting for review."
+
+msgid "This Idempotency-Key was used for a different request."
+msgstr "This Idempotency-Key was used for a different request."
+
+msgid "The same request is still being processed. Try again shortly."
+msgstr "The same request is still being processed. Try again shortly."
+
+msgid "This program is archived and can't be changed."
+msgstr "This program is archived and can't be changed."
+
+msgid "The draft can't be published yet. Check it for problems."
+msgstr "The draft can't be published yet. Check it for problems."
+
+msgid "Another item's gate depends on this item. Change that gate first."
+msgstr "Another item's gate depends on this item. Change that gate first."
+
+msgid "Groups nest at most three levels deep. Move this one up a level."
+msgstr "Groups nest at most three levels deep. Move this one up a level."
+
+msgid "This session can't unlock after that item."
+msgstr "This session can't unlock after that item."
+
+msgid ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+msgstr ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+
+msgid ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+msgstr ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+
+msgid "The entrance exam's section and its subsection stay where they are."
+msgstr "The entrance exam's section and its subsection stay where they are."
+
+msgid ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+msgstr ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+
+msgid "This platform's courses can't use that outline structure."
+msgstr "This platform's courses can't use that outline structure."
+
+msgid ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+msgstr ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+
+msgid "Library items can't be placed in a course yet."
+msgstr "Library items can't be placed in a course yet."
+
+msgid ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+msgstr ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+
+msgid ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+msgstr ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+
+msgid "This course isn't self-paced, so it has no relative due dates."
+msgstr "This course isn't self-paced, so it has no relative due dates."
+
+msgid "Set up this organisation's video provider and its keys first."
+msgstr "Set up this organisation's video provider and its keys first."
+
+msgid "Automatic captions aren't set up for this organisation."
+msgstr "Automatic captions aren't set up for this organisation."
+
+msgid "This video couldn't be encoded, so it can't be captioned."
+msgstr "This video couldn't be encoded, so it can't be captioned."
+
+msgid "This collection was already sold as a course."
+msgstr "This collection was already sold as a course."
+
+msgid "Another library already uses this code."
+msgstr "Another library already uses this code."
+
+msgid "This library is archived. Unarchive it to change it."
+msgstr "This library is archived. Unarchive it to change it."
+
+msgid "This library is not archived."
+msgstr "This library is not archived."
+
+msgid "A course uses this material. Remove it from the course first."
+msgstr "A course uses this material. Remove it from the course first."
+
+msgid "This material is deleted. Undo the delete to change it."
+msgstr "This material is deleted. Undo the delete to change it."
+
+msgid "This material is not deleted."
+msgstr "This material is not deleted."
+
+msgid "This material has no changes to publish."
+msgstr "This material has no changes to publish."
+
+msgid "A library needs at least one admin."
+msgstr "A library needs at least one admin."
+
+msgid "You can already edit this library."
+msgstr "You can already edit this library."
+
+msgid "This library has no admin to ask. Ask a platform manager to add you."
+msgstr "This library has no admin to ask. Ask a platform manager to add you."
+
+msgid ""
+"A file is already being imported into this library. Wait for it to finish."
+msgstr ""
+"A file is already being imported into this library. Wait for it to finish."
+
+msgid "Materials use tags in this group."
+msgstr "Materials use tags in this group."
+
+msgid "Prices are set in this currency. Contact Blend-ed to change it."
+msgstr "Prices are set in this currency. Contact Blend-ed to change it."
+
+msgid "This material is not complete enough to publish."
+msgstr "This material is not complete enough to publish."
+
+msgid "Add materials to the collection first."
+msgstr "Add materials to the collection first."
+
+msgid "Publish every material in the collection first."
+msgstr "Publish every material in the collection first."
+
+msgid "A course with this organisation, number and run already exists."
+msgstr "A course with this organisation, number and run already exists."
+
+msgid "A course can have at most four modes on sale. Archive one first."
+msgstr "A course can have at most four modes on sale. Archive one first."
+
+msgid "You can keep up to 500 highlights in a course. Delete one first."
+msgstr "You can keep up to 500 highlights in a course. Delete one first."
+
+msgid "A published program gives this mode. Change the program first."
+msgstr "A published program gives this mode. Change the program first."
+
+msgid "Another mode of this course already uses this track."
+msgstr "Another mode of this course already uses this track."
+
+msgid "A mode's track is fixed once a learner holds it."
+msgstr "A mode's track is fixed once a learner holds it."
+
+msgid "Every course mode needs an Open edX track."
+msgstr "Every course mode needs an Open edX track."
+
+msgid ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+msgstr ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+
+msgid "Map this mode on every course and publish the program first."
+msgstr "Map this mode on every course and publish the program first."
+
+msgid "Another batch already uses this code."
+msgstr "Another batch already uses this code."
+
+msgid "This batch's code can't change any more."
+msgstr "This batch's code can't change any more."
+
+msgid ""
+"This batch's dates can't change now that it has started or holds seats."
+msgstr ""
+"This batch's dates can't change now that it has started or holds seats."
+
+msgid "This batch needs a start and an end date."
+msgstr "This batch needs a start and an end date."
+
+msgid "Choose what this batch runs first."
+msgstr "Choose what this batch runs first."
+
+msgid "Only a draft batch can be published."
+msgstr "Only a draft batch can be published."
+
+msgid "Only a published batch can be ended."
+msgstr "Only a published batch can be ended."
+
+msgid "Only a draft that nothing refers to can be deleted."
+msgstr "Only a draft that nothing refers to can be deleted."
+
+msgid "This batch's target can't change once it holds seats."
+msgstr "This batch's target can't change once it holds seats."
+
+msgid ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+msgstr ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+
+msgid "This course or program isn't published."
+msgstr "This course or program isn't published."
+
+msgid "The limit can't be below the seats already taken."
+msgstr "The limit can't be below the seats already taken."
+
+msgid ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+msgstr ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+
+msgid "There is nothing to paste. Copy an item first."
+msgstr "There is nothing to paste. Copy an item first."
+
+msgid "Pacing can't be changed after the Course is published."
+msgstr "Pacing can't be changed after the Course is published."
+
+msgid ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+
+msgid "A section can only wait on graded work in an earlier section."
+msgstr "A section can only wait on graded work in an earlier section."
+
+msgid "This step needs other steps done first."
+msgstr "This step needs other steps done first."
+
+msgid "Finish the checklist's required steps before publishing."
+msgstr "Finish the checklist's required steps before publishing."
+
+msgid "This course is set to run once, so it can't have another batch."
+msgstr "This course is set to run once, so it can't have another batch."
+
+msgid "This team is full."
+msgstr "This team is full."
+
+msgid "You're already on a team in this group. Leave it first."
+msgstr "You're already on a team in this group. Leave it first."
+
+msgid "You aren't on this team."
+msgstr "You aren't on this team."
+
+msgid "Your dates are set by your batch or course, so they can't be shifted."
+msgstr "Your dates are set by your batch or course, so they can't be shifted."
+
+msgid ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+
+msgid ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+msgstr ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+
+msgid ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+
+msgid "This program is set to run once, so it can't have another batch."
+msgstr "This program is set to run once, so it can't have another batch."
+
+msgid "This runs in batches: each batch has its own enrollment window."
+msgstr "This runs in batches: each batch has its own enrollment window."
+
+msgid ""
+"This program has been published, so it can't switch back to running once."
+msgstr ""
+"This program has been published, so it can't switch back to running once."
+
+msgid ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+msgstr ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+
+msgid ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+msgstr ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+
+msgid ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+
+msgid "This course is already being imported. Wait for that import to finish."
+msgstr ""
+"This course is already being imported. Wait for that import to finish."
+
+msgid "This response already has a grade."
+msgstr "This response already has a grade."
+
+msgid "This assessment hasn't opened yet."
+msgstr "This assessment hasn't opened yet."
+
+msgid "This quiz takes no more answers: its tries are used or it has closed."
+msgstr "This quiz takes no more answers: its tries are used or it has closed."
+
+msgid "This poll takes no more answers: you have answered it."
+msgstr "This poll takes no more answers: you have answered it."
+
+msgid ""
+"Open edX refused this answer; `openedx_message` says why, in its own words."
+msgstr ""
+"Open edX refused this answer; `openedx_message` says why, in its own words."
+
+msgid "This is a timed or proctored exam: start it before answering."
+msgstr "This is a timed or proctored exam: start it before answering."
+
+msgid "Agree to the honor code before answering this quiz."
+msgstr "Agree to the honor code before answering this quiz."
+
+msgid "This review isn't open for you now."
+msgstr "This review isn't open for you now."
+
+msgid ""
+"This answer can no longer change: it is handed in, or past its due date."
+msgstr ""
+"This answer can no longer change: it is handed in, or past its due date."
+
+msgid "This course has no discussions."
+msgstr "This course has no discussions."
+
+msgid "Scheduled reports already go to 50 people. Remove someone first."
+msgstr "Scheduled reports already go to 50 people. Remove someone first."
+
+msgid "This discussion is closed to new replies."
+msgstr "This discussion is closed to new replies."
+
+msgid "Posting is closed in this course's discussions for now."
+msgstr "Posting is closed in this course's discussions for now."
+
+msgid "This certificate is already revoked."
+msgstr "This certificate is already revoked."
+
+msgid "This person is already on the course team."
+msgstr "This person is already on the course team."
+
+msgid "The Course already offers this language."
+msgstr "The Course already offers this language."
+
+msgid "This announcement is already being sent or has been sent."
+msgstr "This announcement is already being sent or has been sent."
+
+msgid ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+msgstr ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+
+msgid "This Session isn't set up to be evaluated."
+msgstr "This Session isn't set up to be evaluated."
+
+msgid "This weekly review is finished and can't be changed."
+msgstr "This weekly review is finished and can't be changed."
+
+msgid ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+msgstr ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+
+msgid "This learner hasn't finished the courses this course requires first."
+msgstr "This learner hasn't finished the courses this course requires first."
+
+msgid "This account's skill passport can't be made public."
+msgstr "This account's skill passport can't be made public."
+
+msgid ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+msgstr ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+
+msgid "There aren't that many AI credits left to give."
+msgstr "There aren't that many AI credits left to give."
+
+msgid ""
+"This learner's mode comes with their company seat. The company changes it."
+msgstr ""
+"This learner's mode comes with their company seat. The company changes it."
+
+msgid "This seat can't be moved. A company's seat is moved by that company."
+msgstr "This seat can't be moved. A company's seat is moved by that company."
+
+msgid "This learner has finished, so their seat stays in this batch."
+msgstr "This learner has finished, so their seat stays in this batch."
+
+msgid "Another sponsor also pays for this seat, so it can't be moved."
+msgstr "Another sponsor also pays for this seat, so it can't be moved."
+
+msgid "A deadline can't be later than the learner's access end."
+msgstr "A deadline can't be later than the learner's access end."
+
+msgid "This has no due date in the course, so there's nothing to move."
+msgstr "This has no due date in the course, so there's nothing to move."
+
+msgid ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+msgstr ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+
+msgid "This recording didn't fail, so there's nothing to try again."
+msgstr "This recording didn't fail, so there's nothing to try again."
+
+msgid "This changed since you loaded it. Reload and try again."
+msgstr "This changed since you loaded it. Reload and try again."
+
+msgid "Send the required Idempotency-Key or If-Match header."
+msgstr "Send the required Idempotency-Key or If-Match header."
+
+msgid "Too many requests. Try again later."
+msgstr "Too many requests. Try again later."
+
+msgid "This service is not available right now."
+msgstr "This service is not available right now."
+
 #. Translators: shown after a time written in UTC because the person chose no
 #. time zone; {url} is the link
 #. to their Settings page.
@@ -743,8 +1809,19 @@ msgstr "This course was paid for or given to you, so it can't be left here."
 msgid "You do not have access to this course."
 msgstr "You do not have access to this course."
 
-msgid "someone's"
-msgstr "someone's"
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
 
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
@@ -1544,9 +2621,12 @@ msgstr "{name} replied on “{title}”, a post you follow."
 msgid "Stop emails about %(label)s"
 msgstr "Stop emails about %(label)s"
 
-#. Translators: {count} is how many notifications the email gathers.
+#. Translators: {count} is how many notifications the email gathers; the form
+#. follows the number.
 msgid "Your notifications: {count} new"
-msgstr "Your notifications: {count} new"
+msgid_plural "Your notifications: {count} new"
+msgstr[0] "Your notifications: {count} new"
+msgstr[1] "Your notifications: {count} new"
 
 msgid "Platform name"
 msgstr "Platform name"
@@ -2802,6 +3882,143 @@ msgstr "The reason given:"
 
 msgid "Announcements from %(course)s"
 msgstr "Announcements from %(course)s"
+
+msgid ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+msgstr ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+
+msgid "This value is not valid for this field."
+msgstr "This value is not valid for this field."
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "The saved secret can't be read; enter it again."
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+
+msgid "This job uses Blend-ed's connection; connect your own to test it."
+msgstr "This job uses Blend-ed's connection; connect your own to test it."
+
+msgid "The API base has no host."
+msgstr "The API base has no host."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"an internal name."
+msgstr ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"an internal name."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"not a public address."
+msgstr ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"not a public address."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"doesn't resolve to a public address."
+msgstr ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"doesn't resolve to a public address."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"resolves to an address that is not public."
+msgstr ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"resolves to an address that is not public."
+
+msgid "The API base is not an address."
+msgstr "The API base is not an address."
+
+msgid "The API base must be an http or https address."
+msgstr "The API base must be an http or https address."
+
+msgid "The secret parameters must be a JSON object."
+msgstr "The secret parameters must be a JSON object."
+
+msgid "The parameters must be a JSON object."
+msgstr "The parameters must be a JSON object."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+msgstr ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+msgstr ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+msgstr ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+msgstr ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
 
 msgid "Grades"
 msgstr "Grades"

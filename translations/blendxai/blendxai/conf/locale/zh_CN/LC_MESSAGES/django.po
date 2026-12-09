@@ -28,11 +28,11 @@ msgstr "您的组织尚未配置 AI 功能。请联系您的管理员。"
 msgid "The AI produced invalid problem content: {error}"
 msgstr "AI 生成的题目内容无效：{error}"
 
-msgid "Failed to generate component: {error}"
-msgstr "生成组件失败：{error}"
+msgid "Failed to generate component. Please try again."
+msgstr "生成组件失败。请重试。"
 
-msgid "Failed to generate image: {error}"
-msgstr "生成图片失败：{error}"
+msgid "Failed to generate image. Please try again."
+msgstr "生成图片失败。请重试。"
 
 msgid "The AI could not generate an image. Try rephrasing your description."
 msgstr "AI 无法生成图片。请尝试换一种方式描述。"
@@ -52,8 +52,8 @@ msgid ""
 msgstr ""
 "编写此组件除了需要课程的 course.edit 权限外，还需要您组织的 library.edit 和 library.publish 权限。"
 
-msgid "Failed to create component: {error}"
-msgstr "创建组件失败：{error}"
+msgid "Failed to create component. Please try again."
+msgstr "创建组件失败。请重试。"
 
 msgid "This course is not in your organisation."
 msgstr "此课程不在您的组织中。"
@@ -69,11 +69,11 @@ msgid ""
 "contact your admin."
 msgstr "您的组织尚未配置 AI 助手功能。请联系您的管理员。"
 
-msgid "Failed to read course content: {error}"
-msgstr "读取课程内容失败：{error}"
+msgid "Failed to read course content. Please try again."
+msgstr "读取课程内容失败。请重试。"
 
-msgid "Failed to generate descriptions: {error}"
-msgstr "生成描述失败：{error}"
+msgid "Failed to generate descriptions. Please try again."
+msgstr "生成描述失败。请重试。"
 
 msgid "AI service not configured for this organization"
 msgstr "此组织未配置 AI 服务"
@@ -81,32 +81,32 @@ msgstr "此组织未配置 AI 服务"
 msgid "Invalid request data: {error}"
 msgstr "请求数据无效：{error}"
 
-msgid "Problem generation failed: {error}"
-msgstr "题目生成失败：{error}"
+msgid "Problem generation failed. Please try again."
+msgstr "题目生成失败。请重试。"
 
-msgid "Problem enhancement failed: {error}"
-msgstr "题目优化失败：{error}"
+msgid "Problem enhancement failed. Please try again."
+msgstr "题目增强失败。请重试。"
 
-msgid "Problem validation failed: {error}"
-msgstr "题目验证失败：{error}"
+msgid "Problem validation failed. Please try again."
+msgstr "题目验证失败。请重试。"
 
-msgid "Text content generation failed: {error}"
-msgstr "文本内容生成失败：{error}"
+msgid "Text content generation failed. Please try again."
+msgstr "文本内容生成失败。请重试。"
 
-msgid "Text content enhancement failed: {error}"
-msgstr "文本内容优化失败：{error}"
+msgid "Text content enhancement failed. Please try again."
+msgstr "文本内容增强失败。请重试。"
 
-msgid "Content analysis failed: {error}"
-msgstr "内容分析失败：{error}"
+msgid "Content analysis failed. Please try again."
+msgstr "内容分析失败。请重试。"
 
-msgid "Assessment generation failed: {error}"
-msgstr "评估生成失败：{error}"
+msgid "Assessment generation failed. Please try again."
+msgstr "评估生成失败。请重试。"
 
-msgid "Accessibility optimization failed: {error}"
-msgstr "无障碍优化失败：{error}"
+msgid "Accessibility optimization failed. Please try again."
+msgstr "无障碍优化失败。请重试。"
 
-msgid "Chat processing failed: {error}"
-msgstr "聊天处理失败：{error}"
+msgid "Chat processing failed. Please try again."
+msgstr "聊天处理失败。请重试。"
 
 msgid "AI features are disabled for this user"
 msgstr "已为此用户禁用 AI 功能"
@@ -120,8 +120,29 @@ msgstr "将查询转换为向量时出错"
 msgid "Error occurred while getting similarity search course content"
 msgstr "获取课程内容相似度搜索结果时出错"
 
+msgid "Failed to generate the problem. Please try again."
+msgstr "生成该题目失败。请重试。"
+
+msgid "Failed to create the problem. Please try again."
+msgstr "创建该题目失败。请重试。"
+
+msgid "Failed to update the problem. Please try again."
+msgstr "更新该题目失败。请重试。"
+
 msgid "Failed to generate OLX"
 msgstr "生成 OLX 失败"
+
+msgid "The problem could not be created. Please try again."
+msgstr "无法创建该题目。请重试。"
+
+msgid "Failed to generate the problems. Please try again."
+msgstr "生成这些题目失败。请重试。"
+
+msgid "Could not list the collections. Please try again."
+msgstr "无法列出合集。请重试。"
+
+msgid "Could not list the libraries. Please try again."
+msgstr "无法列出内容库。请重试。"
 
 msgid ""
 "Please describe the skill set you want to generate (at least "
@@ -131,8 +152,8 @@ msgstr "请描述您要生成的技能组合（至少 {min_prompt_length} 个字
 msgid "Prompt is too long (max {max_prompt_length} characters)."
 msgstr "提示过长（最多 {max_prompt_length} 个字符）。"
 
-msgid "Failed to generate taxonomy: {error}"
-msgstr "生成分类体系失败：{error}"
+msgid "Failed to generate taxonomy. Please try again."
+msgstr "生成分类体系失败。请重试。"
 
 msgid ""
 "Your Organization has not setup AI Assistant Features Correctly. Please "
@@ -153,8 +174,8 @@ msgid ""
 "administrator."
 msgstr "您没有编辑课程的权限。请联系您的管理员。"
 
-msgid "An error occurred while processing your request: {error}"
-msgstr "处理您的请求时出错：{error}"
+msgid "An error occurred while processing your request. Please try again."
+msgstr "处理您的请求时出错。请重试。"
 
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
@@ -196,8 +217,8 @@ msgstr "创建组件块失败"
 msgid "Successfully created {component_type} component \"{component_name}\""
 msgstr "已成功创建 {component_type} 组件“{component_name}”"
 
-msgid "Failed to create knowledge atom: {error}"
-msgstr "创建知识点失败：{error}"
+msgid "Failed to create knowledge atom. Please try again."
+msgstr "创建知识原子失败。请重试。"
 
 msgid "Please provide a valid message."
 msgstr "请提供有效的消息。"
@@ -291,14 +312,20 @@ msgstr "您的组织已禁用 AI 功能。"
 msgid "Context ID is required"
 msgstr "需要提供 Context ID"
 
+msgid "Failed to generate suggestions. Please try again."
+msgstr "生成建议失败。请重试。"
+
 msgid "User cannot access course outside their organization: {org_name}"
 msgstr "用户无法访问其组织以外的课程：{org_name}"
 
-msgid "Failed to auto-tag course: {error}"
-msgstr "自动标记课程失败：{error}"
+msgid "Failed to auto-tag course. Please try again."
+msgstr "课程自动添加标签失败。请重试。"
 
 msgid "Task not found."
 msgstr "未找到任务。"
+
+msgid "The auto-tagging failed. Please try again."
+msgstr "自动添加标签失败。请重试。"
 
 msgid "No content_tagged data provided"
 msgstr "未提供 content_tagged 数据"
@@ -312,23 +339,23 @@ msgstr "content_tagged 中的每一项都必须包含 taxonomy_suggestions"
 msgid "No available taxonomies found for organization"
 msgstr "未找到该组织可用的分类体系"
 
-msgid "Failed to get taxonomies: {error}"
-msgstr "获取分类体系失败：{error}"
+msgid "Failed to get taxonomies. Please try again."
+msgstr "获取分类体系失败。请重试。"
 
-msgid "Failed to apply tags: {error}"
-msgstr "应用标签失败：{error}"
+msgid "Failed to apply tags. Please try again."
+msgstr "应用标签失败。请重试。"
 
-msgid "Failed to get course outline: {error}"
-msgstr "获取课程大纲失败：{error}"
+msgid "Failed to get course outline. Please try again."
+msgstr "获取课程大纲失败。请重试。"
 
-msgid "Failed to build course content list: {error}"
-msgstr "构建课程内容列表失败：{error}"
+msgid "Failed to build course content list. Please try again."
+msgstr "构建课程内容列表失败。请重试。"
 
-msgid "Failed to get course hierarchy: {error}"
-msgstr "获取课程层级失败：{error}"
+msgid "Failed to get course hierarchy. Please try again."
+msgstr "获取课程层级结构失败。请重试。"
 
-msgid "Failed to remove tags: {error}"
-msgstr "移除标签失败：{error}"
+msgid "Failed to remove tags. Please try again."
+msgstr "移除标签失败。请重试。"
 
 msgid "Error occurred while initializing image LLM"
 msgstr "初始化图像 LLM 时出错"
@@ -341,6 +368,126 @@ msgstr "已为此用户禁用 AI 功能。"
 
 msgid "Error occurred while generating program image"
 msgstr "生成项目图片时出错"
+
+msgid ""
+"%(model)s can't be used for the %(job)s job on an organisation's own "
+"connection (its calls can't be made without following redirects)."
+msgstr "%(model)s 无法用于组织自有连接上的 %(job)s 任务（其调用必须跟随重定向才能完成）。"
+
+msgid ""
+"%(provider)s needs %(param)s in the params (a region name) or an API base on"
+" an organisation's own connection."
+msgstr "在组织的自有连接上，%(provider)s 需要在参数中提供 %(param)s（区域名称）或 API 基础地址。"
+
+msgid "%(provider)s needs an API base on an organisation's own connection."
+msgstr "在组织的自有连接上，%(provider)s 需要 API 基础地址。"
+
+msgid "The API base is not an address."
+msgstr "API 基础地址不是有效的地址。"
+
+msgid "The API base must be an http or https address."
+msgstr "API 基础地址必须是 http 或 https 地址。"
+
+msgid "The API base has no host."
+msgstr "API 基础地址没有主机。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host is "
+"an internal name."
+msgstr "API 基础地址不能指向我们的内部网络或本机：其主机是内部名称。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host is "
+"not a public address."
+msgstr "API 基础地址不能指向我们的内部网络或本机：其主机不是公共地址。"
+
+msgid ""
+"The API base can't be used: its host doesn't resolve to a public address."
+msgstr "无法使用该 API 基础地址：其主机无法解析为公共地址。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host "
+"resolves to an address that is not public."
+msgstr "API 基础地址不能指向我们的内部网络或本机：其主机解析到的地址不是公共地址。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"自有连接需要此提供商自己的凭据：API 密钥，或在机密参数中同时提供 aws_access_key_id 和 "
+"aws_secret_access_key。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr "自有连接需要此提供商自己的凭据：机密参数中的 vertex_credentials，内容为服务账号的 JSON 对象（不是文件路径）。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as a Google service account's "
+"key file (type service_account)."
+msgstr ""
+"自有连接需要此提供商自己的凭据：机密参数中的 vertex_credentials，内容为 Google 服务账号的密钥文件（type 为 "
+"service_account）。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr "自有连接需要此提供商自己的凭据：您服务器的 API 基础地址（API 密钥为可选）。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr "自有连接需要此提供商自己的凭据：API 密钥。"
+
+msgid "%(setting)s is not valid JSON."
+msgstr "%(setting)s 不是有效的 JSON。"
+
+msgid "%(setting)s must be a JSON object."
+msgstr "%(setting)s 必须是 JSON 对象。"
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "无法读取已保存的机密；请重新输入。"
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr "{job} 任务使用此聊天连接的凭据，而已保存的机密无法读取：请重新输入，或为 {job} 任务提供它自己的密钥。"
+
+msgid ""
+"No model is set: set %(setting)s (organisation or platform) or "
+"%(deployment)s."
+msgstr "未设置模型：请设置 %(setting)s（组织或平台）或 %(deployment)s。"
+
+msgid ""
+"The model %(model)s in %(setting)s must look like <provider>/<model>, for "
+"example azure/gpt-4.1."
+msgstr "%(setting)s 中的模型 %(model)s 必须形如 <provider>/<model>，例如 azure/gpt-4.1。"
+
+msgid ""
+"The server's AWS configuration doesn't allow an organisation's own Bedrock "
+"keys; contact Blend-ed."
+msgstr "服务器的 AWS 配置不允许使用组织自有的 Bedrock 密钥；请联系 Blend-ed。"
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr "值不能引用服务器的环境或身份（os.environ/... 或 oidc/...）；请输入值本身。"
+
+msgid ""
+"%(name)s must be a region name (letters, digits and hyphens, at most 40)."
+msgstr "%(name)s 必须是区域名称（字母、数字和连字符，最多 40 个字符）。"
+
+msgid "Unknown job %(job)r; use one of %(jobs)s."
+msgstr "未知的任务 %(job)r；请使用 %(jobs)s 之一。"
+
+msgid "No model is set."
+msgstr "未设置模型。"
+
+msgid "The %(job)s connection can't be used. %(why)s"
+msgstr "%(job)s 连接无法使用。%(why)s"
 
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."

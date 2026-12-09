@@ -732,6 +732,1179 @@ msgstr "သင့် %(name)s ငွေပေးချေမှုကို လ�
 msgid "We couldn't process your subscription payment."
 msgstr "သင့်ကြေးပေးသုံးစွဲမှု ငွေပေးချေမှုကို လုပ်ဆောင်၍မရပါ။"
 
+msgid "The request is not valid."
+msgstr "တောင်းဆိုချက် မမှန်ကန်ပါ။"
+
+msgid "The page cursor is not valid."
+msgstr "စာမျက်နှာ အမှတ်အသား မမှန်ကန်ပါ။"
+
+msgid "The time window is not valid."
+msgstr "အချိန်ကာလ မမှန်ကန်ပါ။"
+
+msgid "The time zone is not valid."
+msgstr "အချိန်ဇုန် မမှန်ကန်ပါ။"
+
+msgid "Name a course or program, or a batch, but not both."
+msgstr ""
+"သင်တန်း သို့မဟုတ် ပရိုဂရမ်တစ်ခု၊ သို့မဟုတ် အသုတ်တစ်ခုကို ဖော်ပြပါ။ "
+"နှစ်မျိုးလုံး မဖော်ပြရပါ။"
+
+msgid "The current password is not right."
+msgstr "လက်ရှိ စကားဝှက် မမှန်ပါ။"
+
+msgid "The page cursor belongs to a different list. Start again."
+msgstr "စာမျက်နှာ အမှတ်အသားသည် အခြားစာရင်းတစ်ခုနှင့် သက်ဆိုင်သည်။ ပြန်စတင်ပါ။"
+
+msgid "Sign in to continue."
+msgstr "ဆက်လက်ရန် အကောင့်ဝင်ပါ။"
+
+msgid "Only learners who took this course or program can review it."
+msgstr ""
+"ဤသင်တန်း သို့မဟုတ် ပရိုဂရမ်ကို တက်ခဲ့သော သင်ယူသူများသာ သုံးသပ်နိုင်သည်။"
+
+msgid "You do not have permission to do this."
+msgstr "ဤအရာကို ပြုလုပ်ရန် သင့်တွင် ခွင့်ပြုချက် မရှိပါ။"
+
+msgid ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+msgstr ""
+"စာရင်းသွင်းမှုများကို Blend-ed တွင် စီမံသည်။ သင်ယူသူများကို Blend-ed မှ "
+"စာရင်းသွင်းပါ သို့မဟုတ် ဖိတ်ကြားပါ။"
+
+msgid "Manage this course's team in Blend-ed."
+msgstr "ဤသင်တန်း၏ အဖွဲ့ကို Blend-ed တွင် စီမံပါ။"
+
+msgid "AI features are turned off for your account."
+msgstr "သင့်အကောင့်အတွက် AI လုပ်ဆောင်ချက်များကို ပိတ်ထားသည်။"
+
+msgid "This feature is turned off for your organisation."
+msgstr "ဤလုပ်ဆောင်ချက်ကို သင့်အဖွဲ့အစည်းအတွက် ပိတ်ထားပါသည်။"
+
+msgid "This site does not run batches."
+msgstr "ဤဆိုက်တွင် အသုတ်များ မကျင်းပပါ။"
+
+msgid ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+msgstr ""
+"Blend-ed သည် သင့်အဖွဲ့အစည်းအတွက် ဤလုပ်ဆောင်ချက်ကို စီမံပါသည်။ ပြောင်းရန် "
+"Blend-ed ကို တောင်းဆိုပါ။"
+
+msgid "This account is blocked."
+msgstr "ဤအကောင့်ကို ပိတ်ဆို့ထားသည်။"
+
+msgid "This booking is managed by your organisation's manager."
+msgstr "ဤကြိုတင်စာရင်းကို သင့်အဖွဲ့အစည်း၏ မန်နေဂျာက စီမံသည်။"
+
+msgid "Only the one who enrolled you can take you off this course."
+msgstr "သင့်ကို စာရင်းသွင်းပေးသူသာ သင့်ကို ဤသင်တန်းမှ ဖယ်ရှားနိုင်သည်။"
+
+msgid "Staff manage the teams in this group, so only they can change them."
+msgstr ""
+"ဤအုပ်စုရှိ အဖွဲ့များကို ဝန်ထမ်းများက စီမံသောကြောင့် ၎င်းတို့သာ "
+"ပြောင်းလဲနိုင်သည်။"
+
+msgid "Your trainer set this date for your batch. Contact them to change it."
+msgstr ""
+"သင့်လေ့ကျင့်ပေးသူက သင့်အသုတ်အတွက် ဤရက်စွဲကို သတ်မှတ်ထားပါသည်။ ပြောင်းလိုပါက "
+"၎င်းကို ဆက်သွယ်ပါ။"
+
+msgid "This access is read only."
+msgstr "ဤဝင်ရောက်ခွင့်သည် ဖတ်ရှုရန်သာ ဖြစ်သည်။"
+
+msgid "Verify your email address, then try again."
+msgstr "သင့်အီးမေးလ်လိပ်စာကို အတည်ပြုပြီး ထပ်စမ်းကြည့်ပါ။"
+
+msgid ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+msgstr ""
+"ဤဖိတ်ကြားချက်သည် အခြားအကောင့်အတွက် ဖြစ်သည်။ ဖိတ်ကြားထားသော "
+"အီးမေးလ်လိပ်စာဖြင့် အကောင့်ဝင်ပါ။"
+
+msgid "This item is locked until an earlier one is complete."
+msgstr "အရင်အရာ မပြီးမချင်း ဤအရာကို ပိတ်ထားသည်။"
+
+msgid "Tenant full block."
+msgstr "ဖောက်သည်အဖွဲ့အစည်းကို အပြည့်အဝ ပိတ်ဆို့ထားသည်။"
+
+msgid "Tenant payment suspended."
+msgstr "ဖောက်သည်အဖွဲ့အစည်း၏ ငွေပေးချေမှုကို ဆိုင်းငံ့ထားသည်။"
+
+msgid "Tenant contract expired."
+msgstr "ဖောက်သည်အဖွဲ့အစည်း၏ စာချုပ် ပြီးဆုံးသွားပြီ။"
+
+msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
+msgstr ""
+"သင့်စမ်းသပ်မှု ပြီးဆုံးသွားပါပြီ။ ပလက်ဖောင်းကို ဆက်လက်သုံးရန် Blend-ed ကို "
+"ဆက်သွယ်ပါ။"
+
+msgid "Not found."
+msgstr "မတွေ့ပါ။"
+
+msgid "This export has expired. Export it again."
+msgstr "ဤထုတ်ယူမှု သက်တမ်းကုန်သွားပြီ။ ပြန်လည် ထုတ်ယူပါ။"
+
+msgid "This unsubscribe link has expired."
+msgstr "ဤစာရင်းဖြုတ်ရန် လင့်ခ် သက်တမ်းကုန်သွားပါပြီ။"
+
+msgid "Your email address is already confirmed."
+msgstr "သင့်အီးမေးလ်လိပ်စာကို အတည်ပြုပြီးဖြစ်သည်။"
+
+msgid "This feature is in use, so it can't be turned off."
+msgstr "ဤလုပ်ဆောင်ချက်ကို အသုံးပြုနေသဖြင့် ပိတ်၍ မရပါ။"
+
+msgid "Tenant pending activation."
+msgstr "ဖောက်သည်အဖွဲ့အစည်းကို အသက်သွင်းရန် စောင့်ဆိုင်းနေသည်။"
+
+msgid ""
+"This tenant is already active; changing its limit or contract is a renewal."
+msgstr ""
+"ဤဖောက်သည်အဖွဲ့အစည်းသည် အသက်ဝင်နေပြီးဖြစ်သည်။ ၎င်း၏ ကန့်သတ်ချက် သို့မဟုတ် "
+"စာချုပ်ကို ပြောင်းခြင်းသည် သက်တမ်းတိုးခြင်း ဖြစ်သည်။"
+
+msgid "This tenant can't take new learners until it is active."
+msgstr "ဤဖောက်သည်အဖွဲ့အစည်းသည် အသက်ဝင်သည်အထိ သင်ယူသူအသစ် လက်မခံနိုင်ပါ။"
+
+msgid "Tenant learner limit reached."
+msgstr "ဖောက်သည်အဖွဲ့အစည်း၏ သင်ယူသူ ကန့်သတ်ချက်သို့ ရောက်ရှိပြီ။"
+
+msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
+msgstr ""
+"သင့်စမ်းသပ်မှု ကန့်သတ်ချက်သို့ ရောက်ရှိသွားပါပြီ။ အဆင့်မြှင့်ရန် Blend-ed "
+"ကို ဆက်သွယ်ပါ။"
+
+msgid "This trial was converted or torn down, so it can't be changed."
+msgstr ""
+"ဤစမ်းသပ်မှုကို ငွေပေးအစီအစဉ်သို့ ပြောင်းပြီး သို့မဟုတ် "
+"ဖျက်သိမ်းပြီးဖြစ်သဖြင့် ပြောင်း၍ မရပါ။"
+
+msgid "This account belongs to several organisations. Choose one to continue."
+msgstr ""
+"ဤအကောင့်သည် အဖွဲ့အစည်းများစွာနှင့် သက်ဆိုင်သည်။ ဆက်လက်ရန် တစ်ခု ရွေးပါ။"
+
+msgid "You don't belong to this organisation."
+msgstr "သင်သည် ဤအဖွဲ့အစည်းနှင့် မသက်ဆိုင်ပါ။"
+
+msgid ""
+"The new learner limit is below the active learners. Choose who keeps access."
+msgstr ""
+"သင်ယူသူ ကန့်သတ်ချက်အသစ်သည် လက်ရှိ လှုပ်ရှားနေသော သင်ယူသူများထက် နည်းနေသည်။ "
+"မည်သူ ဝင်ရောက်ခွင့် ဆက်ရှိမည်ကို ရွေးပါ။"
+
+msgid "This account already manages another tenant."
+msgstr "ဤအကောင့်သည် အခြားဖောက်သည်အဖွဲ့အစည်းတစ်ခုကို စီမံနေပြီးဖြစ်သည်။"
+
+msgid "The organisation must keep at least one platform manager."
+msgstr "အဖွဲ့အစည်းတွင် ပလက်ဖောင်း မန်နေဂျာ အနည်းဆုံး တစ်ဦး ရှိရမည်။"
+
+msgid "The company must keep at least one manager."
+msgstr "ကုမ္ပဏီတွင် မန်နေဂျာ အနည်းဆုံး တစ်ဦး ရှိရမည်။"
+
+msgid "You cannot widen your own access."
+msgstr "သင့်ကိုယ်ပိုင် ဝင်ရောက်ခွင့်ကို သင်ကိုယ်တိုင် ချဲ့ထွင်၍ မရပါ။"
+
+msgid "This role is still assigned. Revoke its assignments first."
+msgstr ""
+"ဤအခန်းကဏ္ဍကို သတ်မှတ်ပေးထားဆဲဖြစ်သည်။ ၎င်း၏ သတ်မှတ်ချက်များကို ဦးစွာ "
+"ရုပ်သိမ်းပါ။"
+
+msgid "Another role already has this name."
+msgstr "အခြားအခန်းကဏ္ဍတွင် ဤအမည် ရှိပြီးသားဖြစ်ပါသည်။"
+
+msgid "Another organisation already uses this short name."
+msgstr "အခြားအဖွဲ့အစည်းတစ်ခုက ဤအတိုကောက် အမည်ကို သုံးနေပြီဖြစ်သည်။"
+
+msgid "Another team of this owner already has this name."
+msgstr "ဤပိုင်ရှင်၏ အခြားအဖွဲ့တစ်ခုတွင် ဤအမည် ရှိပြီးသားဖြစ်ပါသည်။"
+
+msgid "This team is archived and can't be changed."
+msgstr "ဤအဖွဲ့ကို မော်ကွန်းတင်ထားသဖြင့် ပြောင်းလဲ၍ မရပါ။"
+
+msgid "This client's trial data was deleted; it can't be changed."
+msgstr "ဤဖောက်သည်၏ စမ်းသပ်မှု ဒေတာကို ဖျက်ပြီးဖြစ်သောကြောင့် ပြောင်း၍ မရပါ။"
+
+msgid "Archive or move this team's sub-teams first."
+msgstr "ဤအဖွဲ့၏ အဖွဲ့ခွဲများကို ဦးစွာ မော်ကွန်းတင်ပါ သို့မဟုတ် ရွှေ့ပါ။"
+
+msgid ""
+"This competency is archived and can't take new links, staff or learners."
+msgstr ""
+"ဤကျွမ်းကျင်မှုကို မော်ကွန်းတင်ထားသဖြင့် လင့်ခ်အသစ်၊ ဝန်ထမ်း သို့မဟုတ် "
+"သင်ယူသူ လက်မခံနိုင်ပါ။"
+
+msgid "This Course can't back this competency or be linked to it."
+msgstr ""
+"ဤသင်တန်းကို ဤကျွမ်းကျင်မှု၏ ထောက်ကူအဖြစ် သတ်မှတ်၍ မရပါ သို့မဟုတ် ၎င်းနှင့် "
+"ချိတ်ဆက်၍ မရပါ။"
+
+msgid "This competency's library Course is already set and can't change."
+msgstr ""
+"ဤကျွမ်းကျင်မှု၏ စာကြည့်တိုက် သင်တန်းကို သတ်မှတ်ပြီးဖြစ်၍ ပြောင်း၍ မရပါ။"
+
+msgid "Set this competency's library Course first."
+msgstr "ဤကျွမ်းကျင်မှု၏ စာကြည့်တိုက် သင်တန်းကို ဦးစွာ သတ်မှတ်ပါ။"
+
+msgid "This change would remove your own role management."
+msgstr ""
+"ဤပြောင်းလဲမှုကြောင့် သင်၏ ကိုယ်ပိုင် အခန်းကဏ္ဍ စီမံခွင့် ပျောက်သွားမည်။"
+
+msgid "This account cannot be given this role."
+msgstr "ဤအကောင့်ကို ဤအခန်းကဏ္ဍ ပေး၍ မရပါ။"
+
+msgid "There are no seats left on this date."
+msgstr "ဤရက်စွဲတွင် နေရာ မကျန်တော့ပါ။"
+
+msgid "The quote has expired. Ask for a new one."
+msgstr "စျေးနှုန်းတင်ပြချက် သက်တမ်းကုန်သွားပြီ။ အသစ်တစ်ခု တောင်းဆိုပါ။"
+
+msgid "This coupon can't be used here."
+msgstr "ဤကူပွန်ကို ဤနေရာတွင် သုံး၍ မရပါ။"
+
+msgid "This isn't on sale right now."
+msgstr "ဤအရာကို ယခု မရောင်းပါ။"
+
+msgid "This isn't sold the way this is delivered."
+msgstr "ဤအရာကို ပို့ချသည့် နည်းလမ်းအတိုင်း မရောင်းချပါ။"
+
+msgid "Set up tax before you sell."
+msgstr "မရောင်းမီ အခွန်ကို စီစဉ်သတ်မှတ်ပါ။"
+
+msgid "This order can't be paid now."
+msgstr "ဤမှာယူမှုကို ယခု ပေးချေ၍ မရပါ။"
+
+msgid "This invoice is void."
+msgstr "ဤငွေတောင်းခံလွှာကို ပယ်ဖျက်ပြီးဖြစ်သည်။"
+
+msgid "This invoice has payments, so it can't be voided. Refund them instead."
+msgstr ""
+"ဤငွေတောင်းခံလွှာတွင် ငွေပေးချေမှုများ ရှိသဖြင့် ပယ်ဖျက်၍ မရပါ။ ယင်းအစား "
+"၎င်းတို့ကို ငွေပြန်အမ်းပါ။"
+
+msgid "This invoice has no billing email to send it to."
+msgstr "ဤငွေတောင်းခံလွှာတွင် ပို့ရန် ငွေတောင်းခံ အီးမေးလ် မရှိပါ။"
+
+msgid "This item is already resolved."
+msgstr "ဤအရာကို ဖြေရှင်းပြီးဖြစ်သည်။"
+
+msgid ""
+"You already have this course. Choose one of the upgrades your mode offers."
+msgstr ""
+"သင့်တွင် ဤသင်တန်း ရှိပြီးဖြစ်သည်။ သင့်ပုံစံက ကမ်းလှမ်းသော "
+"အဆင့်မြှင့်တင်မှုများထဲမှ တစ်ခုကို ရွေးပါ။"
+
+msgid "Already enrolled in this course or program."
+msgstr "ဤသင်တန်း သို့မဟုတ် ပရိုဂရမ်တွင် စာရင်းသွင်းပြီးသားဖြစ်ပါသည်။"
+
+msgid "It's too late to upgrade in this Batch."
+msgstr "ဤအသုတ်တွင် အဆင့်မြှင့်ရန် နောက်ကျသွားပြီ။"
+
+msgid "Publish these sales terms before putting the offer on sale."
+msgstr "ကမ်းလှမ်းချက်ကို မရောင်းချမီ ဤအရောင်းစည်းကမ်းချက်များကို ထုတ်ဝေပါ။"
+
+msgid "This sales terms version is already published with other text."
+msgstr ""
+"ဤအရောင်းစည်းကမ်းချက်များ ဗားရှင်းကို အခြားစာသားဖြင့် ထုတ်ဝေပြီးဖြစ်သည်။"
+
+msgid "Another coupon already uses this code."
+msgstr "အခြားကူပွန်က ဤကုဒ်ကို သုံးနေပြီဖြစ်သည်။"
+
+msgid "This coupon has been used. You can only switch it off or on."
+msgstr ""
+"ဤကူပွန်ကို အသုံးပြုပြီးဖြစ်သဖြင့် ယခု ဖွင့်ခြင်း သို့မဟုတ် ပိတ်ခြင်းသာ "
+"ပြုလုပ်နိုင်သည်။"
+
+msgid "This invitation link has expired. Ask for a new one."
+msgstr "ဤဖိတ်ကြားချက် လင့်ခ် သက်တမ်းကုန်သွားပြီ။ အသစ်တစ်ခု တောင်းဆိုပါ။"
+
+msgid "This invitation was withdrawn."
+msgstr "ဤဖိတ်ကြားချက်ကို ပြန်ရုပ်သိမ်းခဲ့သည်။"
+
+msgid "This invitation has already been accepted."
+msgstr "ဤဖိတ်ကြားချက်ကို လက်ခံပြီးဖြစ်သည်။"
+
+msgid "This platform has no setup guide."
+msgstr "ဤပလက်ဖောင်းတွင် စနစ်ထည့်သွင်းမှု လမ်းညွှန် မရှိပါ။"
+
+msgid "This platform is already live."
+msgstr "ဤပလက်ဖောင်းသည် စတင်လည်ပတ်နေပြီဖြစ်သည်။"
+
+msgid ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+msgstr ""
+"ဤအဖွဲ့အစည်းသည် ငွေတောင်းခံလွှာဖြင့် ငွေပေးချေမှု လက်မခံပါ။ ၎င်းအစား ကတ်ဖြင့်"
+" ပေးချေပါ။"
+
+msgid "This account is blocked. Unblock it first."
+msgstr "ဤအကောင့်ကို ပိတ်ဆို့ထားသည်။ ဦးစွာ ပိတ်ဆို့မှု ဖြုတ်ပါ။"
+
+msgid "An account already uses this email address."
+msgstr "အကောင့်တစ်ခုက ဤအီးမေးလ်လိပ်စာကို သုံးနေပြီဖြစ်သည်။"
+
+msgid "This account is turned off. Turn it on first."
+msgstr "ဤအကောင့်ကို ပိတ်ထားသည်။ ဦးစွာ ဖွင့်ပါ။"
+
+msgid ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+msgstr ""
+"ဤသူတွင် စကားဝှက် ရှိပြီးဖြစ်သည်။ ပြန်လည်သတ်မှတ်ရန် “စကားဝှက် မေ့နေပါသလား” "
+"ကို သုံးနိုင်သည်။"
+
+msgid ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+msgstr ""
+"ဤအဖွဲ့အစည်းက ဖန်တီးထားပြီး ဖန်တီးခဲ့သည့်အတိုင်း ရှိနေဆဲဖြစ်သော (စကားဝှက် "
+"မရွေးရသေး၊ အော်ပရေတာက မပိတ်ထား) အခြားမည်သည့်အဖွဲ့အစည်းနှင့်မျှ မသက်ဆိုင်သော "
+"အကောင့်သာ ဤနေရာတွင် စကားဝှက် သတ်မှတ်ရန် လင့်ခ် ရနိုင်သည်။"
+
+msgid ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+msgstr ""
+"ဤအဖွဲ့အစည်းတွင် အီးမေးလ်ဖြင့် အကောင့်ဝင်ခြင်းကို ပိတ်ထားသဖြင့် စကားဝှက်ဖြင့်"
+" ၎င်းတို့ အကောင့်ဝင်၍ မရပါ။"
+
+msgid "Someone already has this username. Pick another."
+msgstr "တစ်စုံတစ်ဦးက ဤအသုံးပြုသူအမည်ကို ယူထားပြီးဖြစ်သည်။ အခြားတစ်ခု ရွေးပါ။"
+
+msgid ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+msgstr ""
+"ငွေပေးချေမှု ဝန်ဆောင်မှုပေးသူက ဤငွေပေးချေမှုကို ငြင်းပယ်ခဲ့သည်။ နောက်မှ "
+"ထပ်စမ်းကြည့်ပါ သို့မဟုတ် ပံ့ပိုးမှုအဖွဲ့ကို ဆက်သွယ်ပါ။"
+
+msgid ""
+"The payment provider didn't accept these keys. Check them and try again."
+msgstr ""
+"ငွေပေးချေမှု ဝန်ဆောင်မှုပေးသူက ဤ key များကို လက်မခံခဲ့ပါ။ ၎င်းတို့ကို "
+"စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။"
+
+msgid "There is no saved card to pay with. Add a card first."
+msgstr "ငွေပေးချေရန် သိမ်းထားသော ကတ် မရှိပါ။ ကတ်တစ်ခုကို ဦးစွာ ထည့်ပါ။"
+
+msgid "You already subscribe to this."
+msgstr "သင်သည် ဤအရာကို ကြေးပေးသုံးစွဲနေပြီးဖြစ်သည်။"
+
+msgid "This subscription can't be cancelled now."
+msgstr "ဤကြေးပေးသုံးစွဲမှုကို ယခု ပယ်ဖျက်၍ မရပါ။"
+
+msgid "This is more than can still be refunded on this purchase."
+msgstr "ဤသည်မှာ ဤဝယ်ယူမှုတွင် ငွေပြန်အမ်းနိုင်သေးသည်ထက် များနေသည်။"
+
+msgid "This purchase can't be cancelled or refunded this way."
+msgstr ""
+"ဤဝယ်ယူမှုကို ဤနည်းဖြင့် ပယ်ဖျက်ခြင်း သို့မဟုတ် ငွေပြန်အမ်းခြင်း မပြုနိုင်ပါ။"
+
+msgid ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+msgstr ""
+"ဤဝယ်ယူမှုကို ငွေပေးချေမှု ဝန်ဆောင်မှုပေးသူမှတစ်ဆင့် ငွေပြန်အမ်း၍ မရပါ။ "
+"ကိုယ်တိုင် ငွေပြန်အမ်းပါ။"
+
+msgid ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+msgstr ""
+"ဤနေရာများကို သင်ယူသူများအား သတ်မှတ်ပေးထားသည်။ ၎င်းတို့ကို ဦးစွာ လွှတ်ပေးပါ၊ "
+"နေရာတစ်ခု လွှတ်ပေးခြင်းဖြင့် ငွေပြန်အမ်းမည် မဟုတ်ပါ။"
+
+msgid "Close the batch to new enrolments before cancelling its purchases."
+msgstr ""
+"၎င်း၏ ဝယ်ယူမှုများကို မပယ်ဖျက်မီ အသုတ်ကို စာရင်းသွင်းမှုအသစ်များအတွက် "
+"ပိတ်ပါ။"
+
+msgid ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+msgstr ""
+"ဤဝယ်ယူမှုကို ဤနည်းဖြင့် ရွှေ့၍ မရပါ။ သင်ယူသူသည် လက်ရှိ နေရာကို ဆက်ထားမည်။"
+
+msgid ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+msgstr ""
+"ဝယ်ယူမှုကို တူညီသော သင်တန်း သို့မဟုတ် ပရိုဂရမ်၏ အသုတ်သို့သာ ရွှေ့နိုင်သည်။ "
+"၎င်းအစား ခရက်ဒစ်အဖြစ် ပယ်ဖျက်ပြီး ဝယ်ယူမှုအသစ် ပြုလုပ်ပါ။"
+
+msgid "A higher mode is bought as an upgrade, not moved to."
+msgstr ""
+"ပိုမြင့်သော ပုံစံကို အဆင့်မြှင့်တင်မှုအဖြစ် ဝယ်ယူရသည်၊ ရွှေ့ပြောင်း၍ မရပါ။"
+
+msgid "This credit can't be used on this order."
+msgstr "ဤခရက်ဒစ်ကို ဤမှာယူမှုတွင် သုံး၍ မရပါ။"
+
+msgid "This mode doesn't belong to this batch's course or program."
+msgstr "ဤပုံစံသည် ဤအသုတ်၏ သင်တန်း သို့မဟုတ် ပရိုဂရမ်နှင့် မသက်ဆိုင်ပါ။"
+
+msgid "This batch isn't published yet."
+msgstr "ဤအသုတ်ကို မထုတ်ဝေရသေးပါ။"
+
+msgid "Enrolment for this batch has closed."
+msgstr "ဤအသုတ်အတွက် စာရင်းသွင်းခြင်း ပိတ်သွားပါပြီ။"
+
+msgid "This course isn't sold to companies."
+msgstr "ဤသင်တန်းကို ကုမ္ပဏီများထံ မရောင်းပါ။"
+
+msgid "There are no seats left in this batch."
+msgstr "ဤအသုတ်တွင် နေရာ မကျန်တော့ပါ။"
+
+msgid "Enrolment hasn't opened yet."
+msgstr "စာရင်းသွင်းခြင်း မဖွင့်ရသေးပါ။"
+
+msgid "Enrolment in this course has closed."
+msgstr "ဤသင်တန်းအတွက် စာရင်းသွင်းခြင်း ပိတ်သွားပါပြီ။"
+
+msgid "This course has no places left."
+msgstr "ဤသင်တန်းတွင် နေရာ မကျန်တော့ပါ။"
+
+msgid "This course is by invitation only."
+msgstr "ဤသင်တန်းသည် ဖိတ်ကြားချက်ဖြင့်သာ ဖြစ်သည်။"
+
+msgid "A course in this program can't take new learners now."
+msgstr "ဤပရိုဂရမ်ရှိ သင်တန်းတစ်ခုသည် ယခု သင်ယူသူအသစ် လက်မခံနိုင်ပါ။"
+
+msgid "This mode isn't published."
+msgstr "ဤပုံစံကို ထုတ်ဝေမထားပါ။"
+
+msgid "This tenant has no funded seats for this batch and mode."
+msgstr ""
+"ဤဖောက်သည်အဖွဲ့အစည်းတွင် ဤအသုတ်နှင့် ပုံစံအတွက် ငွေပေးချေထားသော နေရာများ "
+"မရှိပါ။"
+
+msgid "All of this tenant's seats for this batch are in use."
+msgstr ""
+"ဤဖောက်သည်အဖွဲ့အစည်း၏ ဤအသုတ်အတွက် နေရာအားလုံးကို အသုံးပြုထားပြီးဖြစ်သည်။"
+
+msgid ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+msgstr ""
+"ဤသင်ယူသူတွင် ဤအသုတ်၌ နေရာ ရှိပြီးဖြစ်သည်။ စပွန်ဆာ နောက်တစ်ဦး ထပ်ထည့်ရန် "
+"အတည်ပြုပါ။"
+
+msgid "This learner is not an active member of the tenant."
+msgstr "ဤသင်ယူသူသည် ဖောက်သည်အဖွဲ့အစည်း၏ လှုပ်ရှားနေသော အဖွဲ့ဝင် မဟုတ်ပါ။"
+
+msgid ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+msgstr ""
+"ဤသင်ယူသူတွင် ဤသင်တန်း သို့မဟုတ် ပရိုဂရမ်၌ ဤအမျိုးအစား စာရင်းသွင်းမှု "
+"ရှိပြီးသားဖြစ်သည်- ဤစပွန်ဆာထံမှ သို့မဟုတ် အခမဲ့။"
+
+msgid "This import was already confirmed."
+msgstr "ဤတင်သွင်းမှုကို အတည်ပြုပြီးဖြစ်သည်။"
+
+msgid "Booking for this date is closed."
+msgstr "ဤရက်စွဲအတွက် ကြိုတင်စာရင်းသွင်းခြင်း ပိတ်ထားသည်။"
+
+msgid "This date is not offered to this learner."
+msgstr "ဤရက်စွဲကို ဤသင်ယူသူအား မပေးထားပါ။"
+
+msgid "This learner already has a booking for this session."
+msgstr "ဤသင်ယူသူတွင် ဤစာသင်ချိန်အတွက် ကြိုတင်စာရင်း ရှိပြီးဖြစ်သည်။"
+
+msgid "A missed booking already used this seat. Ask staff to rebook."
+msgstr ""
+"မတက်ရောက်ခဲ့သော ကြိုတင်စာရင်းတစ်ခုက ဤနေရာကို သုံးပြီးဖြစ်သည်။ ဝန်ထမ်းအား "
+"ပြန်လည် ကြိုတင်စာရင်းသွင်းပေးရန် တောင်းဆိုပါ။"
+
+msgid "This date is no longer running."
+msgstr "ဤရက်စွဲ မကျင်းပတော့ပါ။"
+
+msgid "This batch ends before the date does, so its learners couldn't attend."
+msgstr ""
+"ဤအသုတ်သည် ရက်စွဲမတိုင်မီ ပြီးဆုံးသဖြင့် ၎င်း၏ သင်ယူသူများ မတက်ရောက်နိုင်ပါ။"
+
+msgid ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+msgstr ""
+"သင်ယူသူများက ဤစာသင်ချိန်အတွက် မိမိရက်စွဲကို ကိုယ်တိုင် ရွေးသောကြောင့် "
+"အသုတ်အတွက် ရက်စွဲ မလိုပါ။"
+
+msgid "Attendance is already recorded for this booking."
+msgstr "ဤကြိုတင်စာရင်းအတွက် တက်ရောက်မှုကို မှတ်တမ်းတင်ပြီးဖြစ်သည်။"
+
+msgid "This date isn't offered in that delivery channel."
+msgstr "ဤရက်စွဲကို ထိုပို့ချမှု နည်းလမ်းတွင် မပေးထားပါ။"
+
+msgid "A required session can't seat another learner."
+msgstr ""
+"မဖြစ်မနေ တက်ရမည့် စာသင်ချိန်တွင် နောက်ထပ် သင်ယူသူတစ်ဦးအတွက် နေရာ မရှိတော့ပါ။"
+
+msgid "A required session has no date this batch can book yet."
+msgstr ""
+"မဖြစ်မနေ တက်ရမည့် စာသင်ချိန်တစ်ခုတွင် ဤအသုတ် ကြိုတင်စာရင်းသွင်းနိုင်သော "
+"ရက်စွဲ မရှိသေးပါ။"
+
+msgid "There is no active access to book with."
+msgstr "ကြိုတင်စာရင်းသွင်းရန် လက်ရှိ ဝင်ရောက်ခွင့် မရှိပါ။"
+
+msgid "Staff must confirm who now manages this booking."
+msgstr "ဤကြိုတင်စာရင်းကို ယခု မည်သူ စီမံသည်ကို ဝန်ထမ်းများက အတည်ပြုရမည်။"
+
+msgid "This course's cohorts or discussion groups are already in use."
+msgstr ""
+"ဤသင်တန်း၏ အုပ်စုများ သို့မဟုတ် ဆွေးနွေးရေး အုပ်စုများကို "
+"အသုံးပြုနေပြီးဖြစ်သည်။"
+
+msgid ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+msgstr ""
+"ဤသင်တန်းတွင် အသုတ် မရှိသဖြင့် ၎င်း၏ ဆွေးနွေးမှုများကို အသုတ်အလိုက် ခွဲ၍ "
+"မရပါ။ အသုတ်တစ်ခုကို ဦးစွာ ဖန်တီးပါ။"
+
+msgid "You have already reviewed this."
+msgstr "သင် ဤအရာကို သုံးသပ်ပြီးဖြစ်သည်။"
+
+msgid "This review was hidden by staff and can't be deleted."
+msgstr "ဤသုံးသပ်ချက်ကို ဝန်ထမ်းက ဖျောက်ထားသဖြင့် ဖျက်၍ မရပါ။"
+
+msgid "This course doesn't take reviews."
+msgstr "ဤသင်တန်းသည် သုံးသပ်ချက်များ လက်မခံပါ။"
+
+msgid "Someone has answered this ticket. Close it instead."
+msgstr "တစ်စုံတစ်ဦးက ဤတီကတ်ကို ဖြေကြားပြီးပါပြီ။ ၎င်းအစား ပိတ်လိုက်ပါ။"
+
+msgid "This broadcast is already being sent, sent or cancelled."
+msgstr "ဤထုတ်လွှင့်ချက်ကို ပို့နေပြီ၊ ပို့ပြီး သို့မဟုတ် ပယ်ဖျက်ပြီးဖြစ်သည်။"
+
+msgid ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+msgstr ""
+"ဤထုတ်လွှင့်ချက်ကို ပို့နေပြီ၊ ပို့ပြီး သို့မဟုတ် ပယ်ဖျက်ပြီးဖြစ်သဖြင့် "
+"တည်းဖြတ်၍ မရပါ။"
+
+msgid "Another saved template already uses this key."
+msgstr "သိမ်းထားသော အခြား ပုံစံပလိတ်တစ်ခုက ဤ key ကို သုံးနေပြီဖြစ်သည်။"
+
+msgid ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+msgstr ""
+"သင်တန်းတစ်ခုက ဤလက်မှတ် ပုံစံပလိတ်ကို သုံးနေသည် သို့မဟုတ် ၎င်းဖြင့် "
+"လက်မှတ်များ ထုတ်ပေးခဲ့ပြီးဖြစ်သည်။ ၎င်းအစား မော်ကွန်းတင်ပါ။"
+
+msgid "Another certificate template already uses this slug."
+msgstr "အခြား လက်မှတ် ပုံစံပလိတ်တစ်ခုက ဤ slug ကို သုံးနေပြီဖြစ်သည်။"
+
+msgid ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+msgstr ""
+"ဤလက်မှတ် ပုံစံပလိတ်ဖြင့် လက်မှတ်များ ထုတ်ပေးခဲ့သောကြောင့် ၎င်း၏ ဒီဇိုင်းကို "
+"ပြောင်း၍ မရပါ။ ၎င်းအစား ပွားယူပါ။"
+
+msgid "This session is archived and can't be changed."
+msgstr "ဤစာသင်ချိန်ကို မော်ကွန်းတင်ထားသဖြင့် ပြောင်းလဲ၍ မရပါ။"
+
+msgid "This session already has dates, so its kind and parts can't change."
+msgstr ""
+"ဤစာသင်ချိန်တွင် ရက်စွဲများ ရှိပြီးဖြစ်သဖြင့် ၎င်း၏ အမျိုးအစားနှင့် "
+"အဆက်များကို ပြောင်း၍ မရပါ။"
+
+msgid "Cancel this session's upcoming dates before archiving it."
+msgstr "ဤစာသင်ချိန်ကို မော်ကွန်းမတင်မီ ၎င်း၏ လာမည့် ရက်စွဲများကို ပယ်ဖျက်ပါ။"
+
+msgid "This session doesn't ask learners for feedback."
+msgstr "ဤစာသင်ချိန်သည် သင်ယူသူများထံ အကြံပြုချက် မတောင်းပါ။"
+
+msgid ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+msgstr ""
+"ဤစာသင်ချိန်တွင် ရက်စွဲများ၊ သင်ယူသူများ၊ ကြိုတင်စာရင်းများ သို့မဟုတ် "
+"အခြားမှတ်တမ်းများ ရှိခြင်း သို့မဟုတ် သင်တန်း သို့မဟုတ် ပရိုဂရမ်တွင် "
+"အသုံးပြုထားခြင်းကြောင့် ဖျက်၍ မရပါ။"
+
+msgid ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+msgstr ""
+"ဤသင်တန်းကို သင်ယူသူများ၊ အရောင်းများ၊ ပရိုဂရမ်များ၊ စာသင်ချိန်များ သို့မဟုတ်"
+" ဘန်နာများက သုံးနေသဖြင့် ဖျက်၍ မရပါ။ ၎င်းအစား မော်ကွန်းတင်ပါ။"
+
+msgid ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+msgstr ""
+"ဤပရိုဂရမ်ကို သင်ယူသူများ၊ အရောင်းများ၊ အသုတ်များ၊ လက်မှတ်များ သို့မဟုတ် "
+"ဘန်နာများက သုံးနေသဖြင့် ဖျက်၍ မရပါ။ ၎င်းအစား မော်ကွန်းတင်ပါ။"
+
+msgid "Publish this session before giving anyone access to it."
+msgstr "မည်သူ့ကိုမဆို ဝင်ရောက်ခွင့်မပေးမီ ဤစာသင်ချိန်ကို ထုတ်ဝေပါ။"
+
+msgid "Only a repeating session has repeats."
+msgstr "ထပ်ခါထပ်ခါ စာသင်ချိန်တွင်သာ ထပ်ခါထပ်ခါ သတ်မှတ်ချက် ရှိနိုင်သည်။"
+
+msgid ""
+"This session or part already has a date. Change or cancel that one instead."
+msgstr ""
+"ဤစာသင်ချိန် သို့မဟုတ် အဆက်တွင် ရက်စွဲ ရှိပြီးဖြစ်သည်။ ၎င်းအစား ထိုရက်စွဲကို "
+"ပြောင်းပါ သို့မဟုတ် ပယ်ဖျက်ပါ။"
+
+msgid "More learners are booked or waiting than this capacity allows."
+msgstr ""
+"ကြိုတင်စာရင်းသွင်းထားသော သို့မဟုတ် စောင့်ဆိုင်းနေသော သင်ယူသူများသည် "
+"ဤလူဆံ့နိုင်မှုထက် များနေသည်။"
+
+msgid "A meeting already ran for this date, so it can't move."
+msgstr "ဤရက်စွဲအတွက် အစည်းအဝေး ကျင်းပပြီးဖြစ်သဖြင့် ၎င်းကို ရွှေ့၍ မရပါ။"
+
+msgid "No meeting tool connection has room on every one of these dates."
+msgstr ""
+"ဤရက်စွဲအားလုံးတွင် နေရာလွတ်ရှိသော အစည်းအဝေး ကိရိယာ ချိတ်ဆက်မှု မရှိပါ။"
+
+msgid "The chosen meeting tool connection has no room on these dates."
+msgstr ""
+"ရွေးထားသော အစည်းအဝေး ကိရိယာ ချိတ်ဆက်မှုတွင် ဤရက်စွဲများအတွက် နေရာ မကျန်ပါ။"
+
+msgid "Another connection already uses this name."
+msgstr "အခြား ချိတ်ဆက်မှုတစ်ခုက ဤအမည်ကို သုံးနေပြီဖြစ်သည်။"
+
+msgid "This meeting tool has no hosts to add."
+msgstr "ဤအစည်းအဝေး ကိရိယာတွင် ထည့်ရန် အိမ်ရှင်များ မရှိပါ။"
+
+msgid "This account user is already a host of this connection."
+msgstr "ဤအကောင့် အသုံးပြုသူသည် ဤချိတ်ဆက်မှု၏ အိမ်ရှင်ဖြစ်ပြီးသားဖြစ်သည်။"
+
+msgid "You can't mark your own attendance."
+msgstr "သင့်ကိုယ်ပိုင် တက်ရောက်မှုကို သင်ကိုယ်တိုင် မှတ်သား၍ မရပါ။"
+
+msgid "This date hasn't started yet."
+msgstr "ဤရက်စွဲ မစတင်ရသေးပါ။"
+
+msgid "Attendance for this learner is already decided. Correct it instead."
+msgstr "ဤသင်ယူသူအတွက် တက်ရောက်မှုကို ဆုံးဖြတ်ပြီးဖြစ်သည်။ ၎င်းအစား ပြင်ဆင်ပါ။"
+
+msgid "The roster closes once the last date has ended."
+msgstr "နောက်ဆုံးရက်စွဲ ပြီးဆုံးသည်နှင့် အမည်စာရင်း ပိတ်မည်။"
+
+msgid "The meeting's attendance report hasn't arrived yet. Try again shortly."
+msgstr "အစည်းအဝေး၏ တက်ရောက်မှု အစီရင်ခံစာ မရောက်သေးပါ။ မကြာမီ ထပ်စမ်းကြည့်ပါ။"
+
+msgid "It's too late to correct this attendance."
+msgstr "ဤတက်ရောက်မှုကို ပြင်ဆင်ရန် နောက်ကျသွားပါပြီ။"
+
+msgid ""
+"A result built on this attendance has already been used, so it can't change."
+msgstr ""
+"ဤတက်ရောက်မှုအပေါ် အခြေခံသော ရလဒ်ကို အသုံးပြုပြီးဖြစ်သောကြောင့် ပြောင်း၍ "
+"မရပါ။"
+
+msgid "Check-in for this date isn't open."
+msgstr "ဤရက်စွဲအတွက် ဝင်ရောက်မှတ်တမ်းတင်ခြင်းကို မဖွင့်ထားပါ။"
+
+msgid "This booking can't be signed off."
+msgstr "ဤကြိုတင်စာရင်းကို အတည်ပြု၍ မရပါ။"
+
+msgid "This attendance isn't waiting for review."
+msgstr "ဤတက်ရောက်မှုသည် သုံးသပ်ရန် စောင့်ဆိုင်းနေခြင်း မရှိပါ။"
+
+msgid "This Idempotency-Key was used for a different request."
+msgstr ""
+"ဤ Idempotency-Key ကို အခြား တောင်းဆိုချက်တစ်ခုအတွက် အသုံးပြုပြီးဖြစ်သည်။"
+
+msgid "The same request is still being processed. Try again shortly."
+msgstr ""
+"တူညီသော တောင်းဆိုချက်ကို ဆက်လက် လုပ်ဆောင်နေဆဲဖြစ်သည်။ မကြာမီ ထပ်စမ်းကြည့်ပါ။"
+
+msgid "This program is archived and can't be changed."
+msgstr "ဤပရိုဂရမ်ကို မော်ကွန်းတင်ထားသဖြင့် ပြောင်းလဲ၍ မရပါ။"
+
+msgid "The draft can't be published yet. Check it for problems."
+msgstr "မူကြမ်းကို ထုတ်ဝေ၍ မရသေးပါ။ ပြဿနာများ ရှိမရှိ စစ်ဆေးပါ။"
+
+msgid "Another item's gate depends on this item. Change that gate first."
+msgstr ""
+"အခြားအရာတစ်ခု၏ ဂိတ်သည် ဤအရာပေါ်တွင် မူတည်နေသည်။ ထိုဂိတ်ကို ဦးစွာ ပြောင်းပါ။"
+
+msgid "Groups nest at most three levels deep. Move this one up a level."
+msgstr ""
+"အုပ်စုများကို အများဆုံး အဆင့်သုံးဆင့်အထိသာ အတွင်းတွင် ထပ်ထည့်နိုင်သည်။ "
+"ဤအုပ်စုကို အဆင့်တစ်ဆင့် အပေါ်သို့ ရွှေ့ပါ။"
+
+msgid "This session can't unlock after that item."
+msgstr "ဤစာသင်ချိန်ကို ထိုအရာပြီးနောက် ဖွင့်၍ မရပါ။"
+
+msgid ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+msgstr ""
+"ဤအရာကို ဤနေရာတွင် မထားနိုင်ပါ။ အပိုင်းများ၊ အပိုင်းခွဲများ သို့မဟုတ် "
+"ယူနစ်များ ရှိသည့်နေရာတွင် ထိုအဆင့်ရှိ အရာအားလုံးသည် ၎င်းတို့ထဲမှ တစ်ခုအတွင်း"
+" ရှိရမည်။"
+
+msgid ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+msgstr ""
+"ဤအရာကို ဤနေရာတွင် မထားနိုင်ပါ။ ဤသင်တန်း၏ သင်ရိုးဖွဲ့စည်းပုံက ဤအဆင့်တွင် "
+"အခြားအရာကို ထားသည်။"
+
+msgid "The entrance exam's section and its subsection stay where they are."
+msgstr ""
+"ဝင်ခွင့်စာမေးပွဲ၏ အပိုင်းနှင့် ၎င်း၏ အပိုင်းခွဲသည် မူလနေရာတွင် ဆက်ရှိနေမည်။"
+
+msgid ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+msgstr ""
+"ဤအရာသည် စာကြည့်တိုက်နှင့် ချိတ်ဆက်ထားသော အပိုင်း၊ အပိုင်းခွဲ သို့မဟုတ် "
+"ယူနစ်တစ်ခုအတွင်း ရှိပြီး ၎င်း၏ အကြောင်းအရာသည် စာကြည့်တိုက်မှ လာသည်။ "
+"စာကြည့်တိုက်တွင် ပြောင်းပါ သို့မဟုတ် ဦးစွာ ချိတ်ဆက်မှု ဖြုတ်ပါ။"
+
+msgid "This platform's courses can't use that outline structure."
+msgstr "ဤပလက်ဖောင်း၏ သင်တန်းများသည် ထိုသင်ရိုးဖွဲ့စည်းပုံကို သုံး၍ မရပါ။"
+
+msgid ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+msgstr ""
+"သင်ရိုးဖွဲ့စည်းပုံသည် ထိုဖွဲ့စည်းပုံနှင့် မကိုက်ညီသေးပါ။ အဟန့်အတားဖြစ်နေသော "
+"အရာများကို ဦးစွာ ရွှေ့ပါ သို့မဟုတ် ဖျက်ပါ။"
+
+msgid "Library items can't be placed in a course yet."
+msgstr "စာကြည့်တိုက် ပစ္စည်းများကို သင်တန်းတွင် ထည့်သွင်း၍ မရသေးပါ။"
+
+msgid ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+msgstr ""
+"သင်ယူသူများကို ဤသင်တန်းမှတစ်ဆင့် ဤစာသင်ချိန်တွင် ကြိုတင်စာရင်းသွင်းထားသည်။ "
+"၎င်းတို့၏ ကြိုတင်စာရင်းများကို ဦးစွာ ပယ်ဖျက်ပါ။"
+
+msgid ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+msgstr ""
+"ဤသင်တန်းသည် စာသင်ချိန် အမျိုးအစားတစ်ခုကို အလေးချိန်ဖြင့် "
+"အမှတ်ပေးနေပြီးဖြစ်သည်။ ၎င်း၏ အလေးချိန်ကို 0 သို့ ဦးစွာ သတ်မှတ်ပါ။"
+
+msgid "This course isn't self-paced, so it has no relative due dates."
+msgstr ""
+"ဤသင်တန်းသည် ကိုယ်ပိုင်အချိန်ဖြင့် မဟုတ်သဖြင့် နှိုင်းရ သတ်မှတ်ရက်များ "
+"မရှိပါ။"
+
+msgid "Set up this organisation's video provider and its keys first."
+msgstr ""
+"ဤအဖွဲ့အစည်း၏ ဗီဒီယို ဝန်ဆောင်မှုပေးသူနှင့် ၎င်း၏ key များကို ဦးစွာ "
+"စီစဉ်သတ်မှတ်ပါ။"
+
+msgid "Automatic captions aren't set up for this organisation."
+msgstr "ဤအဖွဲ့အစည်းအတွက် အလိုအလျောက် စာတန်းထိုးများကို စီစဉ်သတ်မှတ်မထားပါ။"
+
+msgid "This video couldn't be encoded, so it can't be captioned."
+msgstr "ဤဗီဒီယိုကို ကုဒ်ပြောင်း၍ မရခဲ့သဖြင့် စာတန်းထိုး ထည့်၍ မရပါ။"
+
+msgid "This collection was already sold as a course."
+msgstr "ဤစုစည်းမှုကို သင်တန်းအဖြစ် ရောင်းချပြီးဖြစ်သည်။"
+
+msgid "Another library already uses this code."
+msgstr "အခြားစာကြည့်တိုက်တစ်ခုက ဤကုဒ်ကို သုံးနေပြီဖြစ်သည်။"
+
+msgid "This library is archived. Unarchive it to change it."
+msgstr ""
+"ဤစာကြည့်တိုက်ကို မော်ကွန်းတင်ထားသည်။ ပြောင်းလဲရန် ၎င်းကို မော်ကွန်းမှ "
+"ပြန်ထုတ်ပါ။"
+
+msgid "This library is not archived."
+msgstr "ဤစာကြည့်တိုက်ကို မော်ကွန်းမတင်ထားပါ။"
+
+msgid "A course uses this material. Remove it from the course first."
+msgstr ""
+"သင်တန်းတစ်ခုက ဤသင်ထောက်ကူပစ္စည်းကို သုံးနေသည်။ ၎င်းကို သင်တန်းမှ ဦးစွာ "
+"ဖယ်ရှားပါ။"
+
+msgid "This material is deleted. Undo the delete to change it."
+msgstr "ဤသင်ထောက်ကူပစ္စည်းကို ဖျက်ထားသည်။ ပြောင်းရန် ဖျက်ခြင်းကို ပြန်ပြင်ပါ။"
+
+msgid "This material is not deleted."
+msgstr "ဤသင်ထောက်ကူပစ္စည်းကို မဖျက်ထားပါ။"
+
+msgid "This material has no changes to publish."
+msgstr "ဤသင်ထောက်ကူပစ္စည်းတွင် ထုတ်ဝေရန် ပြောင်းလဲမှု မရှိပါ။"
+
+msgid "A library needs at least one admin."
+msgstr "စာကြည့်တိုက်တွင် အနည်းဆုံး အက်ဒမင်တစ်ဦး လိုအပ်သည်။"
+
+msgid "You can already edit this library."
+msgstr "သင်သည် ဤစာကြည့်တိုက်ကို တည်းဖြတ်နိုင်ပြီးဖြစ်သည်။"
+
+msgid "This library has no admin to ask. Ask a platform manager to add you."
+msgstr ""
+"ဤစာကြည့်တိုက်တွင် တောင်းဆိုရန် အက်ဒမင် မရှိပါ။ သင့်ကို ထည့်ပေးရန် ပလက်ဖောင်း"
+" မန်နေဂျာထံ တောင်းဆိုပါ။"
+
+msgid ""
+"A file is already being imported into this library. Wait for it to finish."
+msgstr ""
+"ဤစာကြည့်တိုက်သို့ ဖိုင်တစ်ခုကို တင်သွင်းနေဆဲဖြစ်သည်။ ပြီးဆုံးသည်အထိ "
+"စောင့်ပါ။"
+
+msgid "Materials use tags in this group."
+msgstr "သင်ထောက်ကူပစ္စည်းများက ဤအုပ်စုရှိ တဂ်များကို သုံးနေသည်။"
+
+msgid "Prices are set in this currency. Contact Blend-ed to change it."
+msgstr ""
+"စျေးနှုန်းများကို ဤငွေကြေးဖြင့် သတ်မှတ်ထားသည်။ ပြောင်းလဲရန် Blend-ed ကို "
+"ဆက်သွယ်ပါ။"
+
+msgid "This material is not complete enough to publish."
+msgstr "ဤသင်ထောက်ကူပစ္စည်းသည် ထုတ်ဝေရန် မပြည့်စုံသေးပါ။"
+
+msgid "Add materials to the collection first."
+msgstr "စုစည်းမှုတွင် သင်ထောက်ကူပစ္စည်းများ ဦးစွာ ထည့်ပါ။"
+
+msgid "Publish every material in the collection first."
+msgstr "စုစည်းမှုရှိ သင်ထောက်ကူပစ္စည်းတိုင်းကို ဦးစွာ ထုတ်ဝေပါ။"
+
+msgid "A course with this organisation, number and run already exists."
+msgstr "ဤအဖွဲ့အစည်း၊ နံပါတ်နှင့် ကျင်းပမှု ပါသော သင်တန်း ရှိပြီးဖြစ်သည်။"
+
+msgid "A course can have at most four modes on sale. Archive one first."
+msgstr ""
+"သင်တန်းတစ်ခုတွင် ရောင်းချနေသော ပုံစံ အများဆုံး လေးခုသာ ရှိနိုင်သည်။ တစ်ခုကို"
+" ဦးစွာ မော်ကွန်းတင်ပါ။"
+
+msgid "You can keep up to 500 highlights in a course. Delete one first."
+msgstr ""
+"သင်တန်းတစ်ခုတွင် အရောင်ခြယ်ထားသော စာသား အများဆုံး ၅၀၀ အထိ သိမ်းနိုင်သည်။ "
+"တစ်ခုကို ဦးစွာ ဖျက်ပါ။"
+
+msgid "A published program gives this mode. Change the program first."
+msgstr ""
+"ထုတ်ဝေပြီး ပရိုဂရမ်တစ်ခုက ဤပုံစံကို ပေးထားသည်။ ပရိုဂရမ်ကို ဦးစွာ ပြောင်းပါ။"
+
+msgid "Another mode of this course already uses this track."
+msgstr "ဤသင်တန်း၏ အခြားပုံစံတစ်ခုက ဤ track ကို သုံးနေပြီဖြစ်သည်။"
+
+msgid "A mode's track is fixed once a learner holds it."
+msgstr "သင်ယူသူတစ်ဦး ရယူထားဖူးပြီးနောက် ပုံစံ၏ track သည် ပုံသေဖြစ်သွားသည်။"
+
+msgid "Every course mode needs an Open edX track."
+msgstr "သင်တန်းပုံစံတိုင်းတွင် Open edX track တစ်ခု လိုအပ်သည်။"
+
+msgid ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+msgstr ""
+"ဤစျေးနှုန်းသည် ပုံစံ၏ track နှင့် မကိုက်ညီပါ- verified၊ professional နှင့် "
+"no-id-professional တို့သည် အနည်းဆုံး ၁ ရှိသော စျေးနှုန်း လိုအပ်သည်၊ audit "
+"သည် အခမဲ့ဖြစ်ပြီး honor သည် သင်တန်း၏ တစ်ခုတည်းသော ပုံစံ မဟုတ်လျှင် "
+"အခမဲ့ဖြစ်သည်။"
+
+msgid "Map this mode on every course and publish the program first."
+msgstr "ဤပုံစံကို သင်တန်းတိုင်းတွင် ချိတ်ဆက်ပြီး ပရိုဂရမ်ကို ဦးစွာ ထုတ်ဝေပါ။"
+
+msgid "Another batch already uses this code."
+msgstr "အခြားအသုတ်က ဤကုဒ်ကို သုံးနေပြီဖြစ်သည်။"
+
+msgid "This batch's code can't change any more."
+msgstr "ဤအသုတ်၏ ကုဒ်ကို ထပ်မံ ပြောင်း၍ မရတော့ပါ။"
+
+msgid ""
+"This batch's dates can't change now that it has started or holds seats."
+msgstr ""
+"ဤအသုတ် စတင်ပြီး သို့မဟုတ် နေရာများ ရှိနေပြီဖြစ်သဖြင့် ၎င်း၏ ရက်စွဲများကို "
+"ယခု ပြောင်း၍ မရပါ။"
+
+msgid "This batch needs a start and an end date."
+msgstr "ဤအသုတ်တွင် စတင်ရက်နှင့် ပြီးဆုံးရက် လိုအပ်သည်။"
+
+msgid "Choose what this batch runs first."
+msgstr "ဤအသုတ်က ကျင်းပမည့်အရာကို ဦးစွာ ရွေးပါ။"
+
+msgid "Only a draft batch can be published."
+msgstr "မူကြမ်း အသုတ်ကိုသာ ထုတ်ဝေနိုင်သည်။"
+
+msgid "Only a published batch can be ended."
+msgstr "ထုတ်ဝေပြီး အသုတ်ကိုသာ အဆုံးသတ်နိုင်သည်။"
+
+msgid "Only a draft that nothing refers to can be deleted."
+msgstr "မည်သည့်အရာကမျှ ကိုးကားမထားသော မူကြမ်းကိုသာ ဖျက်နိုင်သည်။"
+
+msgid "This batch's target can't change once it holds seats."
+msgstr ""
+"ဤအသုတ်တွင် နေရာများ ရှိပြီးနောက် ၎င်း၏ သင်တန်း သို့မဟုတ် ပရိုဂရမ်ကို "
+"ပြောင်း၍ မရပါ။"
+
+msgid ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+msgstr ""
+"ဤအသုတ်ကို ရောင်းချနေသည် သို့မဟုတ် ၎င်းအတွက် စာသင်ချိန် ရက်စွဲများ "
+"ကမ်းလှမ်းထားသည်။ အခြားသင်တန်း သို့မဟုတ် ပရိုဂရမ်သို့ မရွှေ့မီ ၎င်းကို "
+"ရောင်းချခြင်း ရပ်ပြီး ထိုကမ်းလှမ်းချက်များကို ရုပ်သိမ်းပါ။"
+
+msgid "This course or program isn't published."
+msgstr "ဤသင်တန်း သို့မဟုတ် ပရိုဂရမ်ကို ထုတ်ဝေမထားပါ။"
+
+msgid "The limit can't be below the seats already taken."
+msgstr "ကန့်သတ်ချက်သည် ယူထားပြီးသော နေရာများထက် နည်း၍ မရပါ။"
+
+msgid ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+msgstr ""
+"ဤစာမေးပွဲကို သင်ယူသူများထံ စောင့်ကြည့်စာမေးပွဲအဖြစ် ထုတ်ပေးပြီးဖြစ်သဖြင့် "
+"၎င်း၏ အမျိုးအစားကို သော့ခတ်ထားသည်။"
+
+msgid "There is nothing to paste. Copy an item first."
+msgstr "ကူးထည့်ရန် မည်သည့်အရာမျှ မရှိပါ။ အရာတစ်ခုကို ဦးစွာ ကူးယူပါ။"
+
+msgid "Pacing can't be changed after the Course is published."
+msgstr "သင်တန်းကို ထုတ်ဝေပြီးနောက် အရှိန်ကို ပြောင်းလဲ၍ မရပါ။"
+
+msgid ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"ဤသင်တန်းတွင် ဖွင့်ထားသော အသုတ်များ ရှိသဖြင့် တစ်ကြိမ်တည်း ကျင်းပရန် သတ်မှတ်၍"
+" မရပါ။ ၎င်းတို့ကို ဦးစွာ ပိတ်ပါ။"
+
+msgid "A section can only wait on graded work in an earlier section."
+msgstr ""
+"အပိုင်းတစ်ခုသည် ယခင်အပိုင်းရှိ အမှတ်ပေး လုပ်ငန်းကိုသာ စောင့်ဆိုင်းနိုင်သည်။"
+
+msgid "This step needs other steps done first."
+msgstr "ဤအဆင့်သည် အခြားအဆင့်များကို ဦးစွာ ပြီးမြောက်ရန် လိုအပ်သည်။"
+
+msgid "Finish the checklist's required steps before publishing."
+msgstr "မထုတ်ဝေမီ စစ်ဆေးစာရင်း၏ မဖြစ်မနေ အဆင့်များကို ပြီးဆုံးပါ။"
+
+msgid "This course is set to run once, so it can't have another batch."
+msgstr ""
+"ဤသင်တန်းကို တစ်ကြိမ်တည်း ကျင်းပရန် သတ်မှတ်ထားသဖြင့် နောက်ထပ်အသုတ် ရှိ၍ မရပါ။"
+
+msgid "This team is full."
+msgstr "ဤအဖွဲ့ ပြည့်နေပါသည်။"
+
+msgid "You're already on a team in this group. Leave it first."
+msgstr ""
+"သင်သည် ဤအုပ်စုရှိ အဖွဲ့တစ်ခုတွင် ပါဝင်ပြီးဖြစ်သည်။ ၎င်းမှ ဦးစွာ ထွက်ပါ။"
+
+msgid "You aren't on this team."
+msgstr "သင်သည် ဤအဖွဲ့တွင် မပါဝင်ပါ။"
+
+msgid "Your dates are set by your batch or course, so they can't be shifted."
+msgstr ""
+"သင့်ရက်စွဲများကို သင့်အသုတ် သို့မဟုတ် သင်တန်းက သတ်မှတ်ထားသဖြင့် ရွှေ့၍ မရပါ။"
+
+msgid ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"ဤသင်တန်းကို သီးခြားရောင်းချနေသည်။ အသုတ်များဖြင့် မကျင်းပမီ ထိုအရောင်းကို "
+"အဆုံးသတ်ပါ။"
+
+msgid ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+msgstr ""
+"ဤသင်တန်း သို့မဟုတ် ပရိုဂရမ်ကို အသုတ်များဖြင့် ကျင်းပသဖြင့် အသုတ်အလိုက် "
+"ရောင်းချပြီး သီးခြား မရောင်းပါ။"
+
+msgid ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"ဤပရိုဂရမ်တွင် ဖွင့်ထားသော အသုတ်များ ရှိသဖြင့် တစ်ကြိမ်တည်း ကျင်းပရန် "
+"သတ်မှတ်၍ မရပါ။ ၎င်းတို့ကို ဦးစွာ ပိတ်ပါ။"
+
+msgid "This program is set to run once, so it can't have another batch."
+msgstr ""
+"ဤပရိုဂရမ်ကို တစ်ကြိမ်တည်း ကျင်းပရန် သတ်မှတ်ထားသဖြင့် နောက်ထပ်အသုတ် ရှိ၍ "
+"မရပါ။"
+
+msgid "This runs in batches: each batch has its own enrollment window."
+msgstr ""
+"ဤအရာကို အသုတ်များဖြင့် ကျင်းပသဖြင့် အသုတ်တစ်ခုစီတွင် ကိုယ်ပိုင် "
+"စာရင်းသွင်းကာလ ရှိသည်။"
+
+msgid ""
+"This program has been published, so it can't switch back to running once."
+msgstr ""
+"ဤပရိုဂရမ်ကို ထုတ်ဝေပြီးဖြစ်သဖြင့် တစ်ကြိမ်တည်း ကျင်းပခြင်းသို့ ပြန်ပြောင်း၍ "
+"မရပါ။"
+
+msgid ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+msgstr ""
+"မူကြမ်း အသုတ်တစ်ခုတွင် သင်ယူသူများ၊ စာသင်ချိန်များ သို့မဟုတ် "
+"ဖိတ်ကြားချက်များ ရှိပြီးဖြစ်သဖြင့် ၎င်းကို တစ်ကြိမ်တည်း ကျင်းပရန် သတ်မှတ်၍ "
+"မရပါ။ ထိုအသုတ်ကို ဦးစွာ ဖျက်ပါ။"
+
+msgid ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+msgstr ""
+"ဤပရိုဂရမ်သည် သင်ယူသူများကို ဖိတ်ကြားချက်ဖြင့် လက်မခံပါ။ “ဖိတ်ကြားချက်ဖြင့် "
+"စာရင်းသွင်းရန်” ကို ဦးစွာ ဖွင့်ပါ။"
+
+msgid ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"ဤပရိုဂရမ်ကို သီးခြားရောင်းချနေသည်။ အသုတ်များဖြင့် မကျင်းပမီ ထိုအရောင်းကို "
+"အဆုံးသတ်ပါ။"
+
+msgid "This course is already being imported. Wait for that import to finish."
+msgstr ""
+"ဤသင်တန်းကို တင်သွင်းနေဆဲဖြစ်သည်။ ထိုတင်သွင်းမှု ပြီးဆုံးသည်အထိ စောင့်ပါ။"
+
+msgid "This response already has a grade."
+msgstr "ဤတုံ့ပြန်ချက်တွင် အမှတ် ရှိပြီးဖြစ်သည်။"
+
+msgid "This assessment hasn't opened yet."
+msgstr "ဤအကဲဖြတ်ချက်ကို မဖွင့်ရသေးပါ။"
+
+msgid "This quiz takes no more answers: its tries are used or it has closed."
+msgstr ""
+"ဤအမေးအဖြေသည် အဖြေများ ထပ်မလက်ခံတော့ပါ- ကြိုးစားခွင့်များ ကုန်သွားပြီ "
+"သို့မဟုတ် ပိတ်သွားပြီ ဖြစ်သည်။"
+
+msgid "This poll takes no more answers: you have answered it."
+msgstr "ဤစစ်တမ်းမဲသည် အဖြေများ ထပ်မလက်ခံတော့ပါ- သင် ဖြေပြီးဖြစ်သည်။"
+
+msgid ""
+"Open edX refused this answer; `openedx_message` says why, in its own words."
+msgstr ""
+"Open edX က ဤအဖြေကို ငြင်းပယ်ခဲ့သည်၊ `openedx_message` တွင် ၎င်း၏ "
+"ကိုယ်ပိုင်စကားဖြင့် အကြောင်းရင်းကို ပြောထားသည်။"
+
+msgid "This is a timed or proctored exam: start it before answering."
+msgstr ""
+"ဤသည်မှာ အချိန်ကန့်သတ် သို့မဟုတ် စောင့်ကြည့်စာမေးပွဲ ဖြစ်သည်- မဖြေမီ စတင်ပါ။"
+
+msgid "Agree to the honor code before answering this quiz."
+msgstr "ဤအမေးအဖြေကို မဖြေမီ ကျင့်ဝတ်စည်းမျဉ်းကို သဘောတူပါ။"
+
+msgid "This review isn't open for you now."
+msgstr "ဤသုံးသပ်ချက်ကို ယခု သင့်အတွက် ဖွင့်မထားပါ။"
+
+msgid ""
+"This answer can no longer change: it is handed in, or past its due date."
+msgstr ""
+"ဤအဖြေကို ပြောင်းလဲ၍ မရတော့ပါ- တင်သွင်းပြီး သို့မဟုတ် သတ်မှတ်ရက် "
+"ကျော်လွန်သွားပြီ ဖြစ်သည်။"
+
+msgid "This course has no discussions."
+msgstr "ဤသင်တန်းတွင် ဆွေးနွေးမှုများ မရှိပါ။"
+
+msgid "Scheduled reports already go to 50 people. Remove someone first."
+msgstr ""
+"အချိန်ဇယားသတ်မှတ်ထားသော အစီရင်ခံစာများကို လူ ၅၀ ဦးထံ ပို့နေပြီဖြစ်သည်။ "
+"တစ်ဦးကို ဦးစွာ ဖယ်ရှားပါ။"
+
+msgid "This discussion is closed to new replies."
+msgstr "ဤဆွေးနွေးမှုသည် အကြောင်းပြန်ချက်အသစ်များအတွက် ပိတ်ထားသည်။"
+
+msgid "Posting is closed in this course's discussions for now."
+msgstr ""
+"ဤသင်တန်း၏ ဆွေးနွေးမှုများတွင် ယခုအချိန်၌ ပို့စ်တင်ခြင်းကို ပိတ်ထားသည်။"
+
+msgid "This certificate is already revoked."
+msgstr "ဤလက်မှတ်ကို ရုပ်သိမ်းပြီးဖြစ်သည်။"
+
+msgid "This person is already on the course team."
+msgstr "ဤပုဂ္ဂိုလ်သည် သင်တန်းအဖွဲ့တွင် ရှိပြီးသားဖြစ်သည်။"
+
+msgid "The Course already offers this language."
+msgstr "သင်တန်းတွင် ဤဘာသာစကား ရှိပြီးဖြစ်သည်။"
+
+msgid "This announcement is already being sent or has been sent."
+msgstr "ဤကြေညာချက်ကို ပို့နေပြီ သို့မဟုတ် ပို့ပြီးဖြစ်သည်။"
+
+msgid ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+msgstr ""
+"ဝန်ထမ်းများသာ သင်ယူသူ အုပ်စုကို လမ်းညွှန်နိုင်သည်။ ဤသူကို ဝန်ထမ်း အခန်းကဏ္ဍ "
+"ဦးစွာ ပေးပါ။"
+
+msgid "This Session isn't set up to be evaluated."
+msgstr "ဤစာသင်ချိန်ကို အကဲဖြတ်ရန် စီစဉ်သတ်မှတ်မထားပါ။"
+
+msgid "This weekly review is finished and can't be changed."
+msgstr "ဤအပတ်စဉ် သုံးသပ်ချက် ပြီးဆုံးသွားသဖြင့် ပြောင်းလဲ၍ မရပါ။"
+
+msgid ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+msgstr ""
+"နည်းပြ အခန်းကဏ္ဍရှိသူများသာ ရက်စွဲတစ်ခုကို ဦးဆောင်နိုင်သည်။ အဖွဲ့ "
+"စာမျက်နှာတွင် ၎င်းတို့ကို အခန်းကဏ္ဍ ဦးစွာ ပေးပါ။"
+
+msgid "This learner hasn't finished the courses this course requires first."
+msgstr "ဤသင်ယူသူသည် ဤသင်တန်းက ဦးစွာ လိုအပ်သော သင်တန်းများကို မပြီးဆုံးရသေးပါ။"
+
+msgid "This account's skill passport can't be made public."
+msgstr "ဤအကောင့်၏ စွမ်းရည် passport ကို အများမြင်အဖြစ် ပြုလုပ်၍ မရပါ။"
+
+msgid ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+msgstr ""
+"သင့်အဖွဲ့အစည်း၏ AI ခရက်ဒစ်များ ကုန်သွားပါပြီ။ ထပ်မံရယူရန် သင့်အက်ဒမင်ထံ "
+"တောင်းဆိုပါ။"
+
+msgid "There aren't that many AI credits left to give."
+msgstr "ပေးအပ်ရန် AI ခရက်ဒစ် ထိုမျှ မကျန်တော့ပါ။"
+
+msgid ""
+"This learner's mode comes with their company seat. The company changes it."
+msgstr ""
+"ဤသင်ယူသူ၏ ပုံစံသည် ၎င်း၏ ကုမ္ပဏီ နေရာနှင့်အတူ ပါလာသည်။ ကုမ္ပဏီက "
+"ပြောင်းနိုင်သည်။"
+
+msgid "This seat can't be moved. A company's seat is moved by that company."
+msgstr "ဤနေရာကို ရွှေ့၍ မရပါ။ ကုမ္ပဏီ၏ နေရာကို ထိုကုမ္ပဏီက ရွှေ့ပါသည်။"
+
+msgid "This learner has finished, so their seat stays in this batch."
+msgstr ""
+"ဤသင်ယူသူ ပြီးဆုံးပြီးဖြစ်သောကြောင့် ၎င်း၏ နေရာသည် ဤအသုတ်တွင် ဆက်ရှိပါသည်။"
+
+msgid "Another sponsor also pays for this seat, so it can't be moved."
+msgstr "အခြားစပွန်ဆာတစ်ဦးကလည်း ဤနေရာအတွက် ပေးချေထားသောကြောင့် ရွှေ့၍ မရပါ။"
+
+msgid "A deadline can't be later than the learner's access end."
+msgstr "နောက်ဆုံးရက်သည် သင်ယူသူ၏ ဝင်ရောက်ခွင့် ပြီးဆုံးရက်ထက် နောက်ကျ၍ မရပါ။"
+
+msgid "This has no due date in the course, so there's nothing to move."
+msgstr "ဤအရာတွင် သင်တန်း၌ သတ်မှတ်ရက် မရှိသဖြင့် ရွှေ့ရန် ဘာမျှ မရှိပါ။"
+
+msgid ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+msgstr ""
+"သင်တန်း၏ သတ်မှတ်ရက်ထက် နောက်ကျသော ရက်စွဲကို ရွေးပါ။ Open edX သည် "
+"သတ်မှတ်ရက်များကို နောက်ပိုင်းသို့သာ ရွှေ့သည်။"
+
+msgid "This recording didn't fail, so there's nothing to try again."
+msgstr ""
+"ဤရိုက်ကူးမှတ်တမ်းသည် မအောင်မြင်ခဲ့ခြင်း မရှိသဖြင့် ထပ်စမ်းရန် ဘာမျှ မရှိပါ။"
+
+msgid "This changed since you loaded it. Reload and try again."
+msgstr ""
+"သင်ဖွင့်ပြီးနောက် ဤအရာ ပြောင်းလဲသွားသည်။ ပြန်ဖွင့်ပြီး ထပ်စမ်းကြည့်ပါ။"
+
+msgid "Send the required Idempotency-Key or If-Match header."
+msgstr "လိုအပ်သော Idempotency-Key သို့မဟုတ် If-Match header ကို ပို့ပါ။"
+
+msgid "Too many requests. Try again later."
+msgstr "တောင်းဆိုမှု များလွန်းသည်။ နောက်မှ ထပ်စမ်းကြည့်ပါ။"
+
+msgid "This service is not available right now."
+msgstr "ဤဝန်ဆောင်မှုကို ယခု မရရှိနိုင်ပါ။"
+
 #. Translators: shown after a time written in UTC because the person chose no
 #. time zone; {url} is the link
 #. to their Settings page.
@@ -776,8 +1949,21 @@ msgstr ""
 msgid "You do not have access to this course."
 msgstr "ဤသင်တန်းသို့ ဝင်ရောက်ခွင့် မရှိပါ။"
 
-msgid "someone's"
-msgstr "တစ်စုံတစ်ဦး၏"
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> က သင့်ပို့စ် "
+"<strong>{post_title}</strong> သို့ တစ်စုံတစ်ဦး၏ တုံ့ပြန်ချက်တွင် "
+"မှတ်ချက်ပေးခဲ့သည်</p>"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> က သင်လိုက်ကြည့်နေသော ပို့စ် "
+"<strong>{post_title}</strong> ရှိ တစ်စုံတစ်ဦး၏ တုံ့ပြန်ချက်တွင် "
+"မှတ်ချက်ပေးခဲ့သည်</p>"
 
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
@@ -1615,9 +2801,11 @@ msgstr "သင်လိုက်ကြည့်သော ပို့စ် “{
 msgid "Stop emails about %(label)s"
 msgstr "%(label)s အကြောင်း အီးမေးလ်များ ရပ်ရန်"
 
-#. Translators: {count} is how many notifications the email gathers.
+#. Translators: {count} is how many notifications the email gathers; the form
+#. follows the number.
 msgid "Your notifications: {count} new"
-msgstr "သင့်အသိပေးချက်များ- အသစ် {count} ခု"
+msgid_plural "Your notifications: {count} new"
+msgstr[0] "သင့်အသိပေးချက်များ- အသစ် {count} ခု"
 
 msgid "Platform name"
 msgstr "ပလက်ဖောင်းအမည်"
@@ -2928,6 +4116,147 @@ msgstr "ပေးထားသော အကြောင်းပြချက်:"
 
 msgid "Announcements from %(course)s"
 msgstr "%(course)s မှ ကြေညာချက်များ"
+
+msgid ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+msgstr ""
+"အမည်တွင် key၊ secret၊ token၊ password၊ credential၊ auth၊ cookie သို့မဟုတ် "
+"session ပါသော ပါရာမီတာကို လျှို့ဝှက် ပါရာမီတာများတွင် ထည့်ရမည်။"
+
+msgid "This value is not valid for this field."
+msgstr "ဤတန်ဖိုးသည် ဤအကွက်အတွက် မမှန်ကန်ပါ။"
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "သိမ်းထားသော လျှို့ဝှက်ချက်ကို ဖတ်၍ မရပါ၊ ၎င်းကို ပြန်ထည့်ပါ။"
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job} လုပ်ငန်းသည် ဤချတ် ချိတ်ဆက်မှု၏ အထောက်အထားများကို သုံးသည်၊ သိမ်းထားသော "
+"လျှို့ဝှက်ချက်ကို ဖတ်၍ မရပါ- ၎င်းကို ပြန်ထည့်ပါ သို့မဟုတ် {job} လုပ်ငန်းကို "
+"ကိုယ်ပိုင် key တစ်ခု ပေးပါ။"
+
+msgid "This job uses Blend-ed's connection; connect your own to test it."
+msgstr ""
+"ဤလုပ်ငန်းသည် Blend-ed ၏ ချိတ်ဆက်မှုကို သုံးသည်၊ စမ်းသပ်ရန် သင့်ကိုယ်ပိုင်ကို"
+" ချိတ်ဆက်ပါ။"
+
+msgid "The API base has no host."
+msgstr "API base တွင် host မရှိပါ။"
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"an internal name."
+msgstr ""
+"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
+"%(host)s သည် အတွင်းပိုင်း အမည်ဖြစ်သည်။"
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"not a public address."
+msgstr ""
+"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
+"%(host)s သည် အများသုံး လိပ်စာ မဟုတ်ပါ။"
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"doesn't resolve to a public address."
+msgstr ""
+"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
+"%(host)s အတွက် အများသုံး လိပ်စာ ရှာမတွေ့ပါ။"
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"resolves to an address that is not public."
+msgstr ""
+"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
+"%(host)s သည် အများသုံး မဟုတ်သော လိပ်စာကို ညွှန်ပြသည်။"
+
+msgid "The API base is not an address."
+msgstr "API base သည် လိပ်စာ မဟုတ်ပါ။"
+
+msgid "The API base must be an http or https address."
+msgstr "API base သည် http သို့မဟုတ် https လိပ်စာ ဖြစ်ရမည်။"
+
+msgid "The secret parameters must be a JSON object."
+msgstr "လျှို့ဝှက် ပါရာမီတာများသည် JSON object ဖြစ်ရမည်။"
+
+msgid "The parameters must be a JSON object."
+msgstr "ပါရာမီတာများသည် JSON object ဖြစ်ရမည်။"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+msgstr ""
+"ဤပါရာမီတာများကို အဖွဲ့အစည်းအတွက် ခွင့်မပြုပါ- %(names)s။ ဤနေရာတွင် "
+"ဝန်ဆောင်မှုပေးသူ၏ အထောက်အထားများနှင့် အပို header များကိုသာ သတ်မှတ်နိုင်သည်-"
+" %(allowed)s။ %(misplaced)s ကို ပုံမှန် ပါရာမီတာများတွင် ထည့်ပါ။"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+msgstr ""
+"ဤပါရာမီတာများကို အဖွဲ့အစည်းအတွက် ခွင့်မပြုပါ- %(names)s။ ဤနေရာတွင် "
+"ဝန်ဆောင်မှုပေးသူ၏ အထောက်အထားများနှင့် အပို header များကိုသာ သတ်မှတ်နိုင်သည်-"
+" %(allowed)s။"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+msgstr ""
+"ဤပါရာမီတာများကို အဖွဲ့အစည်းအတွက် ခွင့်မပြုပါ- %(names)s။ ဤနေရာတွင် "
+"ထုတ်လုပ်မှု ဆက်တင်များကိုသာ သတ်မှတ်နိုင်သည်- %(allowed)s။ %(misplaced)s ကို "
+"လျှို့ဝှက် ပါရာမီတာများတွင် ထည့်ပါ။"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+msgstr ""
+"ဤပါရာမီတာများကို အဖွဲ့အစည်းအတွက် ခွင့်မပြုပါ- %(names)s။ ဤနေရာတွင် "
+"ထုတ်လုပ်မှု ဆက်တင်များကိုသာ သတ်မှတ်နိုင်သည်- %(allowed)s။"
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"တန်ဖိုးသည် ဆာဗာ၏ ပတ်ဝန်းကျင် သို့မဟုတ် အထောက်အထားကို (os.environ/... "
+"သို့မဟုတ် oidc/...) ကိုးကား၍ မရပါ၊ တန်ဖိုးကိုယ်တိုင်ကို ထည့်ပါ။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- API key တစ်ခု၊ သို့မဟုတ် လျှို့ဝှက် "
+"ပါရာမီတာများတွင် aws_access_key_id နှင့် aws_secret_access_key နှစ်ခုလုံး။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- လျှို့ဝှက် ပါရာမီတာများတွင် vertex_credentials ကို"
+" service account ၏ JSON object (ဖိုင်လမ်းကြောင်း မဟုတ်ပါ) အဖြစ်။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- သင့်ဆာဗာ၏ API base (API key မှာ မဖြစ်မနေ မလိုပါ)။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- API key တစ်ခု။"
 
 msgid "Grades"
 msgstr "အမှတ်အဆင့်များ"

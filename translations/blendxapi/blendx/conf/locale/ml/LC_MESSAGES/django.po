@@ -739,6 +739,1178 @@ msgid "We couldn't process your subscription payment."
 msgstr ""
 "നിങ്ങളുടെ സബ്സ്ക്രിപ്ഷൻ പേയ്മെന്റ് പ്രോസസ്സ് ചെയ്യാൻ ഞങ്ങൾക്ക് കഴിഞ്ഞില്ല."
 
+msgid "The request is not valid."
+msgstr "അഭ്യർത്ഥന സാധുവല്ല."
+
+msgid "The page cursor is not valid."
+msgstr "പേജ് മാർക്കർ സാധുവല്ല."
+
+msgid "The time window is not valid."
+msgstr "സമയ വിൻഡോ സാധുവല്ല."
+
+msgid "The time zone is not valid."
+msgstr "സമയ മേഖല സാധുവല്ല."
+
+msgid "Name a course or program, or a batch, but not both."
+msgstr ""
+"ഒരു കോഴ്സിനെയോ പ്രോഗ്രാമിനെയോ, അല്ലെങ്കിൽ ഒരു ബാച്ചിനെയോ വ്യക്തമാക്കുക, "
+"രണ്ടും വേണ്ട."
+
+msgid "The current password is not right."
+msgstr "നിലവിലെ പാസ്‌വേഡ് ശരിയല്ല."
+
+msgid "The page cursor belongs to a different list. Start again."
+msgstr "പേജ് മാർക്കർ മറ്റൊരു പട്ടികയുടേതാണ്. വീണ്ടും തുടങ്ങുക."
+
+msgid "Sign in to continue."
+msgstr "തുടരാൻ സൈൻ ഇൻ ചെയ്യുക."
+
+msgid "Only learners who took this course or program can review it."
+msgstr ""
+"ഈ കോഴ്സോ പ്രോഗ്രാമോ എടുത്ത പഠിതാക്കൾക്ക് മാത്രമേ ഇത് അവലോകനം ചെയ്യാനാകൂ."
+
+msgid "You do not have permission to do this."
+msgstr "ഇത് ചെയ്യാൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
+
+msgid ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+msgstr ""
+"എൻറോൾമെന്റുകൾ Blend-ed-ൽ ആണ് നിയന്ത്രിക്കുന്നത്. Blend-ed-ൽ നിന്ന് "
+"പഠിതാക്കളെ എൻറോൾ ചെയ്യുകയോ ക്ഷണിക്കുകയോ ചെയ്യുക."
+
+msgid "Manage this course's team in Blend-ed."
+msgstr "ഈ കോഴ്സിന്റെ ടീമിനെ Blend-ed-ൽ നിയന്ത്രിക്കുക."
+
+msgid "AI features are turned off for your account."
+msgstr "നിങ്ങളുടെ അക്കൗണ്ടിന് AI ഫീച്ചറുകൾ ഓഫാണ്."
+
+msgid "This feature is turned off for your organisation."
+msgstr "ഈ ഫീച്ചർ നിങ്ങളുടെ സ്ഥാപനത്തിന് ഓഫാണ്."
+
+msgid "This site does not run batches."
+msgstr "ഈ സൈറ്റ് ബാച്ചുകൾ നടത്തുന്നില്ല."
+
+msgid ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+msgstr ""
+"ഈ ഫീച്ചർ നിങ്ങളുടെ സ്ഥാപനത്തിനായി Blend-ed ആണ് നിയന്ത്രിക്കുന്നത്. ഇത് "
+"മാറ്റാൻ Blend-ed-നോട് ആവശ്യപ്പെടുക."
+
+msgid "This account is blocked."
+msgstr "ഈ അക്കൗണ്ട് തടഞ്ഞിരിക്കുന്നു."
+
+msgid "This booking is managed by your organisation's manager."
+msgstr "ഈ ബുക്കിംഗ് നിങ്ങളുടെ സ്ഥാപനത്തിന്റെ മാനേജരാണ് നിയന്ത്രിക്കുന്നത്."
+
+msgid "Only the one who enrolled you can take you off this course."
+msgstr ""
+"നിങ്ങളെ എൻറോൾ ചെയ്തയാൾക്ക് മാത്രമേ നിങ്ങളെ ഈ കോഴ്സിൽ നിന്ന് ഒഴിവാക്കാനാകൂ."
+
+msgid "Staff manage the teams in this group, so only they can change them."
+msgstr ""
+"ഈ ഗ്രൂപ്പിലെ ടീമുകളെ സ്റ്റാഫാണ് നിയന്ത്രിക്കുന്നത്, അതിനാൽ അവർക്ക് മാത്രമേ "
+"അവ മാറ്റാനാകൂ."
+
+msgid "Your trainer set this date for your batch. Contact them to change it."
+msgstr ""
+"നിങ്ങളുടെ പരിശീലകൻ നിങ്ങളുടെ ബാച്ചിനായി ഈ തീയതി നിശ്ചയിച്ചു. ഇത് മാറ്റാൻ "
+"അവരെ ബന്ധപ്പെടുക."
+
+msgid "This access is read only."
+msgstr "ഈ ആക്സസ് വായിക്കാൻ മാത്രമുള്ളതാണ്."
+
+msgid "Verify your email address, then try again."
+msgstr "നിങ്ങളുടെ ഇമെയിൽ വിലാസം സ്ഥിരീകരിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+msgid ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+msgstr ""
+"ഈ ക്ഷണം മറ്റൊരു അക്കൗണ്ടിനുള്ളതാണ്. ക്ഷണിച്ച ഇമെയിൽ വിലാസം ഉപയോഗിച്ച് സൈൻ ഇൻ"
+" ചെയ്യുക."
+
+msgid "This item is locked until an earlier one is complete."
+msgstr "മുമ്പത്തെ ഒന്ന് പൂർത്തിയാകുന്നതുവരെ ഈ ഇനം ലോക്ക് ചെയ്തിരിക്കുന്നു."
+
+msgid "Tenant full block."
+msgstr "ക്ലയന്റ് സ്ഥാപനം പൂർണ്ണമായി തടഞ്ഞു."
+
+msgid "Tenant payment suspended."
+msgstr "ക്ലയന്റ് സ്ഥാപനം പേയ്മെന്റിനായി സസ്പെൻഡ് ചെയ്തു."
+
+msgid "Tenant contract expired."
+msgstr "ക്ലയന്റ് സ്ഥാപനത്തിന്റെ കരാർ കാലഹരണപ്പെട്ടു."
+
+msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
+msgstr ""
+"നിങ്ങളുടെ ട്രയൽ അവസാനിച്ചു. പ്ലാറ്റ്ഫോം തുടർന്നും ഉപയോഗിക്കാൻ Blend-ed-നെ "
+"ബന്ധപ്പെടുക."
+
+msgid "Not found."
+msgstr "കണ്ടെത്തിയില്ല."
+
+msgid "This export has expired. Export it again."
+msgstr "ഈ എക്സ്പോർട്ട് കാലഹരണപ്പെട്ടു. വീണ്ടും എക്സ്പോർട്ട് ചെയ്യുക."
+
+msgid "This unsubscribe link has expired."
+msgstr "ഈ അൺസബ്സ്ക്രൈബ് ലിങ്ക് കാലഹരണപ്പെട്ടു."
+
+msgid "Your email address is already confirmed."
+msgstr "നിങ്ങളുടെ ഇമെയിൽ വിലാസം ഇതിനകം സ്ഥിരീകരിച്ചിട്ടുണ്ട്."
+
+msgid "This feature is in use, so it can't be turned off."
+msgstr "ഈ ഫീച്ചർ ഉപയോഗത്തിലാണ്, അതിനാൽ ഓഫാക്കാനാകില്ല."
+
+msgid "Tenant pending activation."
+msgstr "ക്ലയന്റ് സ്ഥാപനത്തിന്റെ ആക്റ്റിവേഷൻ തീർപ്പാക്കാനുണ്ട്."
+
+msgid ""
+"This tenant is already active; changing its limit or contract is a renewal."
+msgstr ""
+"ഈ ക്ലയന്റ് സ്ഥാപനം ഇതിനകം സജീവമാണ്; അതിന്റെ പരിധിയോ കരാറോ മാറ്റുന്നത് ഒരു "
+"പുതുക്കലാണ്."
+
+msgid "This tenant can't take new learners until it is active."
+msgstr ""
+"ഈ ക്ലയന്റ് സ്ഥാപനം സജീവമാകുന്നതുവരെ പുതിയ പഠിതാക്കളെ സ്വീകരിക്കാനാകില്ല."
+
+msgid "Tenant learner limit reached."
+msgstr "ക്ലയന്റ് സ്ഥാപനത്തിന്റെ പഠിതാക്കളുടെ പരിധിയിലെത്തി."
+
+msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
+msgstr ""
+"നിങ്ങളുടെ ട്രയൽ ഒരു പരിധിയിലെത്തി. അപ്ഗ്രേഡ് ചെയ്യാൻ Blend-ed-നെ "
+"ബന്ധപ്പെടുക."
+
+msgid "This trial was converted or torn down, so it can't be changed."
+msgstr ""
+"ഈ ട്രയൽ പണമടച്ചുള്ളതാക്കി മാറ്റുകയോ നീക്കം ചെയ്യുകയോ ചെയ്തു, അതിനാൽ ഇത് "
+"മാറ്റാനാകില്ല."
+
+msgid "This account belongs to several organisations. Choose one to continue."
+msgstr ""
+"ഈ അക്കൗണ്ട് ഒന്നിലധികം സ്ഥാപനങ്ങളിൽ ഉൾപ്പെടുന്നു. തുടരാൻ ഒന്ന് "
+"തിരഞ്ഞെടുക്കുക."
+
+msgid "You don't belong to this organisation."
+msgstr "നിങ്ങൾ ഈ സ്ഥാപനത്തിൽ ഉൾപ്പെടുന്നില്ല."
+
+msgid ""
+"The new learner limit is below the active learners. Choose who keeps access."
+msgstr ""
+"പുതിയ പഠിതാക്കളുടെ പരിധി സജീവ പഠിതാക്കളുടെ എണ്ണത്തിൽ കുറവാണ്. ആക്സസ് ആർക്ക് "
+"തുടരണമെന്ന് തിരഞ്ഞെടുക്കുക."
+
+msgid "This account already manages another tenant."
+msgstr "ഈ അക്കൗണ്ട് ഇതിനകം മറ്റൊരു ക്ലയന്റ് സ്ഥാപനം നിയന്ത്രിക്കുന്നു."
+
+msgid "The organisation must keep at least one platform manager."
+msgstr "സ്ഥാപനത്തിന് കുറഞ്ഞത് ഒരു പ്ലാറ്റ്ഫോം മാനേജരെ നിലനിർത്തണം."
+
+msgid "The company must keep at least one manager."
+msgstr "കമ്പനിക്ക് കുറഞ്ഞത് ഒരു മാനേജരെ നിലനിർത്തണം."
+
+msgid "You cannot widen your own access."
+msgstr "നിങ്ങളുടെ സ്വന്തം ആക്സസ് വിപുലീകരിക്കാനാകില്ല."
+
+msgid "This role is still assigned. Revoke its assignments first."
+msgstr ""
+"ഈ റോൾ ഇപ്പോഴും നൽകിയിരിക്കുന്നു. ആദ്യം അതിന്റെ അസൈൻമെന്റുകൾ പിൻവലിക്കുക."
+
+msgid "Another role already has this name."
+msgstr "മറ്റൊരു റോളിന് ഇതിനകം ഈ പേരുണ്ട്."
+
+msgid "Another organisation already uses this short name."
+msgstr "മറ്റൊരു സ്ഥാപനം ഇതിനകം ഈ ചുരുക്കപ്പേര് ഉപയോഗിക്കുന്നു."
+
+msgid "Another team of this owner already has this name."
+msgstr "ഈ ഉടമയുടെ മറ്റൊരു ടീമിന് ഇതിനകം ഈ പേരുണ്ട്."
+
+msgid "This team is archived and can't be changed."
+msgstr "ഈ ടീം ആർക്കൈവ് ചെയ്തിരിക്കുന്നു, മാറ്റാനാകില്ല."
+
+msgid "This client's trial data was deleted; it can't be changed."
+msgstr "ഈ ക്ലയന്റിന്റെ ട്രയൽ ഡാറ്റ ഇല്ലാതാക്കി; ഇത് മാറ്റാനാകില്ല."
+
+msgid "Archive or move this team's sub-teams first."
+msgstr "ആദ്യം ഈ ടീമിന്റെ ഉപ-ടീമുകൾ ആർക്കൈവ് ചെയ്യുകയോ മാറ്റുകയോ ചെയ്യുക."
+
+msgid ""
+"This competency is archived and can't take new links, staff or learners."
+msgstr ""
+"ഈ യോഗ്യത ആർക്കൈവ് ചെയ്തിരിക്കുന്നു, അതിനാൽ പുതിയ ലിങ്കുകളോ സ്റ്റാഫോ "
+"പഠിതാക്കളോ സ്വീകരിക്കില്ല."
+
+msgid "This Course can't back this competency or be linked to it."
+msgstr ""
+"ഈ കോഴ്സിന് ഈ യോഗ്യതയെ പിന്തുണയ്ക്കാനോ അതുമായി ബന്ധിപ്പിക്കാനോ കഴിയില്ല."
+
+msgid "This competency's library Course is already set and can't change."
+msgstr ""
+"ഈ യോഗ്യതയുടെ ലൈബ്രറി കോഴ്സ് ഇതിനകം സജ്ജമാക്കിയിട്ടുണ്ട്, അത് മാറ്റാനാകില്ല."
+
+msgid "Set this competency's library Course first."
+msgstr "ആദ്യം ഈ യോഗ്യതയുടെ ലൈബ്രറി കോഴ്സ് സജ്ജമാക്കുക."
+
+msgid "This change would remove your own role management."
+msgstr "ഈ മാറ്റം നിങ്ങളുടെ സ്വന്തം റോൾ മാനേജ്മെന്റ് ഇല്ലാതാക്കും."
+
+msgid "This account cannot be given this role."
+msgstr "ഈ അക്കൗണ്ടിന് ഈ റോൾ നൽകാനാകില്ല."
+
+msgid "There are no seats left on this date."
+msgstr "ഈ തീയതിയിൽ സീറ്റുകൾ ബാക്കിയില്ല."
+
+msgid "The quote has expired. Ask for a new one."
+msgstr "ക്വോട്ട് കാലഹരണപ്പെട്ടു. പുതിയത് ആവശ്യപ്പെടുക."
+
+msgid "This coupon can't be used here."
+msgstr "ഈ കൂപ്പൺ ഇവിടെ ഉപയോഗിക്കാനാകില്ല."
+
+msgid "This isn't on sale right now."
+msgstr "ഇത് ഇപ്പോൾ വിൽപ്പനയിൽ ഇല്ല."
+
+msgid "This isn't sold the way this is delivered."
+msgstr "ഇത് ഡെലിവർ ചെയ്യുന്ന രീതിക്ക് അനുസരിച്ചല്ല വിൽക്കുന്നത്."
+
+msgid "Set up tax before you sell."
+msgstr "വിൽക്കുന്നതിന് മുമ്പ് നികുതി സജ്ജീകരിക്കുക."
+
+msgid "This order can't be paid now."
+msgstr "ഈ ഓർഡറിന് ഇപ്പോൾ പണമടയ്ക്കാനാകില്ല."
+
+msgid "This invoice is void."
+msgstr "ഈ ഇൻവോയ്സ് അസാധുവാക്കിയതാണ്."
+
+msgid "This invoice has payments, so it can't be voided. Refund them instead."
+msgstr ""
+"ഈ ഇൻവോയ്സിന് പേയ്മെന്റുകൾ ഉണ്ട്, അതിനാൽ ഇത് അസാധുവാക്കാനാകില്ല. പകരം അവ "
+"റീഫണ്ട് ചെയ്യുക."
+
+msgid "This invoice has no billing email to send it to."
+msgstr "ഈ ഇൻവോയ്സ് അയയ്ക്കാൻ ബില്ലിംഗ് ഇമെയിൽ ഇല്ല."
+
+msgid "This item is already resolved."
+msgstr "ഈ ഇനം ഇതിനകം പരിഹരിച്ചു."
+
+msgid ""
+"You already have this course. Choose one of the upgrades your mode offers."
+msgstr ""
+"നിങ്ങൾക്ക് ഇതിനകം ഈ കോഴ്സ് ഉണ്ട്. നിങ്ങളുടെ മോഡ് നൽകുന്ന അപ്ഗ്രേഡുകളിലൊന്ന് "
+"തിരഞ്ഞെടുക്കുക."
+
+msgid "Already enrolled in this course or program."
+msgstr "ഈ കോഴ്സിലോ പ്രോഗ്രാമിലോ ഇതിനകം എൻറോൾ ചെയ്തിട്ടുണ്ട്."
+
+msgid "It's too late to upgrade in this Batch."
+msgstr "ഈ ബാച്ചിൽ അപ്ഗ്രേഡ് ചെയ്യാനുള്ള സമയം കഴിഞ്ഞു."
+
+msgid "Publish these sales terms before putting the offer on sale."
+msgstr ""
+"ഓഫർ വിൽപ്പനയ്ക്ക് വയ്ക്കുന്നതിന് മുമ്പ് ഈ വിൽപ്പന നിബന്ധനകൾ "
+"പ്രസിദ്ധീകരിക്കുക."
+
+msgid "This sales terms version is already published with other text."
+msgstr ""
+"ഈ വിൽപ്പന നിബന്ധനകളുടെ പതിപ്പ് ഇതിനകം മറ്റൊരു ടെക്സ്റ്റോടെ "
+"പ്രസിദ്ധീകരിച്ചിട്ടുണ്ട്."
+
+msgid "Another coupon already uses this code."
+msgstr "മറ്റൊരു കൂപ്പൺ ഇതിനകം ഈ കോഡ് ഉപയോഗിക്കുന്നു."
+
+msgid "This coupon has been used. You can only switch it off or on."
+msgstr "ഈ കൂപ്പൺ ഉപയോഗിച്ചു. ഇത് ഓഫാക്കാനോ ഓണാക്കാനോ മാത്രമേ കഴിയൂ."
+
+msgid "This invitation link has expired. Ask for a new one."
+msgstr "ഈ ക്ഷണ ലിങ്ക് കാലഹരണപ്പെട്ടു. പുതിയത് ആവശ്യപ്പെടുക."
+
+msgid "This invitation was withdrawn."
+msgstr "ഈ ക്ഷണം പിൻവലിച്ചു."
+
+msgid "This invitation has already been accepted."
+msgstr "ഈ ക്ഷണം ഇതിനകം സ്വീകരിച്ചു."
+
+msgid "This platform has no setup guide."
+msgstr "ഈ പ്ലാറ്റ്ഫോമിന് സജ്ജീകരണ ഗൈഡ് ഇല്ല."
+
+msgid "This platform is already live."
+msgstr "ഈ പ്ലാറ്റ്ഫോം ഇതിനകം ലൈവ് ആണ്."
+
+msgid ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+msgstr ""
+"ഈ സ്ഥാപനം ഇൻവോയ്സ് വഴിയുള്ള പേയ്മെന്റ് സ്വീകരിക്കുന്നില്ല. പകരം കാർഡ് "
+"ഉപയോഗിച്ച് പണമടയ്ക്കുക."
+
+msgid "This account is blocked. Unblock it first."
+msgstr "ഈ അക്കൗണ്ട് തടഞ്ഞിരിക്കുന്നു. ആദ്യം തടസ്സം നീക്കുക."
+
+msgid "An account already uses this email address."
+msgstr "ഒരു അക്കൗണ്ട് ഇതിനകം ഈ ഇമെയിൽ വിലാസം ഉപയോഗിക്കുന്നു."
+
+msgid "This account is turned off. Turn it on first."
+msgstr "ഈ അക്കൗണ്ട് ഓഫാക്കിയിരിക്കുന്നു. ആദ്യം ഓണാക്കുക."
+
+msgid ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+msgstr ""
+"ഈ വ്യക്തിക്ക് ഇതിനകം ഒരു പാസ്‌വേഡ് ഉണ്ട്. ‘പാസ്‌വേഡ് മറന്നോ’ ഉപയോഗിച്ച് "
+"അവർക്ക് റീസെറ്റ് ചെയ്യാം."
+
+msgid ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+msgstr ""
+"ഈ സ്ഥാപനം സൃഷ്ടിച്ചതും, സൃഷ്ടിച്ചതുപോലെ തന്നെ തുടരുന്നതും (പാസ്‌വേഡ് "
+"തിരഞ്ഞെടുത്തിട്ടില്ല, ഓപ്പറേറ്റർ ഓഫാക്കിയിട്ടില്ല), മറ്റൊരു സ്ഥാപനത്തിലും "
+"അംഗമല്ലാത്തതുമായ അക്കൗണ്ടിന് മാത്രമേ ഇവിടെ നിന്ന് പാസ്‌വേഡ് സജ്ജമാക്കാനുള്ള "
+"ലിങ്ക് ലഭിക്കൂ."
+
+msgid ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+msgstr ""
+"ഈ സ്ഥാപനത്തിൽ ഇമെയിൽ സൈൻ-ഇൻ ഓഫാണ്, അതിനാൽ പാസ്‌വേഡ് ഉപയോഗിച്ച് അവർക്ക് "
+"പ്രവേശിക്കാനാകില്ല."
+
+msgid "Someone already has this username. Pick another."
+msgstr "ഈ ഉപയോക്തൃനാമം മറ്റൊരാൾക്ക് ഇതിനകം ഉണ്ട്. മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക."
+
+msgid ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+msgstr ""
+"പേയ്മെന്റ് ദാതാവ് ഈ പേയ്മെന്റ് നിരസിച്ചു. പിന്നീട് വീണ്ടും ശ്രമിക്കുക "
+"അല്ലെങ്കിൽ സപ്പോർട്ടുമായി ബന്ധപ്പെടുക."
+
+msgid ""
+"The payment provider didn't accept these keys. Check them and try again."
+msgstr ""
+"പേയ്മെന്റ് ദാതാവ് ഈ കീകൾ സ്വീകരിച്ചില്ല. അവ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "There is no saved card to pay with. Add a card first."
+msgstr "പണമടയ്ക്കാൻ സേവ് ചെയ്ത കാർഡ് ഇല്ല. ആദ്യം ഒരു കാർഡ് ചേർക്കുക."
+
+msgid "You already subscribe to this."
+msgstr "നിങ്ങൾ ഇതിനകം ഇത് സബ്സ്ക്രൈബ് ചെയ്തിട്ടുണ്ട്."
+
+msgid "This subscription can't be cancelled now."
+msgstr "ഈ സബ്സ്ക്രിപ്ഷൻ ഇപ്പോൾ റദ്ദാക്കാനാകില്ല."
+
+msgid "This is more than can still be refunded on this purchase."
+msgstr "ഈ വാങ്ങലിൽ ഇനിയും റീഫണ്ട് ചെയ്യാവുന്നതിനേക്കാൾ കൂടുതലാണിത്."
+
+msgid "This purchase can't be cancelled or refunded this way."
+msgstr "ഈ വാങ്ങൽ ഈ രീതിയിൽ റദ്ദാക്കാനോ റീഫണ്ട് ചെയ്യാനോ കഴിയില്ല."
+
+msgid ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+msgstr ""
+"ഈ വാങ്ങൽ പേയ്മെന്റ് ദാതാവ് വഴി റീഫണ്ട് ചെയ്യാനാകില്ല. അത് സ്വമേധയാ റീഫണ്ട് "
+"ചെയ്യുക."
+
+msgid ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+msgstr ""
+"ഈ സീറ്റുകൾ പഠിതാക്കൾക്ക് നൽകിയിരിക്കുന്നു. ആദ്യം അവ ഒഴിവാക്കുക; സീറ്റ് "
+"ഒഴിവാക്കുന്നത് ഒരിക്കലും റീഫണ്ട് ചെയ്യില്ല."
+
+msgid "Close the batch to new enrolments before cancelling its purchases."
+msgstr ""
+"വാങ്ങലുകൾ റദ്ദാക്കുന്നതിന് മുമ്പ് ബാച്ചിലേക്കുള്ള പുതിയ എൻറോൾമെന്റുകൾ "
+"അവസാനിപ്പിക്കുക."
+
+msgid ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+msgstr ""
+"ഈ വാങ്ങൽ ഈ രീതിയിൽ മാറ്റാനാകില്ല. പഠിതാവ് അവരുടെ നിലവിലെ സീറ്റ് നിലനിർത്തും."
+
+msgid ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+msgstr ""
+"ഒരു വാങ്ങൽ അതേ കോഴ്സിന്റെയോ പ്രോഗ്രാമിന്റെയോ ബാച്ചിലേക്ക് മാത്രമേ "
+"മാറ്റാനാകൂ. പകരം ഇത് ക്രെഡിറ്റായി റദ്ദാക്കി പുതിയ വാങ്ങൽ നടത്തുക."
+
+msgid "A higher mode is bought as an upgrade, not moved to."
+msgstr "ഉയർന്ന മോഡിലേക്ക് മാറുകയല്ല, അപ്ഗ്രേഡായി വാങ്ങുകയാണ് ചെയ്യേണ്ടത്."
+
+msgid "This credit can't be used on this order."
+msgstr "ഈ ക്രെഡിറ്റ് ഈ ഓർഡറിൽ ഉപയോഗിക്കാനാകില്ല."
+
+msgid "This mode doesn't belong to this batch's course or program."
+msgstr "ഈ മോഡ് ഈ ബാച്ചിന്റെ കോഴ്സിനോ പ്രോഗ്രാമിനോ ഉള്ളതല്ല."
+
+msgid "This batch isn't published yet."
+msgstr "ഈ ബാച്ച് ഇതുവരെ പ്രസിദ്ധീകരിച്ചിട്ടില്ല."
+
+msgid "Enrolment for this batch has closed."
+msgstr "ഈ ബാച്ചിലേക്കുള്ള എൻറോൾമെന്റ് അവസാനിച്ചു."
+
+msgid "This course isn't sold to companies."
+msgstr "ഈ കോഴ്സ് കമ്പനികൾക്ക് വിൽക്കുന്നില്ല."
+
+msgid "There are no seats left in this batch."
+msgstr "ഈ ബാച്ചിൽ സീറ്റുകൾ ബാക്കിയില്ല."
+
+msgid "Enrolment hasn't opened yet."
+msgstr "എൻറോൾമെന്റ് ഇതുവരെ ആരംഭിച്ചിട്ടില്ല."
+
+msgid "Enrolment in this course has closed."
+msgstr "ഈ കോഴ്സിലെ എൻറോൾമെന്റ് അവസാനിച്ചു."
+
+msgid "This course has no places left."
+msgstr "ഈ കോഴ്സിൽ സീറ്റുകൾ ബാക്കിയില്ല."
+
+msgid "This course is by invitation only."
+msgstr "ഈ കോഴ്സ് ക്ഷണം വഴി മാത്രമാണ്."
+
+msgid "A course in this program can't take new learners now."
+msgstr ""
+"ഈ പ്രോഗ്രാമിലെ ഒരു കോഴ്സിന് ഇപ്പോൾ പുതിയ പഠിതാക്കളെ സ്വീകരിക്കാനാകില്ല."
+
+msgid "This mode isn't published."
+msgstr "ഈ മോഡ് പ്രസിദ്ധീകരിച്ചിട്ടില്ല."
+
+msgid "This tenant has no funded seats for this batch and mode."
+msgstr "ഈ ക്ലയന്റ് സ്ഥാപനത്തിന് ഈ ബാച്ചിനും മോഡിനും ഫണ്ട് ചെയ്ത സീറ്റുകളില്ല."
+
+msgid "All of this tenant's seats for this batch are in use."
+msgstr "ഈ ബാച്ചിലെ ഈ ക്ലയന്റ് സ്ഥാപനത്തിന്റെ എല്ലാ സീറ്റുകളും ഉപയോഗത്തിലാണ്."
+
+msgid ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+msgstr ""
+"ഈ പഠിതാവിന് ഈ ബാച്ചിൽ ഇതിനകം ഒരു സീറ്റ് ഉണ്ട്. മറ്റൊരു സ്പോൺസറെ ചേർക്കാൻ "
+"സ്ഥിരീകരിക്കുക."
+
+msgid "This learner is not an active member of the tenant."
+msgstr "ഈ പഠിതാവ് ക്ലയന്റ് സ്ഥാപനത്തിലെ സജീവ അംഗമല്ല."
+
+msgid ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+msgstr ""
+"ഈ പഠിതാവിന് ഈ കോഴ്സിലോ പ്രോഗ്രാമിലോ ഇതിനകം ഇത്തരത്തിലുള്ള എൻറോൾമെന്റ് ഉണ്ട്:"
+" ഈ സ്പോൺസറിൽ നിന്നോ സൗജന്യമായോ."
+
+msgid "This import was already confirmed."
+msgstr "ഈ ഇമ്പോർട്ട് ഇതിനകം സ്ഥിരീകരിച്ചിട്ടുണ്ട്."
+
+msgid "Booking for this date is closed."
+msgstr "ഈ തീയതിയിലേക്കുള്ള ബുക്കിംഗ് അവസാനിച്ചു."
+
+msgid "This date is not offered to this learner."
+msgstr "ഈ തീയതി ഈ പഠിതാവിന് ലഭ്യമാക്കിയിട്ടില്ല."
+
+msgid "This learner already has a booking for this session."
+msgstr "ഈ പഠിതാവിന് ഈ സെഷനിൽ ഇതിനകം ഒരു ബുക്കിംഗ് ഉണ്ട്."
+
+msgid "A missed booking already used this seat. Ask staff to rebook."
+msgstr ""
+"നഷ്ടമായ ഒരു ബുക്കിംഗ് ഇതിനകം ഈ സീറ്റ് ഉപയോഗിച്ചു. വീണ്ടും ബുക്ക് ചെയ്യാൻ "
+"സ്റ്റാഫിനോട് ആവശ്യപ്പെടുക."
+
+msgid "This date is no longer running."
+msgstr "ഈ തീയതി ഇനി നടക്കുന്നില്ല."
+
+msgid "This batch ends before the date does, so its learners couldn't attend."
+msgstr ""
+"ഈ ബാച്ച് ഈ തീയതിക്ക് മുമ്പ് അവസാനിക്കുന്നു, അതിനാൽ അതിലെ പഠിതാക്കൾക്ക് "
+"പങ്കെടുക്കാനാകില്ല."
+
+msgid ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+msgstr ""
+"ഈ സെഷനായി പഠിതാക്കൾ സ്വന്തം തീയതി തിരഞ്ഞെടുക്കുന്നു, അതിനാൽ ബാച്ചിന് തീയതി "
+"ആവശ്യമില്ല."
+
+msgid "Attendance is already recorded for this booking."
+msgstr "ഈ ബുക്കിംഗിന് ഹാജർ ഇതിനകം രേഖപ്പെടുത്തിയിട്ടുണ്ട്."
+
+msgid "This date isn't offered in that delivery channel."
+msgstr "ഈ തീയതി ആ ഡെലിവറി ചാനലിൽ ലഭ്യമാക്കിയിട്ടില്ല."
+
+msgid "A required session can't seat another learner."
+msgstr "ആവശ്യമായ ഒരു സെഷനിൽ മറ്റൊരു പഠിതാവിന് സീറ്റ് നൽകാനാകില്ല."
+
+msgid "A required session has no date this batch can book yet."
+msgstr "ആവശ്യമായ ഒരു സെഷന് ഈ ബാച്ചിന് ഇതുവരെ ബുക്ക് ചെയ്യാവുന്ന തീയതി ഇല്ല."
+
+msgid "There is no active access to book with."
+msgstr "ബുക്ക് ചെയ്യാൻ സജീവമായ ആക്സസ് ഇല്ല."
+
+msgid "Staff must confirm who now manages this booking."
+msgstr "ഇനി ഈ ബുക്കിംഗ് ആരാണ് നിയന്ത്രിക്കുന്നതെന്ന് സ്റ്റാഫ് സ്ഥിരീകരിക്കണം."
+
+msgid "This course's cohorts or discussion groups are already in use."
+msgstr "ഈ കോഴ്സിന്റെ കോഹോർട്ടുകളോ ചർച്ചാ ഗ്രൂപ്പുകളോ ഇതിനകം ഉപയോഗത്തിലാണ്."
+
+msgid ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+msgstr ""
+"ഈ കോഴ്സിന് ബാച്ച് ഇല്ല, അതിനാൽ അതിന്റെ ചർച്ചകൾ ബാച്ച് അനുസരിച്ച് "
+"വേർതിരിക്കാനാകില്ല. ആദ്യം ഒരു ബാച്ച് സൃഷ്ടിക്കുക."
+
+msgid "You have already reviewed this."
+msgstr "നിങ്ങൾ ഇതിനകം ഇത് അവലോകനം ചെയ്തിട്ടുണ്ട്."
+
+msgid "This review was hidden by staff and can't be deleted."
+msgstr "ഈ അവലോകനം സ്റ്റാഫ് മറച്ചതാണ്, ഇല്ലാതാക്കാനാകില്ല."
+
+msgid "This course doesn't take reviews."
+msgstr "ഈ കോഴ്സ് അവലോകനങ്ങൾ സ്വീകരിക്കുന്നില്ല."
+
+msgid "Someone has answered this ticket. Close it instead."
+msgstr "ആരോ ഈ ടിക്കറ്റിന് ഉത്തരം നൽകിയിട്ടുണ്ട്. പകരം ഇത് അടയ്ക്കുക."
+
+msgid "This broadcast is already being sent, sent or cancelled."
+msgstr "ഈ ബ്രോഡ്കാസ്റ്റ് ഇതിനകം അയയ്ക്കുകയാണ്, അയച്ചു, അല്ലെങ്കിൽ റദ്ദാക്കി."
+
+msgid ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+msgstr ""
+"ഈ ബ്രോഡ്കാസ്റ്റ് ഇതിനകം അയയ്ക്കുകയാണ്, അയച്ചു, അല്ലെങ്കിൽ റദ്ദാക്കി, അതിനാൽ "
+"എഡിറ്റ് ചെയ്യാനാകില്ല."
+
+msgid "Another saved template already uses this key."
+msgstr "മറ്റൊരു സേവ് ചെയ്ത ടെംപ്ലേറ്റ് ഇതിനകം ഈ കീ ഉപയോഗിക്കുന്നു."
+
+msgid ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+msgstr ""
+"ഒരു കോഴ്സ് ഈ സർട്ടിഫിക്കറ്റ് ടെംപ്ലേറ്റ് ഉപയോഗിക്കുന്നു, അല്ലെങ്കിൽ "
+"ഇതുപയോഗിച്ച് സർട്ടിഫിക്കറ്റുകൾ നൽകിയിട്ടുണ്ട്. പകരം ഇത് ആർക്കൈവ് ചെയ്യുക."
+
+msgid "Another certificate template already uses this slug."
+msgstr "മറ്റൊരു സർട്ടിഫിക്കറ്റ് ടെംപ്ലേറ്റ് ഇതിനകം ഈ സ്ലഗ് ഉപയോഗിക്കുന്നു."
+
+msgid ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+msgstr ""
+"ഈ സർട്ടിഫിക്കറ്റ് ടെംപ്ലേറ്റ് ഉപയോഗിച്ച് സർട്ടിഫിക്കറ്റുകൾ നൽകിയിട്ടുണ്ട്, "
+"അതിനാൽ അതിന്റെ ഡിസൈൻ മാറ്റാനാകില്ല. പകരം ഇത് ഡ്യൂപ്ലിക്കേറ്റ് ചെയ്യുക."
+
+msgid "This session is archived and can't be changed."
+msgstr "ഈ സെഷൻ ആർക്കൈവ് ചെയ്തിരിക്കുന്നു, മാറ്റാനാകില്ല."
+
+msgid "This session already has dates, so its kind and parts can't change."
+msgstr ""
+"ഈ സെഷന് ഇതിനകം തീയതികൾ ഉണ്ട്, അതിനാൽ അതിന്റെ തരവും ഭാഗങ്ങളും മാറ്റാനാകില്ല."
+
+msgid "Cancel this session's upcoming dates before archiving it."
+msgstr ""
+"ആർക്കൈവ് ചെയ്യുന്നതിന് മുമ്പ് ഈ സെഷന്റെ വരാനിരിക്കുന്ന തീയതികൾ റദ്ദാക്കുക."
+
+msgid "This session doesn't ask learners for feedback."
+msgstr "ഈ സെഷൻ പഠിതാക്കളോട് ഫീഡ്ബാക്ക് ചോദിക്കുന്നില്ല."
+
+msgid ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+msgstr ""
+"ഈ സെഷന് തീയതികൾ, പഠിതാക്കൾ, ബുക്കിംഗുകൾ അല്ലെങ്കിൽ മറ്റ് രേഖകൾ ഉണ്ട്, "
+"അല്ലെങ്കിൽ ഒരു കോഴ്സിലോ പ്രോഗ്രാമിലോ ഉപയോഗിക്കുന്നു, അതിനാൽ ഇത് "
+"ഇല്ലാതാക്കാനാകില്ല."
+
+msgid ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+msgstr ""
+"ഈ കോഴ്സ് ഉപയോഗിക്കുന്ന പഠിതാക്കൾ, വിൽപ്പനകൾ, പ്രോഗ്രാമുകൾ, സെഷനുകൾ "
+"അല്ലെങ്കിൽ ബാനറുകൾ ഉള്ളതിനാൽ ഇത് ഇല്ലാതാക്കാനാകില്ല. പകരം ആർക്കൈവ് ചെയ്യുക."
+
+msgid ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+msgstr ""
+"ഈ പ്രോഗ്രാം ഉപയോഗിക്കുന്ന പഠിതാക്കൾ, വിൽപ്പനകൾ, ബാച്ചുകൾ, സർട്ടിഫിക്കറ്റുകൾ "
+"അല്ലെങ്കിൽ ബാനറുകൾ ഉള്ളതിനാൽ ഇത് ഇല്ലാതാക്കാനാകില്ല. പകരം ആർക്കൈവ് ചെയ്യുക."
+
+msgid "Publish this session before giving anyone access to it."
+msgstr ""
+"ഈ സെഷനിലേക്ക് ആർക്കെങ്കിലും ആക്സസ് നൽകുന്നതിന് മുമ്പ് ഇത് പ്രസിദ്ധീകരിക്കുക."
+
+msgid "Only a repeating session has repeats."
+msgstr "ആവർത്തിക്കുന്ന ഒരു സെഷന് മാത്രമേ ആവർത്തനങ്ങളുള്ളൂ."
+
+msgid ""
+"This session or part already has a date. Change or cancel that one instead."
+msgstr ""
+"ഈ സെഷനോ ഭാഗത്തിനോ ഇതിനകം ഒരു തീയതി ഉണ്ട്. പകരം ആ തീയതി മാറ്റുകയോ "
+"റദ്ദാക്കുകയോ ചെയ്യുക."
+
+msgid "More learners are booked or waiting than this capacity allows."
+msgstr ""
+"ഈ ശേഷി അനുവദിക്കുന്നതിലും കൂടുതൽ പഠിതാക്കൾ ബുക്ക് ചെയ്തിരിക്കുകയോ "
+"കാത്തിരിക്കുകയോ ആണ്."
+
+msgid "A meeting already ran for this date, so it can't move."
+msgstr "ഈ തീയതിക്ക് ഇതിനകം ഒരു മീറ്റിംഗ് നടന്നു, അതിനാൽ ഇത് മാറ്റാനാകില്ല."
+
+msgid "No meeting tool connection has room on every one of these dates."
+msgstr "ഈ തീയതികളിലെല്ലാം ഇടമുള്ള ഒരു മീറ്റിംഗ് ടൂൾ കണക്ഷനും ഇല്ല."
+
+msgid "The chosen meeting tool connection has no room on these dates."
+msgstr "തിരഞ്ഞെടുത്ത മീറ്റിംഗ് ടൂൾ കണക്ഷന് ഈ തീയതികളിൽ ഇടമില്ല."
+
+msgid "Another connection already uses this name."
+msgstr "മറ്റൊരു കണക്ഷൻ ഇതിനകം ഈ പേര് ഉപയോഗിക്കുന്നു."
+
+msgid "This meeting tool has no hosts to add."
+msgstr "ഈ മീറ്റിംഗ് ടൂളിൽ ചേർക്കാൻ ഹോസ്റ്റുകളില്ല."
+
+msgid "This account user is already a host of this connection."
+msgstr "ഈ അക്കൗണ്ട് ഉപയോക്താവ് ഇതിനകം ഈ കണക്ഷന്റെ ഹോസ്റ്റ് ആണ്."
+
+msgid "You can't mark your own attendance."
+msgstr "നിങ്ങളുടെ സ്വന്തം ഹാജർ രേഖപ്പെടുത്താനാകില്ല."
+
+msgid "This date hasn't started yet."
+msgstr "ഈ തീയതി ഇതുവരെ ആരംഭിച്ചിട്ടില്ല."
+
+msgid "Attendance for this learner is already decided. Correct it instead."
+msgstr "ഈ പഠിതാവിന്റെ ഹാജർ ഇതിനകം തീരുമാനിച്ചിട്ടുണ്ട്. പകരം അത് തിരുത്തുക."
+
+msgid "The roster closes once the last date has ended."
+msgstr "അവസാന സെഷൻ തീയതി അവസാനിച്ചാൽ ഹാജർ പട്ടിക അടയ്ക്കും."
+
+msgid "The meeting's attendance report hasn't arrived yet. Try again shortly."
+msgstr ""
+"മീറ്റിംഗിന്റെ ഹാജർ റിപ്പോർട്ട് ഇതുവരെ എത്തിയിട്ടില്ല. കുറച്ച് കഴിഞ്ഞ് "
+"വീണ്ടും ശ്രമിക്കുക."
+
+msgid "It's too late to correct this attendance."
+msgstr "ഈ ഹാജർ തിരുത്താനുള്ള സമയം കഴിഞ്ഞു."
+
+msgid ""
+"A result built on this attendance has already been used, so it can't change."
+msgstr ""
+"ഈ ഹാജരിനെ അടിസ്ഥാനമാക്കിയുള്ള ഒരു ഫലം ഇതിനകം ഉപയോഗിച്ചു, അതിനാൽ ഇത് "
+"മാറ്റാനാകില്ല."
+
+msgid "Check-in for this date isn't open."
+msgstr "ഈ തീയതിയിലേക്കുള്ള ചെക്ക്-ഇൻ തുറന്നിട്ടില്ല."
+
+msgid "This booking can't be signed off."
+msgstr "ഈ ബുക്കിംഗ് സൈൻ ഓഫ് ചെയ്യാനാകില്ല."
+
+msgid "This attendance isn't waiting for review."
+msgstr "ഈ ഹാജർ അവലോകനത്തിനായി കാത്തിരിക്കുന്നില്ല."
+
+msgid "This Idempotency-Key was used for a different request."
+msgstr "ഈ Idempotency-Key മറ്റൊരു അഭ്യർത്ഥനയ്ക്ക് ഉപയോഗിച്ചതാണ്."
+
+msgid "The same request is still being processed. Try again shortly."
+msgstr ""
+"ഇതേ അഭ്യർത്ഥന ഇപ്പോഴും പ്രോസസ്സ് ചെയ്യുകയാണ്. കുറച്ച് കഴിഞ്ഞ് വീണ്ടും "
+"ശ്രമിക്കുക."
+
+msgid "This program is archived and can't be changed."
+msgstr "ഈ പ്രോഗ്രാം ആർക്കൈവ് ചെയ്തിരിക്കുന്നു, മാറ്റാനാകില്ല."
+
+msgid "The draft can't be published yet. Check it for problems."
+msgstr ""
+"ഡ്രാഫ്റ്റ് ഇതുവരെ പ്രസിദ്ധീകരിക്കാനാകില്ല. പ്രശ്നങ്ങൾക്കായി അത് "
+"പരിശോധിക്കുക."
+
+msgid "Another item's gate depends on this item. Change that gate first."
+msgstr ""
+"മറ്റൊരു ഇനത്തിന്റെ ഗേറ്റ് ഈ ഇനത്തെ ആശ്രയിക്കുന്നു. ആദ്യം ആ ഗേറ്റ് മാറ്റുക."
+
+msgid "Groups nest at most three levels deep. Move this one up a level."
+msgstr ""
+"ഗ്രൂപ്പുകൾ പരമാവധി മൂന്ന് തലം വരെ മാത്രമേ നെസ്റ്റ് ചെയ്യാനാകൂ. ഇത് ഒരു തലം "
+"മുകളിലേക്ക് മാറ്റുക."
+
+msgid "This session can't unlock after that item."
+msgstr "ആ ഇനത്തിന് ശേഷം ഈ സെഷൻ അൺലോക്ക് ചെയ്യാൻ കഴിയില്ല."
+
+msgid ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+msgstr ""
+"ഇത് ഇവിടെ വയ്ക്കാനാകില്ല. വിഭാഗങ്ങളോ ഉപവിഭാഗങ്ങളോ യൂണിറ്റുകളോ ഉള്ളിടത്ത്, ആ "
+"തലത്തിലെ എല്ലാം അവയിലൊന്നിനുള്ളിലാണ് വരേണ്ടത്."
+
+msgid ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+msgstr ""
+"ഇത് ഇവിടെ വയ്ക്കാനാകില്ല. ഈ കോഴ്സിന്റെ രൂപരേഖയുടെ ഘടന ഈ തലത്തിൽ മറ്റൊന്നാണ് "
+"വയ്ക്കുന്നത്."
+
+msgid "The entrance exam's section and its subsection stay where they are."
+msgstr "പ്രവേശന പരീക്ഷയുടെ വിഭാഗവും അതിന്റെ ഉപവിഭാഗവും അവിടെത്തന്നെ തുടരും."
+
+msgid ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+msgstr ""
+"ഇത് ഒരു ലൈബ്രറിയുമായി ബന്ധിപ്പിച്ച ഒരു വിഭാഗത്തിലോ ഉപവിഭാഗത്തിലോ യൂണിറ്റിലോ "
+"ആണ്, അതിന്റെ ഉള്ളടക്കം ലൈബ്രറിയിൽ നിന്നാണ് വരുന്നത്. ലൈബ്രറിയിൽ മാറ്റം "
+"വരുത്തുക, അല്ലെങ്കിൽ ആദ്യം ലിങ്ക് നീക്കം ചെയ്യുക."
+
+msgid "This platform's courses can't use that outline structure."
+msgstr "ഈ പ്ലാറ്റ്ഫോമിലെ കോഴ്സുകൾക്ക് ആ രൂപരേഖ ഘടന ഉപയോഗിക്കാനാകില്ല."
+
+msgid ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+msgstr ""
+"രൂപരേഖ ആ ഘടനയ്ക്ക് ഇതുവരെ യോജിക്കുന്നില്ല. ആദ്യം തടസ്സമാകുന്ന ഇനങ്ങൾ "
+"മാറ്റുകയോ ഇല്ലാതാക്കുകയോ ചെയ്യുക."
+
+msgid "Library items can't be placed in a course yet."
+msgstr "ലൈബ്രറി ഇനങ്ങൾ ഇതുവരെ ഒരു കോഴ്സിൽ സ്ഥാപിക്കാനാകില്ല."
+
+msgid ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+msgstr ""
+"ഈ സെഷനിൽ പഠിതാക്കളെ ഈ കോഴ്സ് വഴിയാണ് ബുക്ക് ചെയ്തിരിക്കുന്നത്. ആദ്യം അവരുടെ "
+"ബുക്കിംഗുകൾ റദ്ദാക്കുക."
+
+msgid ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+msgstr ""
+"ഈ കോഴ്സ് ഇതിനകം ഒരു സെഷൻ തരത്തെ വെയിറ്റ് സഹിതം ഗ്രേഡ് ചെയ്യുന്നു. ആദ്യം "
+"അതിന്റെ വെയിറ്റ് 0 ആക്കുക."
+
+msgid "This course isn't self-paced, so it has no relative due dates."
+msgstr "ഈ കോഴ്സ് സ്വയം-വേഗത്തിലുള്ളതല്ല, അതിനാൽ ആപേക്ഷിക അവസാന തീയതികളില്ല."
+
+msgid "Set up this organisation's video provider and its keys first."
+msgstr ""
+"ആദ്യം ഈ സ്ഥാപനത്തിന്റെ വീഡിയോ ദാതാവിനെയും അതിന്റെ കീകളെയും സജ്ജമാക്കുക."
+
+msgid "Automatic captions aren't set up for this organisation."
+msgstr "ഈ സ്ഥാപനത്തിനായി ഓട്ടോമാറ്റിക് അടിക്കുറിപ്പുകൾ സജ്ജമാക്കിയിട്ടില്ല."
+
+msgid "This video couldn't be encoded, so it can't be captioned."
+msgstr ""
+"ഈ വീഡിയോ എൻകോഡ് ചെയ്യാനായില്ല, അതിനാൽ അതിന് അടിക്കുറിപ്പ് നൽകാനാകില്ല."
+
+msgid "This collection was already sold as a course."
+msgstr "ഈ ശേഖരം ഇതിനകം ഒരു കോഴ്സായി വിൽക്കപ്പെട്ടു."
+
+msgid "Another library already uses this code."
+msgstr "മറ്റൊരു ലൈബ്രറി ഇതിനകം ഈ കോഡ് ഉപയോഗിക്കുന്നു."
+
+msgid "This library is archived. Unarchive it to change it."
+msgstr ""
+"ഈ ലൈബ്രറി ആർക്കൈവ് ചെയ്തിരിക്കുന്നു. മാറ്റം വരുത്താൻ ആർക്കൈവിൽ നിന്ന് "
+"പുറത്തെടുക്കുക."
+
+msgid "This library is not archived."
+msgstr "ഈ ലൈബ്രറി ആർക്കൈവ് ചെയ്തിട്ടില്ല."
+
+msgid "A course uses this material. Remove it from the course first."
+msgstr ""
+"ഒരു കോഴ്സ് ഈ മെറ്റീരിയൽ ഉപയോഗിക്കുന്നു. ആദ്യം അത് കോഴ്സിൽ നിന്ന് നീക്കം "
+"ചെയ്യുക."
+
+msgid "This material is deleted. Undo the delete to change it."
+msgstr ""
+"ഈ മെറ്റീരിയൽ ഇല്ലാതാക്കിയിരിക്കുന്നു. മാറ്റാൻ ഇല്ലാതാക്കിയത് പഴയപടിയാക്കുക."
+
+msgid "This material is not deleted."
+msgstr "ഈ മെറ്റീരിയൽ ഇല്ലാതാക്കിയിട്ടില്ല."
+
+msgid "This material has no changes to publish."
+msgstr "ഈ മെറ്റീരിയലിൽ പ്രസിദ്ധീകരിക്കാൻ മാറ്റങ്ങളില്ല."
+
+msgid "A library needs at least one admin."
+msgstr "ഒരു ലൈബ്രറിക്ക് കുറഞ്ഞത് ഒരു അഡ്മിൻ വേണം."
+
+msgid "You can already edit this library."
+msgstr "നിങ്ങൾക്ക് ഇതിനകം ഈ ലൈബ്രറി എഡിറ്റ് ചെയ്യാം."
+
+msgid "This library has no admin to ask. Ask a platform manager to add you."
+msgstr ""
+"ഈ ലൈബ്രറിക്ക് ചോദിക്കാൻ അഡ്മിൻ ഇല്ല. നിങ്ങളെ ചേർക്കാൻ ഒരു പ്ലാറ്റ്ഫോം "
+"മാനേജരോട് ആവശ്യപ്പെടുക."
+
+msgid ""
+"A file is already being imported into this library. Wait for it to finish."
+msgstr ""
+"ഒരു ഫയൽ ഇതിനകം ഈ ലൈബ്രറിയിലേക്ക് ഇമ്പോർട്ട് ചെയ്യുന്നുണ്ട്. അത് "
+"പൂർത്തിയാകുന്നതുവരെ കാത്തിരിക്കുക."
+
+msgid "Materials use tags in this group."
+msgstr "ഈ ഗ്രൂപ്പിലെ ടാഗുകൾ മെറ്റീരിയലുകൾ ഉപയോഗിക്കുന്നുണ്ട്."
+
+msgid "Prices are set in this currency. Contact Blend-ed to change it."
+msgstr ""
+"വിലകൾ ഈ കറൻസിയിലാണ് നിശ്ചയിച്ചിരിക്കുന്നത്. ഇത് മാറ്റാൻ Blend-ed-നെ "
+"ബന്ധപ്പെടുക."
+
+msgid "This material is not complete enough to publish."
+msgstr "ഈ മെറ്റീരിയൽ പ്രസിദ്ധീകരിക്കാൻ മതിയായ രീതിയിൽ പൂർണ്ണമല്ല."
+
+msgid "Add materials to the collection first."
+msgstr "ആദ്യം ശേഖരത്തിലേക്ക് മെറ്റീരിയലുകൾ ചേർക്കുക."
+
+msgid "Publish every material in the collection first."
+msgstr "ആദ്യം ശേഖരത്തിലെ എല്ലാ മെറ്റീരിയലുകളും പ്രസിദ്ധീകരിക്കുക."
+
+msgid "A course with this organisation, number and run already exists."
+msgstr "ഈ സ്ഥാപനം, നമ്പർ, റൺ എന്നിവയുള്ള ഒരു കോഴ്സ് ഇതിനകം ഉണ്ട്."
+
+msgid "A course can have at most four modes on sale. Archive one first."
+msgstr ""
+"ഒരു കോഴ്സിന് വിൽപ്പനയിൽ പരമാവധി നാല് മോഡുകളേ ഉണ്ടാകൂ. ആദ്യം ഒന്ന് ആർക്കൈവ് "
+"ചെയ്യുക."
+
+msgid "You can keep up to 500 highlights in a course. Delete one first."
+msgstr ""
+"ഒരു കോഴ്സിൽ നിങ്ങൾക്ക് 500 ഹൈലൈറ്റുകൾ വരെ സൂക്ഷിക്കാം. ആദ്യം ഒന്ന് "
+"ഇല്ലാതാക്കുക."
+
+msgid "A published program gives this mode. Change the program first."
+msgstr ""
+"ഒരു പ്രസിദ്ധീകരിച്ച പ്രോഗ്രാം ഈ മോഡ് നൽകുന്നുണ്ട്. ആദ്യം പ്രോഗ്രാം മാറ്റുക."
+
+msgid "Another mode of this course already uses this track."
+msgstr "ഈ കോഴ്സിന്റെ മറ്റൊരു മോഡ് ഇതിനകം ഈ ട്രാക്ക് ഉപയോഗിക്കുന്നു."
+
+msgid "A mode's track is fixed once a learner holds it."
+msgstr ""
+"ഒരു പഠിതാവിന് ഒരു മോഡ് ലഭിച്ചുകഴിഞ്ഞാൽ ആ മോഡിന്റെ ട്രാക്ക് മാറ്റാനാകില്ല."
+
+msgid "Every course mode needs an Open edX track."
+msgstr "ഓരോ കോഴ്സ് മോഡിനും ഒരു Open edX ട്രാക്ക് വേണം."
+
+msgid ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+msgstr ""
+"ഈ വില മോഡിന്റെ ട്രാക്കിന് യോജിക്കുന്നില്ല: verified, professional, no-id-"
+"professional എന്നിവയ്ക്ക് കുറഞ്ഞത് 1 വില വേണം, audit സൗജന്യമാണ്, honor "
+"കോഴ്സിന്റെ ഏക മോഡ് ആണെങ്കിൽ ഒഴികെ സൗജന്യമാണ്."
+
+msgid "Map this mode on every course and publish the program first."
+msgstr "ആദ്യം ഓരോ കോഴ്സിലും ഈ മോഡ് മാപ്പ് ചെയ്ത് പ്രോഗ്രാം പ്രസിദ്ധീകരിക്കുക."
+
+msgid "Another batch already uses this code."
+msgstr "മറ്റൊരു ബാച്ച് ഇതിനകം ഈ കോഡ് ഉപയോഗിക്കുന്നു."
+
+msgid "This batch's code can't change any more."
+msgstr "ഈ ബാച്ചിന്റെ കോഡ് ഇനി മാറ്റാനാകില്ല."
+
+msgid ""
+"This batch's dates can't change now that it has started or holds seats."
+msgstr ""
+"ഈ ബാച്ച് ആരംഭിക്കുകയോ സീറ്റുകൾ ഉണ്ടാവുകയോ ചെയ്തതിനാൽ അതിന്റെ തീയതികൾ ഇപ്പോൾ "
+"മാറ്റാനാകില്ല."
+
+msgid "This batch needs a start and an end date."
+msgstr "ഈ ബാച്ചിന് ഒരു ആരംഭ തീയതിയും അവസാന തീയതിയും വേണം."
+
+msgid "Choose what this batch runs first."
+msgstr "ഈ ബാച്ച് ആദ്യം എന്താണ് നടത്തുന്നതെന്ന് തിരഞ്ഞെടുക്കുക."
+
+msgid "Only a draft batch can be published."
+msgstr "ഡ്രാഫ്റ്റ് ബാച്ച് മാത്രമേ പ്രസിദ്ധീകരിക്കാനാകൂ."
+
+msgid "Only a published batch can be ended."
+msgstr "പ്രസിദ്ധീകരിച്ച ബാച്ച് മാത്രമേ അവസാനിപ്പിക്കാനാകൂ."
+
+msgid "Only a draft that nothing refers to can be deleted."
+msgstr "ഒന്നും പരാമർശിക്കാത്ത ഡ്രാഫ്റ്റ് മാത്രമേ ഇല്ലാതാക്കാനാകൂ."
+
+msgid "This batch's target can't change once it holds seats."
+msgstr ""
+"ഈ ബാച്ചിൽ സീറ്റുകൾ ഉള്ളതിനാൽ അത് നടത്തുന്ന കോഴ്സോ പ്രോഗ്രാമോ ഇനി "
+"മാറ്റാനാകില്ല."
+
+msgid ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+msgstr ""
+"ഈ ബാച്ച് വിൽക്കുകയോ ഇതിലേക്ക് സെഷൻ തീയതികൾ ഓഫർ ചെയ്യുകയോ ചെയ്തിട്ടുണ്ട്. "
+"മറ്റൊരു കോഴ്സിലേക്കോ പ്രോഗ്രാമിലേക്കോ മാറ്റുന്നതിന് മുമ്പ് ഇതിന്റെ വിൽപ്പന "
+"നിർത്തി ആ ഓഫറുകൾ പിൻവലിക്കുക."
+
+msgid "This course or program isn't published."
+msgstr "ഈ കോഴ്സോ പ്രോഗ്രാമോ പ്രസിദ്ധീകരിച്ചിട്ടില്ല."
+
+msgid "The limit can't be below the seats already taken."
+msgstr "പരിധി ഇതിനകം എടുത്ത സീറ്റുകളുടെ എണ്ണത്തിൽ കുറവാകരുത്."
+
+msgid ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+msgstr ""
+"ഈ പരീക്ഷ പഠിതാക്കൾക്ക് പ്രോക്റ്റേർഡ് പരീക്ഷയായി റിലീസ് ചെയ്തു, അതിനാൽ "
+"അതിന്റെ തരം ലോക്ക് ചെയ്തിരിക്കുന്നു."
+
+msgid "There is nothing to paste. Copy an item first."
+msgstr "ഒട്ടിക്കാൻ ഒന്നുമില്ല. ആദ്യം ഒരു ഇനം പകർത്തുക."
+
+msgid "Pacing can't be changed after the Course is published."
+msgstr "കോഴ്സ് പ്രസിദ്ധീകരിച്ചതിന് ശേഷം വേഗക്രമം മാറ്റാനാകില്ല."
+
+msgid ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"ഈ കോഴ്സിൽ തുറന്ന ബാച്ചുകൾ ഉണ്ട്, അതിനാൽ ഒരിക്കൽ മാത്രം നടത്തുന്നതായി "
+"സജ്ജമാക്കാനാകില്ല. ആദ്യം അവ അടയ്ക്കുക."
+
+msgid "A section can only wait on graded work in an earlier section."
+msgstr ""
+"ഒരു വിഭാഗത്തിന് മുമ്പത്തെ വിഭാഗത്തിലെ ഗ്രേഡ് ചെയ്യുന്ന വർക്കിനായി മാത്രമേ "
+"കാത്തിരിക്കാനാകൂ."
+
+msgid "This step needs other steps done first."
+msgstr "ഈ ഘട്ടത്തിന് ആദ്യം മറ്റ് ഘട്ടങ്ങൾ പൂർത്തിയാക്കേണ്ടതുണ്ട്."
+
+msgid "Finish the checklist's required steps before publishing."
+msgstr ""
+"പ്രസിദ്ധീകരിക്കുന്നതിന് മുമ്പ് ചെക്ക്‌ലിസ്റ്റിലെ നിർബന്ധിത ഘട്ടങ്ങൾ "
+"പൂർത്തിയാക്കുക."
+
+msgid "This course is set to run once, so it can't have another batch."
+msgstr ""
+"ഈ കോഴ്സ് ഒരിക്കൽ മാത്രം നടത്തുന്നതായി സജ്ജമാക്കിയിരിക്കുന്നു, അതിനാൽ ഇതിന് "
+"മറ്റൊരു ബാച്ച് ഉണ്ടാകില്ല."
+
+msgid "This team is full."
+msgstr "ഈ ടീം നിറഞ്ഞു."
+
+msgid "You're already on a team in this group. Leave it first."
+msgstr "നിങ്ങൾ ഇതിനകം ഈ ഗ്രൂപ്പിലെ ഒരു ടീമിലാണ്. ആദ്യം അത് വിടുക."
+
+msgid "You aren't on this team."
+msgstr "നിങ്ങൾ ഈ ടീമിൽ ഇല്ല."
+
+msgid "Your dates are set by your batch or course, so they can't be shifted."
+msgstr ""
+"നിങ്ങളുടെ തീയതികൾ നിങ്ങളുടെ ബാച്ചോ കോഴ്സോ ആണ് നിശ്ചയിക്കുന്നത്, അതിനാൽ അവ "
+"മാറ്റാനാകില്ല."
+
+msgid ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"ഈ കോഴ്സ് സ്വന്തമായി വിൽപ്പനയിലാണ്. ബാച്ചുകളായി നടത്തുന്നതിന് മുമ്പ് ആ "
+"വിൽപ്പന അവസാനിപ്പിക്കുക."
+
+msgid ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+msgstr ""
+"ഈ കോഴ്സോ പ്രോഗ്രാമോ ബാച്ചുകളായാണ് നടത്തുന്നത്, അതിനാൽ ഇത് ബാച്ച് തോറുമാണ് "
+"വിൽക്കുന്നത്, സ്വന്തമായല്ല."
+
+msgid ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"ഈ പ്രോഗ്രാമിൽ തുറന്ന ബാച്ചുകൾ ഉണ്ട്, അതിനാൽ ഒരിക്കൽ മാത്രം നടത്തുന്നതായി "
+"സജ്ജമാക്കാനാകില്ല. ആദ്യം അവ അടയ്ക്കുക."
+
+msgid "This program is set to run once, so it can't have another batch."
+msgstr ""
+"ഈ പ്രോഗ്രാം ഒരിക്കൽ മാത്രം നടത്തുന്നതായി സജ്ജമാക്കിയിരിക്കുന്നു, അതിനാൽ "
+"ഇതിന് മറ്റൊരു ബാച്ച് ഉണ്ടാകില്ല."
+
+msgid "This runs in batches: each batch has its own enrollment window."
+msgstr ""
+"ഇത് ബാച്ചുകളായാണ് നടത്തുന്നത്: ഓരോ ബാച്ചിനും സ്വന്തം എൻറോൾമെന്റ് "
+"കാലയളവുണ്ട്."
+
+msgid ""
+"This program has been published, so it can't switch back to running once."
+msgstr ""
+"ഈ പ്രോഗ്രാം പ്രസിദ്ധീകരിച്ചു, അതിനാൽ ഒരിക്കൽ മാത്രം നടത്തുന്ന രീതിയിലേക്ക് "
+"തിരികെ മാറ്റാനാകില്ല."
+
+msgid ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+msgstr ""
+"ഒരു ഡ്രാഫ്റ്റ് ബാച്ചിന് ഇതിനകം പഠിതാക്കളോ സെഷനുകളോ ക്ഷണങ്ങളോ ഉണ്ട്, അതിനാൽ "
+"ഇത് ഒരിക്കൽ മാത്രം നടത്തുന്നതായി സജ്ജമാക്കാനാകില്ല. ആദ്യം ആ ബാച്ച് "
+"ഇല്ലാതാക്കുക."
+
+msgid ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+msgstr ""
+"ഈ പ്രോഗ്രാം ക്ഷണം വഴി പഠിതാക്കളെ സ്വീകരിക്കുന്നില്ല. ആദ്യം ക്ഷണം വഴി എൻറോൾ "
+"ചെയ്യുക ഓണാക്കുക."
+
+msgid ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+msgstr ""
+"ഈ പ്രോഗ്രാം സ്വന്തമായി വിൽപ്പനയിലാണ്. ബാച്ചുകളായി നടത്തുന്നതിന് മുമ്പ് ആ "
+"വിൽപ്പന അവസാനിപ്പിക്കുക."
+
+msgid "This course is already being imported. Wait for that import to finish."
+msgstr ""
+"ഈ കോഴ്സ് ഇതിനകം ഇമ്പോർട്ട് ചെയ്യുകയാണ്. ആ ഇമ്പോർട്ട് പൂർത്തിയാകുന്നതുവരെ "
+"കാത്തിരിക്കുക."
+
+msgid "This response already has a grade."
+msgstr "ഈ പ്രതികരണത്തിന് ഇതിനകം ഒരു ഗ്രേഡ് ഉണ്ട്."
+
+msgid "This assessment hasn't opened yet."
+msgstr "ഈ മൂല്യനിർണ്ണയം ഇതുവരെ തുറന്നിട്ടില്ല."
+
+msgid "This quiz takes no more answers: its tries are used or it has closed."
+msgstr ""
+"ഈ ക്വിസ് കൂടുതൽ ഉത്തരങ്ങൾ സ്വീകരിക്കുന്നില്ല: ശ്രമങ്ങൾ തീർന്നു, അല്ലെങ്കിൽ "
+"ഇത് അടച്ചു."
+
+msgid "This poll takes no more answers: you have answered it."
+msgstr "ഈ പോൾ കൂടുതൽ ഉത്തരങ്ങൾ സ്വീകരിക്കുന്നില്ല: നിങ്ങൾ ഇതിനകം ഉത്തരം നൽകി."
+
+msgid ""
+"Open edX refused this answer; `openedx_message` says why, in its own words."
+msgstr ""
+"Open edX ഈ ഉത്തരം നിരസിച്ചു; എന്തുകൊണ്ടെന്ന് `openedx_message` അതിന്റെ "
+"സ്വന്തം വാക്കുകളിൽ പറയുന്നു."
+
+msgid "This is a timed or proctored exam: start it before answering."
+msgstr ""
+"ഇത് സമയബന്ധിത അല്ലെങ്കിൽ പ്രോക്റ്റേർഡ് പരീക്ഷയാണ്: ഉത്തരം നൽകുന്നതിന് മുമ്പ്"
+" അത് ആരംഭിക്കുക."
+
+msgid "Agree to the honor code before answering this quiz."
+msgstr "ഈ ക്വിസിന് ഉത്തരം നൽകുന്നതിന് മുമ്പ് ഓണർ കോഡ് അംഗീകരിക്കുക."
+
+msgid "This review isn't open for you now."
+msgstr "ഈ അവലോകനം ഇപ്പോൾ നിങ്ങൾക്കായി തുറന്നിട്ടില്ല."
+
+msgid ""
+"This answer can no longer change: it is handed in, or past its due date."
+msgstr ""
+"ഈ ഉത്തരം ഇനി മാറ്റാനാകില്ല: അത് സമർപ്പിച്ചു, അല്ലെങ്കിൽ അവസാന തീയതി കഴിഞ്ഞു."
+
+msgid "This course has no discussions."
+msgstr "ഈ കോഴ്സിന് ചർച്ചകളില്ല."
+
+msgid "Scheduled reports already go to 50 people. Remove someone first."
+msgstr ""
+"ഷെഡ്യൂൾ ചെയ്ത റിപ്പോർട്ടുകൾ ഇതിനകം 50 പേർക്ക് പോകുന്നുണ്ട്. ആദ്യം ഒരാളെ "
+"നീക്കം ചെയ്യുക."
+
+msgid "This discussion is closed to new replies."
+msgstr "ഈ ചർച്ച പുതിയ മറുപടികൾക്കായി അടച്ചിരിക്കുന്നു."
+
+msgid "Posting is closed in this course's discussions for now."
+msgstr "ഈ കോഴ്സിന്റെ ചർച്ചകളിൽ പോസ്റ്റ് ചെയ്യുന്നത് ഇപ്പോൾ അടച്ചിരിക്കുന്നു."
+
+msgid "This certificate is already revoked."
+msgstr "ഈ സർട്ടിഫിക്കറ്റ് ഇതിനകം അസാധുവാക്കി."
+
+msgid "This person is already on the course team."
+msgstr "ഈ വ്യക്തി ഇതിനകം കോഴ്സ് ടീമിലുണ്ട്."
+
+msgid "The Course already offers this language."
+msgstr "ഈ ഭാഷ കോഴ്സ് ഇതിനകം നൽകുന്നുണ്ട്."
+
+msgid "This announcement is already being sent or has been sent."
+msgstr "ഈ അറിയിപ്പ് ഇതിനകം അയയ്ക്കുകയാണ്, അല്ലെങ്കിൽ അയച്ചുകഴിഞ്ഞു."
+
+msgid ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+msgstr ""
+"സ്റ്റാഫിന് മാത്രമേ ഒരു പഠിതാക്കളുടെ ഗ്രൂപ്പിനെ മെന്റർ ചെയ്യാനാകൂ. ആദ്യം ഈ "
+"വ്യക്തിക്ക് ഒരു സ്റ്റാഫ് റോൾ നൽകുക."
+
+msgid "This Session isn't set up to be evaluated."
+msgstr "ഈ സെഷൻ വിലയിരുത്തപ്പെടുന്ന രീതിയിൽ സജ്ജമാക്കിയിട്ടില്ല."
+
+msgid "This weekly review is finished and can't be changed."
+msgstr "ഈ പ്രതിവാര അവലോകനം പൂർത്തിയായി, മാറ്റാനാകില്ല."
+
+msgid ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+msgstr ""
+"ഇൻസ്ട്രക്ടർ റോൾ ഉള്ളവർക്ക് മാത്രമേ ഒരു തീയതി നയിക്കാനാകൂ. ആദ്യം ടീം പേജിൽ "
+"അവർക്ക് ആ റോൾ നൽകുക."
+
+msgid "This learner hasn't finished the courses this course requires first."
+msgstr "ഈ കോഴ്സിന് ആദ്യം ആവശ്യമായ കോഴ്സുകൾ ഈ പഠിതാവ് പൂർത്തിയാക്കിയിട്ടില്ല."
+
+msgid "This account's skill passport can't be made public."
+msgstr "ഈ അക്കൗണ്ടിന്റെ സ്കിൽ പാസ്പോർട്ട് പൊതുവാക്കാനാകില്ല."
+
+msgid ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+msgstr ""
+"നിങ്ങളുടെ സ്ഥാപനത്തിന്റെ AI ക്രെഡിറ്റുകൾ തീർന്നു. കൂടുതൽ ക്രെഡിറ്റുകൾക്കായി "
+"നിങ്ങളുടെ അഡ്മിനോട് ആവശ്യപ്പെടുക."
+
+msgid "There aren't that many AI credits left to give."
+msgstr "നൽകാൻ അത്രയും AI ക്രെഡിറ്റുകൾ ബാക്കിയില്ല."
+
+msgid ""
+"This learner's mode comes with their company seat. The company changes it."
+msgstr ""
+"ഈ പഠിതാവിന്റെ മോഡ് അവരുടെ കമ്പനി സീറ്റിനൊപ്പം വരുന്നതാണ്. കമ്പനിയാണ് അത് "
+"മാറ്റുന്നത്."
+
+msgid "This seat can't be moved. A company's seat is moved by that company."
+msgstr ""
+"ഈ സീറ്റ് മാറ്റാനാകില്ല. ഒരു കമ്പനിയുടെ സീറ്റ് മാറ്റുന്നത് ആ കമ്പനിയാണ്."
+
+msgid "This learner has finished, so their seat stays in this batch."
+msgstr "ഈ പഠിതാവ് പൂർത്തിയാക്കി, അതിനാൽ അവരുടെ സീറ്റ് ഈ ബാച്ചിൽ തന്നെ തുടരും."
+
+msgid "Another sponsor also pays for this seat, so it can't be moved."
+msgstr ""
+"മറ്റൊരു സ്പോൺസർ കൂടി ഈ സീറ്റിന് പണമടയ്ക്കുന്നു, അതിനാൽ ഇത് മാറ്റാനാകില്ല."
+
+msgid "A deadline can't be later than the learner's access end."
+msgstr "സമയപരിധി പഠിതാവിന്റെ ആക്സസ് അവസാനിക്കുന്നതിന് ശേഷമാകരുത്."
+
+msgid "This has no due date in the course, so there's nothing to move."
+msgstr "ഇതിന് കോഴ്സിൽ അവസാന തീയതി ഇല്ല, അതിനാൽ മാറ്റാൻ ഒന്നുമില്ല."
+
+msgid ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+msgstr ""
+"കോഴ്സിന്റെ അവസാന തീയതിക്ക് ശേഷമുള്ള ഒരു തീയതി തിരഞ്ഞെടുക്കുക. Open edX അവസാന"
+" തീയതികൾ നീട്ടുക മാത്രമേ ചെയ്യൂ."
+
+msgid "This recording didn't fail, so there's nothing to try again."
+msgstr ""
+"ഈ റെക്കോർഡിംഗ് പരാജയപ്പെട്ടിട്ടില്ല, അതിനാൽ വീണ്ടും ശ്രമിക്കാൻ ഒന്നുമില്ല."
+
+msgid "This changed since you loaded it. Reload and try again."
+msgstr ""
+"നിങ്ങൾ ലോഡ് ചെയ്തതിന് ശേഷം ഇത് മാറിയിട്ടുണ്ട്. റീലോഡ് ചെയ്ത് വീണ്ടും "
+"ശ്രമിക്കുക."
+
+msgid "Send the required Idempotency-Key or If-Match header."
+msgstr "ആവശ്യമായ Idempotency-Key അല്ലെങ്കിൽ If-Match ഹെഡർ അയയ്ക്കുക."
+
+msgid "Too many requests. Try again later."
+msgstr "വളരെയധികം അഭ്യർത്ഥനകൾ. പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "This service is not available right now."
+msgstr "ഈ സേവനം ഇപ്പോൾ ലഭ്യമല്ല."
+
 #. Translators: shown after a time written in UTC because the person chose no
 #. time zone; {url} is the link
 #. to their Settings page.
@@ -783,8 +1955,20 @@ msgstr ""
 msgid "You do not have access to this course."
 msgstr "ഈ കോഴ്സിലേക്ക് നിങ്ങൾക്ക് ആക്സസ് ഇല്ല."
 
-msgid "someone's"
-msgstr "ആരുടെയോ"
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> നിങ്ങളുടെ <strong>{post_title}</strong> "
+"എന്ന പോസ്റ്റിലെ ആരുടെയോ പ്രതികരണത്തിൽ കമന്റ് ചെയ്തു</p>"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> നിങ്ങൾ പിന്തുടരുന്ന "
+"<strong>{post_title}</strong> എന്ന പോസ്റ്റിലെ ആരുടെയോ പ്രതികരണത്തിൽ കമന്റ് "
+"ചെയ്തു</p>"
 
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
@@ -1602,9 +2786,12 @@ msgstr "നിങ്ങൾ പിന്തുടരുന്ന പോസ്റ�
 msgid "Stop emails about %(label)s"
 msgstr "%(label)s സംബന്ധിച്ച ഇമെയിലുകൾ നിർത്തുക"
 
-#. Translators: {count} is how many notifications the email gathers.
+#. Translators: {count} is how many notifications the email gathers; the form
+#. follows the number.
 msgid "Your notifications: {count} new"
-msgstr "നിങ്ങളുടെ അറിയിപ്പുകൾ: {count} പുതിയത്"
+msgid_plural "Your notifications: {count} new"
+msgstr[0] "നിങ്ങളുടെ അറിയിപ്പുകൾ: {count} പുതിയത്"
+msgstr[1] "നിങ്ങളുടെ അറിയിപ്പുകൾ: {count} പുതിയത്"
 
 msgid "Platform name"
 msgstr "പ്ലാറ്റ്ഫോമിന്റെ പേര്"
@@ -2917,6 +4104,146 @@ msgstr "നൽകിയ കാരണം:"
 
 msgid "Announcements from %(course)s"
 msgstr "%(course)s-ൽ നിന്നുള്ള അറിയിപ്പുകൾ"
+
+msgid ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+msgstr ""
+"key, secret, token, password, credential, auth, cookie അല്ലെങ്കിൽ session "
+"എന്നിവ പേരിൽ ഉള്ള പാരാമീറ്റർ സീക്രട്ട് പാരാമീറ്ററുകളിലാണ് നൽകേണ്ടത്."
+
+msgid "This value is not valid for this field."
+msgstr "ഈ ഫീൽഡിന് ഈ മൂല്യം സാധുവല്ല."
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "സേവ് ചെയ്ത സീക്രട്ട് വായിക്കാനാകില്ല; വീണ്ടും നൽകുക."
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job} ജോബ് ഈ ചാറ്റ് കണക്ഷന്റെ ക്രെഡൻഷ്യലുകൾ ഉപയോഗിക്കുന്നു, സേവ് ചെയ്ത "
+"സീക്രട്ട് വായിക്കാനാകില്ല: അത് വീണ്ടും നൽകുക, അല്ലെങ്കിൽ {job} ജോബിന് "
+"സ്വന്തമായി ഒരു കീ നൽകുക."
+
+msgid "This job uses Blend-ed's connection; connect your own to test it."
+msgstr ""
+"ഈ ജോബ് Blend-ed-ന്റെ കണക്ഷൻ ഉപയോഗിക്കുന്നു; ഇത് പരിശോധിക്കാൻ നിങ്ങളുടെ "
+"സ്വന്തം കണക്ഷൻ ബന്ധിപ്പിക്കുക."
+
+msgid "The API base has no host."
+msgstr "API ബേസിന് ഹോസ്റ്റ് ഇല്ല."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"an internal name."
+msgstr ""
+"API ബേസിന് ഞങ്ങളുടെ നെറ്റ്‌വർക്കിനുള്ളിലേക്കോ ഈ മെഷീനിലേക്കോ ചൂണ്ടാനാകില്ല: "
+"%(host)s ഒരു ആന്തരിക പേരാണ്."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"not a public address."
+msgstr ""
+"API ബേസിന് ഞങ്ങളുടെ നെറ്റ്‌വർക്കിനുള്ളിലേക്കോ ഈ മെഷീനിലേക്കോ ചൂണ്ടാനാകില്ല: "
+"%(host)s ഒരു പൊതു വിലാസമല്ല."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"doesn't resolve to a public address."
+msgstr ""
+"API ബേസിന് ഞങ്ങളുടെ നെറ്റ്‌വർക്കിനുള്ളിലേക്കോ ഈ മെഷീനിലേക്കോ ചൂണ്ടാനാകില്ല: "
+"%(host)s ഒരു പൊതു വിലാസത്തിലേക്ക് പരിഹരിക്കപ്പെടുന്നില്ല."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"resolves to an address that is not public."
+msgstr ""
+"API ബേസിന് ഞങ്ങളുടെ നെറ്റ്‌വർക്കിനുള്ളിലേക്കോ ഈ മെഷീനിലേക്കോ ചൂണ്ടാനാകില്ല: "
+"%(host)s പൊതുവല്ലാത്ത ഒരു വിലാസത്തിലേക്ക് പരിഹരിക്കപ്പെടുന്നു."
+
+msgid "The API base is not an address."
+msgstr "API ബേസ് ഒരു വിലാസമല്ല."
+
+msgid "The API base must be an http or https address."
+msgstr "API ബേസ് ഒരു http അല്ലെങ്കിൽ https വിലാസമായിരിക്കണം."
+
+msgid "The secret parameters must be a JSON object."
+msgstr "സീക്രട്ട് പാരാമീറ്ററുകൾ ഒരു JSON ഒബ്ജക്റ്റ് ആയിരിക്കണം."
+
+msgid "The parameters must be a JSON object."
+msgstr "പാരാമീറ്ററുകൾ ഒരു JSON ഒബ്ജക്റ്റ് ആയിരിക്കണം."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+msgstr ""
+"ഈ പാരാമീറ്ററുകൾ ഒരു സ്ഥാപനത്തിന് അനുവദനീയമല്ല: %(names)s. ദാതാവിന്റെ "
+"ക്രെഡൻഷ്യലുകളും എക്സ്ട്രാ ഹെഡറുകളും മാത്രമേ ഇവിടെ സജ്ജമാക്കാനാകൂ: "
+"%(allowed)s. %(misplaced)s സാധാരണ പാരാമീറ്ററുകളിലാണ് നൽകേണ്ടത്."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+msgstr ""
+"ഈ പാരാമീറ്ററുകൾ ഒരു സ്ഥാപനത്തിന് അനുവദനീയമല്ല: %(names)s. ദാതാവിന്റെ "
+"ക്രെഡൻഷ്യലുകളും എക്സ്ട്രാ ഹെഡറുകളും മാത്രമേ ഇവിടെ സജ്ജമാക്കാനാകൂ: "
+"%(allowed)s."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+msgstr ""
+"ഈ പാരാമീറ്ററുകൾ ഒരു സ്ഥാപനത്തിന് അനുവദനീയമല്ല: %(names)s. ജനറേഷൻ "
+"ക്രമീകരണങ്ങൾ മാത്രമേ ഇവിടെ സജ്ജമാക്കാനാകൂ: %(allowed)s. %(misplaced)s "
+"സീക്രട്ട് പാരാമീറ്ററുകളിലാണ് നൽകേണ്ടത്."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+msgstr ""
+"ഈ പാരാമീറ്ററുകൾ ഒരു സ്ഥാപനത്തിന് അനുവദനീയമല്ല: %(names)s. ജനറേഷൻ "
+"ക്രമീകരണങ്ങൾ മാത്രമേ ഇവിടെ സജ്ജമാക്കാനാകൂ: %(allowed)s."
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"ഒരു മൂല്യം സെർവറിന്റെ എൻവയോൺമെന്റിനെയോ ഐഡന്റിറ്റിയെയോ സൂചിപ്പിക്കരുത് "
+"(os.environ/... അല്ലെങ്കിൽ oidc/...); മൂല്യം തന്നെ നൽകുക."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: ഒരു API കീ, "
+"അല്ലെങ്കിൽ സീക്രട്ട് പാരാമീറ്ററുകളിൽ aws_access_key_id, "
+"aws_secret_access_key എന്നിവ രണ്ടും."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: സീക്രട്ട് "
+"പാരാമീറ്ററുകളിൽ vertex_credentials, സർവീസ് അക്കൗണ്ടിന്റെ JSON ഒബ്ജക്റ്റായി "
+"(ഫയൽ പാത്ത് അല്ല)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: നിങ്ങളുടെ "
+"സെർവറിന്റെ API ബേസ് (API കീ ഓപ്ഷണലാണ്)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"സ്വന്തം കണക്ഷന് ഈ ദാതാവിനുള്ള സ്വന്തം ക്രെഡൻഷ്യലുകൾ ആവശ്യമാണ്: ഒരു API കീ."
 
 msgid "Grades"
 msgstr "ഗ്രേഡുകൾ"

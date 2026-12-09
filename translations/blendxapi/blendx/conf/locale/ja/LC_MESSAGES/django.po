@@ -643,6 +643,978 @@ msgstr "%(name)s のお支払いを処理できませんでした"
 msgid "We couldn't process your subscription payment."
 msgstr "定期購読の支払いを処理できませんでした。"
 
+msgid "The request is not valid."
+msgstr "リクエストが正しくありません。"
+
+msgid "The page cursor is not valid."
+msgstr "ページマーカーが正しくありません。"
+
+msgid "The time window is not valid."
+msgstr "時間枠が正しくありません。"
+
+msgid "The time zone is not valid."
+msgstr "タイムゾーンが正しくありません。"
+
+msgid "Name a course or program, or a batch, but not both."
+msgstr "講座またはプログラムか、受講期のどちらか一方を指定してください。両方は指定できません。"
+
+msgid "The current password is not right."
+msgstr "現在のパスワードが正しくありません。"
+
+msgid "The page cursor belongs to a different list. Start again."
+msgstr "このページマーカーは別の一覧のものです。最初からやり直してください。"
+
+msgid "Sign in to continue."
+msgstr "続行するにはサインインしてください。"
+
+msgid "Only learners who took this course or program can review it."
+msgstr "レビューできるのは、この講座またはプログラムを受講した学習者のみです。"
+
+msgid "You do not have permission to do this."
+msgstr "この操作を行う権限がありません。"
+
+msgid ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+msgstr "受講登録は Blend-ed で管理されています。Blend-ed から学習者を登録または招待してください。"
+
+msgid "Manage this course's team in Blend-ed."
+msgstr "この講座のチームは Blend-ed で管理してください。"
+
+msgid "AI features are turned off for your account."
+msgstr "お使いのアカウントでは AI 機能がオフになっています。"
+
+msgid "This feature is turned off for your organisation."
+msgstr "この機能はお使いの組織でオフになっています。"
+
+msgid "This site does not run batches."
+msgstr "このサイトでは受講期を実施していません。"
+
+msgid ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+msgstr "この機能は Blend-ed が組織向けに管理しています。変更するには Blend-ed に依頼してください。"
+
+msgid "This account is blocked."
+msgstr "このアカウントはブロックされています。"
+
+msgid "This booking is managed by your organisation's manager."
+msgstr "この予約は組織のマネージャーが管理しています。"
+
+msgid "Only the one who enrolled you can take you off this course."
+msgstr "あなたを登録した本人のみが、この講座からあなたを外せます。"
+
+msgid "Staff manage the teams in this group, so only they can change them."
+msgstr "このグループのチームはスタッフが管理しているため、変更できるのはスタッフのみです。"
+
+msgid "Your trainer set this date for your batch. Contact them to change it."
+msgstr "この日程は講師があなたの受講期向けに設定しました。変更するには講師に連絡してください。"
+
+msgid "This access is read only."
+msgstr "このアクセスは読み取り専用です。"
+
+msgid "Verify your email address, then try again."
+msgstr "メールアドレスを確認してから、もう一度お試しください。"
+
+msgid ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+msgstr "この招待は別のアカウント宛てです。招待されたメールアドレスでサインインしてください。"
+
+msgid "This item is locked until an earlier one is complete."
+msgstr "この項目は、前の項目を完了するまでロックされています。"
+
+msgid "Tenant full block."
+msgstr "テナントが完全にブロックされています。"
+
+msgid "Tenant payment suspended."
+msgstr "テナントは支払いにより停止中です。"
+
+msgid "Tenant contract expired."
+msgstr "テナントの契約が終了しました。"
+
+msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
+msgstr "トライアルは終了しました。引き続きプラットフォームを利用するには、Blend-ed にお問い合わせください。"
+
+msgid "Not found."
+msgstr "見つかりません。"
+
+msgid "This export has expired. Export it again."
+msgstr "このエクスポートは有効期限が切れています。もう一度エクスポートしてください。"
+
+msgid "This unsubscribe link has expired."
+msgstr "この配信停止リンクは有効期限が切れています。"
+
+msgid "Your email address is already confirmed."
+msgstr "メールアドレスはすでに確認済みです。"
+
+msgid "This feature is in use, so it can't be turned off."
+msgstr "この機能は使用中のため、オフにできません。"
+
+msgid "Tenant pending activation."
+msgstr "テナントは有効化待ちです。"
+
+msgid ""
+"This tenant is already active; changing its limit or contract is a renewal."
+msgstr "このテナントはすでに有効です。上限や契約の変更は更新にあたります。"
+
+msgid "This tenant can't take new learners until it is active."
+msgstr "このテナントは、有効になるまで新しい学習者を受け付けられません。"
+
+msgid "Tenant learner limit reached."
+msgstr "テナントの学習者数が上限に達しています。"
+
+msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
+msgstr "トライアルの上限に達しました。アップグレードするには、Blend-ed にお問い合わせください。"
+
+msgid "This trial was converted or torn down, so it can't be changed."
+msgstr "このトライアルは有料に切り替え済みか、削除されたため、変更できません。"
+
+msgid "This account belongs to several organisations. Choose one to continue."
+msgstr "このアカウントは複数の組織に所属しています。続行するには1つ選んでください。"
+
+msgid "You don't belong to this organisation."
+msgstr "この組織に所属していません。"
+
+msgid ""
+"The new learner limit is below the active learners. Choose who keeps access."
+msgstr "新しい学習者の上限が、有効な学習者数を下回っています。アクセスを維持する人を選んでください。"
+
+msgid "This account already manages another tenant."
+msgstr "このアカウントはすでに別のテナントを管理しています。"
+
+msgid "The organisation must keep at least one platform manager."
+msgstr "組織にはプラットフォームマネージャーを最低1人残す必要があります。"
+
+msgid "The company must keep at least one manager."
+msgstr "会社にはマネージャーを最低1人残す必要があります。"
+
+msgid "You cannot widen your own access."
+msgstr "自分自身のアクセス権限を広げることはできません。"
+
+msgid "This role is still assigned. Revoke its assignments first."
+msgstr "この役割はまだ割り当てられています。先にその割り当てを取り消してください。"
+
+msgid "Another role already has this name."
+msgstr "この名前の役割がすでにあります。"
+
+msgid "Another organisation already uses this short name."
+msgstr "この短縮名はすでに別の組織で使用されています。"
+
+msgid "Another team of this owner already has this name."
+msgstr "この所有者の別のチームにすでにこの名前があります。"
+
+msgid "This team is archived and can't be changed."
+msgstr "このチームはアーカイブ済みのため、変更できません。"
+
+msgid "This client's trial data was deleted; it can't be changed."
+msgstr "このクライアントのトライアルデータは削除されたため、変更できません。"
+
+msgid "Archive or move this team's sub-teams first."
+msgstr "先にこのチームのサブチームをアーカイブまたは移動してください。"
+
+msgid ""
+"This competency is archived and can't take new links, staff or learners."
+msgstr "このコンピテンシーはアーカイブ済みのため、新しいリンク、スタッフ、学習者を追加できません。"
+
+msgid "This Course can't back this competency or be linked to it."
+msgstr "この講座は、このコンピテンシーの裏付けにも、リンクにも使用できません。"
+
+msgid "This competency's library Course is already set and can't change."
+msgstr "このコンピテンシーのライブラリ講座はすでに設定済みで、変更できません。"
+
+msgid "Set this competency's library Course first."
+msgstr "先にこのコンピテンシーのライブラリ講座を設定してください。"
+
+msgid "This change would remove your own role management."
+msgstr "この変更を行うと、あなた自身の役割管理の権限がなくなります。"
+
+msgid "This account cannot be given this role."
+msgstr "このアカウントにはこの役割を付与できません。"
+
+msgid "There are no seats left on this date."
+msgstr "この日程に空きがありません。"
+
+msgid "The quote has expired. Ask for a new one."
+msgstr "見積書の有効期限が切れています。新しい見積書を依頼してください。"
+
+msgid "This coupon can't be used here."
+msgstr "このクーポンはここでは使用できません。"
+
+msgid "This isn't on sale right now."
+msgstr "これは現在販売されていません。"
+
+msgid "This isn't sold the way this is delivered."
+msgstr "この実施方法では、この販売方法は利用できません。"
+
+msgid "Set up tax before you sell."
+msgstr "販売する前に税金を設定してください。"
+
+msgid "This order can't be paid now."
+msgstr "この注文は現在お支払いできません。"
+
+msgid "This invoice is void."
+msgstr "この請求書は無効です。"
+
+msgid "This invoice has payments, so it can't be voided. Refund them instead."
+msgstr "この請求書には支払いがあるため、無効にできません。代わりに返金してください。"
+
+msgid "This invoice has no billing email to send it to."
+msgstr "この請求書には、送信先の請求先メールアドレスがありません。"
+
+msgid "This item is already resolved."
+msgstr "この項目はすでに解決済みです。"
+
+msgid ""
+"You already have this course. Choose one of the upgrades your mode offers."
+msgstr "この講座はすでにお持ちです。ご利用の受講形式で提供されているアップグレードから選んでください。"
+
+msgid "Already enrolled in this course or program."
+msgstr "この講座またはプログラムにはすでに登録済みです。"
+
+msgid "It's too late to upgrade in this Batch."
+msgstr "この受講期でアップグレードできる期間は過ぎています。"
+
+msgid "Publish these sales terms before putting the offer on sale."
+msgstr "オファーを販売中にする前に、この販売条件を公開してください。"
+
+msgid "This sales terms version is already published with other text."
+msgstr "この版の販売条件は、別の内容ですでに公開されています。"
+
+msgid "Another coupon already uses this code."
+msgstr "このコードはすでに別のクーポンで使用されています。"
+
+msgid "This coupon has been used. You can only switch it off or on."
+msgstr "このクーポンは使用済みです。オフまたはオンにすることのみ可能です。"
+
+msgid "This invitation link has expired. Ask for a new one."
+msgstr "この招待リンクは有効期限が切れています。新しいリンクを依頼してください。"
+
+msgid "This invitation was withdrawn."
+msgstr "この招待は取り消されました。"
+
+msgid "This invitation has already been accepted."
+msgstr "この招待はすでに承諾されています。"
+
+msgid "This platform has no setup guide."
+msgstr "このプラットフォームにはセットアップガイドがありません。"
+
+msgid "This platform is already live."
+msgstr "このプラットフォームはすでに稼働中です。"
+
+msgid ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+msgstr "この組織は請求書払いに対応していません。代わりにカードでお支払いください。"
+
+msgid "This account is blocked. Unblock it first."
+msgstr "このアカウントはブロックされています。先にブロックを解除してください。"
+
+msgid "An account already uses this email address."
+msgstr "このメールアドレスを使用しているアカウントがすでにあります。"
+
+msgid "This account is turned off. Turn it on first."
+msgstr "このアカウントはオフになっています。先にオンにしてください。"
+
+msgid ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+msgstr "この人はすでにパスワードを設定しています。「パスワードをお忘れですか？」を使ってリセットできます。"
+
+msgid ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+msgstr ""
+"ここでパスワード設定リンクを取得できるのは、この組織が作成し、作成時のままの状態（パスワード未設定で、オペレーターによって無効化されていない）で、ほかの組織に所属していないアカウントに限られます。"
+
+msgid ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+msgstr "この組織ではメールサインインがオフになっているため、パスワードを設定してもサインインできません。"
+
+msgid "Someone already has this username. Pick another."
+msgstr "このユーザー名はすでに使われています。別のものを選んでください。"
+
+msgid ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+msgstr "決済プロバイダーがこの支払いを拒否しました。しばらくしてからもう一度お試しいただくか、サポートにお問い合わせください。"
+
+msgid ""
+"The payment provider didn't accept these keys. Check them and try again."
+msgstr "決済プロバイダーがこれらのキーを受け付けませんでした。確認してもう一度お試しください。"
+
+msgid "There is no saved card to pay with. Add a card first."
+msgstr "支払いに使える保存済みのカードがありません。先にカードを追加してください。"
+
+msgid "You already subscribe to this."
+msgstr "すでにこれを定期購読しています。"
+
+msgid "This subscription can't be cancelled now."
+msgstr "この定期購読は現在キャンセルできません。"
+
+msgid "This is more than can still be refunded on this purchase."
+msgstr "この購入で返金できる金額を超えています。"
+
+msgid "This purchase can't be cancelled or refunded this way."
+msgstr "この購入は、この方法ではキャンセルも返金もできません。"
+
+msgid ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+msgstr "この購入は決済プロバイダー経由では返金できません。手動で返金してください。"
+
+msgid ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+msgstr "これらの席は学習者に割り当て済みです。先に解除してください。席を解除しても返金はされません。"
+
+msgid "Close the batch to new enrolments before cancelling its purchases."
+msgstr "購入をキャンセルする前に、受講期の新規受講登録を締め切ってください。"
+
+msgid ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+msgstr "この購入は、この方法では移動できません。学習者は現在の受講枠を保持します。"
+
+msgid ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+msgstr "購入を移せるのは、同じ講座またはプログラムの受講期のみです。クレジットとしてキャンセルし、新しく購入してください。"
+
+msgid "A higher mode is bought as an upgrade, not moved to."
+msgstr "上位の受講形式は、切り替えではなくアップグレードとして購入します。"
+
+msgid "This credit can't be used on this order."
+msgstr "このクレジットはこの注文では使用できません。"
+
+msgid "This mode doesn't belong to this batch's course or program."
+msgstr "この受講形式は、この受講期の講座またはプログラムのものではありません。"
+
+msgid "This batch isn't published yet."
+msgstr "この受講期はまだ公開されていません。"
+
+msgid "Enrolment for this batch has closed."
+msgstr "この受講期の受講登録は終了しました。"
+
+msgid "This course isn't sold to companies."
+msgstr "この講座は会社向けには販売されていません。"
+
+msgid "There are no seats left in this batch."
+msgstr "この受講期に受講枠の残りがありません。"
+
+msgid "Enrolment hasn't opened yet."
+msgstr "受講登録はまだ開始されていません。"
+
+msgid "Enrolment in this course has closed."
+msgstr "この講座の受講登録は終了しました。"
+
+msgid "This course has no places left."
+msgstr "この講座には受講枠の残りがありません。"
+
+msgid "This course is by invitation only."
+msgstr "この講座は招待制です。"
+
+msgid "A course in this program can't take new learners now."
+msgstr "このプログラム内の講座は、現在新規の学習者を受け付けられません。"
+
+msgid "This mode isn't published."
+msgstr "この受講形式は公開されていません。"
+
+msgid "This tenant has no funded seats for this batch and mode."
+msgstr "このテナントには、この受講期と受講形式に割り当てられた席がありません。"
+
+msgid "All of this tenant's seats for this batch are in use."
+msgstr "このテナントのこの受講期の席はすべて使用されています。"
+
+msgid ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+msgstr "この学習者はすでにこの受講期の受講枠を持っています。別の支援元を追加するには、確定してください。"
+
+msgid "This learner is not an active member of the tenant."
+msgstr "この学習者はテナントの有効なメンバーではありません。"
+
+msgid ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+msgstr "この学習者は、この講座またはプログラムにすでにこの種類の受講登録があります（この支援元によるもの、または無料のもの）。"
+
+msgid "This import was already confirmed."
+msgstr "このインポートはすでに確定済みです。"
+
+msgid "Booking for this date is closed."
+msgstr "この日程の予約は締め切られました。"
+
+msgid "This date is not offered to this learner."
+msgstr "この日程はこの学習者には提供されていません。"
+
+msgid "This learner already has a booking for this session."
+msgstr "この学習者はすでにこのセッションを予約しています。"
+
+msgid "A missed booking already used this seat. Ask staff to rebook."
+msgstr "欠席した予約がすでにこの受講枠を使用しています。スタッフに再予約を依頼してください。"
+
+msgid "This date is no longer running."
+msgstr "この日程はすでに終了しています。"
+
+msgid "This batch ends before the date does, so its learners couldn't attend."
+msgstr "この受講期はこの日程より前に終了するため、学習者は出席できません。"
+
+msgid ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+msgstr "このセッションの日程は学習者が各自で選ぶため、受講期の日程は設定できません。"
+
+msgid "Attendance is already recorded for this booking."
+msgstr "この予約の出席はすでに記録されています。"
+
+msgid "This date isn't offered in that delivery channel."
+msgstr "この日程は、その実施形態では提供されていません。"
+
+msgid "A required session can't seat another learner."
+msgstr "必須のセッションは、これ以上学習者を受け入れられません。"
+
+msgid "A required session has no date this batch can book yet."
+msgstr "必須のセッションに、この受講期が予約できる日程がまだありません。"
+
+msgid "There is no active access to book with."
+msgstr "予約に使える有効なアクセスがありません。"
+
+msgid "Staff must confirm who now manages this booking."
+msgstr "この予約を今後誰が管理するか、スタッフによる確認が必要です。"
+
+msgid "This course's cohorts or discussion groups are already in use."
+msgstr "この講座のコホートまたはディスカッショングループはすでに使用されています。"
+
+msgid ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+msgstr "この講座には受講期がないため、ディスカッションを受講期ごとに分けられません。先に受講期を作成してください。"
+
+msgid "You have already reviewed this."
+msgstr "すでにこれをレビュー済みです。"
+
+msgid "This review was hidden by staff and can't be deleted."
+msgstr "このレビューはスタッフにより非表示にされたため、削除できません。"
+
+msgid "This course doesn't take reviews."
+msgstr "この講座ではレビューを受け付けていません。"
+
+msgid "Someone has answered this ticket. Close it instead."
+msgstr "このチケットにはすでに回答があります。代わりにクローズしてください。"
+
+msgid "This broadcast is already being sent, sent or cancelled."
+msgstr "この一斉送信はすでに送信中、送信済み、またはキャンセル済みです。"
+
+msgid ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+msgstr "この一斉送信はすでに送信中、送信済み、またはキャンセル済みのため、編集できません。"
+
+msgid "Another saved template already uses this key."
+msgstr "このキーはすでに別の保存済みテンプレートで使用されています。"
+
+msgid ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+msgstr "この証明書テンプレートは講座で使用されているか、これで証明書が発行済みです。代わりにアーカイブしてください。"
+
+msgid "Another certificate template already uses this slug."
+msgstr "このスラッグはすでに別の証明書テンプレートで使用されています。"
+
+msgid ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+msgstr "この証明書テンプレートで証明書が発行済みのため、デザインは変更できません。代わりに複製してください。"
+
+msgid "This session is archived and can't be changed."
+msgstr "このセッションはアーカイブ済みのため、変更できません。"
+
+msgid "This session already has dates, so its kind and parts can't change."
+msgstr "このセッションにはすでに日程があるため、種類とパートは変更できません。"
+
+msgid "Cancel this session's upcoming dates before archiving it."
+msgstr "セッションをアーカイブする前に、今後の日程をキャンセルしてください。"
+
+msgid "This session doesn't ask learners for feedback."
+msgstr "このセッションでは、学習者にフィードバックを求めません。"
+
+msgid ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+msgstr "このセッションには、日程、学習者、予約、その他の記録があるか、講座またはプログラムで使用されているため、削除できません。"
+
+msgid ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+msgstr "この講座を利用している学習者、販売、プログラム、セッション、またはバナーがあるため、削除できません。代わりにアーカイブしてください。"
+
+msgid ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+msgstr "このプログラムを利用している学習者、販売、受講期、証明書、またはバナーがあるため、削除できません。代わりにアーカイブしてください。"
+
+msgid "Publish this session before giving anyone access to it."
+msgstr "誰かにアクセスを付与する前に、このセッションを公開してください。"
+
+msgid "Only a repeating session has repeats."
+msgstr "繰り返しがあるのは、繰り返しのセッションのみです。"
+
+msgid ""
+"This session or part already has a date. Change or cancel that one instead."
+msgstr "このセッションまたはパートにはすでに日程があります。代わりにその日程を変更またはキャンセルしてください。"
+
+msgid "More learners are booked or waiting than this capacity allows."
+msgstr "この定員を超える学習者が予約済みまたはキャンセル待ちです。"
+
+msgid "A meeting already ran for this date, so it can't move."
+msgstr "この日程の会議はすでに実施されたため、移動できません。"
+
+msgid "No meeting tool connection has room on every one of these dates."
+msgstr "これらすべての日程に空きがある会議ツールの接続がありません。"
+
+msgid "The chosen meeting tool connection has no room on these dates."
+msgstr "選択した会議ツールの接続には、これらの日程に空きがありません。"
+
+msgid "Another connection already uses this name."
+msgstr "この名前はすでに別の接続で使用されています。"
+
+msgid "This meeting tool has no hosts to add."
+msgstr "この会議ツールには追加するホストがありません。"
+
+msgid "This account user is already a host of this connection."
+msgstr "このアカウントのユーザーはすでにこの接続のホストです。"
+
+msgid "You can't mark your own attendance."
+msgstr "自分の出席を記録することはできません。"
+
+msgid "This date hasn't started yet."
+msgstr "この日程はまだ始まっていません。"
+
+msgid "Attendance for this learner is already decided. Correct it instead."
+msgstr "この学習者の出席はすでに確定しています。代わりに修正してください。"
+
+msgid "The roster closes once the last date has ended."
+msgstr "最後の日程が終了すると、名簿は締め切られます。"
+
+msgid "The meeting's attendance report hasn't arrived yet. Try again shortly."
+msgstr "会議の出席レポートはまだ届いていません。しばらくしてからもう一度お試しください。"
+
+msgid "It's too late to correct this attendance."
+msgstr "この出席を修正できる期間は過ぎています。"
+
+msgid ""
+"A result built on this attendance has already been used, so it can't change."
+msgstr "この出席に基づく結果はすでに使用されているため、変更できません。"
+
+msgid "Check-in for this date isn't open."
+msgstr "この日程のチェックインは開始されていません。"
+
+msgid "This booking can't be signed off."
+msgstr "この予約は承認できません。"
+
+msgid "This attendance isn't waiting for review."
+msgstr "この出席はレビュー待ちではありません。"
+
+msgid "This Idempotency-Key was used for a different request."
+msgstr "この Idempotency-Key は別のリクエストで使用されています。"
+
+msgid "The same request is still being processed. Try again shortly."
+msgstr "同じリクエストがまだ処理中です。しばらくしてからもう一度お試しください。"
+
+msgid "This program is archived and can't be changed."
+msgstr "このプログラムはアーカイブ済みのため、変更できません。"
+
+msgid "The draft can't be published yet. Check it for problems."
+msgstr "下書きはまだ公開できません。問題がないか確認してください。"
+
+msgid "Another item's gate depends on this item. Change that gate first."
+msgstr "別の項目のロック解除の条件がこの項目に依存しています。先にその条件を変更してください。"
+
+msgid "Groups nest at most three levels deep. Move this one up a level."
+msgstr "グループは最大3階層までです。この項目を1つ上の階層に移動してください。"
+
+msgid "This session can't unlock after that item."
+msgstr "このセッションは、その項目の完了後にロック解除する設定にはできません。"
+
+msgid ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+msgstr "ここには配置できません。セクション、サブセクション、単元がある場合、その階層の項目はいずれか1つの中に入れる必要があります。"
+
+msgid ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+msgstr "ここには配置できません。この講座のアウトライン構成では、この階層に別のものが入ります。"
+
+msgid "The entrance exam's section and its subsection stay where they are."
+msgstr "入学試験のセクションとそのサブセクションは、現在の位置から動かせません。"
+
+msgid ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+msgstr ""
+"これは、ライブラリにリンクされたセクション、サブセクション、または単元の中にあり、その内容はライブラリから取得されます。ライブラリで変更するか、先にリンクを解除してください。"
+
+msgid "This platform's courses can't use that outline structure."
+msgstr "このプラットフォームの講座では、そのアウトライン構成を使用できません。"
+
+msgid ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+msgstr "アウトラインはまだその構成に合っていません。先に支障となっている項目を移動または削除してください。"
+
+msgid "Library items can't be placed in a course yet."
+msgstr "ライブラリの項目はまだ講座に配置できません。"
+
+msgid ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+msgstr "この講座を通じて、学習者がこのセッションを予約しています。先にその予約をキャンセルしてください。"
+
+msgid ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+msgstr "この講座はすでに、重みを付けてセッションの種類を採点しています。先にその重みを0にしてください。"
+
+msgid "This course isn't self-paced, so it has no relative due dates."
+msgstr "この講座は自分のペースで進める講座ではないため、相対的な期限はありません。"
+
+msgid "Set up this organisation's video provider and its keys first."
+msgstr "先に、この組織の動画プロバイダーとそのキーを設定してください。"
+
+msgid "Automatic captions aren't set up for this organisation."
+msgstr "この組織では自動字幕が設定されていません。"
+
+msgid "This video couldn't be encoded, so it can't be captioned."
+msgstr "この動画はエンコードできなかったため、字幕を付けられません。"
+
+msgid "This collection was already sold as a course."
+msgstr "このコレクションはすでに講座として販売されています。"
+
+msgid "Another library already uses this code."
+msgstr "このコードはすでに別のライブラリで使用されています。"
+
+msgid "This library is archived. Unarchive it to change it."
+msgstr "このライブラリはアーカイブ済みです。変更するにはアーカイブを解除してください。"
+
+msgid "This library is not archived."
+msgstr "このライブラリはアーカイブされていません。"
+
+msgid "A course uses this material. Remove it from the course first."
+msgstr "この教材は講座で使用されています。先に講座から外してください。"
+
+msgid "This material is deleted. Undo the delete to change it."
+msgstr "この教材は削除済みです。変更するには削除を元に戻してください。"
+
+msgid "This material is not deleted."
+msgstr "この教材は削除されていません。"
+
+msgid "This material has no changes to publish."
+msgstr "この教材には公開する変更がありません。"
+
+msgid "A library needs at least one admin."
+msgstr "ライブラリには管理者が最低1人必要です。"
+
+msgid "You can already edit this library."
+msgstr "すでにこのライブラリを編集できます。"
+
+msgid "This library has no admin to ask. Ask a platform manager to add you."
+msgstr "このライブラリには依頼できる管理者がいません。プラットフォームマネージャーに追加を依頼してください。"
+
+msgid ""
+"A file is already being imported into this library. Wait for it to finish."
+msgstr "ファイルのインポートがすでにこのライブラリで進行中です。完了するまでお待ちください。"
+
+msgid "Materials use tags in this group."
+msgstr "このグループのタグは教材で使用されています。"
+
+msgid "Prices are set in this currency. Contact Blend-ed to change it."
+msgstr "価格はこの通貨で設定されています。変更するには Blend-ed にお問い合わせください。"
+
+msgid "This material is not complete enough to publish."
+msgstr "この教材は公開するには内容が不十分です。"
+
+msgid "Add materials to the collection first."
+msgstr "先にコレクションに教材を追加してください。"
+
+msgid "Publish every material in the collection first."
+msgstr "先にコレクション内のすべての教材を公開してください。"
+
+msgid "A course with this organisation, number and run already exists."
+msgstr "この組織、番号、実施期の講座はすでに存在します。"
+
+msgid "A course can have at most four modes on sale. Archive one first."
+msgstr "販売できる講座モードは、1つの講座につき最大4つです。先にどれかをアーカイブしてください。"
+
+msgid "You can keep up to 500 highlights in a course. Delete one first."
+msgstr "1つの講座に保存できるハイライトは最大500件です。先にどれかを削除してください。"
+
+msgid "A published program gives this mode. Change the program first."
+msgstr "公開済みのプログラムがこの受講形式を提供しています。先にプログラムを変更してください。"
+
+msgid "Another mode of this course already uses this track."
+msgstr "このトラックはすでにこの講座の別の受講形式で使用されています。"
+
+msgid "A mode's track is fixed once a learner holds it."
+msgstr "学習者が取得した時点で、受講形式のトラックは固定されます。"
+
+msgid "Every course mode needs an Open edX track."
+msgstr "すべての講座モードに Open edX トラックが必要です。"
+
+msgid ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+msgstr ""
+"この価格はこの受講形式のトラックに合っていません。verified、professional、no-id-professional "
+"は1以上の価格が必要で、audit は無料、honor は講座で唯一の受講形式である場合を除き無料です。"
+
+msgid "Map this mode on every course and publish the program first."
+msgstr "先にすべての講座でこの受講形式を対応付け、プログラムを公開してください。"
+
+msgid "Another batch already uses this code."
+msgstr "このコードはすでに別の受講期で使用されています。"
+
+msgid "This batch's code can't change any more."
+msgstr "この受講期のコードはこれ以上変更できません。"
+
+msgid ""
+"This batch's dates can't change now that it has started or holds seats."
+msgstr "この受講期はすでに開始されているか受講枠があるため、日程を変更できません。"
+
+msgid "This batch needs a start and an end date."
+msgstr "この受講期には開始日と終了日が必要です。"
+
+msgid "Choose what this batch runs first."
+msgstr "先に、この受講期で実施する内容を選んでください。"
+
+msgid "Only a draft batch can be published."
+msgstr "公開できるのは下書きの受講期のみです。"
+
+msgid "Only a published batch can be ended."
+msgstr "終了できるのは公開済みの受講期のみです。"
+
+msgid "Only a draft that nothing refers to can be deleted."
+msgstr "どこからも参照されていない下書きのみ削除できます。"
+
+msgid "This batch's target can't change once it holds seats."
+msgstr "この受講期は受講枠があるため、実施する内容を変更できません。"
+
+msgid ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+msgstr "この受講期は販売中か、日程が提供されています。別の講座またはプログラムに移す前に、販売を停止し、それらの提供を取り下げてください。"
+
+msgid "This course or program isn't published."
+msgstr "この講座またはプログラムは公開されていません。"
+
+msgid "The limit can't be below the seats already taken."
+msgstr "定員を、すでに埋まっている受講枠の数より少なくすることはできません。"
+
+msgid ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+msgstr "この試験は監督付き試験として学習者に公開済みのため、種類は変更できません。"
+
+msgid "There is nothing to paste. Copy an item first."
+msgstr "貼り付けるものがありません。先に項目をコピーしてください。"
+
+msgid "Pacing can't be changed after the Course is published."
+msgstr "講座の公開後は、進行方式を変更できません。"
+
+msgid ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+msgstr "この講座には受付中の受講期があるため、一度だけ実施には設定できません。先に締め切ってください。"
+
+msgid "A section can only wait on graded work in an earlier section."
+msgstr "セクションのロック解除の条件にできるのは、前のセクションにある採点対象の課題のみです。"
+
+msgid "This step needs other steps done first."
+msgstr "この手順は、先に他の手順を完了する必要があります。"
+
+msgid "Finish the checklist's required steps before publishing."
+msgstr "公開する前に、チェックリストの必須の手順を完了してください。"
+
+msgid "This course is set to run once, so it can't have another batch."
+msgstr "この講座は一度だけ実施する設定のため、受講期を追加できません。"
+
+msgid "This team is full."
+msgstr "このチームは満員です。"
+
+msgid "You're already on a team in this group. Leave it first."
+msgstr "すでにこのグループ内のチームに所属しています。先にそのチームを退出してください。"
+
+msgid "You aren't on this team."
+msgstr "あなたはこのチームにいません。"
+
+msgid "Your dates are set by your batch or course, so they can't be shifted."
+msgstr "あなたの日程は受講期または講座で設定されているため、ずらせません。"
+
+msgid ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+msgstr "この講座は単独で販売中です。受講期で実施する前に、その販売を終了してください。"
+
+msgid ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+msgstr "この講座またはプログラムは受講期で実施されるため、単独ではなく受講期ごとに販売されます。"
+
+msgid ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+msgstr "このプログラムには受付中の受講期があるため、一度だけ実施には設定できません。先に締め切ってください。"
+
+msgid "This program is set to run once, so it can't have another batch."
+msgstr "このプログラムは一度だけ実施する設定のため、受講期を追加できません。"
+
+msgid "This runs in batches: each batch has its own enrollment window."
+msgstr "これは受講期で実施されます。受講登録期間は受講期ごとに設定されます。"
+
+msgid ""
+"This program has been published, so it can't switch back to running once."
+msgstr "このプログラムは公開済みのため、一度だけ実施の設定に戻すことはできません。"
+
+msgid ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+msgstr "下書きの受講期にはすでに学習者、セッション、招待があるため、一度だけ実施には設定できません。先にその受講期を削除してください。"
+
+msgid ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+msgstr "このプログラムは招待による受け付けを行っていません。先に「招待で登録」をオンにしてください。"
+
+msgid ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+msgstr "このプログラムは単独で販売中です。受講期で実施する前に、その販売を終了してください。"
+
+msgid "This course is already being imported. Wait for that import to finish."
+msgstr "この講座はすでにインポート中です。そのインポートが完了するまでお待ちください。"
+
+msgid "This response already has a grade."
+msgstr "この回答にはすでに成績が付いています。"
+
+msgid "This assessment hasn't opened yet."
+msgstr "このアセスメントはまだ開始されていません。"
+
+msgid "This quiz takes no more answers: its tries are used or it has closed."
+msgstr "このクイズには、これ以上回答できません。受験回数を使い切ったか、締め切られています。"
+
+msgid "This poll takes no more answers: you have answered it."
+msgstr "この投票には、これ以上回答できません。すでに回答済みです。"
+
+msgid ""
+"Open edX refused this answer; `openedx_message` says why, in its own words."
+msgstr ""
+"Open edX がこの回答を受け付けませんでした。理由は `openedx_message` に Open edX の言葉で示されています。"
+
+msgid "This is a timed or proctored exam: start it before answering."
+msgstr "これは時間制限付きまたは監督付きの試験です。回答する前に開始してください。"
+
+msgid "Agree to the honor code before answering this quiz."
+msgstr "このクイズに回答する前に、倫理規定に同意してください。"
+
+msgid "This review isn't open for you now."
+msgstr "現在、このレビューは行えません。"
+
+msgid ""
+"This answer can no longer change: it is handed in, or past its due date."
+msgstr "この回答はもう変更できません。提出済みか、期限を過ぎています。"
+
+msgid "This course has no discussions."
+msgstr "この講座にはディスカッションがありません。"
+
+msgid "Scheduled reports already go to 50 people. Remove someone first."
+msgstr "定期レポートの送信先はすでに50人です。先に誰かを削除してください。"
+
+msgid "This discussion is closed to new replies."
+msgstr "このディスカッションは新しい返信を受け付けていません。"
+
+msgid "Posting is closed in this course's discussions for now."
+msgstr "この講座のディスカッションは、現在投稿が締め切られています。"
+
+msgid "This certificate is already revoked."
+msgstr "この証明書はすでに取り消されています。"
+
+msgid "This person is already on the course team."
+msgstr "この人はすでに講座チームにいます。"
+
+msgid "The Course already offers this language."
+msgstr "この講座はすでにこの言語に対応しています。"
+
+msgid "This announcement is already being sent or has been sent."
+msgstr "このお知らせはすでに送信中、または送信済みです。"
+
+msgid ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+msgstr "学習者グループのメンターになれるのはスタッフのみです。まずこのユーザーにスタッフの役割を付与してください。"
+
+msgid "This Session isn't set up to be evaluated."
+msgstr "このセッションは評価を行う設定になっていません。"
+
+msgid "This weekly review is finished and can't be changed."
+msgstr "この週次レビューは完了しているため、変更できません。"
+
+msgid ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+msgstr "日程を担当できるのは、講師の役割を持つ人のみです。先に「チーム」ページでその役割を付与してください。"
+
+msgid "This learner hasn't finished the courses this course requires first."
+msgstr "この学習者は、この講座で先に必要とされる講座をまだ修了していません。"
+
+msgid "This account's skill passport can't be made public."
+msgstr "このアカウントのスキルパスポートは公開できません。"
+
+msgid ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+msgstr "組織の AI クレジットを使い切りました。管理者にクレジットの追加を依頼してください。"
+
+msgid "There aren't that many AI credits left to give."
+msgstr "付与できる AI クレジットの残りが足りません。"
+
+msgid ""
+"This learner's mode comes with their company seat. The company changes it."
+msgstr "この学習者の受講形式は会社の席に含まれています。変更できるのは会社のみです。"
+
+msgid "This seat can't be moved. A company's seat is moved by that company."
+msgstr "この席は移動できません。会社の席は、その会社が移動します。"
+
+msgid "This learner has finished, so their seat stays in this batch."
+msgstr "この学習者は修了したため、この受講期の受講枠は保持されます。"
+
+msgid "Another sponsor also pays for this seat, so it can't be moved."
+msgstr "別の支援元もこの受講枠の費用を負担しているため、移動できません。"
+
+msgid "A deadline can't be later than the learner's access end."
+msgstr "期限を、学習者のアクセス終了日より後にすることはできません。"
+
+msgid "This has no due date in the course, so there's nothing to move."
+msgstr "これには講座内の期限が設定されていないため、ずらすものがありません。"
+
+msgid ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+msgstr "講座の期限より後の日付を選んでください。Open edX では期限を後ろにずらすことしかできません。"
+
+msgid "This recording didn't fail, so there's nothing to try again."
+msgstr "この録画は失敗していないため、再試行するものはありません。"
+
+msgid "This changed since you loaded it. Reload and try again."
+msgstr "読み込み後にこれが変更されました。再読み込みしてからもう一度お試しください。"
+
+msgid "Send the required Idempotency-Key or If-Match header."
+msgstr "必須の Idempotency-Key ヘッダーまたは If-Match ヘッダーを送信してください。"
+
+msgid "Too many requests. Try again later."
+msgstr "リクエストが多すぎます。しばらくしてからもう一度お試しください。"
+
+msgid "This service is not available right now."
+msgstr "このサービスは現在ご利用いただけません。"
+
 #. Translators: shown after a time written in UTC because the person chose no
 #. time zone; {url} is the link
 #. to their Settings page.
@@ -681,8 +1653,19 @@ msgstr "この講座は支払い済み、または付与されたものである
 msgid "You do not have access to this course."
 msgstr "この講座へのアクセス権がありません。"
 
-msgid "someone's"
-msgstr "誰かの"
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> さんが、あなたの投稿 <strong>{post_title}</strong> "
+"への誰かの回答にコメントしました</p>"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> さんが、フォロー中の投稿 "
+"<strong>{post_title}</strong> で、誰かの回答にコメントしました</p>"
 
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
@@ -1424,9 +2407,11 @@ msgstr "{name}さんが、フォロー中の投稿「{title}」に返信しま�
 msgid "Stop emails about %(label)s"
 msgstr "%(label)sに関するメールを停止"
 
-#. Translators: {count} is how many notifications the email gathers.
+#. Translators: {count} is how many notifications the email gathers; the form
+#. follows the number.
 msgid "Your notifications: {count} new"
-msgstr "通知: 新着{count}件"
+msgid_plural "Your notifications: {count} new"
+msgstr[0] "通知: 新着{count}件"
 
 msgid "Platform name"
 msgstr "プラットフォーム名"
@@ -2585,6 +3570,124 @@ msgstr "理由:"
 
 msgid "Announcements from %(course)s"
 msgstr "%(course)s からのお知らせ"
+
+msgid ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+msgstr ""
+"名前に key、secret、token、password、credential、auth、cookie、session "
+"を含むパラメーターは、シークレットパラメーターに入力してください。"
+
+msgid "This value is not valid for this field."
+msgstr "この値はこの項目には使用できません。"
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "保存済みのシークレットを読み取れません。もう一度入力してください。"
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job}の用途はこのチャット接続の認証情報を使用していますが、保存済みのシークレットを読み取れません。もう一度入力するか、{job}用に独自のキーを設定してください。"
+
+msgid "This job uses Blend-ed's connection; connect your own to test it."
+msgstr "この用途は Blend-ed の接続を使用しています。テストするには、独自の接続を設定してください。"
+
+msgid "The API base has no host."
+msgstr "API ベース URL にホストがありません。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"an internal name."
+msgstr "API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。%(host)s は内部名です。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"not a public address."
+msgstr "API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。%(host)s は公開アドレスではありません。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"doesn't resolve to a public address."
+msgstr "API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。%(host)s が公開アドレスに解決されません。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"resolves to an address that is not public."
+msgstr ""
+"API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。%(host)s は公開されていないアドレスに解決されます。"
+
+msgid "The API base is not an address."
+msgstr "API ベース URL がアドレスになっていません。"
+
+msgid "The API base must be an http or https address."
+msgstr "API ベース URL は http または https のアドレスにしてください。"
+
+msgid "The secret parameters must be a JSON object."
+msgstr "シークレットパラメーターは JSON オブジェクトにしてください。"
+
+msgid "The parameters must be a JSON object."
+msgstr "パラメーターは JSON オブジェクトにしてください。"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+msgstr ""
+"これらのパラメーターは組織では使用できません: %(names)s。ここで設定できるのはプロバイダーの認証情報と追加ヘッダーのみです: "
+"%(allowed)s。%(misplaced)s は通常のパラメーターに入力してください。"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+msgstr ""
+"これらのパラメーターは組織では使用できません: %(names)s。ここで設定できるのはプロバイダーの認証情報と追加ヘッダーのみです: "
+"%(allowed)s。"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+msgstr ""
+"これらのパラメーターは組織では使用できません: %(names)s。ここで設定できるのは生成設定のみです: "
+"%(allowed)s。%(misplaced)s はシークレットパラメーターに入力してください。"
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+msgstr "これらのパラメーターは組織では使用できません: %(names)s。ここで設定できるのは生成設定のみです: %(allowed)s。"
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr "値でサーバーの環境や ID（os.environ/... や oidc/...）を参照することはできません。値そのものを入力してください。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"独自の接続には、このプロバイダー用の独自の認証情報が必要です。API キー、またはシークレットパラメーターの aws_access_key_id と "
+"aws_secret_access_key の両方を指定してください。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"独自の接続には、このプロバイダー用の独自の認証情報が必要です。シークレットパラメーターの vertex_credentials に、サービスアカウントの"
+" JSON オブジェクト（ファイルパスではありません）を指定してください。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"独自の接続には、このプロバイダー用の独自の認証情報が必要です。サーバーの API ベース URL を指定してください（API キーは任意）。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr "独自の接続には、このプロバイダー用の独自の認証情報が必要です。API キーを指定してください。"
 
 msgid "Grades"
 msgstr "成績"

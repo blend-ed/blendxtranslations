@@ -28,11 +28,11 @@ msgstr "組織で AI 機能がまだ設定されていません。管理者に�
 msgid "The AI produced invalid problem content: {error}"
 msgstr "AI が無効な問題コンテンツを生成しました: {error}"
 
-msgid "Failed to generate component: {error}"
-msgstr "コンポーネントの生成に失敗しました: {error}"
+msgid "Failed to generate component. Please try again."
+msgstr "コンポーネントを生成できませんでした。もう一度お試しください。"
 
-msgid "Failed to generate image: {error}"
-msgstr "画像の生成に失敗しました: {error}"
+msgid "Failed to generate image. Please try again."
+msgstr "画像を生成できませんでした。もう一度お試しください。"
 
 msgid "The AI could not generate an image. Try rephrasing your description."
 msgstr "AI が画像を生成できませんでした。説明を言い換えてお試しください。"
@@ -53,8 +53,8 @@ msgstr ""
 "このコンポーネントを作成するには、講座の course.edit に加えて、組織の library.edit と library.publish "
 "が必要です。"
 
-msgid "Failed to create component: {error}"
-msgstr "コンポーネントの作成に失敗しました: {error}"
+msgid "Failed to create component. Please try again."
+msgstr "コンポーネントを作成できませんでした。もう一度お試しください。"
 
 msgid "This course is not in your organisation."
 msgstr "この講座はあなたの組織のものではありません。"
@@ -70,11 +70,11 @@ msgid ""
 "contact your admin."
 msgstr "組織で AI アシスタント機能がまだ設定されていません。管理者にお問い合わせください。"
 
-msgid "Failed to read course content: {error}"
-msgstr "講座コンテンツを読み込めませんでした: {error}"
+msgid "Failed to read course content. Please try again."
+msgstr "講座コンテンツを読み取れませんでした。もう一度お試しください。"
 
-msgid "Failed to generate descriptions: {error}"
-msgstr "説明の生成に失敗しました: {error}"
+msgid "Failed to generate descriptions. Please try again."
+msgstr "説明を生成できませんでした。もう一度お試しください。"
 
 msgid "AI service not configured for this organization"
 msgstr "この組織では AI サービスが設定されていません"
@@ -82,32 +82,32 @@ msgstr "この組織では AI サービスが設定されていません"
 msgid "Invalid request data: {error}"
 msgstr "無効なリクエストデータ: {error}"
 
-msgid "Problem generation failed: {error}"
-msgstr "問題の生成に失敗しました: {error}"
+msgid "Problem generation failed. Please try again."
+msgstr "問題の生成に失敗しました。もう一度お試しください。"
 
-msgid "Problem enhancement failed: {error}"
-msgstr "問題の改善に失敗しました: {error}"
+msgid "Problem enhancement failed. Please try again."
+msgstr "問題の改善に失敗しました。もう一度お試しください。"
 
-msgid "Problem validation failed: {error}"
-msgstr "問題の検証に失敗しました: {error}"
+msgid "Problem validation failed. Please try again."
+msgstr "問題の検証に失敗しました。もう一度お試しください。"
 
-msgid "Text content generation failed: {error}"
-msgstr "テキストコンテンツの生成に失敗しました: {error}"
+msgid "Text content generation failed. Please try again."
+msgstr "テキストコンテンツの生成に失敗しました。もう一度お試しください。"
 
-msgid "Text content enhancement failed: {error}"
-msgstr "テキストコンテンツの改善に失敗しました: {error}"
+msgid "Text content enhancement failed. Please try again."
+msgstr "テキストコンテンツの改善に失敗しました。もう一度お試しください。"
 
-msgid "Content analysis failed: {error}"
-msgstr "コンテンツの分析に失敗しました: {error}"
+msgid "Content analysis failed. Please try again."
+msgstr "コンテンツの分析に失敗しました。もう一度お試しください。"
 
-msgid "Assessment generation failed: {error}"
-msgstr "アセスメントの生成に失敗しました: {error}"
+msgid "Assessment generation failed. Please try again."
+msgstr "アセスメントの生成に失敗しました。もう一度お試しください。"
 
-msgid "Accessibility optimization failed: {error}"
-msgstr "アクセシビリティの最適化に失敗しました: {error}"
+msgid "Accessibility optimization failed. Please try again."
+msgstr "アクセシビリティの最適化に失敗しました。もう一度お試しください。"
 
-msgid "Chat processing failed: {error}"
-msgstr "チャットの処理に失敗しました: {error}"
+msgid "Chat processing failed. Please try again."
+msgstr "チャットの処理に失敗しました。もう一度お試しください。"
 
 msgid "AI features are disabled for this user"
 msgstr "このユーザーの AI 機能は無効になっています"
@@ -121,8 +121,29 @@ msgstr "クエリをベクトルに変換中にエラーが発生しました"
 msgid "Error occurred while getting similarity search course content"
 msgstr "講座コンテンツの類似検索中にエラーが発生しました"
 
+msgid "Failed to generate the problem. Please try again."
+msgstr "問題を生成できませんでした。もう一度お試しください。"
+
+msgid "Failed to create the problem. Please try again."
+msgstr "問題を作成できませんでした。もう一度お試しください。"
+
+msgid "Failed to update the problem. Please try again."
+msgstr "問題を更新できませんでした。もう一度お試しください。"
+
 msgid "Failed to generate OLX"
 msgstr "OLX を生成できませんでした"
+
+msgid "The problem could not be created. Please try again."
+msgstr "問題を作成できませんでした。もう一度お試しください。"
+
+msgid "Failed to generate the problems. Please try again."
+msgstr "複数の問題を生成できませんでした。もう一度お試しください。"
+
+msgid "Could not list the collections. Please try again."
+msgstr "コレクションの一覧を取得できませんでした。もう一度お試しください。"
+
+msgid "Could not list the libraries. Please try again."
+msgstr "ライブラリの一覧を取得できませんでした。もう一度お試しください。"
 
 msgid ""
 "Please describe the skill set you want to generate (at least "
@@ -132,8 +153,8 @@ msgstr "生成したいスキルセットを説明してください（{min_prom
 msgid "Prompt is too long (max {max_prompt_length} characters)."
 msgstr "プロンプトが長すぎます（最大 {max_prompt_length} 文字）。"
 
-msgid "Failed to generate taxonomy: {error}"
-msgstr "タクソノミーの生成に失敗しました: {error}"
+msgid "Failed to generate taxonomy. Please try again."
+msgstr "タクソノミーを生成できませんでした。もう一度お試しください。"
 
 msgid ""
 "Your Organization has not setup AI Assistant Features Correctly. Please "
@@ -154,8 +175,8 @@ msgid ""
 "administrator."
 msgstr "講座を編集する権限がありません。管理者にお問い合わせください。"
 
-msgid "An error occurred while processing your request: {error}"
-msgstr "リクエストの処理中にエラーが発生しました: {error}"
+msgid "An error occurred while processing your request. Please try again."
+msgstr "リクエストの処理中にエラーが発生しました。もう一度お試しください。"
 
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
@@ -197,8 +218,8 @@ msgstr "コンポーネントブロックを作成できませんでした"
 msgid "Successfully created {component_type} component \"{component_name}\""
 msgstr "{component_type} コンポーネント「{component_name}」を作成しました"
 
-msgid "Failed to create knowledge atom: {error}"
-msgstr "ナレッジアトムの作成に失敗しました: {error}"
+msgid "Failed to create knowledge atom. Please try again."
+msgstr "ナレッジアトムを作成できませんでした。もう一度お試しください。"
 
 msgid "Please provide a valid message."
 msgstr "有効なメッセージを入力してください。"
@@ -292,14 +313,20 @@ msgstr "組織の AI 機能は無効になっています。"
 msgid "Context ID is required"
 msgstr "コンテキスト ID は必須です"
 
+msgid "Failed to generate suggestions. Please try again."
+msgstr "候補を生成できませんでした。もう一度お試しください。"
+
 msgid "User cannot access course outside their organization: {org_name}"
 msgstr "ユーザーは組織外の講座にアクセスできません: {org_name}"
 
-msgid "Failed to auto-tag course: {error}"
-msgstr "講座の自動タグ付けに失敗しました: {error}"
+msgid "Failed to auto-tag course. Please try again."
+msgstr "講座の自動タグ付けに失敗しました。もう一度お試しください。"
 
 msgid "Task not found."
 msgstr "タスクが見つかりません。"
+
+msgid "The auto-tagging failed. Please try again."
+msgstr "自動タグ付けに失敗しました。もう一度お試しください。"
 
 msgid "No content_tagged data provided"
 msgstr "content_tagged データが指定されていません"
@@ -313,23 +340,23 @@ msgstr "content_tagged の各項目には taxonomy_suggestions が必要です"
 msgid "No available taxonomies found for organization"
 msgstr "組織で利用可能なタクソノミーが見つかりません"
 
-msgid "Failed to get taxonomies: {error}"
-msgstr "タクソノミーを取得できませんでした: {error}"
+msgid "Failed to get taxonomies. Please try again."
+msgstr "タクソノミーを取得できませんでした。もう一度お試しください。"
 
-msgid "Failed to apply tags: {error}"
-msgstr "タグの適用に失敗しました: {error}"
+msgid "Failed to apply tags. Please try again."
+msgstr "タグを適用できませんでした。もう一度お試しください。"
 
-msgid "Failed to get course outline: {error}"
-msgstr "講座のアウトラインを取得できませんでした: {error}"
+msgid "Failed to get course outline. Please try again."
+msgstr "講座のアウトラインを取得できませんでした。もう一度お試しください。"
 
-msgid "Failed to build course content list: {error}"
-msgstr "講座コンテンツ一覧の作成に失敗しました: {error}"
+msgid "Failed to build course content list. Please try again."
+msgstr "講座コンテンツの一覧を作成できませんでした。もう一度お試しください。"
 
-msgid "Failed to get course hierarchy: {error}"
-msgstr "講座の階層を取得できませんでした: {error}"
+msgid "Failed to get course hierarchy. Please try again."
+msgstr "講座の階層を取得できませんでした。もう一度お試しください。"
 
-msgid "Failed to remove tags: {error}"
-msgstr "タグの削除に失敗しました: {error}"
+msgid "Failed to remove tags. Please try again."
+msgstr "タグを削除できませんでした。もう一度お試しください。"
 
 msgid "Error occurred while initializing image LLM"
 msgstr "画像 LLM の初期化中にエラーが発生しました"
@@ -342,6 +369,135 @@ msgstr "このユーザーの AI 機能は無効になっています。"
 
 msgid "Error occurred while generating program image"
 msgstr "プログラム画像の生成中にエラーが発生しました"
+
+msgid ""
+"%(model)s can't be used for the %(job)s job on an organisation's own "
+"connection (its calls can't be made without following redirects)."
+msgstr "%(model)s は、組織独自の接続では %(job)s用に使用できません（リダイレクトに従わずには呼び出しを実行できないため）。"
+
+msgid ""
+"%(provider)s needs %(param)s in the params (a region name) or an API base on"
+" an organisation's own connection."
+msgstr ""
+"%(provider)s では、組織独自の接続の場合、パラメーターに %(param)s（リージョン名）を指定するか、API ベース URL "
+"を指定する必要があります。"
+
+msgid "%(provider)s needs an API base on an organisation's own connection."
+msgstr "%(provider)s では、組織独自の接続の場合、API ベース URL が必要です。"
+
+msgid "The API base is not an address."
+msgstr "API ベース URL がアドレスになっていません。"
+
+msgid "The API base must be an http or https address."
+msgstr "API ベース URL は http または https のアドレスにしてください。"
+
+msgid "The API base has no host."
+msgstr "API ベース URL にホストがありません。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host is "
+"an internal name."
+msgstr "API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。そのホストは内部名です。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host is "
+"not a public address."
+msgstr "API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。そのホストは公開アドレスではありません。"
+
+msgid ""
+"The API base can't be used: its host doesn't resolve to a public address."
+msgstr "API ベース URL は使用できません。ホストが公開アドレスに解決されません。"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host "
+"resolves to an address that is not public."
+msgstr ""
+"API ベース URL に、当社のネットワーク内やこのマシンを指定することはできません。そのホストは公開されていないアドレスに解決されます。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"独自の接続には、このプロバイダー用の独自の認証情報が必要です。API キー、またはシークレットパラメーターの aws_access_key_id と "
+"aws_secret_access_key の両方を指定してください。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"独自の接続には、このプロバイダー用の独自の認証情報が必要です。シークレットパラメーターの vertex_credentials に、サービスアカウントの"
+" JSON オブジェクト（ファイルパスではありません）を指定してください。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as a Google service account's "
+"key file (type service_account)."
+msgstr ""
+"独自の接続には、このプロバイダー用の独自の認証情報が必要です。シークレットパラメーターの vertex_credentials に、Google "
+"サービスアカウントのキーファイル（type は service_account）の内容を指定してください。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"独自の接続には、このプロバイダー用の独自の認証情報が必要です。サーバーの API ベース URL を指定してください（API キーは任意）。"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr "独自の接続には、このプロバイダー用の独自の認証情報が必要です。API キーを指定してください。"
+
+msgid "%(setting)s is not valid JSON."
+msgstr "%(setting)s は有効な JSON ではありません。"
+
+msgid "%(setting)s must be a JSON object."
+msgstr "%(setting)s は JSON オブジェクトにしてください。"
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "保存済みのシークレットを読み取れません。もう一度入力してください。"
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job}の用途はこのチャット接続の認証情報を使用していますが、保存済みのシークレットを読み取れません。もう一度入力するか、{job}用に独自のキーを設定してください。"
+
+msgid ""
+"No model is set: set %(setting)s (organisation or platform) or "
+"%(deployment)s."
+msgstr "モデルが設定されていません。%(setting)s（組織またはプラットフォーム）か %(deployment)s を設定してください。"
+
+msgid ""
+"The model %(model)s in %(setting)s must look like <provider>/<model>, for "
+"example azure/gpt-4.1."
+msgstr ""
+"%(setting)s のモデル %(model)s は、<provider>/<model> の形式にしてください（例: "
+"azure/gpt-4.1）。"
+
+msgid ""
+"The server's AWS configuration doesn't allow an organisation's own Bedrock "
+"keys; contact Blend-ed."
+msgstr "サーバーの AWS 設定では、組織独自の Bedrock キーは使用できません。Blend-ed にお問い合わせください。"
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr "値でサーバーの環境や ID（os.environ/... や oidc/...）を参照することはできません。値そのものを入力してください。"
+
+msgid ""
+"%(name)s must be a region name (letters, digits and hyphens, at most 40)."
+msgstr "%(name)s にはリージョン名（英字、数字、ハイフン。40 文字以内）を指定してください。"
+
+msgid "Unknown job %(job)r; use one of %(jobs)s."
+msgstr "不明な用途 %(job)r です。%(jobs)s のいずれかを指定してください。"
+
+msgid "No model is set."
+msgstr "モデルが設定されていません。"
+
+msgid "The %(job)s connection can't be used. %(why)s"
+msgstr "%(job)sの接続は使用できません。%(why)s"
 
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."

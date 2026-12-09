@@ -708,6 +708,1040 @@ msgstr "تعذّرت معالجة دفعة %(name)s الخاصة بك"
 msgid "We couldn't process your subscription payment."
 msgstr "تعذّرت معالجة دفعة اشتراكك."
 
+msgid "The request is not valid."
+msgstr "الطلب غير صالح."
+
+msgid "The page cursor is not valid."
+msgstr "علامة الصفحة غير صالحة."
+
+msgid "The time window is not valid."
+msgstr "النافذة الزمنية غير صالحة."
+
+msgid "The time zone is not valid."
+msgstr "المنطقة الزمنية غير صالحة."
+
+msgid "Name a course or program, or a batch, but not both."
+msgstr "حدّد مساقًا أو برنامجًا، أو دفعة، لكن ليس كليهما."
+
+msgid "The current password is not right."
+msgstr "كلمة المرور الحالية غير صحيحة."
+
+msgid "The page cursor belongs to a different list. Start again."
+msgstr "علامة الصفحة تخص قائمة أخرى. ابدأ من جديد."
+
+msgid "Sign in to continue."
+msgstr "سجّل الدخول للمتابعة."
+
+msgid "Only learners who took this course or program can review it."
+msgstr "لا يمكن إلا للمتعلمين الذين التحقوا بهذا المساق أو البرنامج مراجعته."
+
+msgid "You do not have permission to do this."
+msgstr "ليست لديك صلاحية لتنفيذ هذا."
+
+msgid ""
+"Enrolments are managed in Blend-ed. Enrol or invite learners from Blend-ed."
+msgstr "التسجيلات تُدار في Blend-ed. سجّل المتعلمين أو ادعُهم من Blend-ed."
+
+msgid "Manage this course's team in Blend-ed."
+msgstr "أدِر فريق هذا المساق في Blend-ed."
+
+msgid "AI features are turned off for your account."
+msgstr "ميزات AI متوقفة لحسابك."
+
+msgid "This feature is turned off for your organisation."
+msgstr "هذه الميزة متوقفة لمؤسستك."
+
+msgid "This site does not run batches."
+msgstr "لا يعمل هذا الموقع بنظام الدفعات."
+
+msgid ""
+"Blend-ed manages this feature for your organisation. Ask Blend-ed to change "
+"it."
+msgstr "تدير Blend-ed هذه الميزة لمؤسستك. اطلب من Blend-ed تغييرها."
+
+msgid "This account is blocked."
+msgstr "هذا الحساب محظور."
+
+msgid "This booking is managed by your organisation's manager."
+msgstr "يدير هذا الحجز مدير مؤسستك."
+
+msgid "Only the one who enrolled you can take you off this course."
+msgstr "لا يمكن إلا لمن سجّلك إزالتك من هذا المساق."
+
+msgid "Staff manage the teams in this group, so only they can change them."
+msgstr "يدير الطاقم الفرق في هذه المجموعة، لذا هم وحدهم من يمكنهم تغييرها."
+
+msgid "Your trainer set this date for your batch. Contact them to change it."
+msgstr "حدّد مدربك هذا التاريخ لدفعتك. تواصل معه لتغييره."
+
+msgid "This access is read only."
+msgstr "هذا الوصول للقراءة فقط."
+
+msgid "Verify your email address, then try again."
+msgstr "أكّد عنوان بريدك الإلكتروني، ثم حاول مرة أخرى."
+
+msgid ""
+"This invitation is for a different account. Sign in with the invited email "
+"address."
+msgstr ""
+"هذه الدعوة لحساب مختلف. سجّل الدخول بعنوان البريد الإلكتروني الذي تلقّى "
+"الدعوة."
+
+msgid "This item is locked until an earlier one is complete."
+msgstr "هذا العنصر مقفل حتى يكتمل عنصر سابق."
+
+msgid "Tenant full block."
+msgstr "المؤسسة العميلة محظورة بالكامل."
+
+msgid "Tenant payment suspended."
+msgstr "المؤسسة العميلة معلّقة بانتظار الدفع."
+
+msgid "Tenant contract expired."
+msgstr "انتهى عقد المؤسسة العميلة."
+
+msgid "Your trial has ended. Contact Blend-ed to keep using the platform."
+msgstr "انتهت فترتك التجريبية. تواصل مع Blend-ed لمواصلة استخدام المنصة."
+
+msgid "Not found."
+msgstr "غير موجود."
+
+msgid "This export has expired. Export it again."
+msgstr "انتهت صلاحية هذا التصدير. صدّره مرة أخرى."
+
+msgid "This unsubscribe link has expired."
+msgstr "انتهت صلاحية رابط إلغاء الاشتراك هذا."
+
+msgid "Your email address is already confirmed."
+msgstr "تم تأكيد عنوان بريدك الإلكتروني بالفعل."
+
+msgid "This feature is in use, so it can't be turned off."
+msgstr "هذه الميزة قيد الاستخدام، لذا لا يمكن إيقافها."
+
+msgid "Tenant pending activation."
+msgstr "المؤسسة العميلة بانتظار التفعيل."
+
+msgid ""
+"This tenant is already active; changing its limit or contract is a renewal."
+msgstr "هذه المؤسسة العميلة نشطة بالفعل؛ وتغيير حدّها أو عقدها يُعدّ تجديدًا."
+
+msgid "This tenant can't take new learners until it is active."
+msgstr "لا يمكن لهذه المؤسسة العميلة قبول متعلمين جدد حتى تصبح نشطة."
+
+msgid "Tenant learner limit reached."
+msgstr "بلغت المؤسسة العميلة الحدّ الأقصى للمتعلمين."
+
+msgid "Your trial has reached a limit. Contact Blend-ed to upgrade."
+msgstr "بلغت فترتك التجريبية حدًّا. تواصل مع Blend-ed للترقية."
+
+msgid "This trial was converted or torn down, so it can't be changed."
+msgstr "حُوّلت هذه الفترة التجريبية أو أُزيلت، لذا لا يمكن تغييرها."
+
+msgid "This account belongs to several organisations. Choose one to continue."
+msgstr "ينتمي هذا الحساب إلى عدة مؤسسات. اختر واحدة للمتابعة."
+
+msgid "You don't belong to this organisation."
+msgstr "أنت لا تنتمي إلى هذه المؤسسة."
+
+msgid ""
+"The new learner limit is below the active learners. Choose who keeps access."
+msgstr ""
+"الحدّ الجديد للمتعلمين أقل من عدد المتعلمين النشطين. اختر من يحتفظ بالوصول."
+
+msgid "This account already manages another tenant."
+msgstr "يدير هذا الحساب مؤسسة عميلة أخرى بالفعل."
+
+msgid "The organisation must keep at least one platform manager."
+msgstr "يجب أن تُبقي المؤسسة مدير منصة واحدًا على الأقل."
+
+msgid "The company must keep at least one manager."
+msgstr "يجب أن تُبقي الشركة مديرًا واحدًا على الأقل."
+
+msgid "You cannot widen your own access."
+msgstr "لا يمكنك توسيع صلاحية وصولك بنفسك."
+
+msgid "This role is still assigned. Revoke its assignments first."
+msgstr "هذا الدور لا يزال مُسندًا. ألغِ عمليات إسناده أولًا."
+
+msgid "Another role already has this name."
+msgstr "يحمل دور آخر هذا الاسم بالفعل."
+
+msgid "Another organisation already uses this short name."
+msgstr "تستخدم مؤسسة أخرى هذا الاسم المختصر بالفعل."
+
+msgid "Another team of this owner already has this name."
+msgstr "يحمل فريق آخر لهذا المالك الاسم نفسه بالفعل."
+
+msgid "This team is archived and can't be changed."
+msgstr "هذا الفريق مؤرشف ولا يمكن تغييره."
+
+msgid "This client's trial data was deleted; it can't be changed."
+msgstr "حُذفت بيانات الفترة التجريبية لهذا العميل؛ لا يمكن تغييره."
+
+msgid "Archive or move this team's sub-teams first."
+msgstr "أرشِف الفرق الفرعية لهذا الفريق أو انقلها أولًا."
+
+msgid ""
+"This competency is archived and can't take new links, staff or learners."
+msgstr "هذه الكفاءة مؤرشفة ولا يمكنها قبول روابط أو طاقم أو متعلمين جدد."
+
+msgid "This Course can't back this competency or be linked to it."
+msgstr "لا يمكن لهذا المساق أن يدعم هذه الكفاءة أو يُربط بها."
+
+msgid "This competency's library Course is already set and can't change."
+msgstr "تم تعيين مساق مكتبة هذه الكفاءة بالفعل ولا يمكن تغييره."
+
+msgid "Set this competency's library Course first."
+msgstr "عيّن مساق مكتبة هذه الكفاءة أولًا."
+
+msgid "This change would remove your own role management."
+msgstr "سيؤدي هذا التغيير إلى سحب صلاحيتك في إدارة الأدوار."
+
+msgid "This account cannot be given this role."
+msgstr "لا يمكن منح هذا الحساب هذا الدور."
+
+msgid "There are no seats left on this date."
+msgstr "لا مقاعد متبقية في هذا الموعد."
+
+msgid "The quote has expired. Ask for a new one."
+msgstr "انتهت صلاحية عرض السعر. اطلب عرضًا جديدًا."
+
+msgid "This coupon can't be used here."
+msgstr "لا يمكن استخدام هذه القسيمة هنا."
+
+msgid "This isn't on sale right now."
+msgstr "هذا غير مطروح للبيع حاليًا."
+
+msgid "This isn't sold the way this is delivered."
+msgstr "هذا لا يُباع بالطريقة التي يُقدَّم بها."
+
+msgid "Set up tax before you sell."
+msgstr "أعدّ الضريبة قبل أن تبدأ البيع."
+
+msgid "This order can't be paid now."
+msgstr "لا يمكن دفع هذا الطلب الآن."
+
+msgid "This invoice is void."
+msgstr "هذه الفاتورة ملغاة."
+
+msgid "This invoice has payments, so it can't be voided. Refund them instead."
+msgstr ""
+"لهذه الفاتورة مدفوعات، لذا لا يمكن إلغاؤها. استردّ مبالغها بدلًا من ذلك."
+
+msgid "This invoice has no billing email to send it to."
+msgstr "ليس لهذه الفاتورة بريد فوترة لإرسالها إليه."
+
+msgid "This item is already resolved."
+msgstr "تمت معالجة هذا العنصر بالفعل."
+
+msgid ""
+"You already have this course. Choose one of the upgrades your mode offers."
+msgstr "لديك هذا المساق بالفعل. اختر إحدى الترقيات التي يتيحها نمطك."
+
+msgid "Already enrolled in this course or program."
+msgstr "مسجّل بالفعل في هذا المساق أو البرنامج."
+
+msgid "It's too late to upgrade in this Batch."
+msgstr "فات الأوان للترقية في هذه الدفعة."
+
+msgid "Publish these sales terms before putting the offer on sale."
+msgstr "انشر شروط البيع هذه قبل طرح العرض للبيع."
+
+msgid "This sales terms version is already published with other text."
+msgstr "نسخة شروط البيع هذه منشورة بالفعل بنص آخر."
+
+msgid "Another coupon already uses this code."
+msgstr "تستخدم قسيمة أخرى هذا الرمز بالفعل."
+
+msgid "This coupon has been used. You can only switch it off or on."
+msgstr "استُخدمت هذه القسيمة. يمكنك فقط إيقافها أو تفعيلها."
+
+msgid "This invitation link has expired. Ask for a new one."
+msgstr "انتهت صلاحية رابط هذه الدعوة. اطلب رابطًا جديدًا."
+
+msgid "This invitation was withdrawn."
+msgstr "سُحبت هذه الدعوة."
+
+msgid "This invitation has already been accepted."
+msgstr "تم قبول هذه الدعوة بالفعل."
+
+msgid "This platform has no setup guide."
+msgstr "ليس لهذه المنصة دليل إعداد."
+
+msgid "This platform is already live."
+msgstr "هذه المنصة قيد التشغيل بالفعل."
+
+msgid ""
+"This organisation doesn't take payment by invoice. Pay by card instead."
+msgstr "لا تقبل هذه المؤسسة الدفع بفاتورة. ادفع بالبطاقة بدلًا من ذلك."
+
+msgid "This account is blocked. Unblock it first."
+msgstr "هذا الحساب محظور. ألغِ حظره أولًا."
+
+msgid "An account already uses this email address."
+msgstr "يوجد حساب يستخدم عنوان البريد الإلكتروني هذا بالفعل."
+
+msgid "This account is turned off. Turn it on first."
+msgstr "هذا الحساب متوقف. فعّله أولًا."
+
+msgid ""
+"This person already has a password. They can use Forgot password to reset "
+"it."
+msgstr ""
+"لدى هذا الشخص كلمة مرور بالفعل. يمكنه استخدام «نسيت كلمة المرور» لإعادة "
+"تعيينها."
+
+msgid ""
+"Only an account this organisation made, that is still as it was made (no "
+"password chosen, not turned off by an operator) and that belongs to no other"
+" organisation, can get a set-password link here."
+msgstr ""
+"لا يمكن الحصول على رابط تعيين كلمة المرور هنا إلا لحساب أنشأته هذه المؤسسة "
+"ولا يزال كما أُنشئ (دون اختيار كلمة مرور ودون إيقافه من المشغّل) ولا ينتمي "
+"إلى مؤسسة أخرى."
+
+msgid ""
+"This organisation has Email sign-in off, so a password wouldn't let them in."
+msgstr ""
+"تسجيل الدخول بالبريد الإلكتروني متوقف في هذه المؤسسة، لذا لن تتيح كلمة "
+"المرور لهذا الشخص تسجيل الدخول."
+
+msgid "Someone already has this username. Pick another."
+msgstr "يستخدم شخص آخر اسم المستخدم هذا بالفعل. اختر اسمًا آخر."
+
+msgid ""
+"The payment provider refused this payment. Try again later or contact "
+"support."
+msgstr ""
+"رفض مزوّد الدفع عملية الدفع هذه. حاول مرة أخرى لاحقًا أو تواصل مع الدعم."
+
+msgid ""
+"The payment provider didn't accept these keys. Check them and try again."
+msgstr "لم يقبل مزوّد الدفع هذه المفاتيح. تحقق منها وحاول مرة أخرى."
+
+msgid "There is no saved card to pay with. Add a card first."
+msgstr "لا توجد بطاقة محفوظة للدفع بها. أضف بطاقة أولًا."
+
+msgid "You already subscribe to this."
+msgstr "أنت مشترك في هذا بالفعل."
+
+msgid "This subscription can't be cancelled now."
+msgstr "لا يمكن إلغاء هذا الاشتراك الآن."
+
+msgid "This is more than can still be refunded on this purchase."
+msgstr "هذا المبلغ أكبر مما يمكن استرداده من عملية الشراء هذه."
+
+msgid "This purchase can't be cancelled or refunded this way."
+msgstr "لا يمكن إلغاء عملية الشراء هذه أو استرداد مبلغها بهذه الطريقة."
+
+msgid ""
+"This purchase can't be refunded through the payment provider. Refund it by "
+"hand."
+msgstr ""
+"لا يمكن استرداد مبلغ عملية الشراء هذه عبر مزوّد الدفع. استردّه يدويًا."
+
+msgid ""
+"These seats are assigned to learners. Release them first; releasing a seat "
+"never refunds it."
+msgstr ""
+"هذه المقاعد مُسندة إلى متعلمين. حرّرها أولًا؛ تحرير المقعد لا يعني استرداد "
+"مبلغه أبدًا."
+
+msgid "Close the batch to new enrolments before cancelling its purchases."
+msgstr "أغلق الدفعة أمام التسجيلات الجديدة قبل إلغاء مشترياتها."
+
+msgid ""
+"This purchase can't be moved this way. The learner keeps their current seat."
+msgstr ""
+"لا يمكن نقل عملية الشراء هذه بهذه الطريقة. يحتفظ المتعلم بمقعده الحالي."
+
+msgid ""
+"A purchase moves only to a batch of the same course or program. Cancel it as"
+" credit and make a new purchase instead."
+msgstr ""
+"لا تُنقل عملية الشراء إلا إلى دفعة من المساق أو البرنامج نفسه. ألغِها مع "
+"تحويلها إلى رصيد وأجرِ عملية شراء جديدة بدلًا من ذلك."
+
+msgid "A higher mode is bought as an upgrade, not moved to."
+msgstr "يُشترى النمط الأعلى بالترقية، ولا يُنتقل إليه."
+
+msgid "This credit can't be used on this order."
+msgstr "لا يمكن استخدام هذا الرصيد في هذا الطلب."
+
+msgid "This mode doesn't belong to this batch's course or program."
+msgstr "هذا النمط لا ينتمي إلى مساق هذه الدفعة أو برنامجها."
+
+msgid "This batch isn't published yet."
+msgstr "لم تُنشر هذه الدفعة بعد."
+
+msgid "Enrolment for this batch has closed."
+msgstr "أُغلق التسجيل في هذه الدفعة."
+
+msgid "This course isn't sold to companies."
+msgstr "هذا المساق لا يُباع للشركات."
+
+msgid "There are no seats left in this batch."
+msgstr "لا مقاعد متبقية في هذه الدفعة."
+
+msgid "Enrolment hasn't opened yet."
+msgstr "لم يُفتح التسجيل بعد."
+
+msgid "Enrolment in this course has closed."
+msgstr "أُغلق التسجيل في هذا المساق."
+
+msgid "This course has no places left."
+msgstr "لا مقاعد متبقية في هذا المساق."
+
+msgid "This course is by invitation only."
+msgstr "هذا المساق بالدعوة فقط."
+
+msgid "A course in this program can't take new learners now."
+msgstr "لا يمكن لمساق في هذا البرنامج استقبال متعلمين جدد الآن."
+
+msgid "This mode isn't published."
+msgstr "هذا النمط غير منشور."
+
+msgid "This tenant has no funded seats for this batch and mode."
+msgstr "ليس لهذه المؤسسة العميلة مقاعد ممولة لهذه الدفعة وهذا النمط."
+
+msgid "All of this tenant's seats for this batch are in use."
+msgstr "جميع مقاعد هذه المؤسسة العميلة في هذه الدفعة مستخدمة."
+
+msgid ""
+"This learner already has a seat in this batch. Confirm to add another "
+"sponsor."
+msgstr ""
+"لدى هذا المتعلم مقعد في هذه الدفعة بالفعل. أكّد لإضافة جهة راعية أخرى."
+
+msgid "This learner is not an active member of the tenant."
+msgstr "هذا المتعلم ليس عضوًا نشطًا في المؤسسة العميلة."
+
+msgid ""
+"This learner already has this kind of enrolment in this course or program: "
+"from this sponsor, or free of charge."
+msgstr ""
+"لدى هذا المتعلم هذا النوع من التسجيل في هذا المساق أو البرنامج بالفعل: من "
+"هذه الجهة الراعية، أو مجانًا."
+
+msgid "This import was already confirmed."
+msgstr "تم تأكيد هذا الاستيراد بالفعل."
+
+msgid "Booking for this date is closed."
+msgstr "الحجز لهذا الموعد مغلق."
+
+msgid "This date is not offered to this learner."
+msgstr "هذا الموعد غير مطروح لهذا المتعلم."
+
+msgid "This learner already has a booking for this session."
+msgstr "لدى هذا المتعلم حجز لهذه الجلسة بالفعل."
+
+msgid "A missed booking already used this seat. Ask staff to rebook."
+msgstr "استُخدم هذا المقعد في حجز فائت بالفعل. اطلب من الطاقم إعادة الحجز."
+
+msgid "This date is no longer running."
+msgstr "لم يعد هذا الموعد قائمًا."
+
+msgid "This batch ends before the date does, so its learners couldn't attend."
+msgstr "تنتهي هذه الدفعة قبل الموعد، لذا لا يمكن لمتعلميها الحضور."
+
+msgid ""
+"Learners pick their own date for this session, so it takes no date for the "
+"batch."
+msgstr ""
+"يختار المتعلمون موعدهم بأنفسهم لهذه الجلسة، لذا لا يُحدَّد لها موعد للدفعة."
+
+msgid "Attendance is already recorded for this booking."
+msgstr "الحضور مسجّل بالفعل لهذا الحجز."
+
+msgid "This date isn't offered in that delivery channel."
+msgstr "هذا الموعد غير مطروح في قناة التقديم تلك."
+
+msgid "A required session can't seat another learner."
+msgstr "ليس في الجلسة المطلوبة مقعد لمتعلم آخر."
+
+msgid "A required session has no date this batch can book yet."
+msgstr "ليس للجلسة المطلوبة موعد يمكن لهذه الدفعة حجزه بعد."
+
+msgid "There is no active access to book with."
+msgstr "لا يوجد وصول نشط يمكن الحجز به."
+
+msgid "Staff must confirm who now manages this booking."
+msgstr "يجب على الطاقم تأكيد من يدير هذا الحجز الآن."
+
+msgid "This course's cohorts or discussion groups are already in use."
+msgstr "مجموعات هذا المساق أو مجموعات النقاش فيه قيد الاستخدام بالفعل."
+
+msgid ""
+"This course has no batch, so its discussions can't be separated per batch. "
+"Create a batch first."
+msgstr ""
+"ليس لهذا المساق دفعة، لذا لا يمكن فصل نقاشاته لكل دفعة. أنشئ دفعة أولًا."
+
+msgid "You have already reviewed this."
+msgstr "سبق أن راجعت هذا."
+
+msgid "This review was hidden by staff and can't be deleted."
+msgstr "أخفى الطاقم هذه المراجعة ولا يمكن حذفها."
+
+msgid "This course doesn't take reviews."
+msgstr "لا يقبل هذا المساق المراجعات."
+
+msgid "Someone has answered this ticket. Close it instead."
+msgstr "ردّ أحدهم على هذه التذكرة. أغلقها بدلًا من ذلك."
+
+msgid "This broadcast is already being sent, sent or cancelled."
+msgstr "يجري إرسال هذا الإشعار الجماعي بالفعل أو أُرسل أو أُلغي."
+
+msgid ""
+"This broadcast is already being sent, sent or cancelled, so it can't be "
+"edited."
+msgstr ""
+"يجري إرسال هذا الإشعار الجماعي بالفعل أو أُرسل أو أُلغي، لذا لا يمكن تعديله."
+
+msgid "Another saved template already uses this key."
+msgstr "يستخدم قالب محفوظ آخر هذا المفتاح بالفعل."
+
+msgid ""
+"A course uses this certificate template or certificates were issued with it."
+" Archive it instead."
+msgstr ""
+"يستخدم أحد المساقات قالب الشهادة هذا أو صدرت شهادات به. أرشِفه بدلًا من ذلك."
+
+msgid "Another certificate template already uses this slug."
+msgstr "يستخدم قالب شهادة آخر هذا المعرّف المختصر بالفعل."
+
+msgid ""
+"Certificates were issued with this certificate template, so its design can't"
+" change. Duplicate it instead."
+msgstr ""
+"صدرت شهادات بهذا القالب، لذا لا يمكن تغيير تصميمه. أنشئ نسخة منه بدلًا من "
+"ذلك."
+
+msgid "This session is archived and can't be changed."
+msgstr "هذه الجلسة مؤرشفة ولا يمكن تغييرها."
+
+msgid "This session already has dates, so its kind and parts can't change."
+msgstr "لهذه الجلسة مواعيد بالفعل، لذا لا يمكن تغيير نوعها وأجزائها."
+
+msgid "Cancel this session's upcoming dates before archiving it."
+msgstr "ألغِ المواعيد القادمة لهذه الجلسة قبل أرشفتها."
+
+msgid "This session doesn't ask learners for feedback."
+msgstr "لا تطلب هذه الجلسة ملاحظات من المتعلمين."
+
+msgid ""
+"This session has dates, learners, bookings or other records, or is used in a"
+" course or program, so it can't be deleted."
+msgstr ""
+"لهذه الجلسة مواعيد أو متعلمون أو حجوزات أو سجلات أخرى، أو تُستخدم في مساق أو"
+" برنامج، لذا لا يمكن حذفها."
+
+msgid ""
+"This course has learners, sales, programs, sessions or banners that use it, "
+"so it can't be deleted. Archive it instead."
+msgstr ""
+"لهذا المساق متعلمون أو مبيعات أو برامج أو جلسات أو لافتات تستخدمه، لذا لا "
+"يمكن حذفه. أرشِفه بدلًا من ذلك."
+
+msgid ""
+"This program has learners, sales, batches, certificates or banners that use "
+"it, so it can't be deleted. Archive it instead."
+msgstr ""
+"لهذا البرنامج متعلمون أو مبيعات أو دفعات أو شهادات أو لافتات تستخدمه، لذا لا"
+" يمكن حذفه. أرشِفه بدلًا من ذلك."
+
+msgid "Publish this session before giving anyone access to it."
+msgstr "انشر هذه الجلسة قبل منح أي شخص وصولًا إليها."
+
+msgid "Only a repeating session has repeats."
+msgstr "لا تكون التكرارات إلا للجلسة المتكررة."
+
+msgid ""
+"This session or part already has a date. Change or cancel that one instead."
+msgstr ""
+"لهذه الجلسة أو هذا الجزء موعد بالفعل. غيّر ذلك الموعد أو ألغِه بدلًا من ذلك."
+
+msgid "More learners are booked or waiting than this capacity allows."
+msgstr "عدد المتعلمين المحجوزين أو المنتظرين أكبر مما تسمح به هذه السعة."
+
+msgid "A meeting already ran for this date, so it can't move."
+msgstr "عُقد اجتماع لهذا الموعد بالفعل، لذا لا يمكن نقله."
+
+msgid "No meeting tool connection has room on every one of these dates."
+msgstr "لا يوجد اتصال بأداة اجتماعات يتسع لهذه المواعيد كلها."
+
+msgid "The chosen meeting tool connection has no room on these dates."
+msgstr "لا يتسع اتصال أداة الاجتماعات المختار لهذه المواعيد."
+
+msgid "Another connection already uses this name."
+msgstr "يستخدم اتصال آخر هذا الاسم بالفعل."
+
+msgid "This meeting tool has no hosts to add."
+msgstr "ليس لأداة الاجتماعات هذه مضيفون لإضافتهم."
+
+msgid "This account user is already a host of this connection."
+msgstr "مستخدم الحساب هذا مضيف لهذا الاتصال بالفعل."
+
+msgid "You can't mark your own attendance."
+msgstr "لا يمكنك تسجيل حضورك بنفسك."
+
+msgid "This date hasn't started yet."
+msgstr "لم يبدأ هذا الموعد بعد."
+
+msgid "Attendance for this learner is already decided. Correct it instead."
+msgstr "حضور هذا المتعلم محسوم بالفعل. صحّحه بدلًا من ذلك."
+
+msgid "The roster closes once the last date has ended."
+msgstr "تُغلق قائمة المتعلمين بعد انتهاء آخر موعد."
+
+msgid "The meeting's attendance report hasn't arrived yet. Try again shortly."
+msgstr "لم يصل تقرير حضور الاجتماع بعد. حاول مرة أخرى بعد قليل."
+
+msgid "It's too late to correct this attendance."
+msgstr "فات الأوان لتصحيح هذا الحضور."
+
+msgid ""
+"A result built on this attendance has already been used, so it can't change."
+msgstr "استُخدمت بالفعل نتيجة مبنية على هذا الحضور، لذا لا يمكن تغييره."
+
+msgid "Check-in for this date isn't open."
+msgstr "تسجيل الحضور لهذا الموعد غير مفتوح."
+
+msgid "This booking can't be signed off."
+msgstr "لا يمكن المصادقة على هذا الحجز."
+
+msgid "This attendance isn't waiting for review."
+msgstr "هذا الحضور ليس بانتظار المراجعة."
+
+msgid "This Idempotency-Key was used for a different request."
+msgstr "استُخدم Idempotency-Key هذا لطلب مختلف."
+
+msgid "The same request is still being processed. Try again shortly."
+msgstr "لا يزال الطلب نفسه قيد المعالجة. حاول مرة أخرى بعد قليل."
+
+msgid "This program is archived and can't be changed."
+msgstr "هذا البرنامج مؤرشف ولا يمكن تغييره."
+
+msgid "The draft can't be published yet. Check it for problems."
+msgstr "لا يمكن نشر المسودة بعد. تحقق منها بحثًا عن المشكلات."
+
+msgid "Another item's gate depends on this item. Change that gate first."
+msgstr "يعتمد شرط إتاحة عنصر آخر على هذا العنصر. غيّر ذلك الشرط أولًا."
+
+msgid "Groups nest at most three levels deep. Move this one up a level."
+msgstr ""
+"تتداخل المجموعات حتى ثلاثة مستويات فقط. انقل هذه المجموعة مستوًى واحدًا إلى "
+"الأعلى."
+
+msgid "This session can't unlock after that item."
+msgstr "لا يمكن أن تُتاح هذه الجلسة بعد ذلك العنصر."
+
+msgid ""
+"This can't go here. Where there are sections, subsections or units, "
+"everything at that level goes inside one of them."
+msgstr ""
+"لا يمكن وضعه هنا. حيث توجد أقسام أو أقسام فرعية أو وحدات، يوضع كل شيء في ذلك"
+" المستوى داخل أحدها."
+
+msgid ""
+"This can't go here. This course's outline structure puts something else at "
+"this level."
+msgstr "لا يمكن وضعه هنا. تضع بنية مخطط هذا المساق شيئًا آخر في هذا المستوى."
+
+msgid "The entrance exam's section and its subsection stay where they are."
+msgstr "يظل قسم امتحان القبول وقسمه الفرعي في مكانهما."
+
+msgid ""
+"This sits in a section, subsection or unit linked to a library, whose "
+"content comes from the library. Change it in the library, or unlink it "
+"first."
+msgstr ""
+"يقع هذا في قسم أو قسم فرعي أو وحدة مرتبطة بمكتبة، ويأتي محتواها من المكتبة. "
+"غيّره في المكتبة، أو افصل الارتباط أولًا."
+
+msgid "This platform's courses can't use that outline structure."
+msgstr "لا يمكن لمساقات هذه المنصة استخدام بنية المخطط تلك."
+
+msgid ""
+"The outline doesn't fit that structure yet. Move or delete the items in the "
+"way first."
+msgstr ""
+"لا يتلاءم المخطط مع تلك البنية بعد. انقل العناصر المعترضة أو احذفها أولًا."
+
+msgid "Library items can't be placed in a course yet."
+msgstr "لا يمكن وضع عناصر المكتبة في مساق بعد."
+
+msgid ""
+"Learners are booked on this session through this course. Cancel their "
+"bookings first."
+msgstr "المتعلمون محجوزون في هذه الجلسة عبر هذا المساق. ألغِ حجوزاتهم أولًا."
+
+msgid ""
+"This course already grades a Session type with a weight. Set its weight to 0"
+" first."
+msgstr ""
+"يحتسب هذا المساق بالفعل نوع جلسة في الدرجات بثقل. اضبط ثقله على 0 أولًا."
+
+msgid "This course isn't self-paced, so it has no relative due dates."
+msgstr "هذا المساق ليس ذاتي الإيقاع، لذا لا توجد له تواريخ استحقاق نسبية."
+
+msgid "Set up this organisation's video provider and its keys first."
+msgstr "أعدّ مزوّد الفيديو الخاص بهذه المؤسسة ومفاتيحه أولًا."
+
+msgid "Automatic captions aren't set up for this organisation."
+msgstr "الترجمة النصية التلقائية غير مُعدّة لهذه المؤسسة."
+
+msgid "This video couldn't be encoded, so it can't be captioned."
+msgstr "تعذّر ترميز هذا الفيديو، لذا لا يمكن إضافة ترجمة نصية إليه."
+
+msgid "This collection was already sold as a course."
+msgstr "بيعت هذه المجموعة كمساق بالفعل."
+
+msgid "Another library already uses this code."
+msgstr "تستخدم مكتبة أخرى هذا الرمز بالفعل."
+
+msgid "This library is archived. Unarchive it to change it."
+msgstr "هذه المكتبة مؤرشفة. ألغِ أرشفتها لتغييرها."
+
+msgid "This library is not archived."
+msgstr "هذه المكتبة غير مؤرشفة."
+
+msgid "A course uses this material. Remove it from the course first."
+msgstr "يستخدم أحد المساقات هذه المادة. أزلها من المساق أولًا."
+
+msgid "This material is deleted. Undo the delete to change it."
+msgstr "هذه المادة محذوفة. تراجع عن الحذف لتغييرها."
+
+msgid "This material is not deleted."
+msgstr "هذه المادة غير محذوفة."
+
+msgid "This material has no changes to publish."
+msgstr "لا توجد تغييرات في هذه المادة لنشرها."
+
+msgid "A library needs at least one admin."
+msgstr "تحتاج المكتبة إلى مسؤول واحد على الأقل."
+
+msgid "You can already edit this library."
+msgstr "يمكنك تعديل هذه المكتبة بالفعل."
+
+msgid "This library has no admin to ask. Ask a platform manager to add you."
+msgstr "ليس لهذه المكتبة مسؤول يمكن مراسلته. اطلب من مدير المنصة إضافتك."
+
+msgid ""
+"A file is already being imported into this library. Wait for it to finish."
+msgstr "يجري استيراد ملف إلى هذه المكتبة بالفعل. انتظر حتى ينتهي."
+
+msgid "Materials use tags in this group."
+msgstr "تستخدم المواد وسومًا في هذه المجموعة."
+
+msgid "Prices are set in this currency. Contact Blend-ed to change it."
+msgstr "الأسعار مُحدّدة بهذه العملة. تواصل مع Blend-ed لتغييرها."
+
+msgid "This material is not complete enough to publish."
+msgstr "هذه المادة غير مكتملة بما يكفي للنشر."
+
+msgid "Add materials to the collection first."
+msgstr "أضف مواد إلى المجموعة أولًا."
+
+msgid "Publish every material in the collection first."
+msgstr "انشر كل مادة في المجموعة أولًا."
+
+msgid "A course with this organisation, number and run already exists."
+msgstr "يوجد بالفعل مساق بهذه المؤسسة وهذا الرقم وهذا التشغيل."
+
+msgid "A course can have at most four modes on sale. Archive one first."
+msgstr ""
+"يمكن أن يضم المساق أربعة أنماط مطروحة للبيع على الأكثر. أرشِف أحدها أولًا."
+
+msgid "You can keep up to 500 highlights in a course. Delete one first."
+msgstr "يمكنك الاحتفاظ بما يصل إلى 500 تمييز في المساق. احذف واحدًا أولًا."
+
+msgid "A published program gives this mode. Change the program first."
+msgstr "يمنح برنامج منشور هذا النمط. غيّر البرنامج أولًا."
+
+msgid "Another mode of this course already uses this track."
+msgstr "يستخدم نمط آخر من هذا المساق هذا المسار بالفعل."
+
+msgid "A mode's track is fixed once a learner holds it."
+msgstr "لا يمكن تغيير مسار النمط بعد أن يسجَّل فيه متعلم."
+
+msgid "Every course mode needs an Open edX track."
+msgstr "يحتاج كل نمط مساق إلى مسار Open edX."
+
+msgid ""
+"This price doesn't fit the mode's track: verified, professional and no-id-"
+"professional need a price of at least 1, audit is free, and honor is free "
+"unless it is the course's only mode."
+msgstr ""
+"هذا السعر لا يناسب مسار النمط: يحتاج verified وprofessional وno-id-"
+"professional إلى سعر لا يقل عن 1، وaudit مجاني، وhonor مجاني ما لم يكن النمط"
+" الوحيد للمساق."
+
+msgid "Map this mode on every course and publish the program first."
+msgstr "اربط هذا النمط بكل مساق وانشر البرنامج أولًا."
+
+msgid "Another batch already uses this code."
+msgstr "تستخدم دفعة أخرى هذا الرمز بالفعل."
+
+msgid "This batch's code can't change any more."
+msgstr "لم يعد من الممكن تغيير رمز هذه الدفعة."
+
+msgid ""
+"This batch's dates can't change now that it has started or holds seats."
+msgstr "لا يمكن تغيير تواريخ هذه الدفعة بعد أن بدأت أو صار لديها مقاعد."
+
+msgid "This batch needs a start and an end date."
+msgstr "تحتاج هذه الدفعة إلى تاريخ بدء وتاريخ انتهاء."
+
+msgid "Choose what this batch runs first."
+msgstr "اختر أولًا ما تقدّمه هذه الدفعة."
+
+msgid "Only a draft batch can be published."
+msgstr "لا يمكن نشر إلا الدفعة المسودة."
+
+msgid "Only a published batch can be ended."
+msgstr "لا يمكن إنهاء إلا الدفعة المنشورة."
+
+msgid "Only a draft that nothing refers to can be deleted."
+msgstr "لا يمكن حذف إلا المسودة التي لا يشير إليها شيء."
+
+msgid "This batch's target can't change once it holds seats."
+msgstr ""
+"لا يمكن تغيير المساق أو البرنامج الذي تقدّمه هذه الدفعة بعد أن صار لديها "
+"مقاعد."
+
+msgid ""
+"This batch is sold or has session dates offered to it. Stop selling it and "
+"withdraw those offers before moving it to another course or program."
+msgstr ""
+"هذه الدفعة مطروحة للبيع أو معروضة عليها مواعيد جلسات. أوقف بيعها واسحب تلك "
+"العروض قبل نقلها إلى مساق أو برنامج آخر."
+
+msgid "This course or program isn't published."
+msgstr "هذا المساق أو البرنامج غير منشور."
+
+msgid "The limit can't be below the seats already taken."
+msgstr "لا يمكن أن يكون الحدّ أقل من عدد المقاعد المشغولة بالفعل."
+
+msgid ""
+"This exam was released to learners as a proctored exam, so its type is "
+"locked."
+msgstr "أُتيح هذا الامتحان للمتعلمين كامتحان مراقَب، لذا نوعه مقفل."
+
+msgid "There is nothing to paste. Copy an item first."
+msgstr "لا يوجد ما يُلصق. انسخ عنصرًا أولًا."
+
+msgid "Pacing can't be changed after the Course is published."
+msgstr "لا يمكن تغيير الإيقاع بعد نشر المساق."
+
+msgid ""
+"This Course has open Batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"لهذا المساق دفعات مفتوحة، لذا لا يمكن ضبطه على التقديم مرة واحدة فقط. أغلقها"
+" أولًا."
+
+msgid "A section can only wait on graded work in an earlier section."
+msgstr "لا يمكن أن تعتمد إتاحة قسم إلا على عمل مقيَّم في قسم سابق."
+
+msgid "This step needs other steps done first."
+msgstr "تحتاج هذه الخطوة إلى إكمال خطوات أخرى أولًا."
+
+msgid "Finish the checklist's required steps before publishing."
+msgstr "أكمل الخطوات المطلوبة في قائمة التحقق قبل النشر."
+
+msgid "This course is set to run once, so it can't have another batch."
+msgstr ""
+"هذا المساق مضبوط على التقديم مرة واحدة، لذا لا يمكن أن تكون له دفعة أخرى."
+
+msgid "This team is full."
+msgstr "هذا الفريق ممتلئ."
+
+msgid "You're already on a team in this group. Leave it first."
+msgstr "أنت في فريق ضمن هذه المجموعة بالفعل. غادره أولًا."
+
+msgid "You aren't on this team."
+msgstr "لست في هذا الفريق."
+
+msgid "Your dates are set by your batch or course, so they can't be shifted."
+msgstr "مواعيدك تحددها دفعتك أو مساقك، لذا لا يمكن تأجيلها."
+
+msgid ""
+"This course is on sale on its own. End that sale before running it in "
+"batches."
+msgstr "هذا المساق مطروح للبيع بمفرده. أنهِ هذا البيع قبل تقديمه على دفعات."
+
+msgid ""
+"This course or program runs in batches, so it is sold per batch, not on its "
+"own."
+msgstr ""
+"يُقدَّم هذا المساق أو البرنامج على دفعات، لذا يُباع لكل دفعة، وليس بمفرده."
+
+msgid ""
+"This program has open batches, so it can't be set to run only once. Close "
+"them first."
+msgstr ""
+"لهذا البرنامج دفعات مفتوحة، لذا لا يمكن ضبطه على التقديم مرة واحدة فقط. "
+"أغلقها أولًا."
+
+msgid "This program is set to run once, so it can't have another batch."
+msgstr ""
+"هذا البرنامج مضبوط على التقديم مرة واحدة، لذا لا يمكن أن تكون له دفعة أخرى."
+
+msgid "This runs in batches: each batch has its own enrollment window."
+msgstr "يُقدَّم هذا على دفعات: لكل دفعة فترة تسجيل خاصة بها."
+
+msgid ""
+"This program has been published, so it can't switch back to running once."
+msgstr "نُشر هذا البرنامج، لذا لا يمكن أن يعود إلى التقديم مرة واحدة."
+
+msgid ""
+"A draft batch already has learners, sessions or invitations, so this can't "
+"be set to run once. Delete that batch first."
+msgstr ""
+"تضم الدفعة المسودة متعلمين أو جلسات أو دعوات بالفعل، لذا لا يمكن ضبطها على "
+"التقديم مرة واحدة. احذف تلك الدفعة أولًا."
+
+msgid ""
+"This program doesn't take learners by invitation. Turn on Enroll by "
+"invitation first."
+msgstr "لا يقبل هذا البرنامج المتعلمين بالدعوة. فعّل «سجّل بالدعوة» أولًا."
+
+msgid ""
+"This program is on sale on its own. End that sale before running it in "
+"batches."
+msgstr "هذا البرنامج مطروح للبيع بمفرده. أنهِ هذا البيع قبل تقديمه على دفعات."
+
+msgid "This course is already being imported. Wait for that import to finish."
+msgstr "يجري استيراد هذا المساق بالفعل. انتظر حتى ينتهي الاستيراد."
+
+msgid "This response already has a grade."
+msgstr "لهذه الإجابة درجة بالفعل."
+
+msgid "This assessment hasn't opened yet."
+msgstr "لم يُفتح هذا التقييم بعد."
+
+msgid "This quiz takes no more answers: its tries are used or it has closed."
+msgstr ""
+"لا يقبل هذا الاختبار القصير مزيدًا من الإجابات: فقد استُنفدت محاولاته أو "
+"أُغلق."
+
+msgid "This poll takes no more answers: you have answered it."
+msgstr "لا يقبل هذا الاستطلاع مزيدًا من الإجابات: فقد أجبت عنه."
+
+msgid ""
+"Open edX refused this answer; `openedx_message` says why, in its own words."
+msgstr "رفض Open edX هذه الإجابة؛ ويوضح `openedx_message` السبب بكلماته."
+
+msgid "This is a timed or proctored exam: start it before answering."
+msgstr "هذا امتحان محدد الوقت أو مراقَب: ابدأه قبل الإجابة."
+
+msgid "Agree to the honor code before answering this quiz."
+msgstr "وافق على ميثاق الشرف قبل الإجابة عن هذا الاختبار القصير."
+
+msgid "This review isn't open for you now."
+msgstr "هذه المراجعة غير متاحة لك الآن."
+
+msgid ""
+"This answer can no longer change: it is handed in, or past its due date."
+msgstr "لم تعد هذه الإجابة قابلة للتغيير: فقد سُلّمت أو فات موعد استحقاقها."
+
+msgid "This course has no discussions."
+msgstr "لا نقاشات في هذا المساق."
+
+msgid "Scheduled reports already go to 50 people. Remove someone first."
+msgstr "التقارير المجدولة تصل بالفعل إلى 50 شخصًا. أزل أحدهم أولًا."
+
+msgid "This discussion is closed to new replies."
+msgstr "هذا النقاش مغلق أمام الردود الجديدة."
+
+msgid "Posting is closed in this course's discussions for now."
+msgstr "النشر مغلق حاليًا في نقاشات هذا المساق."
+
+msgid "This certificate is already revoked."
+msgstr "هذه الشهادة ملغاة بالفعل."
+
+msgid "This person is already on the course team."
+msgstr "هذا الشخص ضمن فريق المساق بالفعل."
+
+msgid "The Course already offers this language."
+msgstr "يتوفر المساق بهذه اللغة بالفعل."
+
+msgid "This announcement is already being sent or has been sent."
+msgstr "يجري إرسال هذا الإعلان بالفعل أو أُرسل."
+
+msgid ""
+"Only staff can mentor a learner group. Give this person a staff role first."
+msgstr ""
+"لا يمكن إلا للطاقم إرشاد مجموعة متعلمين. امنح هذا الشخص دورًا في الطاقم "
+"أولًا."
+
+msgid "This Session isn't set up to be evaluated."
+msgstr "هذه الجلسة غير مُعدّة للتقييم."
+
+msgid "This weekly review is finished and can't be changed."
+msgstr "اكتملت هذه المراجعة الأسبوعية ولا يمكن تغييرها."
+
+msgid ""
+"Only people with the Instructor role can lead a date. Give them the role on "
+"the Team page first."
+msgstr ""
+"لا يمكن إلا لمن لديهم دور المدرّب قيادة موعد. امنحهم الدور في صفحة الفريق "
+"أولًا."
+
+msgid "This learner hasn't finished the courses this course requires first."
+msgstr "لم ينهِ هذا المتعلم المساقات التي يتطلبها هذا المساق أولًا."
+
+msgid "This account's skill passport can't be made public."
+msgstr "لا يمكن جعل جواز المهارات لهذا الحساب عامًا."
+
+msgid ""
+"Your organisation's AI credits have been used up. Ask your admin for more."
+msgstr "استُنفد رصيد AI لدى مؤسستك. اطلب المزيد من المسؤول."
+
+msgid "There aren't that many AI credits left to give."
+msgstr "لا يتبقى هذا العدد من رصيد AI لمنحه."
+
+msgid ""
+"This learner's mode comes with their company seat. The company changes it."
+msgstr "يأتي نمط هذا المتعلم مع مقعد شركته. تغيّره الشركة."
+
+msgid "This seat can't be moved. A company's seat is moved by that company."
+msgstr "لا يمكن نقل هذا المقعد. تنقل الشركة مقعدها بنفسها."
+
+msgid "This learner has finished, so their seat stays in this batch."
+msgstr "أنهى هذا المتعلم الدفعة، لذا يبقى مقعده فيها."
+
+msgid "Another sponsor also pays for this seat, so it can't be moved."
+msgstr "تدفع جهة راعية أخرى أيضًا ثمن هذا المقعد، لذا لا يمكن نقله."
+
+msgid "A deadline can't be later than the learner's access end."
+msgstr "لا يمكن أن يكون الموعد النهائي بعد انتهاء وصول المتعلم."
+
+msgid "This has no due date in the course, so there's nothing to move."
+msgstr "ليس لهذا العنصر تاريخ استحقاق في المساق، فلا شيء يمكن نقله."
+
+msgid ""
+"Pick a date later than the course's due date. Open edX only moves due dates "
+"later."
+msgstr ""
+"اختر تاريخًا بعد تاريخ استحقاق المساق. لا ينقل Open edX تواريخ الاستحقاق إلا"
+" إلى وقت لاحق."
+
+msgid "This recording didn't fail, so there's nothing to try again."
+msgstr "لم يفشل هذا التسجيل، فلا حاجة إلى إعادة المحاولة."
+
+msgid "This changed since you loaded it. Reload and try again."
+msgstr "تغيّر هذا منذ أن حمّلته. أعد التحميل وحاول مرة أخرى."
+
+msgid "Send the required Idempotency-Key or If-Match header."
+msgstr "أرسل الترويسة المطلوبة Idempotency-Key أو If-Match."
+
+msgid "Too many requests. Try again later."
+msgstr "طلبات كثيرة جدًا. حاول مرة أخرى لاحقًا."
+
+msgid "This service is not available right now."
+msgstr "هذه الخدمة غير متاحة الآن."
+
 #. Translators: shown after a time written in UTC because the person chose no
 #. time zone; {url} is the link
 #. to their Settings page.
@@ -751,8 +1785,19 @@ msgstr "تم دفع رسوم هذا المساق أو منحه لك، لذا ل�
 msgid "You do not have access to this course."
 msgstr "ليس لديك وصول إلى هذا المساق."
 
-msgid "someone's"
-msgstr "شخص ما"
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response to your "
+"post <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> علّق على ردّ شخص ما على منشورك "
+"<strong>{post_title}</strong></p>"
+
+msgid ""
+"<p><strong>{replier_name}</strong> commented on someone's response in a post"
+" you’re following <strong>{post_title}</strong></p>"
+msgstr ""
+"<p><strong>{replier_name}</strong> علّق على ردّ شخص ما في منشور تتابعه "
+"<strong>{post_title}</strong></p>"
 
 #. Translators: {timestamp} is when the report arrived ("2026-11-19 09:30:00
 #. UTC").
@@ -1515,9 +2560,16 @@ msgstr "ردّ {name} على «{title}»، وهو منشور تتابعه."
 msgid "Stop emails about %(label)s"
 msgstr "إيقاف الرسائل عن %(label)s"
 
-#. Translators: {count} is how many notifications the email gathers.
+#. Translators: {count} is how many notifications the email gathers; the form
+#. follows the number.
 msgid "Your notifications: {count} new"
-msgstr "إشعاراتك: {count} جديد"
+msgid_plural "Your notifications: {count} new"
+msgstr[0] "إشعاراتك: {count} جديد"
+msgstr[1] "إشعاراتك: {count} جديد"
+msgstr[2] "إشعاراتك: {count} جديد"
+msgstr[3] "إشعاراتك: {count} جديد"
+msgstr[4] "إشعاراتك: {count} جديد"
+msgstr[5] "إشعاراتك: {count} جديد"
 
 msgid "Platform name"
 msgstr "اسم المنصة"
@@ -2732,6 +3784,140 @@ msgstr "السبب المذكور:"
 
 msgid "Announcements from %(course)s"
 msgstr "إعلانات من %(course)s"
+
+msgid ""
+"A parameter whose name contains key, secret, token, password, credential, "
+"auth, cookie or session belongs in the secret parameters."
+msgstr ""
+"المعامل الذي يحتوي اسمه على key أو secret أو token أو password أو credential"
+" أو auth أو cookie أو session مكانه المعاملات السرية."
+
+msgid "This value is not valid for this field."
+msgstr "هذه القيمة غير صالحة لهذا الحقل."
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "تعذّرت قراءة السرّ المحفوظ؛ أدخله مرة أخرى."
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"تستخدم مهمة {job} بيانات اعتماد اتصال الدردشة هذا، وتعذّرت قراءة السرّ "
+"المحفوظ: أدخله مرة أخرى، أو امنح مهمة {job} مفتاحًا خاصًا بها."
+
+msgid "This job uses Blend-ed's connection; connect your own to test it."
+msgstr "تستخدم هذه المهمة اتصال Blend-ed؛ اربط اتصالك الخاص لاختباره."
+
+msgid "The API base has no host."
+msgstr "ليس لعنوان API الأساسي مضيف."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"an internal name."
+msgstr ""
+"لا يمكن أن يشير عنوان API الأساسي إلى داخل شبكتنا أو إلى هذا الجهاز: "
+"%(host)s اسم داخلي."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s is "
+"not a public address."
+msgstr ""
+"لا يمكن أن يشير عنوان API الأساسي إلى داخل شبكتنا أو إلى هذا الجهاز: "
+"%(host)s ليس عنوانًا عامًا."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"doesn't resolve to a public address."
+msgstr ""
+"لا يمكن أن يشير عنوان API الأساسي إلى داخل شبكتنا أو إلى هذا الجهاز: لا "
+"يُحَلّ %(host)s إلى عنوان عام."
+
+msgid ""
+"The API base can't point inside our network or at this machine: %(host)s "
+"resolves to an address that is not public."
+msgstr ""
+"لا يمكن أن يشير عنوان API الأساسي إلى داخل شبكتنا أو إلى هذا الجهاز: يُحَلّ "
+"%(host)s إلى عنوان ليس عامًا."
+
+msgid "The API base is not an address."
+msgstr "عنوان API الأساسي ليس عنوانًا."
+
+msgid "The API base must be an http or https address."
+msgstr "يجب أن يكون عنوان API الأساسي عنوان http أو https."
+
+msgid "The secret parameters must be a JSON object."
+msgstr "يجب أن تكون المعاملات السرية كائن JSON."
+
+msgid "The parameters must be a JSON object."
+msgstr "يجب أن تكون المعاملات كائن JSON."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s. "
+"%(misplaced)s goes in the plain parameters."
+msgstr ""
+"هذه المعاملات غير مسموح بها لمؤسسة: %(names)s. لا يمكن هنا تعيين إلا بيانات "
+"اعتماد المزوّد والترويسات الإضافية: %(allowed)s. مكان %(misplaced)s هو "
+"المعاملات العادية."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"provider credentials and extra headers can be set here: %(allowed)s."
+msgstr ""
+"هذه المعاملات غير مسموح بها لمؤسسة: %(names)s. لا يمكن هنا تعيين إلا بيانات "
+"اعتماد المزوّد والترويسات الإضافية: %(allowed)s."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s. %(misplaced)s goes in the "
+"secret parameters."
+msgstr ""
+"هذه المعاملات غير مسموح بها لمؤسسة: %(names)s. لا يمكن هنا تعيين إلا إعدادات"
+" التوليد: %(allowed)s. مكان %(misplaced)s هو المعاملات السرية."
+
+msgid ""
+"These parameters are not allowed for an organisation: %(names)s. Only "
+"generation settings can be set here: %(allowed)s."
+msgstr ""
+"هذه المعاملات غير مسموح بها لمؤسسة: %(names)s. لا يمكن هنا تعيين إلا إعدادات"
+" التوليد: %(allowed)s."
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"لا يجوز أن تشير القيمة إلى بيئة الخادم أو هويته (os.environ/... أو "
+"oidc/...)؛ أدخل القيمة نفسها."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"يحتاج الاتصال الخاص بك إلى بيانات اعتماد خاصة به لدى هذا المزوّد: مفتاح API،"
+" أو aws_access_key_id وaws_secret_access_key معًا في المعاملات السرية."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"يحتاج الاتصال الخاص بك إلى بيانات اعتماد خاصة به لدى هذا المزوّد: "
+"vertex_credentials في المعاملات السرية، بصيغة كائن JSON لحساب الخدمة (وليس "
+"مسار ملف)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"يحتاج الاتصال الخاص بك إلى بيانات اعتماد خاصة به لدى هذا المزوّد: عنوان API "
+"الأساسي لخادمك (ومفتاح API اختياري)."
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"يحتاج الاتصال الخاص بك إلى بيانات اعتماد خاصة به لدى هذا المزوّد: مفتاح API."
 
 msgid "Grades"
 msgstr "الدرجات"

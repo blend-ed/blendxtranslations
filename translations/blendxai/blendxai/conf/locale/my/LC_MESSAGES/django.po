@@ -32,11 +32,11 @@ msgstr ""
 msgid "The AI produced invalid problem content: {error}"
 msgstr "AI က မမှန်ကန်သော ပြဿနာအကြောင်းအရာကို ထုတ်ပေးခဲ့သည်- {error}"
 
-msgid "Failed to generate component: {error}"
-msgstr "အစိတ်အပိုင်းကို ဖန်တီး၍မရပါ- {error}"
+msgid "Failed to generate component. Please try again."
+msgstr "အစိတ်အပိုင်း ထုတ်လုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Failed to generate image: {error}"
-msgstr "ပုံကို ဖန်တီး၍မရပါ- {error}"
+msgid "Failed to generate image. Please try again."
+msgstr "ပုံ ထုတ်လုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid "The AI could not generate an image. Try rephrasing your description."
 msgstr "AI က ပုံကို ဖန်တီး၍မရပါ။ သင့်ဖော်ပြချက်ကို ပြန်လည်ရေးသားကြည့်ပါ။"
@@ -57,8 +57,8 @@ msgstr ""
 "ဤအစိတ်အပိုင်းကို ရေးသားရန် သင်တန်းပေါ်ရှိ course.edit အပြင် "
 "သင့်အဖွဲ့အစည်းပေါ်တွင် library.edit နှင့် library.publish လိုအပ်ပါသည်။"
 
-msgid "Failed to create component: {error}"
-msgstr "အစိတ်အပိုင်းကို ဖန်တီး၍မရပါ- {error}"
+msgid "Failed to create component. Please try again."
+msgstr "အစိတ်အပိုင်း ဖန်တီး၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid "This course is not in your organisation."
 msgstr "ဤသင်တန်းသည် သင့်အဖွဲ့အစည်းတွင် မရှိပါ။"
@@ -76,11 +76,11 @@ msgstr ""
 "သင့်အဖွဲ့အစည်းသည် AI လက်ထောက် လုပ်ဆောင်ချက်များကို စီစဉ်သတ်မှတ်ရသေးခြင်း "
 "မရှိပါ။ သင့်စီမံခန့်ခွဲသူကို ဆက်သွယ်ပါ။"
 
-msgid "Failed to read course content: {error}"
-msgstr "သင်တန်းအကြောင်းအရာကို ဖတ်၍မရပါ- {error}"
+msgid "Failed to read course content. Please try again."
+msgstr "သင်တန်း အကြောင်းအရာကို ဖတ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Failed to generate descriptions: {error}"
-msgstr "ဖော်ပြချက်များကို ဖန်တီး၍မရပါ- {error}"
+msgid "Failed to generate descriptions. Please try again."
+msgstr "ဖော်ပြချက်များ ထုတ်လုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid "AI service not configured for this organization"
 msgstr "ဤအဖွဲ့အစည်းအတွက် AI ဝန်ဆောင်မှုကို စီစဉ်သတ်မှတ်ထားခြင်း မရှိပါ"
@@ -88,34 +88,37 @@ msgstr "ဤအဖွဲ့အစည်းအတွက် AI ဝန်ဆော�
 msgid "Invalid request data: {error}"
 msgstr "မမှန်ကန်သော တောင်းဆိုမှု ဒေတာ- {error}"
 
-msgid "Problem generation failed: {error}"
-msgstr "ပြဿနာ ဖန်တီးခြင်း မအောင်မြင်ပါ- {error}"
+msgid "Problem generation failed. Please try again."
+msgstr "ပြဿနာ ထုတ်လုပ်ခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Problem enhancement failed: {error}"
-msgstr "ပြဿနာ မြှင့်တင်ခြင်း မအောင်မြင်ပါ- {error}"
-
-msgid "Problem validation failed: {error}"
-msgstr "ပြဿနာ စစ်ဆေးခြင်း မအောင်မြင်ပါ- {error}"
-
-msgid "Text content generation failed: {error}"
-msgstr "စာသားအကြောင်းအရာ ဖန်တီးခြင်း မအောင်မြင်ပါ- {error}"
-
-msgid "Text content enhancement failed: {error}"
-msgstr "စာသားအကြောင်းအရာ မြှင့်တင်ခြင်း မအောင်မြင်ပါ- {error}"
-
-msgid "Content analysis failed: {error}"
-msgstr "အကြောင်းအရာ ခွဲခြမ်းစိတ်ဖြာခြင်း မအောင်မြင်ပါ- {error}"
-
-msgid "Assessment generation failed: {error}"
-msgstr "အကဲဖြတ်ချက် ဖန်တီးခြင်း မအောင်မြင်ပါ- {error}"
-
-msgid "Accessibility optimization failed: {error}"
+msgid "Problem enhancement failed. Please try again."
 msgstr ""
-"အများသုံးစွဲနိုင်မှု ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ခြင်း မအောင်မြင်ပါ- "
-"{error}"
+"ပြဿနာ ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Chat processing failed: {error}"
-msgstr "ချက်တ် လုပ်ဆောင်ခြင်း မအောင်မြင်ပါ- {error}"
+msgid "Problem validation failed. Please try again."
+msgstr "ပြဿနာ စစ်ဆေးအတည်ပြုခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Text content generation failed. Please try again."
+msgstr "စာသား အကြောင်းအရာ ထုတ်လုပ်ခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Text content enhancement failed. Please try again."
+msgstr ""
+"စာသား အကြောင်းအရာ ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ခြင်း မအောင်မြင်ပါ။ "
+"ထပ်မံကြိုးစားပါ။"
+
+msgid "Content analysis failed. Please try again."
+msgstr "အကြောင်းအရာ ခွဲခြမ်းစိတ်ဖြာခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Assessment generation failed. Please try again."
+msgstr "အကဲဖြတ်ချက် ဖန်တီးခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Accessibility optimization failed. Please try again."
+msgstr ""
+"အသုံးပြုနိုင်စွမ်း ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ခြင်း မအောင်မြင်ပါ။ "
+"ထပ်မံကြိုးစားပါ။"
+
+msgid "Chat processing failed. Please try again."
+msgstr "ချတ် လုပ်ဆောင်ခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid "AI features are disabled for this user"
 msgstr "ဤအသုံးပြုသူအတွက် AI လုပ်ဆောင်ချက်များကို ပိတ်ထားပါသည်"
@@ -130,8 +133,29 @@ msgid "Error occurred while getting similarity search course content"
 msgstr ""
 "ဆင်တူမှု ရှာဖွေခြင်းဖြင့် သင်တန်းအကြောင်းအရာကို ရယူစဉ် အမှားဖြစ်ပွားခဲ့သည်"
 
+msgid "Failed to generate the problem. Please try again."
+msgstr "ပြဿနာကို ထုတ်လုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Failed to create the problem. Please try again."
+msgstr "ပြဿနာကို ဖန်တီး၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Failed to update the problem. Please try again."
+msgstr "ပြဿနာကို မွမ်းမံ၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
+
 msgid "Failed to generate OLX"
 msgstr "OLX ကို ဖန်တီး၍မရပါ"
+
+msgid "The problem could not be created. Please try again."
+msgstr "ပြဿနာကို ဖန်တီး၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Failed to generate the problems. Please try again."
+msgstr "ပြဿနာများကို ထုတ်လုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Could not list the collections. Please try again."
+msgstr "စုစည်းမှုများကို ရယူ၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
+
+msgid "Could not list the libraries. Please try again."
+msgstr "စာကြည့်တိုက်များကို ရယူ၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid ""
 "Please describe the skill set you want to generate (at least "
@@ -143,8 +167,8 @@ msgstr ""
 msgid "Prompt is too long (max {max_prompt_length} characters)."
 msgstr "Prompt ရှည်လွန်းပါသည် (အများဆုံး စာလုံး {max_prompt_length} လုံး)။"
 
-msgid "Failed to generate taxonomy: {error}"
-msgstr "အမျိုးအစားခွဲစနစ်ကို ဖန်တီး၍မရပါ- {error}"
+msgid "Failed to generate taxonomy. Please try again."
+msgstr "အမျိုးအစားခွဲစနစ် ထုတ်လုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid ""
 "Your Organization has not setup AI Assistant Features Correctly. Please "
@@ -169,8 +193,9 @@ msgstr ""
 "သင်တန်းများကို တည်းဖြတ်ရန် ခွင့်ပြုချက် မရှိပါ။ သင့်စီမံခန့်ခွဲသူကို "
 "ဆက်သွယ်ပါ။"
 
-msgid "An error occurred while processing your request: {error}"
-msgstr "သင့်တောင်းဆိုချက်ကို လုပ်ဆောင်စဉ် အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်- {error}"
+msgid "An error occurred while processing your request. Please try again."
+msgstr ""
+"သင့်တောင်းဆိုချက်ကို လုပ်ဆောင်စဉ် အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်။ ထပ်ကြိုးစားပါ။"
 
 msgid ""
 "AI features have been disabled for your organisation. Please contact your "
@@ -220,8 +245,8 @@ msgstr ""
 "{component_type} အစိတ်အပိုင်း \"{component_name}\" ကို အောင်မြင်စွာ "
 "ဖန်တီးပြီးပါပြီ"
 
-msgid "Failed to create knowledge atom: {error}"
-msgstr "အသိပညာ အက်တမ်ကို ဖန်တီး၍မရပါ- {error}"
+msgid "Failed to create knowledge atom. Please try again."
+msgstr "အသိပညာ အက်တမ် ဖန်တီး၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid "Please provide a valid message."
 msgstr "မှန်ကန်သော မက်ဆေ့ချ်တစ်ခု ထည့်ပါ။"
@@ -323,15 +348,21 @@ msgstr "သင့်အဖွဲ့အစည်းအတွက် AI လုပ�
 msgid "Context ID is required"
 msgstr "Context ID လိုအပ်ပါသည်"
 
+msgid "Failed to generate suggestions. Please try again."
+msgstr "အကြံပြုချက်များ ထုတ်လုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
+
 msgid "User cannot access course outside their organization: {org_name}"
 msgstr ""
 "အသုံးပြုသူသည် ၎င်း၏ အဖွဲ့အစည်းပြင်ပရှိ သင်တန်းကို ဝင်ရောက်၍မရပါ- {org_name}"
 
-msgid "Failed to auto-tag course: {error}"
-msgstr "သင်တန်းကို အလိုအလျောက် တဂ်တပ်၍မရပါ- {error}"
+msgid "Failed to auto-tag course. Please try again."
+msgstr "သင်တန်းကို အလိုအလျောက် တဂ်တပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid "Task not found."
 msgstr "လုပ်ငန်းတာဝန် မတွေ့ပါ။"
+
+msgid "The auto-tagging failed. Please try again."
+msgstr "အလိုအလျောက် တဂ်တပ်ခြင်း မအောင်မြင်ပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid "No content_tagged data provided"
 msgstr "content_tagged ဒေတာ မပေးထားပါ"
@@ -345,23 +376,23 @@ msgstr "content_tagged ရှိ အရာတစ်ခုစီတွင် taxo
 msgid "No available taxonomies found for organization"
 msgstr "အဖွဲ့အစည်းအတွက် အသုံးပြုနိုင်သော အမျိုးအစားခွဲစနစ် မတွေ့ပါ"
 
-msgid "Failed to get taxonomies: {error}"
-msgstr "အမျိုးအစားခွဲစနစ်များကို ရယူ၍မရပါ- {error}"
+msgid "Failed to get taxonomies. Please try again."
+msgstr "အမျိုးအစားခွဲစနစ်များကို ရယူ၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Failed to apply tags: {error}"
-msgstr "တဂ်များကို အသုံးပြု၍မရပါ- {error}"
+msgid "Failed to apply tags. Please try again."
+msgstr "တဂ်များ ထည့်သွင်း၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Failed to get course outline: {error}"
-msgstr "သင်တန်း သင်ရိုးဖွဲ့စည်းပုံကို ရယူ၍မရပါ- {error}"
+msgid "Failed to get course outline. Please try again."
+msgstr "သင်တန်း သင်ရိုးဖွဲ့စည်းပုံကို ရယူ၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Failed to build course content list: {error}"
-msgstr "သင်တန်းအကြောင်းအရာ စာရင်းကို တည်ဆောက်၍မရပါ- {error}"
+msgid "Failed to build course content list. Please try again."
+msgstr "သင်တန်း အကြောင်းအရာ စာရင်းကို တည်ဆောက်၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Failed to get course hierarchy: {error}"
-msgstr "သင်တန်း အဆင့်ဆင့်ဖွဲ့စည်းပုံကို ရယူ၍မရပါ- {error}"
+msgid "Failed to get course hierarchy. Please try again."
+msgstr "သင်တန်း အဆင့်ဆင့်ဖွဲ့စည်းပုံကို ရယူ၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
-msgid "Failed to remove tags: {error}"
-msgstr "တဂ်များကို ဖယ်ရှား၍မရပါ- {error}"
+msgid "Failed to remove tags. Please try again."
+msgstr "တဂ်များ ဖယ်ရှား၍ မရပါ။ ထပ်မံကြိုးစားပါ။"
 
 msgid "Error occurred while initializing image LLM"
 msgstr "ပုံ LLM ကို စတင်စဉ် အမှားဖြစ်ပွားခဲ့သည်"
@@ -374,6 +405,161 @@ msgstr "ဤအသုံးပြုသူအတွက် AI လုပ်ဆေ�
 
 msgid "Error occurred while generating program image"
 msgstr "ပရိုဂရမ်ပုံကို ဖန်တီးစဉ် အမှားဖြစ်ပွားခဲ့သည်"
+
+msgid ""
+"%(model)s can't be used for the %(job)s job on an organisation's own "
+"connection (its calls can't be made without following redirects)."
+msgstr ""
+"%(model)s ကို အဖွဲ့အစည်း၏ ကိုယ်ပိုင် ချိတ်ဆက်မှုတွင် %(job)s လုပ်ငန်းအတွက် "
+"သုံး၍ မရပါ (၎င်း၏ ခေါ်ဆိုမှုများကို redirect များ မလိုက်ဘဲ ပြုလုပ်၍ မရပါ)။"
+
+msgid ""
+"%(provider)s needs %(param)s in the params (a region name) or an API base on"
+" an organisation's own connection."
+msgstr ""
+"အဖွဲ့အစည်း၏ ကိုယ်ပိုင် ချိတ်ဆက်မှုတွင် %(provider)s သည် params ထဲတွင် "
+"%(param)s (ဒေသအမည်) သို့မဟုတ် API base ကို လိုအပ်သည်။"
+
+msgid "%(provider)s needs an API base on an organisation's own connection."
+msgstr ""
+"အဖွဲ့အစည်း၏ ကိုယ်ပိုင် ချိတ်ဆက်မှုတွင် %(provider)s သည် API base ကို "
+"လိုအပ်သည်။"
+
+msgid "The API base is not an address."
+msgstr "API base သည် လိပ်စာ မဟုတ်ပါ။"
+
+msgid "The API base must be an http or https address."
+msgstr "API base သည် http သို့မဟုတ် https လိပ်စာ ဖြစ်ရမည်။"
+
+msgid "The API base has no host."
+msgstr "API base တွင် host မရှိပါ။"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host is "
+"an internal name."
+msgstr ""
+"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
+"၎င်း၏ host သည် အတွင်းပိုင်း အမည်ဖြစ်သည်။"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host is "
+"not a public address."
+msgstr ""
+"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
+"၎င်း၏ host သည် အများသုံး လိပ်စာ မဟုတ်ပါ။"
+
+msgid ""
+"The API base can't be used: its host doesn't resolve to a public address."
+msgstr ""
+"API base ကို သုံး၍ မရပါ- ၎င်း၏ host အတွက် အများသုံး လိပ်စာ ရှာမတွေ့ပါ။"
+
+msgid ""
+"The API base can't point inside our network or at this machine: its host "
+"resolves to an address that is not public."
+msgstr ""
+"API base သည် ကျွန်ုပ်တို့၏ ကွန်ရက်အတွင်း သို့မဟုတ် ဤစက်ကို ညွှန်ပြ၍ မရပါ- "
+"၎င်း၏ host သည် အများသုံး မဟုတ်သော လိပ်စာကို ညွှန်ပြသည်။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key, or both aws_access_key_id and aws_secret_access_key in the secret "
+"parameters."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- API key တစ်ခု၊ သို့မဟုတ် လျှို့ဝှက် "
+"ပါရာမီတာများတွင် aws_access_key_id နှင့် aws_secret_access_key နှစ်ခုလုံး။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as the service account's JSON "
+"object (not a file path)."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- လျှို့ဝှက် ပါရာမီတာများတွင် vertex_credentials ကို"
+" service account ၏ JSON object (ဖိုင်လမ်းကြောင်း မဟုတ်ပါ) အဖြစ်။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: "
+"vertex_credentials in the secret parameters, as a Google service account's "
+"key file (type service_account)."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- လျှို့ဝှက် ပါရာမီတာများတွင် vertex_credentials ကို"
+" Google service account ၏ key ဖိုင် (type service_account) အဖြစ်။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: the "
+"API base of your server (an API key is optional)."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- သင့်ဆာဗာ၏ API base (API key မှာ မဖြစ်မနေ မလိုပါ)။"
+
+msgid ""
+"A connection of your own needs its own credentials for this provider: an API"
+" key."
+msgstr ""
+"ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
+"အထောက်အထားများ လိုအပ်သည်- API key တစ်ခု။"
+
+msgid "%(setting)s is not valid JSON."
+msgstr "%(setting)s သည် မှန်ကန်သော JSON မဟုတ်ပါ။"
+
+msgid "%(setting)s must be a JSON object."
+msgstr "%(setting)s သည် JSON object ဖြစ်ရမည်။"
+
+msgid "The saved secret can't be read; enter it again."
+msgstr "သိမ်းထားသော လျှို့ဝှက်ချက်ကို ဖတ်၍ မရပါ၊ ၎င်းကို ပြန်ထည့်ပါ။"
+
+msgid ""
+"The {job} job uses this chat connection's credentials, and the saved secret "
+"can't be read: enter it again, or give the {job} job a key of its own."
+msgstr ""
+"{job} လုပ်ငန်းသည် ဤချတ် ချိတ်ဆက်မှု၏ အထောက်အထားများကို သုံးသည်၊ သိမ်းထားသော "
+"လျှို့ဝှက်ချက်ကို ဖတ်၍ မရပါ- ၎င်းကို ပြန်ထည့်ပါ သို့မဟုတ် {job} လုပ်ငန်းကို "
+"ကိုယ်ပိုင် key တစ်ခု ပေးပါ။"
+
+msgid ""
+"No model is set: set %(setting)s (organisation or platform) or "
+"%(deployment)s."
+msgstr ""
+"မော်ဒယ် မသတ်မှတ်ထားပါ- %(setting)s (အဖွဲ့အစည်း သို့မဟုတ် ပလက်ဖောင်း) "
+"သို့မဟုတ် %(deployment)s ကို သတ်မှတ်ပါ။"
+
+msgid ""
+"The model %(model)s in %(setting)s must look like <provider>/<model>, for "
+"example azure/gpt-4.1."
+msgstr ""
+"%(setting)s ရှိ မော်ဒယ် %(model)s သည် <provider>/<model> ပုံစံ ဖြစ်ရမည်၊ "
+"ဥပမာ azure/gpt-4.1။"
+
+msgid ""
+"The server's AWS configuration doesn't allow an organisation's own Bedrock "
+"keys; contact Blend-ed."
+msgstr ""
+"ဆာဗာ၏ AWS ဖွဲ့စည်းပြင်ဆင်မှုက အဖွဲ့အစည်း၏ ကိုယ်ပိုင် Bedrock key များကို "
+"ခွင့်မပြုပါ၊ Blend-ed ကို ဆက်သွယ်ပါ။"
+
+msgid ""
+"A value may not refer to the server's environment or identity "
+"(os.environ/... or oidc/...); enter the value itself."
+msgstr ""
+"တန်ဖိုးသည် ဆာဗာ၏ ပတ်ဝန်းကျင် သို့မဟုတ် အထောက်အထားကို (os.environ/... "
+"သို့မဟုတ် oidc/...) ကိုးကား၍ မရပါ၊ တန်ဖိုးကိုယ်တိုင်ကို ထည့်ပါ။"
+
+msgid ""
+"%(name)s must be a region name (letters, digits and hyphens, at most 40)."
+msgstr ""
+"%(name)s သည် ဒေသအမည် ဖြစ်ရမည် (စာလုံးများ၊ ဂဏန်းများနှင့် ဟိုက်ဖင်များ၊ "
+"အများဆုံး ၄၀ လုံး)။"
+
+msgid "Unknown job %(job)r; use one of %(jobs)s."
+msgstr "မသိသော လုပ်ငန်း %(job)r၊ %(jobs)s ထဲမှ တစ်ခုကို သုံးပါ။"
+
+msgid "No model is set."
+msgstr "မော်ဒယ် မသတ်မှတ်ထားပါ။"
+
+msgid "The %(job)s connection can't be used. %(why)s"
+msgstr "%(job)s ချိတ်ဆက်မှုကို သုံး၍ မရပါ။ %(why)s"
 
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
