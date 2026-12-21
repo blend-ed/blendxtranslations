@@ -87,6 +87,13 @@ msgstr ""
 "ဤဆက်ရှင်၏ သင်တန်းသည် အသက်ဝင်နေပြီဖြစ်၍ ပြန်လည်တည်ဆောက်၍မရပါ။ "
 "နောက်ထပ်သင်တန်းတစ်ခု ဖန်တီးရန် AI Studio ဆက်ရှင်အသစ် စတင်ပါ။"
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr ""
+"AI Studio သည် သင့်နောက်ဆုံးမက်ဆေ့ချ်ကို ဖြေကြားနေဆဲဖြစ်သည်။ ၎င်း၏ အဖြေကို "
+"စောင့်ပြီး ထပ်ကြိုးစားပါ။"
+
 msgid "Message is required."
 msgstr "မက်ဆေ့ချ် လိုအပ်ပါသည်။"
 

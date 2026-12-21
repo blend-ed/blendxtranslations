@@ -93,8 +93,8 @@ msgstr "അസാധുവായ usage key ഫോർമാറ്റ്: {error}"
 msgid "Permission denied: {error}"
 msgstr "അനുമതി നിഷേധിച്ചു: {error}"
 
-msgid "Invalid block type '{block_type}': {error}"
-msgstr "അസാധുവായ ബ്ലോക്ക് തരം '{block_type}': {error}"
+msgid "Invalid block type '{block_type}': there is no such block type."
+msgstr "അസാധുവായ ബ്ലോക്ക് തരം '{block_type}': അങ്ങനെയൊരു ബ്ലോക്ക് തരം ഇല്ല."
 
 msgid ""
 "Cannot add problem directly to {container_type}. Problems can only be added "

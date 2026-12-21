@@ -85,8 +85,8 @@ msgstr "잘못된 사용 키 형식: {error}"
 msgid "Permission denied: {error}"
 msgstr "권한 거부됨: {error}"
 
-msgid "Invalid block type '{block_type}': {error}"
-msgstr "잘못된 블록 유형 '{block_type}': {error}"
+msgid "Invalid block type '{block_type}': there is no such block type."
+msgstr "잘못된 블록 유형 '{block_type}': 해당하는 블록 유형이 없습니다."
 
 msgid ""
 "Cannot add problem directly to {container_type}. Problems can only be added "

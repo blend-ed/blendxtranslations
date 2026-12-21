@@ -86,8 +86,8 @@ msgstr "صيغة مفتاح الاستخدام غير صالحة: {error}"
 msgid "Permission denied: {error}"
 msgstr "تم رفض الإذن: {error}"
 
-msgid "Invalid block type '{block_type}': {error}"
-msgstr "نوع الكتلة '{block_type}' غير صالح: {error}"
+msgid "Invalid block type '{block_type}': there is no such block type."
+msgstr "نوع الكتلة '{block_type}' غير صالح: لا يوجد نوع كتلة بهذا الاسم."
 
 msgid ""
 "Cannot add problem directly to {container_type}. Problems can only be added "

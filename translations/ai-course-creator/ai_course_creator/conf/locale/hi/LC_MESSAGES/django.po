@@ -87,6 +87,13 @@ msgstr ""
 "इस सत्र का पाठ्यक्रम लाइव है और उसे फिर से नहीं बनाया जा सकता। दूसरा "
 "पाठ्यक्रम बनाने के लिए नया AI Studio सत्र शुरू करें।"
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr ""
+"AI Studio अभी आपके पिछले संदेश का उत्तर दे रहा है। उसके जवाब का इंतज़ार "
+"करें, फिर दोबारा प्रयास करें।"
+
 msgid "Message is required."
 msgstr "संदेश आवश्यक है।"
 

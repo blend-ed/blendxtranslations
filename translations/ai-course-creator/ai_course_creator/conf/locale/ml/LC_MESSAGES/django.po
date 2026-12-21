@@ -88,6 +88,13 @@ msgstr ""
 "ഈ സെഷന്റെ കോഴ്സ് ലൈവ് ആണ്, വീണ്ടും നിർമ്മിക്കാനാവില്ല. മറ്റൊരു കോഴ്സ് "
 "സൃഷ്ടിക്കാൻ പുതിയ AI Studio സെഷൻ ആരംഭിക്കുക."
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr ""
+"AI Studio നിങ്ങളുടെ അവസാന സന്ദേശത്തിന് ഇപ്പോഴും മറുപടി നൽകുകയാണ്. അതിന്റെ "
+"മറുപടിക്കായി കാത്തിരുന്ന ശേഷം വീണ്ടും ശ്രമിക്കുക."
+
 msgid "Message is required."
 msgstr "സന്ദേശം ആവശ്യമാണ്."
 

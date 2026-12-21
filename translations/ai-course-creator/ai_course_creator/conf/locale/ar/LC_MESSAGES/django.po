@@ -81,6 +81,11 @@ msgstr ""
 "مساق هذه الجلسة منشور ولا يمكن إعادة بنائه. ابدأ جلسة جديدة في AI Studio "
 "لإنشاء مساق آخر."
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr "لا يزال AI Studio يردّ على رسالتك الأخيرة. انتظر ردّه ثم حاول مجددًا."
+
 msgid "Message is required."
 msgstr "الرسالة مطلوبة."
 
