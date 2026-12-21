@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "പഠിതാക്കൾക്ക് ഏത് {lessonLower}-നെക്കുറിച്ചും ചോദിക്കാം, ഈ കോഴ്സിന്റെ ഉള്ളടക്കത്തിൽ നിന്ന് ഉത്തരം ലഭിക്കും.",
   "v5.courseConfig.features.anonymous": "പോസ്റ്റുകൾ അജ്ഞാതമാകാം",
   "v5.courseConfig.features.anonymous.body": "അവ ആരാണ് എഴുതിയതെന്ന് മറ്റ് പഠിതാക്കൾ കാണില്ല. സ്റ്റാഫ് എപ്പോഴും കാണും.",
-  "v5.courseConfig.features.cohortGroups": "കോഹോർട്ട് ഗ്രൂപ്പുകൾ",
-  "v5.courseConfig.features.cohortGroups.body": "പഠിതാക്കളെ കോഹോർട്ടുകളായി സ്വമേധയാ അല്ലെങ്കിൽ സ്വയമേവ വിഭജിക്കുക, ചില യൂണിറ്റുകൾ ചില കോഹോർട്ടുകൾക്ക് മാത്രം കാണിക്കുക.",
   "v5.courseConfig.features.discussions": "ചർച്ചകൾ",
   "v5.courseConfig.features.discussions.body": "ഓരോ യൂണിറ്റിനും അരികിൽ ഒരു ചർച്ച, കൂടാതെ കോഴ്സ് മുഴുവനുമുള്ള വിഷയങ്ങളും.",
   "v5.courseConfig.features.discussions.organisationOff": "മുഴുവൻ സ്ഥാപനത്തിനും ചർച്ചകൾ ഓഫാണ് (ക്രമീകരണങ്ങൾ › പൊതുവായത്). അവ വീണ്ടും ഓണാകുമ്പോൾ ഈ സ്വിച്ച് ബാധകമാകും.",

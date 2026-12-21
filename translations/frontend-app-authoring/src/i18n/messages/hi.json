@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "शिक्षार्थी किसी भी {lessonLower} के बारे में पूछते हैं और उन्हें इस पाठ्यक्रम की सामग्री से उत्तर मिलते हैं।",
   "v5.courseConfig.features.anonymous": "पोस्ट गुमनाम हो सकती हैं",
   "v5.courseConfig.features.anonymous.body": "अन्य शिक्षार्थी नहीं देखते कि इन्हें किसने लिखा। कर्मचारी हमेशा देखते हैं।",
-  "v5.courseConfig.features.cohortGroups": "कोहोर्ट समूह",
-  "v5.courseConfig.features.cohortGroups.body": "शिक्षार्थियों को मैन्युअल रूप से या अपने आप समूहों में बाँटें, और कुछ इकाइयाँ केवल कुछ समूहों को दिखाएँ।",
   "v5.courseConfig.features.discussions": "चर्चाएँ",
   "v5.courseConfig.features.discussions.body": "हर इकाई के साथ एक चर्चा, और पूरे पाठ्यक्रम के लिए विषय।",
   "v5.courseConfig.features.discussions.organisationOff": "पूरे संगठन के लिए चर्चाएँ बंद हैं (सेटिंग्स › सामान्य)। चर्चाएँ फिर से चालू होने पर यह स्विच लागू होता है।",

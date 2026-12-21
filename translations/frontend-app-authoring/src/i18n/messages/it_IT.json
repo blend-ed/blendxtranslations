@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "Gli studenti fanno domande su qualsiasi {lessonLower} e ricevono risposte basate sui contenuti di questo corso.",
   "v5.courseConfig.features.anonymous": "I post possono essere anonimi",
   "v5.courseConfig.features.anonymous.body": "Gli altri studenti non vedono chi li ha scritti. Il personale lo vede sempre.",
-  "v5.courseConfig.features.cohortGroups": "Gruppi di coorte",
-  "v5.courseConfig.features.cohortGroups.body": "Suddividi gli studenti in coorti, manualmente o in automatico, e mostra alcune unità solo ad alcune coorti.",
   "v5.courseConfig.features.discussions": "Discussione",
   "v5.courseConfig.features.discussions.body": "Una discussione accanto a ogni unità, più argomenti validi per l’intero corso.",
   "v5.courseConfig.features.discussions.organisationOff": "Le discussioni sono disattivate per l'intera organizzazione (Impostazioni › Generale). Questa opzione si applica quando vengono riattivate.",

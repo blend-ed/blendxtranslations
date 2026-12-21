@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "Learners ask about any {lessonLower} and get answers from this course’s content.",
   "v5.courseConfig.features.anonymous": "Posts can be anonymous",
   "v5.courseConfig.features.anonymous.body": "Other learners don't see who wrote them. Staff always do.",
-  "v5.courseConfig.features.cohortGroups": "Cohort groups",
-  "v5.courseConfig.features.cohortGroups.body": "Split learners into cohorts, by hand or automatically, and show some units only to some cohorts.",
   "v5.courseConfig.features.discussions": "Discussions",
   "v5.courseConfig.features.discussions.body": "A discussion beside every unit, plus course-wide topics.",
   "v5.courseConfig.features.discussions.organisationOff": "Discussions are off for the whole organization (Settings › General). This switch applies when they are back on.",

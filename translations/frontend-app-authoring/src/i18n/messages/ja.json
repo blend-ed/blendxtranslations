@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "学習者はどの{lessonLower}についても質問でき、この講座のコンテンツから回答を得られます。",
   "v5.courseConfig.features.anonymous": "匿名で投稿可能",
   "v5.courseConfig.features.anonymous.body": "他の学習者には作成者が表示されません。スタッフには常に表示されます。",
-  "v5.courseConfig.features.cohortGroups": "コホートグループ",
-  "v5.courseConfig.features.cohortGroups.body": "学習者を手動または自動でコホートに分け、一部の単元を特定のコホートにだけ表示します。",
   "v5.courseConfig.features.discussions": "ディスカッションズ",
   "v5.courseConfig.features.discussions.body": "各単元に付くディスカッションと、講座全体のトピック。",
   "v5.courseConfig.features.discussions.organisationOff": "組織全体でディスカッションがオフになっています（設定 › 一般）。このスイッチは、再びオンになったときに適用されます。",

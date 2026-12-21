@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "学员可就任意{lessonLower}提问，并从本课程的内容中获得解答。",
   "v5.courseConfig.features.anonymous": "帖子可以匿名",
   "v5.courseConfig.features.anonymous.body": "其他学员看不到作者。职员始终可以看到。",
-  "v5.courseConfig.features.cohortGroups": "群组",
-  "v5.courseConfig.features.cohortGroups.body": "将学员手动或自动分到不同群组，并让部分单元只对部分群组可见。",
   "v5.courseConfig.features.discussions": "讨论",
   "v5.courseConfig.features.discussions.body": "每个单元旁都有讨论区，另有全课程范围的主题。",
   "v5.courseConfig.features.discussions.organisationOff": "整个组织已关闭讨论（设置 › 常规）。重新开启后，此开关才会生效。",

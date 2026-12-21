@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "Los estudiantes preguntan sobre cualquier {lessonLower} y obtienen respuestas a partir del contenido de este curso.",
   "v5.courseConfig.features.anonymous": "Las publicaciones pueden ser anónimas",
   "v5.courseConfig.features.anonymous.body": "Los demás estudiantes no ven quién los escribió. El personal siempre lo ve.",
-  "v5.courseConfig.features.cohortGroups": "Grupos de cohortes",
-  "v5.courseConfig.features.cohortGroups.body": "Divida a los estudiantes en cohortes, a mano o de forma automática, y muestre algunas unidades solo a determinadas cohortes.",
   "v5.courseConfig.features.discussions": "Foros",
   "v5.courseConfig.features.discussions.body": "Un foro junto a cada unidad, más temas para todo el curso.",
   "v5.courseConfig.features.discussions.organisationOff": "Los foros están desactivados para toda la organización (Ajustes › General). Este interruptor se aplica cuando se vuelvan a activar.",

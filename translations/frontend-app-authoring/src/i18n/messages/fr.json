@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "Les apprenants posent des questions sur n’importe quel élément ({lessonLower}) et obtiennent des réponses tirées du contenu de ce cours.",
   "v5.courseConfig.features.anonymous": "Les publications peuvent être anonymes",
   "v5.courseConfig.features.anonymous.body": "Les autres apprenants ne voient pas qui les a rédigés. Le personnel, toujours.",
-  "v5.courseConfig.features.cohortGroups": "Groupes de cohortes",
-  "v5.courseConfig.features.cohortGroups.body": "Répartissez les apprenants en cohortes, à la main ou automatiquement, et montrez certaines unités uniquement à certaines cohortes.",
   "v5.courseConfig.features.discussions": "Discussions",
   "v5.courseConfig.features.discussions.body": "Une discussion à côté de chaque unité, plus des sujets pour tout le cours.",
   "v5.courseConfig.features.discussions.organisationOff": "Les discussions sont désactivées pour toute l’organisation (Paramètres › Général). Ce réglage s’applique lorsqu’elles sont réactivées.",

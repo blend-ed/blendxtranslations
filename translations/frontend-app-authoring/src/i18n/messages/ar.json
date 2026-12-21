@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "يسأل المتعلمون عن أي {lessonLower} ويحصلون على إجابات من محتوى هذا المساق.",
   "v5.courseConfig.features.anonymous": "يمكن أن تكون المنشورات مجهولة الهوية",
   "v5.courseConfig.features.anonymous.body": "لا يرى المتعلمون الآخرون من كتبها. يراه الطاقم دائمًا.",
-  "v5.courseConfig.features.cohortGroups": "مجموعات المتعلمين",
-  "v5.courseConfig.features.cohortGroups.body": "قسّم المتعلمين إلى مجموعات، يدويًا أو تلقائيًا، وأظهر بعض الوحدات لبعض المجموعات فقط.",
   "v5.courseConfig.features.discussions": "المناقشات",
   "v5.courseConfig.features.discussions.body": "نقاش بجانب كل وحدة، إضافة إلى موضوعات على مستوى المساق بأكمله.",
   "v5.courseConfig.features.discussions.organisationOff": "المناقشات متوقفة للمؤسسة بأكملها (الإعدادات › عام). يسري هذا المفتاح عند إعادة تفعيلها.",

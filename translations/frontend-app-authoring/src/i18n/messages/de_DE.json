@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "Lernende können zu jedem Element ({lessonLower}) Fragen stellen und erhalten Antworten aus den Inhalten dieses Kurses.",
   "v5.courseConfig.features.anonymous": "Beiträge können anonym sein",
   "v5.courseConfig.features.anonymous.body": "Andere Lernende sehen nicht, wer sie geschrieben hat. Mitarbeiter immer.",
-  "v5.courseConfig.features.cohortGroups": "Kohorten",
-  "v5.courseConfig.features.cohortGroups.body": "Teilen Sie Lernende von Hand oder automatisch in Kohorten auf und zeigen Sie einige Einheiten nur bestimmten Kohorten an.",
   "v5.courseConfig.features.discussions": "Diskussionen",
   "v5.courseConfig.features.discussions.body": "Eine Diskussion neben jeder Einheit sowie kursweite Themen.",
   "v5.courseConfig.features.discussions.organisationOff": "Diskussionen sind für die gesamte Organisation ausgeschaltet (Einstellungen › Allgemein). Dieser Schalter gilt, sobald sie wieder eingeschaltet sind.",

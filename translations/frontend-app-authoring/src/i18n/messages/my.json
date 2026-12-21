@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "သင်ယူသူများသည် မည်သည့် {lessonLower} အကြောင်းမဆို မေးမြန်းပြီး ဤသင်တန်း၏ အကြောင်းအရာမှ အဖြေများ ရရှိသည်။",
   "v5.courseConfig.features.anonymous": "ပို့စ်များကို အမည်မဖော်ဘဲ တင်နိုင်သည်",
   "v5.courseConfig.features.anonymous.body": "၎င်းတို့ကို မည်သူရေးခဲ့သည်ကို အခြားသင်ယူသူများ မမြင်ရပါ။ ဝန်ထမ်းများ အမြဲ မြင်ရသည်။",
-  "v5.courseConfig.features.cohortGroups": "အုပ်စုများ",
-  "v5.courseConfig.features.cohortGroups.body": "သင်ယူသူများကို အုပ်စုများအဖြစ် လက်ဖြင့် သို့မဟုတ် အလိုအလျောက် ခွဲပြီး ယူနစ်အချို့ကို အုပ်စုအချို့အတွက်သာ ပြပါ။",
   "v5.courseConfig.features.discussions": "ဆွေးနွေးမှုများ",
   "v5.courseConfig.features.discussions.body": "ယူနစ်တိုင်းဘေးတွင် ဆွေးနွေးမှုတစ်ခု၊ ထို့အပြင် သင်တန်းတစ်ခုလုံးဆိုင်ရာ ခေါင်းစဉ်များ။",
   "v5.courseConfig.features.discussions.organisationOff": "အဖွဲ့အစည်းတစ်ခုလုံးအတွက် ဆွေးနွေးမှုများကို ပိတ်ထားသည် (ဆက်တင်များ › အထွေထွေ)။ ၎င်းတို့ကို ပြန်ဖွင့်သည့်အခါ ဤခလုတ် သက်ရောက်မည်။",

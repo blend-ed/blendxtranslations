@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "학습자는 어떤 {lessonLower}에 대해서든 질문하고 이 강의의 콘텐츠를 바탕으로 답변을 받습니다.",
   "v5.courseConfig.features.anonymous": "익명 게시 허용",
   "v5.courseConfig.features.anonymous.body": "다른 학습자는 작성자를 볼 수 없습니다. 직원은 항상 볼 수 있습니다.",
-  "v5.courseConfig.features.cohortGroups": "코호트 그룹",
-  "v5.courseConfig.features.cohortGroups.body": "학습자를 직접 또는 자동으로 코호트로 나누고, 일부 단원을 특정 코호트에게만 표시합니다.",
   "v5.courseConfig.features.discussions": "토론",
   "v5.courseConfig.features.discussions.body": "모든 단원 옆에 토론이 표시되며, 강의 전체 주제도 함께 제공됩니다.",
   "v5.courseConfig.features.discussions.organisationOff": "조직 전체에서 토론이 꺼져 있습니다(설정 › 일반). 이 스위치는 토론이 다시 켜지면 적용됩니다.",

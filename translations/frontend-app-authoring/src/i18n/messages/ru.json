@@ -6135,8 +6135,6 @@
   "v5.courseConfig.features.aiTutor.new.body": "Слушатели задают вопросы по любому элементу «{lessonLower}» и получают ответы на основе содержимого этого курса.",
   "v5.courseConfig.features.anonymous": "Публикации могут быть анонимными",
   "v5.courseConfig.features.anonymous.body": "Другие слушатели не видят, кто их написал. Персонал видит всегда.",
-  "v5.courseConfig.features.cohortGroups": "Группы слушателей",
-  "v5.courseConfig.features.cohortGroups.body": "Делите слушателей на группы вручную или автоматически и показывайте некоторые блоки только некоторым группам.",
   "v5.courseConfig.features.discussions": "Обсуждения",
   "v5.courseConfig.features.discussions.body": "Обсуждение рядом с каждым блоком и темы для всего курса.",
   "v5.courseConfig.features.discussions.organisationOff": "Обсуждения отключены для всей организации (Настройки › Общие). Этот переключатель начнёт действовать, когда их снова включат.",
