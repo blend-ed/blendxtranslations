@@ -77,6 +77,11 @@ msgid ""
 "session to create another course."
 msgstr "このセッションの講座は公開中のため、再作成できません。別の講座を作成するには、新しい AI Studio セッションを開始してください。"
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr "AI Studio がまだ直前のメッセージに応答しています。返信を待ってから、もう一度お試しください。"
+
 msgid "Message is required."
 msgstr "メッセージは必須です。"
 

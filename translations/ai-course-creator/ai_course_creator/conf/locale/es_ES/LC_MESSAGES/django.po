@@ -87,6 +87,13 @@ msgstr ""
 "El curso de esta sesión ya está publicado y no se puede volver a crear. "
 "Inicie una nueva sesión de AI Studio para crear otro curso."
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr ""
+"AI Studio todavía está respondiendo a su último mensaje. Espere su respuesta"
+" y vuelva a intentarlo."
+
 msgid "Message is required."
 msgstr "El mensaje es obligatorio."
 

@@ -87,6 +87,13 @@ msgstr ""
 "Il corso di questa sessione è online e non può essere ricreato. Avvia una "
 "nuova sessione di AI Studio per creare un altro corso."
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr ""
+"AI Studio sta ancora rispondendo al tuo ultimo messaggio. Attendi la "
+"risposta, poi riprova."
+
 msgid "Message is required."
 msgstr "Il messaggio è obbligatorio."
 

@@ -93,8 +93,9 @@ msgstr "Format de clé d'usage non valide : {error}"
 msgid "Permission denied: {error}"
 msgstr "Autorisation refusée : {error}"
 
-msgid "Invalid block type '{block_type}': {error}"
-msgstr "Type de bloc '{block_type}' non valide : {error}"
+msgid "Invalid block type '{block_type}': there is no such block type."
+msgstr ""
+"Type de bloc « {block_type} » non valide : ce type de bloc n’existe pas."
 
 msgid ""
 "Cannot add problem directly to {container_type}. Problems can only be added "

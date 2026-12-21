@@ -86,6 +86,13 @@ msgstr ""
 "This session's course is live and can't be rebuilt. Start a new AI Studio "
 "session to create another course."
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+
 msgid "Message is required."
 msgstr "Message is required."
 

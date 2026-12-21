@@ -76,6 +76,11 @@ msgid ""
 "session to create another course."
 msgstr "此会话的课程已上线，无法重新构建。请新建一个 AI Studio 会话以创建其他课程。"
 
+msgid ""
+"AI Studio is still answering your last message. Wait for its reply, then try"
+" again."
+msgstr "AI Studio 仍在回复您的上一条消息。请等待其回复后再试。"
+
 msgid "Message is required."
 msgstr "消息为必填项。"
 
