@@ -610,7 +610,7 @@
   "learner.home.v5.history.ended": "Finalizado",
   "learner.home.v5.history.source": "{type} · {source}",
   "learner.home.v5.history.title": "Su historial",
-  "learner.home.v5.history.view": "Vista",
+  "learner.home.v5.history.view": "Ver",
   "learner.home.v5.join": "Unirse",
   "learner.home.v5.join.failed": "No se ha abierto la reunión. Inténtelo de nuevo desde la página de la sesión.",
   "learner.home.v5.learning.batchLine": "{facts} · {batch}",

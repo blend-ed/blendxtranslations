@@ -349,7 +349,7 @@
   "learning.proctoringPanel.onboardingButton": "Completar la incorporación",
   "learning.proctoringPanel.onboardingButtonNotOpen": "Se abre la incorporación: {releaseDate}",
   "learning.proctoringPanel.onboardingButtonPastDue": "Incorporación Vencido",
-  "learning.proctoringPanel.onboardingPracticeButton": "Vista el examen de ingreso",
+  "learning.proctoringPanel.onboardingPracticeButton": "Ver el examen de ingreso",
   "learning.proctoringPanel.reviewRequirementsButton": "Revisar las instrucciones y los requisitos del sistema.",
   "learning.proctoringPanel.status": "Estado de incorporación actual:",
   "learning.proctoringPanel.status.error": "Error",
