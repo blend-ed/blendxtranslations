@@ -2950,7 +2950,7 @@
   "course-authoring.v5.engagement.streak-cap": "计入的最多连续打卡天数",
   "course-authoring.v5.engagement.streak-points": "连续打卡每天的积分",
   "courseAuthoring.sidebar.ariaLabel": "课程创作导航",
-  "courseAuthoring.sidebar.goBack": "返回",
+  "courseAuthoring.sidebar.goBack": "所有课程",
   "courseAuthoring.sidebar.item.accessControl": "访问控制",
   "courseAuthoring.sidebar.item.activityLog": "活动日志",
   "courseAuthoring.sidebar.item.advanced": "高级",

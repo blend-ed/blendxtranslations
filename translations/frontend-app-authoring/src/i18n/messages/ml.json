@@ -2950,7 +2950,7 @@
   "course-authoring.v5.engagement.streak-cap": "കണക്കാക്കുന്ന പരമാവധി സ്ട്രീക്ക് ദിവസങ്ങൾ",
   "course-authoring.v5.engagement.streak-points": "സ്ട്രീക്കിന്റെ ഓരോ ദിവസത്തിനുമുള്ള പോയിന്റുകൾ",
   "courseAuthoring.sidebar.ariaLabel": "കോഴ്‌സ് ഓതറിംഗ് നാവിഗേഷൻ",
-  "courseAuthoring.sidebar.goBack": "തിരികെ പോകുക",
+  "courseAuthoring.sidebar.goBack": "എല്ലാ കോഴ്സുകളും",
   "courseAuthoring.sidebar.item.accessControl": "ആക്സസ് നിയന്ത്രണം",
   "courseAuthoring.sidebar.item.activityLog": "പ്രവർത്തന ലോഗ്",
   "courseAuthoring.sidebar.item.advanced": "വിപുലമായത്",
