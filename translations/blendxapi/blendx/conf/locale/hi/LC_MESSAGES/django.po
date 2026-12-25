@@ -838,6 +838,17 @@ msgstr "आपका %(name)s भुगतान संसाधित नही
 msgid "We couldn't process your subscription payment."
 msgstr "हम आपकी सदस्यता का भुगतान संसाधित नहीं कर सके।"
 
+msgid "Sales terms requested"
+msgstr "बिक्री शर्तों का अनुरोध किया गया"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+msgstr ""
+"{who} {course} के लिए शुल्क लेना चाहते हैं और आपसे अपने संगठन की बिक्री "
+"शर्तें जोड़ने को कहते हैं।"
+
 msgid "The request is not valid."
 msgstr "अनुरोध मान्य नहीं है।"
 
@@ -1082,6 +1093,9 @@ msgid ""
 msgstr ""
 "यह ऑफ़र इस समय पाठ्यक्रम या कार्यक्रम के संचालन के तरीके से मेल नहीं खाता। "
 "उसके पेज पर वापस जाएँ और वहाँ दिखाए गए ऑफ़र में से कोई चुनें।"
+
+msgid "Enrollment in this mode has closed."
+msgstr "इस मोड में नामांकन बंद हो चुका है।"
 
 msgid "Set up tax before you sell."
 msgstr "बिक्री करने से पहले कर सेट करें।"
@@ -1357,6 +1371,13 @@ msgstr ""
 
 msgid "This course's discussions are already divided by enrolment track."
 msgstr "इस पाठ्यक्रम की चर्चाएँ नामांकन ट्रैक के अनुसार पहले से विभाजित हैं।"
+
+msgid ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
+msgstr ""
+"इस पाठ्यक्रम में हर बैच की अलग चर्चाएँ हैं। इसकी चर्चाओं को किसी और तरीके से"
+" बाँटने के लिए उसे बंद करें।"
 
 msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
@@ -2602,8 +2623,8 @@ msgstr "कल के सत्र"
 msgid "The evening before."
 msgstr "एक शाम पहले।"
 
-msgid "A learner in your sessions needs help"
-msgstr "आपके सत्रों में एक शिक्षार्थी को सहायता चाहिए"
+msgid "A learner needs help"
+msgstr "किसी शिक्षार्थी को मदद चाहिए"
 
 msgid "Not active for 7 days, behind, or below the passing score."
 msgstr ""
@@ -2814,6 +2835,13 @@ msgid ""
 msgstr ""
 "एक लेखक ने पाठ्यक्रम के चरण पूरे कर लिए हैं और आपसे इसके मोड सेट करने और इसे"
 " प्रकाशित करने के लिए कहता है।"
+
+msgid ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
+msgstr ""
+"कोई व्यक्ति किसी पाठ्यक्रम के लिए शुल्क लेना चाहता है और आपसे अपने संगठन की "
+"बिक्री शर्तें जोड़ने को कहता है।"
 
 msgid "A deadline moves"
 msgstr "समय-सीमा बदली गई"

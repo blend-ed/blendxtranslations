@@ -854,6 +854,17 @@ msgid "We couldn't process your subscription payment."
 msgstr ""
 "നിങ്ങളുടെ സബ്സ്ക്രിപ്ഷൻ പേയ്മെന്റ് പ്രോസസ്സ് ചെയ്യാൻ ഞങ്ങൾക്ക് കഴിഞ്ഞില്ല."
 
+msgid "Sales terms requested"
+msgstr "വിൽപ്പന നിബന്ധനകൾ അഭ്യർത്ഥിച്ചു"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+msgstr ""
+"{who} {course} എന്നതിന് പണം ഈടാക്കാൻ ആഗ്രഹിക്കുന്നു, നിങ്ങളുടെ "
+"സ്ഥാപനത്തിന്റെ വിൽപ്പന നിബന്ധനകൾ ചേർക്കാൻ ആവശ്യപ്പെടുന്നു."
+
 msgid "The request is not valid."
 msgstr "അഭ്യർത്ഥന സാധുവല്ല."
 
@@ -1112,6 +1123,9 @@ msgstr ""
 "ഈ ഓഫർ ഈ കോഴ്സോ പ്രോഗ്രാമോ ഇപ്പോൾ നടത്തുന്ന രീതിയുമായി പൊരുത്തപ്പെടുന്നില്ല. "
 "അതിന്റെ പേജിലേക്ക് മടങ്ങി അവിടെ കാണിച്ചിരിക്കുന്ന ഓഫറുകളിൽ ഒന്ന് "
 "തിരഞ്ഞെടുക്കുക."
+
+msgid "Enrollment in this mode has closed."
+msgstr "ഈ മോഡിലെ എൻറോൾമെന്റ് അടച്ചു."
 
 msgid "Set up tax before you sell."
 msgstr "വിൽക്കുന്നതിന് മുമ്പ് നികുതി സജ്ജീകരിക്കുക."
@@ -1392,6 +1406,13 @@ msgid "This course's discussions are already divided by enrolment track."
 msgstr ""
 "ഈ കോഴ്സിന്റെ ചർച്ചകൾ ഇതിനകം എൻറോൾമെന്റ് ട്രാക്ക് അനുസരിച്ച് "
 "വിഭജിച്ചിട്ടുണ്ട്."
+
+msgid ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
+msgstr ""
+"ഈ കോഴ്സിൽ ഓരോ ബാച്ചിനും വെവ്വേറെ ചർച്ചകളുണ്ട്. ചർച്ചകൾ മറ്റൊരു രീതിയിൽ "
+"വിഭജിക്കാൻ അത് ഓഫ് ചെയ്യുക."
 
 msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
@@ -2661,8 +2682,8 @@ msgstr "നാളത്തെ സെഷനുകൾ"
 msgid "The evening before."
 msgstr "തലേദിവസം വൈകുന്നേരം."
 
-msgid "A learner in your sessions needs help"
-msgstr "നിങ്ങളുടെ സെഷനുകളിലെ ഒരു പഠിതാവിന് സഹായം ആവശ്യമാണ്"
+msgid "A learner needs help"
+msgstr "ഒരു പഠിതാവിന് സഹായം ആവശ്യമുണ്ട്"
 
 msgid "Not active for 7 days, behind, or below the passing score."
 msgstr "7 ദിവസമായി സജീവമല്ല, പിന്നിലാണ്, അല്ലെങ്കിൽ വിജയ സ്കോറിന് താഴെയാണ്."
@@ -2872,6 +2893,13 @@ msgid ""
 msgstr ""
 "ഒരു രചയിതാവ് ഒരു കോഴ്സിന്റെ ഘട്ടങ്ങൾ പൂർത്തിയാക്കി, അതിന്റെ മോഡുകൾ "
 "സജ്ജമാക്കി പ്രസിദ്ധീകരിക്കാൻ നിങ്ങളോട് ആവശ്യപ്പെടുന്നു."
+
+msgid ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
+msgstr ""
+"ഒരാൾ ഒരു കോഴ്സിന് പണം ഈടാക്കാൻ ആഗ്രഹിക്കുന്നു, നിങ്ങളുടെ സ്ഥാപനത്തിന്റെ "
+"വിൽപ്പന നിബന്ധനകൾ ചേർക്കാൻ ആവശ്യപ്പെടുന്നു."
 
 msgid "A deadline moves"
 msgstr "ഒരു സമയപരിധി മാറുന്നു"
