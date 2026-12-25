@@ -731,6 +731,15 @@ msgstr "您的 %(name)s 付款无法处理"
 msgid "We couldn't process your subscription payment."
 msgstr "我们无法处理您的订阅付款。"
 
+msgid "Sales terms requested"
+msgstr "已请求销售条款"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+msgstr "{who} 想对《{course}》收费，请您添加组织的销售条款。"
+
 msgid "The request is not valid."
 msgstr "请求无效。"
 
@@ -944,6 +953,9 @@ msgid ""
 "This offer doesn't match how this course or program is run now. Go back to "
 "its page and choose one of the offers shown there."
 msgstr "此方案与该课程或项目当前的开设方式不符。请返回其页面，选择页面上显示的方案。"
+
+msgid "Enrollment in this mode has closed."
+msgstr "此学习模式的报名已截止。"
 
 msgid "Set up tax before you sell."
 msgstr "销售前请先设置税务。"
@@ -1181,6 +1193,11 @@ msgstr "职员必须确认现在由谁管理此预约。"
 
 msgid "This course's discussions are already divided by enrolment track."
 msgstr "此课程的讨论已按报名轨道划分。"
+
+msgid ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
+msgstr "此课程按班期分别讨论。如需以其他方式划分讨论，请先关闭该设置。"
 
 msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
@@ -2259,8 +2276,8 @@ msgstr "明天的课堂"
 msgid "The evening before."
 msgstr "前一天晚上。"
 
-msgid "A learner in your sessions needs help"
-msgstr "您课堂中的一名学员需要帮助"
+msgid "A learner needs help"
+msgstr "有学员需要帮助"
 
 msgid "Not active for 7 days, behind, or below the passing score."
 msgstr "7 天未活动、进度落后或低于及格分数。"
@@ -2448,6 +2465,11 @@ msgid ""
 "An author finished a course's steps and asks you to set its modes and "
 "publish it."
 msgstr "一位作者已完成课程的步骤，请您设置其课程模式并发布。"
+
+msgid ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
+msgstr "有人想对某门课程收费，请您添加组织的销售条款。"
 
 msgid "A deadline moves"
 msgstr "截止日期变更"

@@ -752,6 +752,15 @@ msgstr "%(name)s 결제를 처리하지 못했습니다"
 msgid "We couldn't process your subscription payment."
 msgstr "구독 결제를 처리할 수 없습니다."
 
+msgid "Sales terms requested"
+msgstr "판매 약관 요청됨"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+msgstr "{who}님이 {course}에 요금을 받으려 하며 조직의 판매 약관을 추가해 달라고 요청합니다."
+
 msgid "The request is not valid."
 msgstr "요청이 올바르지 않습니다."
 
@@ -967,6 +976,9 @@ msgid ""
 "This offer doesn't match how this course or program is run now. Go back to "
 "its page and choose one of the offers shown there."
 msgstr "이 상품은 이 강의 또는 프로그램의 현재 운영 방식과 맞지 않습니다. 해당 페이지로 돌아가 표시된 상품 중에서 선택하세요."
+
+msgid "Enrollment in this mode has closed."
+msgstr "이 수강 방식의 수강 등록이 마감되었습니다."
 
 msgid "Set up tax before you sell."
 msgstr "판매하기 전에 세금을 설정하세요."
@@ -1206,6 +1218,11 @@ msgstr "이 예약을 이제 누가 관리하는지 직원이 확인해야 합�
 
 msgid "This course's discussions are already divided by enrolment track."
 msgstr "이 강의의 토론은 이미 수강 트랙별로 나뉘어 있습니다."
+
+msgid ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
+msgstr "이 강의는 기수별 별도 토론을 사용합니다. 토론을 다른 방식으로 나누려면 해당 설정을 끄세요."
 
 msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
@@ -2290,8 +2307,8 @@ msgstr "내일 세션"
 msgid "The evening before."
 msgstr "전날 저녁."
 
-msgid "A learner in your sessions needs help"
-msgstr "세션의 학습자에게 도움이 필요합니다"
+msgid "A learner needs help"
+msgstr "학습자에게 도움이 필요합니다"
 
 msgid "Not active for 7 days, behind, or below the passing score."
 msgstr "7일 동안 활동이 없거나, 진도가 늦거나, 합격 점수에 미달합니다."
@@ -2479,6 +2496,11 @@ msgid ""
 "An author finished a course's steps and asks you to set its modes and "
 "publish it."
 msgstr "작성자가 강의 단계를 마쳤으며, 수강 방식을 설정하고 게시해 달라고 요청합니다."
+
+msgid ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
+msgstr "누군가 강의에 요금을 받으려 하며 조직의 판매 약관을 추가해 달라고 요청합니다."
 
 msgid "A deadline moves"
 msgstr "마감일 변경"

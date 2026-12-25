@@ -817,6 +817,17 @@ msgstr "Your %(name)s payment couldn't be processed"
 msgid "We couldn't process your subscription payment."
 msgstr "We couldn't process your subscription payment."
 
+msgid "Sales terms requested"
+msgstr "Sales terms requested"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+msgstr ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+
 msgid "The request is not valid."
 msgstr "The request is not valid."
 
@@ -1047,6 +1058,9 @@ msgid ""
 msgstr ""
 "This offer doesn't match how this course or program is run now. Go back to "
 "its page and choose one of the offers shown there."
+
+msgid "Enrollment in this mode has closed."
+msgstr "Enrollment in this mode has closed."
 
 msgid "Set up tax before you sell."
 msgstr "Set up tax before you sell."
@@ -1310,6 +1324,13 @@ msgstr "Staff must confirm who now manages this booking."
 
 msgid "This course's discussions are already divided by enrolment track."
 msgstr "This course's discussions are already divided by enrolment track."
+
+msgid ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
+msgstr ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
 
 msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
@@ -2491,8 +2512,8 @@ msgstr "Tomorrow's sessions"
 msgid "The evening before."
 msgstr "The evening before."
 
-msgid "A learner in your sessions needs help"
-msgstr "A learner in your sessions needs help"
+msgid "A learner needs help"
+msgstr "A learner needs help"
 
 msgid "Not active for 7 days, behind, or below the passing score."
 msgstr "Not active for 7 days, behind, or below the passing score."
@@ -2696,6 +2717,13 @@ msgid ""
 msgstr ""
 "An author finished a course's steps and asks you to set its modes and "
 "publish it."
+
+msgid ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
+msgstr ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
 
 msgid "A deadline moves"
 msgstr "A deadline moves"

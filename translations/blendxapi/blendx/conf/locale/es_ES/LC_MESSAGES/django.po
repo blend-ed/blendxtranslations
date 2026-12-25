@@ -843,6 +843,17 @@ msgstr "No se ha podido procesar su pago de %(name)s"
 msgid "We couldn't process your subscription payment."
 msgstr "No hemos podido procesar el pago de su suscripción."
 
+msgid "Sales terms requested"
+msgstr "Condiciones de venta solicitadas"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+msgstr ""
+"{who} quiere cobrar por {course} y le pide que añada las condiciones de "
+"venta de su organización."
+
 msgid "The request is not valid."
 msgstr "La solicitud no es válida."
 
@@ -1099,6 +1110,9 @@ msgstr ""
 "Esta oferta no coincide con la forma en que se imparte ahora este curso o "
 "programa. Vuelva a su página y elija una de las ofertas que se muestran "
 "allí."
+
+msgid "Enrollment in this mode has closed."
+msgstr "La inscripción en esta modalidad está cerrada."
 
 msgid "Set up tax before you sell."
 msgstr "Configure los impuestos antes de vender."
@@ -1380,6 +1394,13 @@ msgstr "El personal debe confirmar quién gestiona ahora esta reserva."
 msgid "This course's discussions are already divided by enrolment track."
 msgstr ""
 "Los foros de este curso ya están divididos por modalidad de inscripción."
+
+msgid ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
+msgstr ""
+"Este curso tiene foros separados por edición. Desactive esa opción para "
+"dividir sus foros de otra manera."
 
 msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
@@ -2641,8 +2662,8 @@ msgstr "Sesiones de mañana"
 msgid "The evening before."
 msgstr "La tarde anterior."
 
-msgid "A learner in your sessions needs help"
-msgstr "Un estudiante de sus sesiones necesita ayuda"
+msgid "A learner needs help"
+msgstr "Un estudiante necesita ayuda"
 
 msgid "Not active for 7 days, behind, or below the passing score."
 msgstr ""
@@ -2854,6 +2875,13 @@ msgid ""
 msgstr ""
 "Un autor ha completado los pasos de un curso y le pide que configure sus "
 "modalidades y lo publique."
+
+msgid ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
+msgstr ""
+"Alguien quiere cobrar por un curso y le pide que añada las condiciones de "
+"venta de su organización."
 
 msgid "A deadline moves"
 msgstr "Se mueve una fecha límite"

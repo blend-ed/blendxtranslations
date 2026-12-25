@@ -850,6 +850,17 @@ msgstr "သင့် %(name)s ငွေပေးချေမှုကို လ�
 msgid "We couldn't process your subscription payment."
 msgstr "သင့်ကြေးပေးသုံးစွဲမှု ငွေပေးချေမှုကို လုပ်ဆောင်၍မရပါ။"
 
+msgid "Sales terms requested"
+msgstr "အရောင်းစည်းကမ်းချက်များ တောင်းဆိုထားသည်"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+msgstr ""
+"{who} က {course} အတွက် ငွေကောက်ခံလိုပြီး သင့်အဖွဲ့အစည်း၏ "
+"အရောင်းစည်းကမ်းချက်များ ထည့်ရန် သင့်ကို တောင်းဆိုထားသည်။"
+
 msgid "The request is not valid."
 msgstr "တောင်းဆိုချက် မမှန်ကန်ပါ။"
 
@@ -1104,6 +1115,9 @@ msgstr ""
 "ဤကမ်းလှမ်းချက်သည် ဤသင်တန်း သို့မဟုတ် ပရိုဂရမ်ကို ယခု လည်ပတ်နေပုံနှင့် "
 "မကိုက်ညီပါ။ ၎င်း၏ စာမျက်နှာသို့ ပြန်သွား၍ ထိုနေရာတွင် ပြထားသော "
 "ကမ်းလှမ်းချက်များထဲမှ တစ်ခုကို ရွေးပါ။"
+
+msgid "Enrollment in this mode has closed."
+msgstr "ဤပုံစံတွင် စာရင်းသွင်းခြင်း ပိတ်သွားပါပြီ။"
 
 msgid "Set up tax before you sell."
 msgstr "မရောင်းမီ အခွန်ကို စီစဉ်သတ်မှတ်ပါ။"
@@ -1385,6 +1399,13 @@ msgstr "ဤကြိုတင်စာရင်းကို ယခု မည်�
 msgid "This course's discussions are already divided by enrolment track."
 msgstr ""
 "ဤသင်တန်း၏ ဆွေးနွေးချက်များကို စာရင်းသွင်း track အလိုက် ခွဲထားပြီးဖြစ်သည်။"
+
+msgid ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
+msgstr ""
+"ဤသင်တန်းတွင် အသုတ်တစ်ခုစီအတွက် သီးခြား ဆွေးနွေးမှုများ ရှိသည်။ ၎င်း၏ "
+"ဆွေးနွေးမှုများကို အခြားနည်းဖြင့် ခွဲရန် ထိုအရာကို ပိတ်ပါ။"
 
 msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
@@ -2658,8 +2679,8 @@ msgstr "မနက်ဖြန် စာသင်ချိန်များ"
 msgid "The evening before."
 msgstr "မတိုင်မီ ညနေ။"
 
-msgid "A learner in your sessions needs help"
-msgstr "သင့်စာသင်ချိန်များရှိ သင်ယူသူတစ်ဦး အကူအညီ လိုအပ်နေပါသည်"
+msgid "A learner needs help"
+msgstr "သင်ယူသူတစ်ဦး အကူအညီ လိုနေသည်"
 
 msgid "Not active for 7 days, behind, or below the passing score."
 msgstr ""
@@ -2876,6 +2897,13 @@ msgid ""
 msgstr ""
 "ရေးသားသူတစ်ဦးက သင်တန်းတစ်ခု၏ အဆင့်များကို ပြီးစီးပြီး ၎င်း၏ ပုံစံများကို "
 "သတ်မှတ်ကာ ထုတ်ဝေရန် သင့်ကို တောင်းဆိုထားပါသည်။"
+
+msgid ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
+msgstr ""
+"တစ်စုံတစ်ဦးက သင်တန်းတစ်ခုအတွက် ငွေကောက်ခံလိုပြီး သင့်အဖွဲ့အစည်း၏ "
+"အရောင်းစည်းကမ်းချက်များ ထည့်ရန် သင့်ကို တောင်းဆိုထားသည်။"
 
 msgid "A deadline moves"
 msgstr "နောက်ဆုံးရက် ရွှေ့သည့်အခါ"

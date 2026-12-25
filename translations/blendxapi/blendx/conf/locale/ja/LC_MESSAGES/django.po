@@ -744,6 +744,15 @@ msgstr "%(name)s のお支払いを処理できませんでした"
 msgid "We couldn't process your subscription payment."
 msgstr "定期購読の支払いを処理できませんでした。"
 
+msgid "Sales terms requested"
+msgstr "販売条件の設定依頼"
+
+#. Translators: {who} is the person asking and {course} the Course's title.
+msgid ""
+"{who} wants to charge for {course} and asks you to add your organization's "
+"sales terms."
+msgstr "{who}さんが{course}の料金を請求するため、組織の販売条件を追加するよう依頼しています。"
+
 msgid "The request is not valid."
 msgstr "リクエストが正しくありません。"
 
@@ -959,6 +968,9 @@ msgid ""
 "its page and choose one of the offers shown there."
 msgstr ""
 "この提供内容は、この講座またはプログラムの現在の実施方法と一致していません。ページに戻り、そこに表示されている提供内容から選択してください。"
+
+msgid "Enrollment in this mode has closed."
+msgstr "この受講形式の受付は終了しました。"
 
 msgid "Set up tax before you sell."
 msgstr "販売する前に税金を設定してください。"
@@ -1197,6 +1209,11 @@ msgstr "この予約を今後誰が管理するか、スタッフによる確認
 
 msgid "This course's discussions are already divided by enrolment track."
 msgstr "この講座のディスカッションは、すでに受講登録のトラックごとに分かれています。"
+
+msgid ""
+"This course has separate discussions per batch. Turn that off to divide its "
+"discussions another way."
+msgstr "この講座は受講期ごとにディスカッションが分かれています。別の方法で分けるには、この設定をオフにしてください。"
 
 msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
@@ -2279,8 +2296,8 @@ msgstr "明日のセッション"
 msgid "The evening before."
 msgstr "前日の夜。"
 
-msgid "A learner in your sessions needs help"
-msgstr "あなたのセッションの学習者がサポートを求めています"
+msgid "A learner needs help"
+msgstr "学習者がサポートを必要としています"
 
 msgid "Not active for 7 days, behind, or below the passing score."
 msgstr "7日間アクティブでない、遅れている、または合格点を下回っている場合。"
@@ -2468,6 +2485,11 @@ msgid ""
 "An author finished a course's steps and asks you to set its modes and "
 "publish it."
 msgstr "作成者が講座の作業を完了し、講座モードの設定と公開を依頼しています。"
+
+msgid ""
+"Someone wants to charge for a course and asks you to add your organization's"
+" sales terms."
+msgstr "講座の料金を請求したいユーザーが、組織の販売条件を追加するよう依頼しています。"
 
 msgid "A deadline moves"
 msgstr "期限の変更"
