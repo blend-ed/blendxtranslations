@@ -307,6 +307,11 @@ msgstr "Eine gültige Lektion ist erforderlich."
 msgid "You do not have access to this lesson."
 msgstr "Sie haben keinen Zugriff auf diese Lektion."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "Ich kann diese Lektion nicht lesen und daher keine Fragen dazu beantworten. Bitte wenden Sie sich an Ihren Dozenten."
+
 msgid "This lesson is not available."
 msgstr "Diese Lektion ist nicht verfügbar."
 

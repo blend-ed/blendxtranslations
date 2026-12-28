@@ -268,6 +268,11 @@ msgstr "एक मान्य पाठ आवश्यक है।"
 msgid "You do not have access to this lesson."
 msgstr "आपके पास इस पाठ की पहुँच नहीं है।"
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "मैं यह पाठ पढ़ नहीं पा रहा हूँ, इसलिए इसके बारे में सवालों के जवाब नहीं दे सकता। कृपया अपने प्रशिक्षक से पूछें।"
+
 msgid "This lesson is not available."
 msgstr "यह पाठ उपलब्ध नहीं है।"
 

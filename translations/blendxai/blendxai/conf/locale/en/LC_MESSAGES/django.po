@@ -266,6 +266,11 @@ msgstr "A valid lesson is required."
 msgid "You do not have access to this lesson."
 msgstr "You do not have access to this lesson."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "I can't read this lesson, so I can't answer questions about it. Please ask your instructor."
+
 msgid "This lesson is not available."
 msgstr "This lesson is not available."
 

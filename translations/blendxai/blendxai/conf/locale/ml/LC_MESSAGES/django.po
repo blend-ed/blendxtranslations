@@ -277,6 +277,11 @@ msgstr "സാധുവായ ഒരു പാഠം ആവശ്യമാണ്
 msgid "You do not have access to this lesson."
 msgstr "ഈ പാഠത്തിലേക്ക് നിങ്ങൾക്ക് ആക്സസ് ഇല്ല."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "എനിക്ക് ഈ പാഠം വായിക്കാൻ കഴിയുന്നില്ല, അതിനാൽ ഇതിനെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകാൻ കഴിയില്ല. ദയവായി നിങ്ങളുടെ ഇൻസ്ട്രക്ടറോട് ചോദിക്കുക."
+
 msgid "This lesson is not available."
 msgstr "ഈ പാഠം ലഭ്യമല്ല."
 

@@ -251,6 +251,11 @@ msgstr "يلزم درس صالح."
 msgid "You do not have access to this lesson."
 msgstr "ليس لديك وصول إلى هذا الدرس."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "لا يمكنني قراءة هذا الدرس، لذا لا يمكنني الإجابة عن الأسئلة المتعلقة به. يُرجى سؤال مدرّبك."
+
 msgid "This lesson is not available."
 msgstr "هذا الدرس غير متاح."
 
