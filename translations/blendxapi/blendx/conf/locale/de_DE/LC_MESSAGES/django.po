@@ -5240,7 +5240,7 @@ msgstr ""
 #, python-brace-format
 msgid "{titles} and {count} more"
 msgid_plural "{titles} and {count} more"
-msgstr[0] "{titles} und {count} weitere"
+msgstr[0] "{titles} und {count} weiteres"
 msgstr[1] "{titles} und {count} weitere"
 
 #: blendx/programs/item_notices.py
