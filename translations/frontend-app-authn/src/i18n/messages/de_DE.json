@@ -319,7 +319,7 @@
   "register.footer.haveAccount": "Sie haben bereits ein Konto?",
   "register.footer.signIn": "Anmelden",
   "register.heading.subtitle": "Erstellen Sie Ihr Konto, um mit dem Lernen zu beginnen",
-  "register.heading.title": "Los geht's!",
+  "register.heading.title": "Konto einrichten",
   "register.institution.login.page.title": "Registrieren Sie sich mit Institutions-/Campus-Anmeldeinformationen",
   "register.page.honor.code": "Ich stimme to dem {platformName} {tosAndHonorCode} zu",
   "register.page.terms.of.service": "Ich stimme to und {platformName} {termsOfService} zu",

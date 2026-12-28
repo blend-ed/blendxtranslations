@@ -1563,7 +1563,7 @@
   "learnerDashboard.support.featureType": "Функция",
   "learnerDashboard.support.issuePlaceholder": "Подробно опишите проблему, с которой вы столкнулись...",
   "learnerDashboard.support.issueType": "Проблема",
-  "learnerDashboard.support.modalSubtitle": "Расскажите, что происходит, и наша команда ответит вам в течение одного рабочего дня.",
+  "learnerDashboard.support.modalSubtitle": "Расскажите, что происходит. Наша команда ответит здесь, в вашем обращении.",
   "learnerDashboard.support.modalTitle": "Создать обращение",
   "learnerDashboard.support.noMessages": "Сообщений пока нет. Начните беседу ниже.",
   "learnerDashboard.support.otherPlaceholder": "Подробно опишите ваш вопрос...",
@@ -1824,6 +1824,6 @@
   "wishlist.heading": "Мой список желаемого",
   "wishlist.loadError": "Не удалось загрузить список желаемого. Повторите попытку позже.",
   "wishlist.loading": "Загрузка списка желаемого",
-  "wishlist.noSearchMatches": "Нет элементов, соответствующих вашему запросу.",
-  "wishlist.searchPlaceholder": "Поиск курсов.."
+  "wishlist.noSearchMatches": "Среди сохранённого ничего не соответствует вашему запросу или фильтрам.",
+  "wishlist.searchPlaceholder": "Поиск в вашем списке желаемого"
 }

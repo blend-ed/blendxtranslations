@@ -319,7 +319,7 @@
   "register.footer.haveAccount": "すでにアカウントをお持ちですか?",
   "register.footer.signIn": "サインイン",
   "register.heading.subtitle": "アカウントを作成して学習を始めましょう",
-  "register.heading.title": "さあ始めましょう!",
+  "register.heading.title": "アカウントを設定",
   "register.institution.login.page.title": "学校/キャンパスの資格情報で登録する",
   "register.page.honor.code": "{platformName}の{tosAndHonorCode}に同意します。",
   "register.page.terms.of.service": "{platformName}の{termsOfService}に同意します。",

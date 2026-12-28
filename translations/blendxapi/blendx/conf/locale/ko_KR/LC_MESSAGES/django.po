@@ -280,8 +280,8 @@ msgstr ""
 msgid "the Blend-ed team"
 msgstr "Blend-ed 팀"
 
-msgid "You're invited to learn with %(name)s"
-msgstr "%(name)s 님이 함께 학습하자고 초대했습니다"
+msgid "You’ve been invited to %(name)s"
+msgstr "%(name)s에 초대되었습니다"
 
 msgid "%(name)s has invited you to learn with them."
 msgstr "%(name)s 님이 함께 학습하자고 회원님을 초대했습니다."
@@ -1470,6 +1470,9 @@ msgstr "이 자료에는 게시할 변경 사항이 없습니다."
 msgid "A library needs at least one admin."
 msgstr "라이브러리에는 관리자가 한 명 이상 있어야 합니다."
 
+msgid "You can already enroll learners in this course."
+msgstr "이미 이 강의에 학습자를 등록할 수 있습니다."
+
 msgid "You can already edit this library."
 msgstr "이미 이 라이브러리를 편집할 수 있습니다."
 
@@ -2543,6 +2546,13 @@ msgid ""
 "edits it."
 msgstr "보기 전용 구성원이 라이브러리 편집 역할을 요청하면 라이브러리 관리자에게 알립니다."
 
+msgid "Enrolment access requested"
+msgstr "수강 등록 권한 요청됨"
+
+msgid ""
+"Notifies platform managers that someone asks to enroll learners in a course."
+msgstr "누군가 강의의 학습자 등록 권한을 요청하면 플랫폼 관리자에게 알립니다."
+
 msgid "Company account set-up (after checkout)"
 msgstr "회사 계정 설정(결제 후)"
 
@@ -2676,8 +2686,8 @@ msgstr "기본 버튼(렌더링됨)"
 msgid "Course Enrollment — Success"
 msgstr "강의 수강 등록 — 성공"
 
-msgid "You're enrolled in {{ course_name }}"
-msgstr "{{ course_name }}에 등록되었습니다"
+msgid "You’ve been enrolled in {{ course_name }}"
+msgstr "{{ course_name }}에 수강 등록되었습니다"
 
 msgid "Go to my course"
 msgstr "내 강의로 이동"
@@ -2690,6 +2700,24 @@ msgstr "강의 이름"
 
 msgid "Course URL"
 msgstr "강의 URL"
+
+msgid "Theme colour"
+msgstr "테마 색상"
+
+msgid "Why they got the email"
+msgstr "이메일을 받은 이유"
+
+msgid "Course picture (rendered)"
+msgstr "강의 이미지(렌더링됨)"
+
+msgid "Open the course button (rendered)"
+msgstr "강의 열기 버튼(렌더링됨)"
+
+msgid "Course dates and certificate (rendered)"
+msgstr "강의 일정 및 인증서(렌더링됨)"
+
+msgid "Course link written out (rendered)"
+msgstr "텍스트로 표시한 강의 링크(렌더링됨)"
 
 msgid "Course Enrollment — Update"
 msgstr "강의 수강 등록 — 업데이트"
@@ -3244,20 +3272,21 @@ msgstr "요청 날짜"
 msgid "Tenant page link"
 msgstr "테넌트 페이지 링크"
 
-msgid "Hi {{ full_name }},"
-msgstr "{{ full_name }} 님, 안녕하세요."
+msgid "The course is open for you at {{ org_name }}."
+msgstr "{{ org_name }}에서 이 강의를 수강할 수 있게 되었습니다."
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
-"learning."
-msgstr "{{ org_name }}의 %(course)s에 좌석이 있습니다. 내 학습에서 언제든지 여세요."
+msgid "You’ve been enrolled in"
+msgstr "다음 강의에 수강 등록되었습니다"
 
-msgid "You got this email because you were enrolled in {{ course_name }}."
-msgstr "{{ course_name }}에 등록되어 이 이메일이 발송되었습니다."
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "계정은 %(address)s입니다. 이 주소로 로그인하세요."
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "{{ course_name }} 수강 등록이 변경되었습니다"
+
+msgid "Hi {{ full_name }},"
+msgstr "{{ full_name }} 님, 안녕하세요."
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
@@ -3674,6 +3703,31 @@ msgstr "테넌트 페이지에서 계약을 갱신하세요."
 msgid "You got this email because you can renew tenants at {{ org_name }}."
 msgstr "{{ org_name }}에서 테넌트를 갱신할 수 있어 이 이메일이 발송되었습니다."
 
+msgid "Accept the invitation to start learning."
+msgstr "초대를 수락하고 학습을 시작하세요."
+
+msgid "You have been invited to"
+msgstr "다음 조직에 초대되었습니다"
+
+msgid "Open until {{ expires_on }}"
+msgstr "{{ expires_on }}까지 유효"
+
+#. Translators: %(address)s is the invited email address in bold.
+msgid ""
+"This invitation is for %(address)s. Sign in or register with this address."
+msgstr "이 초대는 %(address)s 주소로 보낸 것입니다. 이 주소로 로그인하거나 가입하세요."
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "버튼이 작동하지 않으면 이 링크를 복사해 브라우저에 붙여넣으세요:"
+
+msgid ""
+"The link works until {{ expires_on }}. A newer invitation replaces this one."
+msgstr "이 링크는 {{ expires_on }}까지 유효합니다. 새 초대가 발송되면 이 초대는 대체됩니다."
+
+msgid ""
+"You got this email because {{ display_name }} invited {{ email_address }}."
+msgstr "{{ display_name }}에서 {{ email_address }} 주소를 초대하여 이 이메일이 발송되었습니다."
+
 msgid "your program"
 msgstr "내 프로그램"
 
@@ -3697,6 +3751,35 @@ msgstr "%(title)s 인증서를 취득했습니다"
 
 msgid "Congratulations! You passed %(title)s and earned its certificate."
 msgstr "축하합니다! %(title)s에 합격하여 인증서를 취득했습니다."
+
+msgid "Self-paced, starts %(day)s"
+msgstr "자기 주도적 학습, %(day)s 시작 예정"
+
+msgid "Self-paced"
+msgstr "자기 주도적 학습"
+
+msgid "Instructor-paced"
+msgstr "강사의 속도에 맞춰 진행"
+
+msgid "Instructor-paced, starts %(day)s"
+msgstr "강사의 속도에 맞춰 진행, %(day)s 시작 예정"
+
+msgid "Instructor-paced, started %(day)s"
+msgstr "강사의 속도에 맞춰 진행, %(day)s에 시작됨"
+
+msgid ""
+"You got this email because %(email)s enrolled in a course at "
+"%(organisation)s."
+msgstr "%(email)s 님이 %(organisation)s의 강의에 수강 등록하여 이 이메일이 발송되었습니다."
+
+msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgstr "%(organisation)s에서 %(email)s 님을 수강 등록하여 이 이메일이 발송되었습니다."
+
+msgid "The course"
+msgstr "강의"
+
+msgid "Yours when you pass the course"
+msgstr "강의를 통과하면 받을 수 있습니다"
 
 msgid "You got this email because of your notification settings."
 msgstr "알림 설정에 따라 이 이메일이 발송되었습니다."
@@ -4371,6 +4454,14 @@ msgstr "{line} 외 {more}건"
 #. person who chose no time zone.
 msgid "Your action items for {day}"
 msgstr "{day} 할 일"
+
+#. Translators: {who} is the person asking, {course} the course's title.
+msgid "{who} asks to enroll learners in the course {course}."
+msgstr "{who} 님이 강의 {course}에 학습자를 등록하게 해 달라고 요청합니다."
+
+#. Translators: {course} is the course's title.
+msgid "Access request for {course}"
+msgstr "{course} 액세스 요청"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

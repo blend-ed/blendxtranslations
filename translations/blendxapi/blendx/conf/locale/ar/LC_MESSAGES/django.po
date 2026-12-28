@@ -44,11 +44,11 @@ msgstr "تلقيت هذه الرسالة لأن %(inviter)s دعا %(email)s ل�
 msgid "%(count)s seat"
 msgid_plural "%(count)s seats"
 msgstr[0] "%(count)s مقعد"
-msgstr[1] "%(count)s مقاعد"
-msgstr[2] "%(count)s مقاعد"
+msgstr[1] "%(count)s مقعد"
+msgstr[2] "%(count)s مقعدان"
 msgstr[3] "%(count)s مقاعد"
-msgstr[4] "%(count)s مقاعد"
-msgstr[5] "%(count)s مقاعد"
+msgstr[4] "%(count)s مقعدًا"
+msgstr[5] "%(count)s مقعد"
 
 #. Translators: two seat lists ("20 seats in Fire safety", "5 seats in First
 #. aid"); %(first)s may itself be
@@ -109,22 +109,27 @@ msgid_plural ""
 "again."
 msgstr[0] ""
 "يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
+"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
+"مرة أخرى."
 msgstr[1] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
 "تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
 msgstr[2] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
+"يعمل الرابط لمدة %(days)s يومين ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
+"مرة أخرى."
 msgstr[3] ""
 "يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
+"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
+"مرة أخرى."
 msgstr[4] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
+"يعمل الرابط لمدة %(days)s يومًا ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
+"مرة أخرى."
 msgstr[5] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
+"يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
+"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
+"مرة أخرى."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -316,8 +321,8 @@ msgstr ""
 msgid "the Blend-ed team"
 msgstr "فريق Blend-ed"
 
-msgid "You're invited to learn with %(name)s"
-msgstr "أنت مدعو للتعلّم مع %(name)s"
+msgid "You’ve been invited to %(name)s"
+msgstr "تمت دعوتك إلى %(name)s"
 
 msgid "%(name)s has invited you to learn with them."
 msgstr "دعاك %(name)s للتعلّم معه."
@@ -1580,6 +1585,9 @@ msgstr "لا توجد تغييرات في هذه المادة لنشرها."
 msgid "A library needs at least one admin."
 msgstr "تحتاج المكتبة إلى مسؤول واحد على الأقل."
 
+msgid "You can already enroll learners in this course."
+msgstr "يمكنك بالفعل تسجيل المتعلمين في هذا المساق."
+
 msgid "You can already edit this library."
 msgstr "يمكنك تعديل هذه المكتبة بالفعل."
 
@@ -1958,12 +1966,12 @@ msgstr "اكتمل بناء {name}. افتحه في Studio لمراجعته ون
 msgid "{count} component could not be generated and need your attention."
 msgid_plural ""
 "{count} components could not be generated and need your attention."
-msgstr[0] "تعذّر إنشاء {count} مكوّن ويحتاج إلى مراجعتك."
-msgstr[1] "تعذّر إنشاء {count} من المكوّنات وتحتاج إلى مراجعتك."
-msgstr[2] "تعذّر إنشاء {count} من المكوّنات وتحتاج إلى مراجعتك."
-msgstr[3] "تعذّر إنشاء {count} من المكوّنات وتحتاج إلى مراجعتك."
-msgstr[4] "تعذّر إنشاء {count} من المكوّنات وتحتاج إلى مراجعتك."
-msgstr[5] "تعذّر إنشاء {count} من المكوّنات وتحتاج إلى مراجعتك."
+msgstr[0] "{count} مكوّن تعذّر توليده ويحتاج إلى انتباهك."
+msgstr[1] "تعذّر إنشاء {count} مكوّن ويحتاج إلى مراجعتك."
+msgstr[2] "{count} مكوّنان تعذّر توليدهما ويحتاجان إلى انتباهك."
+msgstr[3] "{count} مكوّنات تعذّر توليدها وتحتاج إلى انتباهك."
+msgstr[4] "{count} مكوّنًا تعذّر توليدها وتحتاج إلى انتباهك."
+msgstr[5] "{count} مكوّن تعذّر توليدها وتحتاج إلى انتباهك."
 
 #. Translators: {name} is the course's title.
 msgid "Your course {name} is ready"
@@ -2703,6 +2711,13 @@ msgstr ""
 "يُعلم مسؤولي المكتبة بأن عضوًا لديه صلاحية العرض فقط يطلب دورًا يتيح له "
 "تعديلها."
 
+msgid "Enrolment access requested"
+msgstr "تم طلب صلاحية تسجيل المتعلمين"
+
+msgid ""
+"Notifies platform managers that someone asks to enroll learners in a course."
+msgstr "يُخطر مديري المنصة بأن شخصًا ما يطلب تسجيل متعلمين في مساق."
+
 msgid "Company account set-up (after checkout)"
 msgstr "إعداد حساب الشركة (بعد الدفع)"
 
@@ -2843,7 +2858,7 @@ msgstr "الزر الرئيسي (معروض)"
 msgid "Course Enrollment — Success"
 msgstr "التسجيل في المساق — تم بنجاح"
 
-msgid "You're enrolled in {{ course_name }}"
+msgid "You’ve been enrolled in {{ course_name }}"
 msgstr "تم تسجيلك في {{ course_name }}"
 
 msgid "Go to my course"
@@ -2857,6 +2872,24 @@ msgstr "اسم المساق"
 
 msgid "Course URL"
 msgstr "URL المساق"
+
+msgid "Theme colour"
+msgstr "لون السمة"
+
+msgid "Why they got the email"
+msgstr "سبب تلقيهم الرسالة"
+
+msgid "Course picture (rendered)"
+msgstr "صورة المساق (معروضة)"
+
+msgid "Open the course button (rendered)"
+msgstr "زر فتح المساق (معروض)"
+
+msgid "Course dates and certificate (rendered)"
+msgstr "تواريخ المساق والشهادة (معروضة)"
+
+msgid "Course link written out (rendered)"
+msgstr "رابط المساق مكتوبًا بالكامل (معروض)"
 
 msgid "Course Enrollment — Update"
 msgstr "التسجيل في المساق — تحديث"
@@ -3424,21 +3457,21 @@ msgstr "تاريخ الطلب"
 msgid "Tenant page link"
 msgstr "رابط صفحة المؤسسة العميلة"
 
-msgid "Hi {{ full_name }},"
-msgstr "مرحبًا {{ full_name }}،"
+msgid "The course is open for you at {{ org_name }}."
+msgstr "المساق مفتوح لك لدى {{ org_name }}."
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
-"learning."
-msgstr ""
-"لديك مقعد في %(course)s لدى {{ org_name }}. افتحه في أي وقت من تعلّمي."
+msgid "You’ve been enrolled in"
+msgstr "تم تسجيلك في"
 
-msgid "You got this email because you were enrolled in {{ course_name }}."
-msgstr "تلقيت هذه الرسالة لأنه تم تسجيلك في {{ course_name }}."
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "حسابك هو %(address)s. سجّل الدخول بهذا العنوان."
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "تغيّر تسجيلك في {{ course_name }}"
+
+msgid "Hi {{ full_name }},"
+msgstr "مرحبًا {{ full_name }}،"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
@@ -3887,6 +3920,32 @@ msgid "You got this email because you can renew tenants at {{ org_name }}."
 msgstr ""
 "تلقيت هذه الرسالة لأنك تستطيع تجديد المؤسسات العميلة في {{ org_name }}."
 
+msgid "Accept the invitation to start learning."
+msgstr "اقبل الدعوة لبدء التعلّم."
+
+msgid "You have been invited to"
+msgstr "تمت دعوتك إلى"
+
+msgid "Open until {{ expires_on }}"
+msgstr "مفتوحة حتى {{ expires_on }}"
+
+#. Translators: %(address)s is the invited email address in bold.
+msgid ""
+"This invitation is for %(address)s. Sign in or register with this address."
+msgstr ""
+"هذه الدعوة موجّهة إلى %(address)s. سجّل الدخول أو أنشئ حسابًا بهذا العنوان."
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "إذا لم يعمل الزر، فانسخ هذا الرابط في متصفحك:"
+
+msgid ""
+"The link works until {{ expires_on }}. A newer invitation replaces this one."
+msgstr "يعمل الرابط حتى {{ expires_on }}. وتحلّ أي دعوة أحدث محلّ هذه الدعوة."
+
+msgid ""
+"You got this email because {{ display_name }} invited {{ email_address }}."
+msgstr "تلقيت هذه الرسالة لأن {{ display_name }} دعا {{ email_address }}."
+
 msgid "your program"
 msgstr "برنامجك"
 
@@ -3910,6 +3969,35 @@ msgstr "حصلت على شهادة %(title)s"
 
 msgid "Congratulations! You passed %(title)s and earned its certificate."
 msgstr "تهانينا! لقد اجتزت %(title)s وحصلت على شهادته."
+
+msgid "Self-paced, starts %(day)s"
+msgstr "تعلم ذاتي، يبدأ %(day)s"
+
+msgid "Self-paced"
+msgstr "تعلم ذاتي"
+
+msgid "Instructor-paced"
+msgstr "التعلم بإشراف معلم"
+
+msgid "Instructor-paced, starts %(day)s"
+msgstr "التعلم بإشراف معلم، يبدأ %(day)s"
+
+msgid "Instructor-paced, started %(day)s"
+msgstr "التعلم بإشراف معلم، بدأ %(day)s"
+
+msgid ""
+"You got this email because %(email)s enrolled in a course at "
+"%(organisation)s."
+msgstr "تلقيت هذه الرسالة لأن %(email)s سجّل في مساق لدى %(organisation)s."
+
+msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgstr "تلقيت هذه الرسالة لأن %(organisation)s سجّلت %(email)s."
+
+msgid "The course"
+msgstr "المساق"
+
+msgid "Yours when you pass the course"
+msgstr "تحصل عليها عند اجتيازك المساق"
 
 msgid "You got this email because of your notification settings."
 msgstr "تلقيت هذه الرسالة بسبب إعدادات الإشعارات لديك."
@@ -4064,12 +4152,12 @@ msgstr "طلب %(who)s، مدير %(tenant)s، تجديد عقد الشركة."
 #. and 5 seats in First aid".
 msgid "Your %(seats)s is ready to give out."
 msgid_plural "Your %(seats)s are ready to give out."
-msgstr[0] "%(seats)s جاهز للتوزيع."
-msgstr[1] "%(seats)s جاهزة للتوزيع."
-msgstr[2] "%(seats)s جاهزة للتوزيع."
-msgstr[3] "%(seats)s جاهزة للتوزيع."
-msgstr[4] "%(seats)s جاهزة للتوزيع."
-msgstr[5] "%(seats)s جاهزة للتوزيع."
+msgstr[0] "لديك %(seats)s جاهز للتوزيع."
+msgstr[1] "%(seats)s جاهز للتوزيع."
+msgstr[2] "لديك %(seats)s جاهزان للتوزيع."
+msgstr[3] "لديك %(seats)s جاهزة للتوزيع."
+msgstr[4] "لديك %(seats)s جاهزة للتوزيع."
+msgstr[5] "لديك %(seats)s جاهزة للتوزيع."
 
 msgid "An invoice is overdue."
 msgstr "توجد فاتورة متأخرة السداد."
@@ -4486,11 +4574,11 @@ msgstr "انتهى {title}. أكّد من حضر."
 msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "تبدأ الجلسة {title} بعد {minutes} دقيقة"
-msgstr[1] "يبدأ {title} خلال {minutes} دقيقة"
-msgstr[2] "يبدأ {title} خلال {minutes} دقيقة"
-msgstr[3] "يبدأ {title} خلال {minutes} دقيقة"
-msgstr[4] "يبدأ {title} خلال {minutes} دقيقة"
-msgstr[5] "يبدأ {title} خلال {minutes} دقيقة"
+msgstr[1] "تبدأ الجلسة {title} بعد {minutes} دقيقة"
+msgstr[2] "تبدأ الجلسة {title} بعد {minutes} دقيقتين"
+msgstr[3] "تبدأ الجلسة {title} بعد {minutes} دقائق"
+msgstr[4] "تبدأ الجلسة {title} بعد {minutes} دقيقةً"
+msgstr[5] "تبدأ الجلسة {title} بعد {minutes} دقيقة"
 
 #. Translators: {title} is the session's name; {when} its start date and time.
 msgid "{title} starts at {when}."
@@ -4499,31 +4587,31 @@ msgstr "يبدأ {title} في {when}."
 msgid "Tomorrow: {count} session"
 msgid_plural "Tomorrow: {count} sessions"
 msgstr[0] "غدًا: {count} جلسة"
-msgstr[1] "غدًا: {count} جلسات"
-msgstr[2] "غدًا: {count} جلسات"
+msgstr[1] "غدًا: {count} جلسة"
+msgstr[2] "غدًا: {count} جلستان"
 msgstr[3] "غدًا: {count} جلسات"
-msgstr[4] "غدًا: {count} جلسات"
-msgstr[5] "غدًا: {count} جلسات"
+msgstr[4] "غدًا: {count} جلسةً"
+msgstr[5] "غدًا: {count} جلسة"
 
 msgid "{count} new submission to review"
 msgid_plural "{count} new submissions to review"
 msgstr[0] "{count} تسليم جديد للمراجعة"
-msgstr[1] "{count} تسليمات جديدة للمراجعة"
-msgstr[2] "{count} تسليمات جديدة للمراجعة"
+msgstr[1] "{count} تسليم جديد للمراجعة"
+msgstr[2] "{count} تسليمان جديدان للمراجعة"
 msgstr[3] "{count} تسليمات جديدة للمراجعة"
-msgstr[4] "{count} تسليمات جديدة للمراجعة"
-msgstr[5] "{count} تسليمات جديدة للمراجعة"
+msgstr[4] "{count} تسليمًا جديدًا للمراجعة"
+msgstr[5] "{count} تسليم جديد للمراجعة"
 
 #. Translators: {batch} is the batch's name; {count} how many submissions wait
 #. for a grade.
 msgid "{batch}: {count} submission waiting for a grade."
 msgid_plural "{batch}: {count} submissions waiting for a grade."
 msgstr[0] "{batch}: {count} تسليم بانتظار التقييم."
-msgstr[1] "{batch}: {count} تسليمات بانتظار التقييم."
-msgstr[2] "{batch}: {count} تسليمات بانتظار التقييم."
+msgstr[1] "{batch}: {count} تسليم بانتظار التقييم."
+msgstr[2] "{batch}: {count} تسليمان بانتظار التقييم."
 msgstr[3] "{batch}: {count} تسليمات بانتظار التقييم."
-msgstr[4] "{batch}: {count} تسليمات بانتظار التقييم."
-msgstr[5] "{batch}: {count} تسليمات بانتظار التقييم."
+msgstr[4] "{batch}: {count} تسليمًا بانتظار التقييم."
+msgstr[5] "{batch}: {count} تسليم بانتظار التقييم."
 
 msgid "Weekly review due for {batches}"
 msgstr "المراجعة الأسبوعية مستحقة لـ {batches}"
@@ -4582,12 +4670,12 @@ msgstr "شغر مقعد في {title} وتم حجزك لـ {when}."
 #. starts.
 msgid "{title} starts in {count} hour"
 msgid_plural "{title} starts in {count} hours"
-msgstr[0] "يبدأ {title} خلال {count} ساعة"
+msgstr[0] "تبدأ الجلسة {title} بعد {count} ساعة"
 msgstr[1] "يبدأ {title} خلال {count} ساعة"
-msgstr[2] "يبدأ {title} خلال {count} ساعة"
-msgstr[3] "يبدأ {title} خلال {count} ساعة"
-msgstr[4] "يبدأ {title} خلال {count} ساعة"
-msgstr[5] "يبدأ {title} خلال {count} ساعة"
+msgstr[2] "تبدأ الجلسة {title} بعد {count} ساعتين"
+msgstr[3] "تبدأ الجلسة {title} بعد {count} ساعات"
+msgstr[4] "تبدأ الجلسة {title} بعد {count} ساعةً"
+msgstr[5] "تبدأ الجلسة {title} بعد {count} ساعة"
 
 #. Translators: {title} is the session's name.
 msgid "{title} starts in 1 hour"
@@ -4601,12 +4689,12 @@ msgstr "يبدأ {title} خلال دقائق قليلة"
 #. it starts (5 or more).
 msgid "{title} starts in {count} minute"
 msgid_plural "{title} starts in {count} minutes"
-msgstr[0] "يبدأ {title} خلال {count} دقيقة"
+msgstr[0] "تبدأ الجلسة {title} بعد {count} دقيقة"
 msgstr[1] "يبدأ {title} خلال {count} دقيقة"
-msgstr[2] "يبدأ {title} خلال {count} دقيقة"
-msgstr[3] "يبدأ {title} خلال {count} دقيقة"
-msgstr[4] "يبدأ {title} خلال {count} دقيقة"
-msgstr[5] "يبدأ {title} خلال {count} دقيقة"
+msgstr[2] "تبدأ الجلسة {title} بعد {count} دقيقتين"
+msgstr[3] "تبدأ الجلسة {title} بعد {count} دقائق"
+msgstr[4] "تبدأ الجلسة {title} بعد {count} دقيقةً"
+msgstr[5] "تبدأ الجلسة {title} بعد {count} دقيقة"
 
 #. Translators: {title} is the session's name; {when} is its start date and
 #. time.
@@ -4616,20 +4704,20 @@ msgstr "يبدأ موعدك المحجوز في {title} في {when}."
 msgid "{count} open response to grade"
 msgid_plural "{count} open responses to grade"
 msgstr[0] "{count} إجابة مفتوحة للتقييم"
-msgstr[1] "{count} إجابات مفتوحة للتقييم"
-msgstr[2] "{count} إجابات مفتوحة للتقييم"
+msgstr[1] "{count} إجابة مفتوحة للتقييم"
+msgstr[2] "{count} إجابتان مفتوحتان للتقييم"
 msgstr[3] "{count} إجابات مفتوحة للتقييم"
-msgstr[4] "{count} إجابات مفتوحة للتقييم"
-msgstr[5] "{count} إجابات مفتوحة للتقييم"
+msgstr[4] "{count} إجابةً مفتوحة للتقييم"
+msgstr[5] "{count} إجابة مفتوحة للتقييم"
 
 msgid "{count} offline result not entered"
 msgid_plural "{count} offline results not entered"
-msgstr[0] "{count} نتيجة غير متصلة لم تُدخَل"
-msgstr[1] "{count} نتائج غير متصلة لم تُدخَل"
-msgstr[2] "{count} نتائج غير متصلة لم تُدخَل"
-msgstr[3] "{count} نتائج غير متصلة لم تُدخَل"
-msgstr[4] "{count} نتائج غير متصلة لم تُدخَل"
-msgstr[5] "{count} نتائج غير متصلة لم تُدخَل"
+msgstr[0] "لم يتم إدخال {count} نتيجة من الامتحان غير المتصل"
+msgstr[1] "{count} نتيجة غير متصلة لم تُدخَل"
+msgstr[2] "لم يتم إدخال {count} نتيجتين من الامتحان غير المتصل"
+msgstr[3] "لم يتم إدخال {count} نتائج من الامتحان غير المتصل"
+msgstr[4] "لم يتم إدخال {count} نتيجةً من الامتحان غير المتصل"
+msgstr[5] "لم يتم إدخال {count} نتيجة من الامتحان غير المتصل"
 
 #. Translators: {id} is the learner's account number, shown when they have no
 #. name.
@@ -4639,12 +4727,12 @@ msgstr "المتعلم {id}"
 #. Translators: {names} is a comma-separated list of learner names.
 msgid "{count} learner below the passing grade: {names}"
 msgid_plural "{count} learners below the passing grade: {names}"
-msgstr[0] "{count} متعلم دون درجة النجاح: {names}"
-msgstr[1] "{count} متعلمين دون درجة النجاح: {names}"
-msgstr[2] "{count} متعلمين دون درجة النجاح: {names}"
-msgstr[3] "{count} متعلمين دون درجة النجاح: {names}"
-msgstr[4] "{count} متعلمين دون درجة النجاح: {names}"
-msgstr[5] "{count} متعلمين دون درجة النجاح: {names}"
+msgstr[0] "{count} متعلم دون علامة النجاح: {names}"
+msgstr[1] "{count} متعلم دون درجة النجاح: {names}"
+msgstr[2] "{count} متعلمان دون علامة النجاح: {names}"
+msgstr[3] "{count} متعلمين دون علامة النجاح: {names}"
+msgstr[4] "{count} متعلمًا دون علامة النجاح: {names}"
+msgstr[5] "{count} متعلم دون علامة النجاح: {names}"
 
 #. Translators: {line} is the list of learners above; {more} how many more are
 #. not named.
@@ -4656,6 +4744,14 @@ msgstr "{line} و{more} أخرى"
 #. person who chose no time zone.
 msgid "Your action items for {day}"
 msgstr "مهامك ليوم {day}"
+
+#. Translators: {who} is the person asking, {course} the course's title.
+msgid "{who} asks to enroll learners in the course {course}."
+msgstr "يطلب {who} تسجيل متعلمين في المساق {course}."
+
+#. Translators: {course} is the course's title.
+msgid "Access request for {course}"
+msgstr "طلب صلاحية بخصوص {course}"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

@@ -312,8 +312,8 @@ msgstr ""
 msgid "the Blend-ed team"
 msgstr "the Blend-ed team"
 
-msgid "You're invited to learn with %(name)s"
-msgstr "You're invited to learn with %(name)s"
+msgid "You’ve been invited to %(name)s"
+msgstr "You’ve been invited to %(name)s"
 
 msgid "%(name)s has invited you to learn with them."
 msgstr "%(name)s has invited you to learn with them."
@@ -1609,6 +1609,9 @@ msgstr "This material has no changes to publish."
 msgid "A library needs at least one admin."
 msgstr "A library needs at least one admin."
 
+msgid "You can already enroll learners in this course."
+msgstr "You can already enroll learners in this course."
+
 msgid "You can already edit this library."
 msgstr "You can already edit this library."
 
@@ -2771,6 +2774,14 @@ msgstr ""
 "Notifies a library's admins that a view-only member asks for a role that "
 "edits it."
 
+msgid "Enrolment access requested"
+msgstr "Enrolment access requested"
+
+msgid ""
+"Notifies platform managers that someone asks to enroll learners in a course."
+msgstr ""
+"Notifies platform managers that someone asks to enroll learners in a course."
+
 msgid "Company account set-up (after checkout)"
 msgstr "Company account set-up (after checkout)"
 
@@ -2919,8 +2930,8 @@ msgstr "Primary button (rendered)"
 msgid "Course Enrollment — Success"
 msgstr "Course Enrollment — Success"
 
-msgid "You're enrolled in {{ course_name }}"
-msgstr "You're enrolled in {{ course_name }}"
+msgid "You’ve been enrolled in {{ course_name }}"
+msgstr "You’ve been enrolled in {{ course_name }}"
 
 msgid "Go to my course"
 msgstr "Go to my course"
@@ -2933,6 +2944,24 @@ msgstr "Course name"
 
 msgid "Course URL"
 msgstr "Course URL"
+
+msgid "Theme colour"
+msgstr "Theme colour"
+
+msgid "Why they got the email"
+msgstr "Why they got the email"
+
+msgid "Course picture (rendered)"
+msgstr "Course picture (rendered)"
+
+msgid "Open the course button (rendered)"
+msgstr "Open the course button (rendered)"
+
+msgid "Course dates and certificate (rendered)"
+msgstr "Course dates and certificate (rendered)"
+
+msgid "Course link written out (rendered)"
+msgstr "Course link written out (rendered)"
 
 msgid "Course Enrollment — Update"
 msgstr "Course Enrollment — Update"
@@ -3517,22 +3546,21 @@ msgstr "Date they asked"
 msgid "Tenant page link"
 msgstr "Tenant page link"
 
-msgid "Hi {{ full_name }},"
-msgstr "Hi {{ full_name }},"
+msgid "The course is open for you at {{ org_name }}."
+msgstr "The course is open for you at {{ org_name }}."
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
-"learning."
-msgstr ""
-"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
-"learning."
+msgid "You’ve been enrolled in"
+msgstr "You’ve been enrolled in"
 
-msgid "You got this email because you were enrolled in {{ course_name }}."
-msgstr "You got this email because you were enrolled in {{ course_name }}."
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "Your account is %(address)s. Sign in with this address."
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "Your enrollment in {{ course_name }} changed"
+
+msgid "Hi {{ full_name }},"
+msgstr "Hi {{ full_name }},"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
@@ -4002,6 +4030,34 @@ msgstr "Renew the contract from the tenant's page."
 msgid "You got this email because you can renew tenants at {{ org_name }}."
 msgstr "You got this email because you can renew tenants at {{ org_name }}."
 
+msgid "Accept the invitation to start learning."
+msgstr "Accept the invitation to start learning."
+
+msgid "You have been invited to"
+msgstr "You have been invited to"
+
+msgid "Open until {{ expires_on }}"
+msgstr "Open until {{ expires_on }}"
+
+#. Translators: %(address)s is the invited email address in bold.
+msgid ""
+"This invitation is for %(address)s. Sign in or register with this address."
+msgstr ""
+"This invitation is for %(address)s. Sign in or register with this address."
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "If the button doesn’t work, copy this link into your browser:"
+
+msgid ""
+"The link works until {{ expires_on }}. A newer invitation replaces this one."
+msgstr ""
+"The link works until {{ expires_on }}. A newer invitation replaces this one."
+
+msgid ""
+"You got this email because {{ display_name }} invited {{ email_address }}."
+msgstr ""
+"You got this email because {{ display_name }} invited {{ email_address }}."
+
 msgid "your program"
 msgstr "your program"
 
@@ -4025,6 +4081,37 @@ msgstr "You've earned your %(title)s certificate"
 
 msgid "Congratulations! You passed %(title)s and earned its certificate."
 msgstr "Congratulations! You passed %(title)s and earned its certificate."
+
+msgid "Self-paced, starts %(day)s"
+msgstr "Self-paced, starts %(day)s"
+
+msgid "Self-paced"
+msgstr "Self-paced"
+
+msgid "Instructor-paced"
+msgstr "Instructor-paced"
+
+msgid "Instructor-paced, starts %(day)s"
+msgstr "Instructor-paced, starts %(day)s"
+
+msgid "Instructor-paced, started %(day)s"
+msgstr "Instructor-paced, started %(day)s"
+
+msgid ""
+"You got this email because %(email)s enrolled in a course at "
+"%(organisation)s."
+msgstr ""
+"You got this email because %(email)s enrolled in a course at "
+"%(organisation)s."
+
+msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgstr "You got this email because %(organisation)s enrolled %(email)s."
+
+msgid "The course"
+msgstr "The course"
+
+msgid "Yours when you pass the course"
+msgstr "Yours when you pass the course"
 
 msgid "You got this email because of your notification settings."
 msgstr "You got this email because of your notification settings."
@@ -4747,6 +4834,14 @@ msgstr "{line} and {more} more"
 #. person who chose no time zone.
 msgid "Your action items for {day}"
 msgstr "Your action items for {day}"
+
+#. Translators: {who} is the person asking, {course} the course's title.
+msgid "{who} asks to enroll learners in the course {course}."
+msgstr "{who} asks to enroll learners in the course {course}."
+
+#. Translators: {course} is the course's title.
+msgid "Access request for {course}"
+msgstr "Access request for {course}"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

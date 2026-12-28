@@ -1563,7 +1563,7 @@
   "learnerDashboard.support.featureType": "ميزة",
   "learnerDashboard.support.issuePlaceholder": "صف المشكلة التي تواجهها بالتفصيل...",
   "learnerDashboard.support.issueType": "مشكلة",
-  "learnerDashboard.support.modalSubtitle": "أخبرنا بما يحدث وسيتواصل معك فريقنا خلال يوم عمل واحد.",
+  "learnerDashboard.support.modalSubtitle": "أخبرنا بما يحدث. سيرد فريقنا هنا، على تذكرتك.",
   "learnerDashboard.support.modalTitle": "رفع تذكرة",
   "learnerDashboard.support.noMessages": "لا توجد رسائل بعد. ابدأ محادثة أدناه.",
   "learnerDashboard.support.otherPlaceholder": "صف مشكلتك بالتفصيل...",
@@ -1824,6 +1824,6 @@
   "wishlist.heading": "قائمة رغباتي",
   "wishlist.loadError": "تعذّر تحميل قائمة الرغبات. يُرجى المحاولة لاحقًا.",
   "wishlist.loading": "جارٍ تحميل قائمة الرغبات",
-  "wishlist.noSearchMatches": "لا توجد عناصر تطابق بحثك.",
-  "wishlist.searchPlaceholder": "البحث في المقررات.."
+  "wishlist.noSearchMatches": "لا يوجد في محفوظاتك ما يطابق بحثك أو المرشّحات.",
+  "wishlist.searchPlaceholder": "ابحث في قائمة رغباتك"
 }

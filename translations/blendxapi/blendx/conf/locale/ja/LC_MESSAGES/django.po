@@ -276,8 +276,8 @@ msgstr "このメールは、%(product)s が%(email)s向けに%(organisation)s�
 msgid "the Blend-ed team"
 msgstr "Blend-ed チーム"
 
-msgid "You're invited to learn with %(name)s"
-msgstr "%(name)s さんから学習に招待されています"
+msgid "You’ve been invited to %(name)s"
+msgstr "%(name)sへの招待が届いています"
 
 msgid "%(name)s has invited you to learn with them."
 msgstr "%(name)s さんから一緒に学習するよう招待が届いています。"
@@ -1459,6 +1459,9 @@ msgstr "この教材には公開する変更がありません。"
 msgid "A library needs at least one admin."
 msgstr "ライブラリには管理者が最低1人必要です。"
 
+msgid "You can already enroll learners in this course."
+msgstr "この講座への学習者の登録は、すでに行えます。"
+
 msgid "You can already edit this library."
 msgstr "すでにこのライブラリを編集できます。"
 
@@ -2532,6 +2535,13 @@ msgid ""
 "edits it."
 msgstr "閲覧のみのメンバーが編集可能な役割をリクエストしたことをライブラリの管理者に通知します。"
 
+msgid "Enrolment access requested"
+msgstr "受講登録の権限がリクエストされました"
+
+msgid ""
+"Notifies platform managers that someone asks to enroll learners in a course."
+msgstr "学習者の受講登録の権限を求めるリクエストがあったことを、プラットフォームマネージャーに通知します。"
+
 msgid "Company account set-up (after checkout)"
 msgstr "会社アカウントの設定（購入手続き後）"
 
@@ -2665,8 +2675,8 @@ msgstr "メインボタン（レンダリング済み）"
 msgid "Course Enrollment — Success"
 msgstr "講座の受講登録 — 完了"
 
-msgid "You're enrolled in {{ course_name }}"
-msgstr "{{ course_name }} に受講登録されました"
+msgid "You’ve been enrolled in {{ course_name }}"
+msgstr "{{ course_name }} の受講登録が完了しました"
 
 msgid "Go to my course"
 msgstr "講座へ移動"
@@ -2679,6 +2689,24 @@ msgstr "講座名"
 
 msgid "Course URL"
 msgstr "講座の URL"
+
+msgid "Theme colour"
+msgstr "テーマカラー"
+
+msgid "Why they got the email"
+msgstr "このメールが届いた理由"
+
+msgid "Course picture (rendered)"
+msgstr "講座の画像（レンダリング済み）"
+
+msgid "Open the course button (rendered)"
+msgstr "講座を開くボタン（レンダリング済み）"
+
+msgid "Course dates and certificate (rendered)"
+msgstr "講座の日程と証明書（レンダリング済み）"
+
+msgid "Course link written out (rendered)"
+msgstr "講座リンクのテキスト表示（レンダリング済み）"
 
 msgid "Course Enrollment — Update"
 msgstr "講座の受講登録 — 更新"
@@ -3232,20 +3260,21 @@ msgstr "依頼日"
 msgid "Tenant page link"
 msgstr "テナントページへのリンク"
 
-msgid "Hi {{ full_name }},"
-msgstr "{{ full_name }}様"
+msgid "The course is open for you at {{ org_name }}."
+msgstr "{{ org_name }} でこの講座を受講できるようになりました。"
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
-"learning."
-msgstr "{{ org_name }} の %(course)s の受講枠があります。マイ学習からいつでも開けます。"
+msgid "You’ve been enrolled in"
+msgstr "以下の講座の受講登録が完了しました"
 
-msgid "You got this email because you were enrolled in {{ course_name }}."
-msgstr "このメールは、{{ course_name }} に受講登録されたため送信されました。"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "アカウントは %(address)s です。このアドレスでサインインしてください。"
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "{{ course_name }} の受講登録が変更されました"
+
+msgid "Hi {{ full_name }},"
+msgstr "{{ full_name }}様"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
@@ -3663,6 +3692,31 @@ msgstr "テナントのページから契約を更新してください。"
 msgid "You got this email because you can renew tenants at {{ org_name }}."
 msgstr "{{ org_name }}でテナントを更新できる権限があるため、このメールをお送りしています。"
 
+msgid "Accept the invitation to start learning."
+msgstr "招待を承諾して学習を始めましょう。"
+
+msgid "You have been invited to"
+msgstr "以下への招待が届いています"
+
+msgid "Open until {{ expires_on }}"
+msgstr "{{ expires_on }} まで有効"
+
+#. Translators: %(address)s is the invited email address in bold.
+msgid ""
+"This invitation is for %(address)s. Sign in or register with this address."
+msgstr "この招待は %(address)s 宛てです。このアドレスでサインインするか、登録してください。"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "ボタンが機能しない場合は、このリンクをコピーしてブラウザに貼り付けてください："
+
+msgid ""
+"The link works until {{ expires_on }}. A newer invitation replaces this one."
+msgstr "このリンクは {{ expires_on }} まで有効です。新しい招待が届くと、この招待は置き換えられます。"
+
+msgid ""
+"You got this email because {{ display_name }} invited {{ email_address }}."
+msgstr "このメールは、{{ display_name }} が {{ email_address }} を招待したため送信されました。"
+
 msgid "your program"
 msgstr "あなたのプログラム"
 
@@ -3686,6 +3740,35 @@ msgstr "%(title)s の証明書を取得しました"
 
 msgid "Congratulations! You passed %(title)s and earned its certificate."
 msgstr "おめでとうございます！%(title)s に合格し、証明書を取得しました。"
+
+msgid "Self-paced, starts %(day)s"
+msgstr "自己ペース、%(day)s に開始"
+
+msgid "Self-paced"
+msgstr "自己ペース"
+
+msgid "Instructor-paced"
+msgstr "講師主導"
+
+msgid "Instructor-paced, starts %(day)s"
+msgstr "講師主導、%(day)s に開始"
+
+msgid "Instructor-paced, started %(day)s"
+msgstr "講師主導、%(day)s に開始済み"
+
+msgid ""
+"You got this email because %(email)s enrolled in a course at "
+"%(organisation)s."
+msgstr "このメールは、%(email)s が %(organisation)s の講座に受講登録したため送信されました。"
+
+msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgstr "このメールは、%(organisation)s が %(email)s を受講登録したため送信されました。"
+
+msgid "The course"
+msgstr "講座"
+
+msgid "Yours when you pass the course"
+msgstr "講座に合格すると取得できます"
 
 msgid "You got this email because of your notification settings."
 msgstr "このメールは、あなたの通知設定に基づいて送信されました。"
@@ -4360,6 +4443,14 @@ msgstr "{line} ほか {more} 件"
 #. person who chose no time zone.
 msgid "Your action items for {day}"
 msgstr "{day} のアクション項目"
+
+#. Translators: {who} is the person asking, {course} the course's title.
+msgid "{who} asks to enroll learners in the course {course}."
+msgstr "{who} さんが講座 {course} への学習者の登録をリクエストしています。"
+
+#. Translators: {course} is the course's title.
+msgid "Access request for {course}"
+msgstr "{course} へのアクセスリクエスト"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

@@ -1563,7 +1563,7 @@
   "learnerDashboard.support.featureType": "Fonctionnalité",
   "learnerDashboard.support.issuePlaceholder": "Décrivez en détail le problème que vous rencontrez...",
   "learnerDashboard.support.issueType": "Problème",
-  "learnerDashboard.support.modalSubtitle": "Dites-nous ce qui se passe et notre équipe vous répondra dans un délai d'un jour ouvrable.",
+  "learnerDashboard.support.modalSubtitle": "Dites-nous ce qui se passe. Notre équipe vous répondra ici, sur votre ticket.",
   "learnerDashboard.support.modalTitle": "Créer un ticket",
   "learnerDashboard.support.noMessages": "Aucun message pour le moment. Démarrez une conversation ci-dessous.",
   "learnerDashboard.support.otherPlaceholder": "Décrivez votre préoccupation en détail...",
@@ -1824,6 +1824,6 @@
   "wishlist.heading": "Ma liste de souhaits",
   "wishlist.loadError": "Impossible de charger la liste de souhaits. Veuillez réessayer plus tard.",
   "wishlist.loading": "Chargement de la liste de souhaits",
-  "wishlist.noSearchMatches": "Aucun élément ne correspond à votre recherche.",
-  "wishlist.searchPlaceholder": "Rechercher des cours.."
+  "wishlist.noSearchMatches": "Aucun élément enregistré ne correspond à votre recherche ou à vos filtres.",
+  "wishlist.searchPlaceholder": "Rechercher dans votre liste de souhaits"
 }

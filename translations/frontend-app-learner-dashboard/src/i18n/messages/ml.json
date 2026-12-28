@@ -1563,7 +1563,7 @@
   "learnerDashboard.support.featureType": "ഫീച്ചർ",
   "learnerDashboard.support.issuePlaceholder": "നിങ്ങൾ നേരിടുന്ന പ്രശ്നം വിശദമായി വിവരിക്കുക...",
   "learnerDashboard.support.issueType": "പ്രശ്നം",
-  "learnerDashboard.support.modalSubtitle": "എന്താണ് സംഭവിക്കുന്നതെന്ന് ഞങ്ങളോട് പറയുക, ഞങ്ങളുടെ ടീം ഒരു പ്രവൃത്തി ദിവസത്തിനുള്ളിൽ നിങ്ങളെ ബന്ധപ്പെടും.",
+  "learnerDashboard.support.modalSubtitle": "എന്താണ് സംഭവിക്കുന്നതെന്ന് ഞങ്ങളോട് പറയുക. ഞങ്ങളുടെ ടീം ഇവിടെ, നിങ്ങളുടെ ടിക്കറ്റിൽ മറുപടി നൽകും.",
   "learnerDashboard.support.modalTitle": "ഒരു ടിക്കറ്റ് ഉന്നയിക്കുക",
   "learnerDashboard.support.noMessages": "ഇതുവരെ സന്ദേശങ്ങളൊന്നുമില്ല. താഴെ ഒരു സംഭാഷണം ആരംഭിക്കുക.",
   "learnerDashboard.support.otherPlaceholder": "നിങ്ങളുടെ ആശങ്ക വിശദമായി വിവരിക്കുക...",
@@ -1824,6 +1824,6 @@
   "wishlist.heading": "എന്റെ വിഷ്‌ലിസ്റ്റ്",
   "wishlist.loadError": "വിഷ്‌ലിസ്റ്റ് ലോഡ് ചെയ്യാനായില്ല. ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക.",
   "wishlist.loading": "വിഷ്‌ലിസ്റ്റ് ലോഡ് ചെയ്യുന്നു",
-  "wishlist.noSearchMatches": "നിങ്ങളുടെ തിരയലുമായി പൊരുത്തപ്പെടുന്ന ഇനങ്ങളൊന്നുമില്ല.",
-  "wishlist.searchPlaceholder": "കോഴ്സുകൾ തിരയുക.."
+  "wishlist.noSearchMatches": "സേവ് ചെയ്തവയിൽ നിങ്ങളുടെ തിരയലുമായോ ഫിൽട്ടറുകളുമായോ പൊരുത്തപ്പെടുന്ന ഒന്നുമില്ല.",
+  "wishlist.searchPlaceholder": "നിങ്ങളുടെ വിഷ്‌ലിസ്റ്റിൽ തിരയുക"
 }

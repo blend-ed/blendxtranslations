@@ -323,8 +323,8 @@ msgstr ""
 msgid "the Blend-ed team"
 msgstr "Blend-ed टीम"
 
-msgid "You're invited to learn with %(name)s"
-msgstr "आपको %(name)s के साथ सीखने के लिए आमंत्रित किया गया है"
+msgid "You’ve been invited to %(name)s"
+msgstr "आपको %(name)s में आमंत्रित किया गया है"
 
 msgid "%(name)s has invited you to learn with them."
 msgstr "%(name)s ने आपको उनके साथ सीखने के लिए आमंत्रित किया है।"
@@ -1667,6 +1667,9 @@ msgstr "इस सामग्री में प्रकाशित कर�
 msgid "A library needs at least one admin."
 msgstr "पुस्तकालय में कम से कम एक व्यवस्थापक होना चाहिए।"
 
+msgid "You can already enroll learners in this course."
+msgstr "आप पहले से इस पाठ्यक्रम में शिक्षार्थियों का नामांकन कर सकते हैं।"
+
 msgid "You can already edit this library."
 msgstr "आप इस पुस्तकालय को पहले से संपादित कर सकते हैं।"
 
@@ -2890,6 +2893,15 @@ msgstr ""
 "किसी पुस्तकालय के व्यवस्थापकों को सूचित करता है कि केवल-देखने वाला सदस्य इसे"
 " संपादित करने वाली भूमिका माँग रहा है।"
 
+msgid "Enrolment access requested"
+msgstr "नामांकन की अनुमति का अनुरोध किया गया"
+
+msgid ""
+"Notifies platform managers that someone asks to enroll learners in a course."
+msgstr ""
+"प्लेटफ़ॉर्म प्रबंधकों को सूचित करता है कि कोई व्यक्ति किसी पाठ्यक्रम में "
+"शिक्षार्थियों का नामांकन करने की अनुमति माँग रहा है।"
+
 msgid "Company account set-up (after checkout)"
 msgstr "कंपनी खाता सेटअप (चेकआउट के बाद)"
 
@@ -3043,8 +3055,8 @@ msgstr "प्राथमिक बटन (रेंडर किया गय�
 msgid "Course Enrollment — Success"
 msgstr "पाठ्यक्रम नामांकन — सफल"
 
-msgid "You're enrolled in {{ course_name }}"
-msgstr "आपका {{ course_name }} में नामांकन हो गया है"
+msgid "You’ve been enrolled in {{ course_name }}"
+msgstr "आपका नामांकन {{ course_name }} में किया गया है"
 
 msgid "Go to my course"
 msgstr "मेरे पाठ्यक्रम पर जाएँ"
@@ -3057,6 +3069,24 @@ msgstr "पाठ्यक्रम का नाम"
 
 msgid "Course URL"
 msgstr "पाठ्यक्रम URL"
+
+msgid "Theme colour"
+msgstr "थीम का रंग"
+
+msgid "Why they got the email"
+msgstr "उन्हें यह ईमेल क्यों मिला"
+
+msgid "Course picture (rendered)"
+msgstr "पाठ्यक्रम का चित्र (रेंडर किया गया)"
+
+msgid "Open the course button (rendered)"
+msgstr "पाठ्यक्रम खोलने का बटन (रेंडर किया गया)"
+
+msgid "Course dates and certificate (rendered)"
+msgstr "पाठ्यक्रम की तारीखें और प्रमाणपत्र (रेंडर किए गए)"
+
+msgid "Course link written out (rendered)"
+msgstr "पूरा लिखा हुआ पाठ्यक्रम लिंक (रेंडर किया गया)"
 
 msgid "Course Enrollment — Update"
 msgstr "पाठ्यक्रम नामांकन — अपडेट"
@@ -3651,23 +3681,21 @@ msgstr "अनुरोध की तारीख"
 msgid "Tenant page link"
 msgstr "क्लाइंट संगठन पेज लिंक"
 
-msgid "Hi {{ full_name }},"
-msgstr "नमस्ते {{ full_name }},"
+msgid "The course is open for you at {{ org_name }}."
+msgstr "{{ org_name }} में यह पाठ्यक्रम आपके लिए खुला है।"
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
-"learning."
-msgstr ""
-"{{ org_name }} पर %(course)s में आपके पास एक सीट है। इसे कभी भी मेरा शिक्षण "
-"से खोलें।"
+msgid "You’ve been enrolled in"
+msgstr "आपका नामांकन यहाँ किया गया है:"
 
-msgid "You got this email because you were enrolled in {{ course_name }}."
-msgstr ""
-"आपको यह ईमेल इसलिए मिला क्योंकि आपका {{ course_name }} में नामांकन किया गया।"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "आपका खाता %(address)s है। इसी पते से साइन इन करें।"
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "{{ course_name }} में आपका नामांकन बदल गया"
+
+msgid "Hi {{ full_name }},"
+msgstr "नमस्ते {{ full_name }},"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
@@ -4153,6 +4181,34 @@ msgstr ""
 "आपको यह ईमेल इसलिए मिला क्योंकि आप {{ org_name }} में क्लाइंट संगठनों का "
 "नवीनीकरण कर सकते हैं।"
 
+msgid "Accept the invitation to start learning."
+msgstr "सीखना शुरू करने के लिए आमंत्रण स्वीकार करें।"
+
+msgid "You have been invited to"
+msgstr "आपको यहाँ आमंत्रित किया गया है:"
+
+msgid "Open until {{ expires_on }}"
+msgstr "{{ expires_on }} तक खुला"
+
+#. Translators: %(address)s is the invited email address in bold.
+msgid ""
+"This invitation is for %(address)s. Sign in or register with this address."
+msgstr "यह आमंत्रण %(address)s के लिए है। इसी पते से साइन इन या रजिस्टर करें।"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "अगर बटन काम न करे, तो यह लिंक अपने ब्राउज़र में कॉपी करें:"
+
+msgid ""
+"The link works until {{ expires_on }}. A newer invitation replaces this one."
+msgstr ""
+"यह लिंक {{ expires_on }} तक काम करता है। नया आमंत्रण इसकी जगह ले लेता है।"
+
+msgid ""
+"You got this email because {{ display_name }} invited {{ email_address }}."
+msgstr ""
+"आपको यह ईमेल इसलिए मिला क्योंकि {{ display_name }} ने {{ email_address }} को"
+" आमंत्रित किया है।"
+
 msgid "your program"
 msgstr "आपका कार्यक्रम"
 
@@ -4178,6 +4234,39 @@ msgstr "आपने अपना %(title)s प्रमाणपत्र अ�
 
 msgid "Congratulations! You passed %(title)s and earned its certificate."
 msgstr "बधाई हो! आपने %(title)s उत्तीर्ण किया और इसका प्रमाणपत्र अर्जित किया।"
+
+msgid "Self-paced, starts %(day)s"
+msgstr "अपनी गति, %(day)s को शुरू होगा"
+
+msgid "Self-paced"
+msgstr "अपनी गति"
+
+msgid "Instructor-paced"
+msgstr "प्रशिक्षक-निर्धारित गति"
+
+msgid "Instructor-paced, starts %(day)s"
+msgstr "प्रशिक्षक-निर्धारित गति, %(day)s को शुरू होगा"
+
+msgid "Instructor-paced, started %(day)s"
+msgstr "प्रशिक्षक-निर्धारित गति, %(day)s को शुरू हुआ"
+
+msgid ""
+"You got this email because %(email)s enrolled in a course at "
+"%(organisation)s."
+msgstr ""
+"आपको यह ईमेल इसलिए मिला क्योंकि %(email)s ने %(organisation)s के एक "
+"पाठ्यक्रम में नामांकन किया है।"
+
+msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgstr ""
+"आपको यह ईमेल इसलिए मिला क्योंकि %(organisation)s ने %(email)s का नामांकन "
+"किया है।"
+
+msgid "The course"
+msgstr "पाठ्यक्रम"
+
+msgid "Yours when you pass the course"
+msgstr "पाठ्यक्रम उत्तीर्ण करने पर आपका होगा"
 
 msgid "You got this email because of your notification settings."
 msgstr "आपको यह ईमेल आपकी सूचना सेटिंग्स के कारण मिला।"
@@ -4899,6 +4988,16 @@ msgstr "{line} और {more} अन्य"
 #. person who chose no time zone.
 msgid "Your action items for {day}"
 msgstr "{day} के लिए आपके कार्य आइटम"
+
+#. Translators: {who} is the person asking, {course} the course's title.
+msgid "{who} asks to enroll learners in the course {course}."
+msgstr ""
+"{who} पाठ्यक्रम {course} में शिक्षार्थियों का नामांकन करने की अनुमति माँग "
+"रहे हैं।"
+
+#. Translators: {course} is the course's title.
+msgid "Access request for {course}"
+msgstr "{course} के लिए एक्सेस अनुरोध"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}
