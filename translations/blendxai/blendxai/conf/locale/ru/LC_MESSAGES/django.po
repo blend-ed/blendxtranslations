@@ -265,6 +265,11 @@ msgstr "Требуется действительный урок."
 msgid "You do not have access to this lesson."
 msgstr "У вас нет доступа к этому уроку."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "Я не могу прочитать этот урок, поэтому не могу отвечать на вопросы о нём. Обратитесь к своему преподавателю."
+
 msgid "This lesson is not available."
 msgstr "Этот урок недоступен."
 

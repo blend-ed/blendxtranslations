@@ -273,6 +273,11 @@ msgstr "È richiesta una lezione valida."
 msgid "You do not have access to this lesson."
 msgstr "Non hai accesso a questa lezione."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "Non riesco a leggere questa lezione, quindi non posso rispondere a domande su di essa. Chiedi al tuo docente."
+
 msgid "This lesson is not available."
 msgstr "Questa lezione non è disponibile."
 

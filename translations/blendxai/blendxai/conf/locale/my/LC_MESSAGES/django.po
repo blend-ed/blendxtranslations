@@ -277,6 +277,11 @@ msgstr "မှန်ကန်သော သင်ခန်းစာတစ်ခ�
 msgid "You do not have access to this lesson."
 msgstr "ဤသင်ခန်းစာကို ဝင်ရောက်ခွင့် မရှိပါ။"
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "ဤသင်ခန်းစာကို ကျွန်ုပ် ဖတ်၍မရသောကြောင့် ၎င်းနှင့်ပတ်သက်သော မေးခွန်းများကို မဖြေနိုင်ပါ။ သင့်သင်တန်း၏ နည်းပြကို မေးမြန်းပါ။"
+
 msgid "This lesson is not available."
 msgstr "ဤသင်ခန်းစာကို မရရှိနိုင်ပါ။"
 

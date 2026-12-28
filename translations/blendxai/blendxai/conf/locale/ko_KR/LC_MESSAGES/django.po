@@ -246,6 +246,11 @@ msgstr "유효한 레슨이 필요합니다."
 msgid "You do not have access to this lesson."
 msgstr "이 레슨에 액세스할 권한이 없습니다."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "이 레슨을 읽을 수 없어 관련 질문에 답변할 수 없습니다. 강사에게 문의해 주세요."
+
 msgid "This lesson is not available."
 msgstr "이 레슨은 이용할 수 없습니다."
 

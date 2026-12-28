@@ -245,6 +245,11 @@ msgstr "需要有效的课时。"
 msgid "You do not have access to this lesson."
 msgstr "您无权访问此课时。"
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. "
+"Please ask your instructor."
+msgstr "我无法读取此课时，因此无法回答与其相关的问题。请咨询您的讲师。"
+
 msgid "This lesson is not available."
 msgstr "此课时不可用。"
 
