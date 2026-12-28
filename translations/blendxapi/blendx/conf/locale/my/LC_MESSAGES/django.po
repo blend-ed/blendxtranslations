@@ -323,8 +323,8 @@ msgstr ""
 msgid "the Blend-ed team"
 msgstr "Blend-ed အဖွဲ့"
 
-msgid "You're invited to learn with %(name)s"
-msgstr "%(name)s နှင့်အတူ သင်ယူရန် သင့်ကို ဖိတ်ကြားထားပါသည်"
+msgid "You’ve been invited to %(name)s"
+msgstr "သင့်ကို %(name)s သို့ ဖိတ်ကြားထားပါသည်"
 
 msgid "%(name)s has invited you to learn with them."
 msgstr "%(name)s က သူတို့နှင့်အတူ သင်ယူရန် သင့်ကို ဖိတ်ကြားထားပါသည်။"
@@ -1706,6 +1706,9 @@ msgstr "ဤသင်ထောက်ကူပစ္စည်းတွင် ထ�
 msgid "A library needs at least one admin."
 msgstr "စာကြည့်တိုက်တွင် အနည်းဆုံး အက်ဒမင်တစ်ဦး လိုအပ်သည်။"
 
+msgid "You can already enroll learners in this course."
+msgstr "သင် ဤသင်တန်းတွင် သင်ယူသူများကို စာရင်းသွင်းနိုင်ပြီးဖြစ်သည်။"
+
 msgid "You can already edit this library."
 msgstr "သင်သည် ဤစာကြည့်တိုက်ကို တည်းဖြတ်နိုင်ပြီးဖြစ်သည်။"
 
@@ -2956,6 +2959,15 @@ msgstr ""
 "ကြည့်ရှုခွင့်သာရှိသော အဖွဲ့ဝင်တစ်ဦးက စာကြည့်တိုက်ကို တည်းဖြတ်နိုင်သည့် "
 "အခန်းကဏ္ဍကို တောင်းဆိုကြောင်း ၎င်း၏ စီမံခန့်ခွဲသူများထံ အသိပေးပါသည်။"
 
+msgid "Enrolment access requested"
+msgstr "စာရင်းသွင်းခွင့် တောင်းဆိုထားသည်"
+
+msgid ""
+"Notifies platform managers that someone asks to enroll learners in a course."
+msgstr ""
+"သင်တန်းတစ်ခုတွင် သင်ယူသူများကို စာရင်းသွင်းရန် တစ်စုံတစ်ဦးက တောင်းဆိုသည့်အခါ"
+" ပလက်ဖောင်း မန်နေဂျာများကို အသိပေးပါသည်။"
+
 msgid "Company account set-up (after checkout)"
 msgstr "ကုမ္ပဏီအကောင့် စီစဉ်သတ်မှတ်ခြင်း (ငွေပေးချေပြီးနောက်)"
 
@@ -3111,8 +3123,8 @@ msgstr "ပင်မခလုတ် (ပြသထားသည်)"
 msgid "Course Enrollment — Success"
 msgstr "သင်တန်း စာရင်းသွင်းခြင်း — အောင်မြင်သည်"
 
-msgid "You're enrolled in {{ course_name }}"
-msgstr "သင်သည် {{ course_name }} တွင် စာရင်းသွင်းပြီးပါပြီ"
+msgid "You’ve been enrolled in {{ course_name }}"
+msgstr "သင့်ကို {{ course_name }} တွင် စာရင်းသွင်းပြီးပါပြီ"
 
 msgid "Go to my course"
 msgstr "ကျွန်ုပ်၏ သင်တန်းသို့ သွားရန်"
@@ -3125,6 +3137,24 @@ msgstr "သင်တန်းအမည်"
 
 msgid "Course URL"
 msgstr "သင်တန်း URL"
+
+msgid "Theme colour"
+msgstr "အပြင်အဆင် အရောင်"
+
+msgid "Why they got the email"
+msgstr "၎င်းတို့ အီးမေးလ် ရရှိရသည့် အကြောင်းရင်း"
+
+msgid "Course picture (rendered)"
+msgstr "သင်တန်းပုံ (ပြသထားသည်)"
+
+msgid "Open the course button (rendered)"
+msgstr "သင်တန်းဖွင့်ရန် ခလုတ် (ပြသထားသည်)"
+
+msgid "Course dates and certificate (rendered)"
+msgstr "သင်တန်း ရက်စွဲများနှင့် လက်မှတ် (ပြသထားသည်)"
+
+msgid "Course link written out (rendered)"
+msgstr "စာဖြင့် ရေးပြထားသော သင်တန်းလင့်ခ် (ပြသထားသည်)"
 
 msgid "Course Enrollment — Update"
 msgstr "သင်တန်း စာရင်းသွင်းခြင်း — အပ်ဒိတ်"
@@ -3719,24 +3749,21 @@ msgstr "တောင်းဆိုခဲ့သည့်ရက်"
 msgid "Tenant page link"
 msgstr "ဖောက်သည်အဖွဲ့အစည်း စာမျက်နှာ လင့်ခ်"
 
-msgid "Hi {{ full_name }},"
-msgstr "မင်္ဂလာပါ {{ full_name }}၊"
+msgid "The course is open for you at {{ org_name }}."
+msgstr "{{ org_name }} တွင် သင့်အတွက် သင်တန်းကို ဖွင့်ထားပါသည်။"
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
-"learning."
-msgstr ""
-"{{ org_name }} ရှိ %(course)s တွင် သင့်အတွက် နေရာ ရှိပါသည်။ ကျွန်ုပ်၏ "
-"သင်ယူမှုမှ အချိန်မရွေး ဖွင့်ပါ။"
+msgid "You’ve been enrolled in"
+msgstr "သင့်ကို စာရင်းသွင်းပေးထားသည်မှာ"
 
-msgid "You got this email because you were enrolled in {{ course_name }}."
-msgstr ""
-"{{ course_name }} တွင် သင့်ကို စာရင်းသွင်းခဲ့သောကြောင့် ဤအီးမေးလ်ကို "
-"သင်ရရှိခြင်း ဖြစ်ပါသည်။"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "သင့်အကောင့်သည် %(address)s ဖြစ်သည်။ ဤလိပ်စာဖြင့် အကောင့်ဝင်ပါ။"
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "{{ course_name }} တွင် သင့်စာရင်းသွင်းမှု ပြောင်းလဲသွားပါသည်"
+
+msgid "Hi {{ full_name }},"
+msgstr "မင်္ဂလာပါ {{ full_name }}၊"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
@@ -4244,6 +4271,37 @@ msgstr ""
 "{{ org_name }} တွင် ဖောက်သည်အဖွဲ့အစည်းများကို သက်တမ်းတိုးနိုင်သောကြောင့် သင်"
 " ဤအီးမေးလ်ကို ရရှိပါသည်။"
 
+msgid "Accept the invitation to start learning."
+msgstr "သင်ယူမှု စတင်ရန် ဖိတ်ကြားချက်ကို လက်ခံပါ။"
+
+msgid "You have been invited to"
+msgstr "သင့်ကို ဖိတ်ကြားထားသည်မှာ"
+
+msgid "Open until {{ expires_on }}"
+msgstr "{{ expires_on }} အထိ ဖွင့်ထားသည်"
+
+#. Translators: %(address)s is the invited email address in bold.
+msgid ""
+"This invitation is for %(address)s. Sign in or register with this address."
+msgstr ""
+"ဤဖိတ်ကြားချက်သည် %(address)s အတွက် ဖြစ်ပါသည်။ ဤလိပ်စာဖြင့် အကောင့်ဝင်ပါ "
+"သို့မဟုတ် မှတ်ပုံတင်ပါ။"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "ခလုတ် အလုပ်မလုပ်ပါက ဤလင့်ခ်ကို သင့်ဘရောက်ဇာထဲသို့ ကူးထည့်ပါ:"
+
+msgid ""
+"The link works until {{ expires_on }}. A newer invitation replaces this one."
+msgstr ""
+"ဤလင့်ခ်သည် {{ expires_on }} အထိ အလုပ်လုပ်ပါသည်။ ဖိတ်ကြားချက်အသစ်က ဤအရာကို "
+"အစားထိုးပါမည်။"
+
+msgid ""
+"You got this email because {{ display_name }} invited {{ email_address }}."
+msgstr ""
+"{{ display_name }} က {{ email_address }} ကို ဖိတ်ကြားသောကြောင့် ဤအီးမေးလ်ကို"
+" သင် ရရှိခြင်း ဖြစ်သည်။"
+
 msgid "your program"
 msgstr "သင့်ပရိုဂရမ်"
 
@@ -4273,6 +4331,39 @@ msgid "Congratulations! You passed %(title)s and earned its certificate."
 msgstr ""
 "ဂုဏ်ယူပါသည်။ သင်သည် %(title)s ကို အောင်မြင်ပြီး ၎င်း၏လက်မှတ်ကို "
 "ရရှိခဲ့ပါသည်။"
+
+msgid "Self-paced, starts %(day)s"
+msgstr "ကိုယ်ပိုင်အရှိန်၊ %(day)s တွင် စတင်မည်"
+
+msgid "Self-paced"
+msgstr "ကိုယ်ပိုင်အရှိန်"
+
+msgid "Instructor-paced"
+msgstr "နည်းပြ သတ်မှတ်နှုန်းဖြင့်"
+
+msgid "Instructor-paced, starts %(day)s"
+msgstr "နည်းပြ သတ်မှတ်နှုန်းဖြင့်၊ %(day)s တွင် စတင်မည်"
+
+msgid "Instructor-paced, started %(day)s"
+msgstr "နည်းပြ သတ်မှတ်နှုန်းဖြင့်၊ %(day)s တွင် စတင်ခဲ့သည်"
+
+msgid ""
+"You got this email because %(email)s enrolled in a course at "
+"%(organisation)s."
+msgstr ""
+"%(email)s သည် %(organisation)s ရှိ သင်တန်းတစ်ခုတွင် စာရင်းသွင်းသောကြောင့် "
+"ဤအီးမေးလ်ကို သင် ရရှိခြင်း ဖြစ်သည်။"
+
+msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgstr ""
+"%(organisation)s က %(email)s ကို စာရင်းသွင်းသောကြောင့် ဤအီးမေးလ်ကို သင် "
+"ရရှိခြင်း ဖြစ်သည်။"
+
+msgid "The course"
+msgstr "သင်တန်း"
+
+msgid "Yours when you pass the course"
+msgstr "သင်တန်း အောင်မြင်သောအခါ သင်ရရှိမည်"
 
 msgid "You got this email because of your notification settings."
 msgstr "သင့်အသိပေးချက် ဆက်တင်များကြောင့် ဤအီးမေးလ်ကို သင်ရရှိခြင်း ဖြစ်ပါသည်။"
@@ -5010,6 +5101,16 @@ msgstr "{line} နှင့် နောက်ထပ် {more} ခု"
 #. person who chose no time zone.
 msgid "Your action items for {day}"
 msgstr "{day} အတွက် သင်လုပ်ဆောင်ရန်များ"
+
+#. Translators: {who} is the person asking, {course} the course's title.
+msgid "{who} asks to enroll learners in the course {course}."
+msgstr ""
+"{who} က {course} သင်တန်းတွင် သင်ယူသူများကို စာရင်းသွင်းရန် "
+"တောင်းဆိုထားပါသည်။"
+
+#. Translators: {course} is the course's title.
+msgid "Access request for {course}"
+msgstr "{course} အတွက် ဝင်ရောက်ခွင့် တောင်းဆိုမှု"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

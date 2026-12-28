@@ -47,8 +47,8 @@ msgstr ""
 msgid "%(count)s seat"
 msgid_plural "%(count)s seats"
 msgstr[0] "%(count)s место"
-msgstr[1] "Мест: %(count)s"
-msgstr[2] "Мест: %(count)s"
+msgstr[1] "%(count)s места"
+msgstr[2] "%(count)s мест"
 
 #. Translators: two seat lists ("20 seats in Fire safety", "5 seats in First
 #. aid"); %(first)s may itself be
@@ -115,13 +115,13 @@ msgstr[0] ""
 "работать до того, как вы выберете пароль, попросите администратора в "
 "%(organisation)s отправить её снова."
 msgstr[1] ""
-"Ссылка действует %(days)s дн. и только один раз. Если она перестанет "
-"работать до того, как вы выберете пароль, попросите администратора в "
-"%(organisation)s отправить её снова."
+"Ссылка действует %(days)s дня и только один раз. Если она перестанет "
+"работать до того, как вы выберете пароль, попросите администратора "
+"%(organisation)s отправить ссылку ещё раз."
 msgstr[2] ""
-"Ссылка действует %(days)s дн. и только один раз. Если она перестанет "
-"работать до того, как вы выберете пароль, попросите администратора в "
-"%(organisation)s отправить её снова."
+"Ссылка действует %(days)s дней и только один раз. Если она перестанет "
+"работать до того, как вы выберете пароль, попросите администратора "
+"%(organisation)s отправить ссылку ещё раз."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
@@ -328,8 +328,8 @@ msgstr ""
 msgid "the Blend-ed team"
 msgstr "команда Blend-ed"
 
-msgid "You're invited to learn with %(name)s"
-msgstr "%(name)s приглашает вас учиться вместе"
+msgid "You’ve been invited to %(name)s"
+msgstr "Вас пригласили в %(name)s"
 
 msgid "%(name)s has invited you to learn with them."
 msgstr "%(name)s приглашает вас учиться вместе."
@@ -1694,6 +1694,9 @@ msgstr "В этом материале нет изменений для публ
 msgid "A library needs at least one admin."
 msgstr "В библиотеке должен быть хотя бы один администратор."
 
+msgid "You can already enroll learners in this course."
+msgstr "Вы уже можете записывать слушателей на этот курс."
+
 msgid "You can already edit this library."
 msgstr "Вы уже можете редактировать эту библиотеку."
 
@@ -2120,9 +2123,9 @@ msgid_plural ""
 msgstr[0] ""
 "Не удалось сгенерировать компоненты ({count}), требуется ваше внимание."
 msgstr[1] ""
-"Не удалось сгенерировать компоненты ({count}), требуется ваше внимание."
+"{count} компонента не удалось сгенерировать, они требуют вашего внимания."
 msgstr[2] ""
-"Не удалось сгенерировать компоненты ({count}), требуется ваше внимание."
+"{count} компонентов не удалось сгенерировать, они требуют вашего внимания."
 
 #. Translators: {name} is the course's title.
 msgid "Your course {name} is ready"
@@ -2898,6 +2901,15 @@ msgstr ""
 "Уведомляет администраторов библиотеки, что участник с правом только "
 "просмотра запрашивает роль с правом редактирования."
 
+msgid "Enrolment access requested"
+msgstr "Запрошено разрешение на запись слушателей"
+
+msgid ""
+"Notifies platform managers that someone asks to enroll learners in a course."
+msgstr ""
+"Уведомляет менеджеров платформы о том, что кто-то просит разрешения "
+"записывать слушателей на курс."
+
 msgid "Company account set-up (after checkout)"
 msgstr "Настройка аккаунта компании (после оформления заказа)"
 
@@ -3050,8 +3062,8 @@ msgstr "Основная кнопка (отрисовано)"
 msgid "Course Enrollment — Success"
 msgstr "Запись на курс — успешно"
 
-msgid "You're enrolled in {{ course_name }}"
-msgstr "Вы записаны на {{ course_name }}"
+msgid "You’ve been enrolled in {{ course_name }}"
+msgstr "Вы записаны на курс «{{ course_name }}»"
 
 msgid "Go to my course"
 msgstr "Перейти к курсу"
@@ -3064,6 +3076,24 @@ msgstr "Название курса"
 
 msgid "Course URL"
 msgstr "URL курса"
+
+msgid "Theme colour"
+msgstr "Цвет темы"
+
+msgid "Why they got the email"
+msgstr "Почему они получили это письмо"
+
+msgid "Course picture (rendered)"
+msgstr "Изображение курса (отрисовано)"
+
+msgid "Open the course button (rendered)"
+msgstr "Кнопка «Открыть курс» (отрисовано)"
+
+msgid "Course dates and certificate (rendered)"
+msgstr "Даты курса и сертификат (отрисовано)"
+
+msgid "Course link written out (rendered)"
+msgstr "Ссылка на курс текстом (отрисовано)"
 
 msgid "Course Enrollment — Update"
 msgstr "Запись на курс — обновление"
@@ -3654,22 +3684,21 @@ msgstr "Дата запроса"
 msgid "Tenant page link"
 msgstr "Ссылка на страницу клиентской организации"
 
-msgid "Hi {{ full_name }},"
-msgstr "Здравствуйте, {{ full_name }}!"
+msgid "The course is open for you at {{ org_name }}."
+msgstr "Курс открыт для вас в {{ org_name }}."
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"You have a seat in %(course)s at {{ org_name }}. Open it any time from My "
-"learning."
-msgstr ""
-"У вас есть место в курсе %(course)s в {{ org_name }}. Открывайте его в любое"
-" время в разделе «Моё обучение»."
+msgid "You’ve been enrolled in"
+msgstr "Вы записаны на курс"
 
-msgid "You got this email because you were enrolled in {{ course_name }}."
-msgstr "Вы получили это письмо, потому что вас записали на {{ course_name }}."
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "Ваша учётная запись: %(address)s. Войдите с этим адресом."
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "Ваша запись на {{ course_name }} изменилась"
+
+msgid "Hi {{ full_name }},"
+msgstr "Здравствуйте, {{ full_name }}!"
 
 #. Translators: %(course)s is the course's name in bold.
 msgid ""
@@ -4157,6 +4186,35 @@ msgstr ""
 "Вы получили это письмо, потому что можете продлевать договоры клиентских "
 "организаций в {{ org_name }}."
 
+msgid "Accept the invitation to start learning."
+msgstr "Примите приглашение, чтобы начать обучение."
+
+msgid "You have been invited to"
+msgstr "Вас пригласили в организацию"
+
+msgid "Open until {{ expires_on }}"
+msgstr "Действует до {{ expires_on }}"
+
+#. Translators: %(address)s is the invited email address in bold.
+msgid ""
+"This invitation is for %(address)s. Sign in or register with this address."
+msgstr ""
+"Это приглашение для %(address)s. Войдите или зарегистрируйтесь с этим "
+"адресом."
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "Если кнопка не работает, скопируйте эту ссылку в браузер:"
+
+msgid ""
+"The link works until {{ expires_on }}. A newer invitation replaces this one."
+msgstr "Ссылка действует до {{ expires_on }}. Новое приглашение заменит это."
+
+msgid ""
+"You got this email because {{ display_name }} invited {{ email_address }}."
+msgstr ""
+"Вы получили это письмо, потому что {{ display_name }} приглашает {{ "
+"email_address }}."
+
 msgid "your program"
 msgstr "ваша программа"
 
@@ -4182,6 +4240,39 @@ msgstr "Вы получили сертификат «%(title)s»"
 
 msgid "Congratulations! You passed %(title)s and earned its certificate."
 msgstr "Поздравляем! Вы успешно прошли «%(title)s» и получили сертификат."
+
+msgid "Self-paced, starts %(day)s"
+msgstr "Самостоятельное обучение, начало %(day)s"
+
+msgid "Self-paced"
+msgstr "Самостоятельное обучение"
+
+msgid "Instructor-paced"
+msgstr "С преподавателем"
+
+msgid "Instructor-paced, starts %(day)s"
+msgstr "С преподавателем, начнётся %(day)s"
+
+msgid "Instructor-paced, started %(day)s"
+msgstr "С преподавателем, начался %(day)s"
+
+msgid ""
+"You got this email because %(email)s enrolled in a course at "
+"%(organisation)s."
+msgstr ""
+"Вы получили это письмо, потому что пользователь %(email)s записался на курс "
+"в организации %(organisation)s."
+
+msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgstr ""
+"Вы получили это письмо, потому что организация %(organisation)s записала "
+"%(email)s."
+
+msgid "The course"
+msgstr "Курс"
+
+msgid "Yours when you pass the course"
+msgstr "Будет вашим после успешного прохождения курса"
 
 msgid "You got this email because of your notification settings."
 msgstr ""
@@ -4346,8 +4437,8 @@ msgstr ""
 msgid "Your %(seats)s is ready to give out."
 msgid_plural "Your %(seats)s are ready to give out."
 msgstr[0] "Ваши места готовы к распределению (%(seats)s)."
-msgstr[1] "Ваши места готовы к распределению (%(seats)s)."
-msgstr[2] "Ваши места готовы к распределению (%(seats)s)."
+msgstr[1] "Ваши %(seats)s готовы к распределению."
+msgstr[2] "Ваши %(seats)s готовы к распределению."
 
 msgid "An invoice is overdue."
 msgstr "Счёт просрочен."
@@ -4775,8 +4866,8 @@ msgstr "{title} завершено. Подтвердите, кто присут�
 msgid "{title} starts in {minutes} minute"
 msgid_plural "{title} starts in {minutes} minutes"
 msgstr[0] "{title} начинается через {minutes} минуту"
-msgstr[1] "{title} начнётся через {minutes} мин."
-msgstr[2] "{title} начнётся через {minutes} мин."
+msgstr[1] "{title} начинается через {minutes} минуты"
+msgstr[2] "{title} начинается через {minutes} минут"
 
 #. Translators: {title} is the session's name; {when} its start date and time.
 msgid "{title} starts at {when}."
@@ -4785,22 +4876,22 @@ msgstr "{title} начинается {when}."
 msgid "Tomorrow: {count} session"
 msgid_plural "Tomorrow: {count} sessions"
 msgstr[0] "Завтра занятий: {count}"
-msgstr[1] "Завтра занятий: {count}"
-msgstr[2] "Завтра занятий: {count}"
+msgstr[1] "Завтра: {count} занятия"
+msgstr[2] "Завтра: {count} занятий"
 
 msgid "{count} new submission to review"
 msgid_plural "{count} new submissions to review"
 msgstr[0] "Новых работ на проверку: {count}"
-msgstr[1] "Новых работ на проверку: {count}"
-msgstr[2] "Новых работ на проверку: {count}"
+msgstr[1] "{count} новые работы на проверку"
+msgstr[2] "{count} новых работ на проверку"
 
 #. Translators: {batch} is the batch's name; {count} how many submissions wait
 #. for a grade.
 msgid "{batch}: {count} submission waiting for a grade."
 msgid_plural "{batch}: {count} submissions waiting for a grade."
 msgstr[0] "{batch}: работ, ожидающих оценки: {count}."
-msgstr[1] "{batch}: работ, ожидающих оценки: {count}."
-msgstr[2] "{batch}: работ, ожидающих оценки: {count}."
+msgstr[1] "{batch}: {count} работы ожидают оценки."
+msgstr[2] "{batch}: {count} работ ожидают оценки."
 
 msgid "Weekly review due for {batches}"
 msgstr "Пора провести еженедельный обзор: {batches}"
@@ -4862,8 +4953,8 @@ msgstr "Освободилось место в «{title}», и вы заброн
 msgid "{title} starts in {count} hour"
 msgid_plural "{title} starts in {count} hours"
 msgstr[0] "{title} начнётся через {count} ч."
-msgstr[1] "{title} начнётся через {count} ч."
-msgstr[2] "{title} начнётся через {count} ч."
+msgstr[1] "{title} начинается через {count} часа"
+msgstr[2] "{title} начинается через {count} часов"
 
 #. Translators: {title} is the session's name.
 msgid "{title} starts in 1 hour"
@@ -4878,8 +4969,8 @@ msgstr "{title} начнётся через несколько минут"
 msgid "{title} starts in {count} minute"
 msgid_plural "{title} starts in {count} minutes"
 msgstr[0] "{title} начнётся через {count} мин."
-msgstr[1] "{title} начнётся через {count} мин."
-msgstr[2] "{title} начнётся через {count} мин."
+msgstr[1] "{title} начинается через {count} минуты"
+msgstr[2] "{title} начинается через {count} минут"
 
 #. Translators: {title} is the session's name; {when} is its start date and
 #. time.
@@ -4889,14 +4980,14 @@ msgstr "Забронированная вами дата «{title}» начин�
 msgid "{count} open response to grade"
 msgid_plural "{count} open responses to grade"
 msgstr[0] "Открытых ответов для оценки: {count}"
-msgstr[1] "Открытых ответов для оценки: {count}"
-msgstr[2] "Открытых ответов для оценки: {count}"
+msgstr[1] "{count} открытых ответа ждут оценки"
+msgstr[2] "{count} открытых ответов ждут оценки"
 
 msgid "{count} offline result not entered"
 msgid_plural "{count} offline results not entered"
 msgstr[0] "Не внесено офлайн-результатов: {count}"
-msgstr[1] "Не внесено офлайн-результатов: {count}"
-msgstr[2] "Не внесено офлайн-результатов: {count}"
+msgstr[1] "{count} результата офлайн не внесено"
+msgstr[2] "{count} результатов офлайн не внесено"
 
 #. Translators: {id} is the learner's account number, shown when they have no
 #. name.
@@ -4907,8 +4998,8 @@ msgstr "Слушатель {id}"
 msgid "{count} learner below the passing grade: {names}"
 msgid_plural "{count} learners below the passing grade: {names}"
 msgstr[0] "Слушателей ниже проходного балла: {count}: {names}"
-msgstr[1] "Слушателей ниже проходного балла: {count}: {names}"
-msgstr[2] "Слушателей ниже проходного балла: {count}: {names}"
+msgstr[1] "{count} слушателя с оценкой ниже проходного балла: {names}"
+msgstr[2] "{count} слушателей с оценкой ниже проходного балла: {names}"
 
 #. Translators: {line} is the list of learners above; {more} how many more are
 #. not named.
@@ -4920,6 +5011,14 @@ msgstr "{line} и ещё {more}"
 #. person who chose no time zone.
 msgid "Your action items for {day}"
 msgstr "Ваши задачи на {day}"
+
+#. Translators: {who} is the person asking, {course} the course's title.
+msgid "{who} asks to enroll learners in the course {course}."
+msgstr "{who} просит разрешения записывать слушателей на курс {course}."
+
+#. Translators: {course} is the course's title.
+msgid "Access request for {course}"
+msgstr "Запрос доступа к курсу {course}"
 
 #. Translators: {name} is who raised it, {type} the ticket's type code (issue,
 #. bug, feature, other) and {title}

@@ -1563,7 +1563,7 @@
   "learnerDashboard.support.featureType": "功能",
   "learnerDashboard.support.issuePlaceholder": "详细描述您遇到的问题……",
   "learnerDashboard.support.issueType": "问题",
-  "learnerDashboard.support.modalSubtitle": "告诉我们发生了什么，我们的团队将在一个工作日内回复您。",
+  "learnerDashboard.support.modalSubtitle": "告诉我们发生了什么。我们的团队会在此处的工单中回复您。",
   "learnerDashboard.support.modalTitle": "提交工单",
   "learnerDashboard.support.noMessages": "暂无消息。在下方开始对话。",
   "learnerDashboard.support.otherPlaceholder": "详细描述您的疑虑……",
@@ -1824,6 +1824,6 @@
   "wishlist.heading": "我的心愿单",
   "wishlist.loadError": "无法加载心愿单。请稍后重试。",
   "wishlist.loading": "正在加载心愿单",
-  "wishlist.noSearchMatches": "没有与您的搜索匹配的项目。",
-  "wishlist.searchPlaceholder": "搜索课程……"
+  "wishlist.noSearchMatches": "已保存的内容中没有符合搜索条件或筛选条件的项目。",
+  "wishlist.searchPlaceholder": "搜索您的心愿单"
 }

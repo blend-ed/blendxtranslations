@@ -1563,7 +1563,7 @@
   "learnerDashboard.support.featureType": "फ़ीचर",
   "learnerDashboard.support.issuePlaceholder": "आप जिस समस्या का सामना कर रहे हैं उसका विस्तार से वर्णन करें...",
   "learnerDashboard.support.issueType": "समस्या",
-  "learnerDashboard.support.modalSubtitle": "हमें बताएँ कि क्या हो रहा है और हमारी टीम एक कार्य दिवस के भीतर आपसे संपर्क करेगी।",
+  "learnerDashboard.support.modalSubtitle": "हमें बताएँ कि क्या हो रहा है। हमारी टीम यहीं, आपके टिकट पर जवाब देगी।",
   "learnerDashboard.support.modalTitle": "टिकट उठाएँ",
   "learnerDashboard.support.noMessages": "अभी तक कोई संदेश नहीं। नीचे बातचीत शुरू करें।",
   "learnerDashboard.support.otherPlaceholder": "अपनी चिंता का विस्तार से वर्णन करें...",
@@ -1824,6 +1824,6 @@
   "wishlist.heading": "मेरी विशलिस्ट",
   "wishlist.loadError": "विशलिस्ट लोड करने में असमर्थ। कृपया बाद में पुनः प्रयास करें।",
   "wishlist.loading": "विशलिस्ट लोड हो रहा है",
-  "wishlist.noSearchMatches": "आपकी खोज से कोई आइटम मेल नहीं खाता।",
-  "wishlist.searchPlaceholder": "कोर्स खोजें.."
+  "wishlist.noSearchMatches": "सहेजी गई कोई भी चीज़ आपकी खोज या फ़िल्टर से मेल नहीं खाती।",
+  "wishlist.searchPlaceholder": "अपनी विशलिस्ट में खोजें"
 }

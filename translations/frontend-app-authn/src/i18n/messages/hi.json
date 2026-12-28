@@ -319,7 +319,7 @@
   "register.footer.haveAccount": "क्या आपके पास पहले से खाता है?",
   "register.footer.signIn": "साइन इन करें",
   "register.heading.subtitle": "सीखना शुरू करने के लिए अपना खाता बनाएं",
-  "register.heading.title": "शुरू करें!",
+  "register.heading.title": "अपना खाता सेट करें",
   "register.institution.login.page.title": "संस्था/कैंपस क्रेडेंशियल के साथ पंजीकरण करें",
   "register.page.honor.code": "मैं सहमत हूँ {platformName}&nbsp;{tosAndHonorCode}",
   "register.page.terms.of.service": "मैं सहमत हूँ {platformName}&nbsp;{termsOfService}",

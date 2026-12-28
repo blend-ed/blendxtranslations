@@ -1563,7 +1563,7 @@
   "learnerDashboard.support.featureType": "Funktion",
   "learnerDashboard.support.issuePlaceholder": "Beschreiben Sie das Problem, mit dem Sie konfrontiert sind, im Detail...",
   "learnerDashboard.support.issueType": "Problem",
-  "learnerDashboard.support.modalSubtitle": "Sagen Sie uns, was los ist, und unser Team meldet sich innerhalb eines Werktags bei Ihnen.",
+  "learnerDashboard.support.modalSubtitle": "Sagen Sie uns, was los ist. Unser Team antwortet hier in Ihrem Ticket.",
   "learnerDashboard.support.modalTitle": "Ticket erstellen",
   "learnerDashboard.support.noMessages": "Noch keine Nachrichten. Beginnen Sie unten eine Unterhaltung.",
   "learnerDashboard.support.otherPlaceholder": "Beschreiben Sie Ihr Anliegen im Detail...",
@@ -1824,6 +1824,6 @@
   "wishlist.heading": "Meine Wunschliste",
   "wishlist.loadError": "Wunschliste konnte nicht geladen werden. Bitte versuchen Sie es später erneut.",
   "wishlist.loading": "Wunschliste wird geladen",
-  "wishlist.noSearchMatches": "Keine Elemente entsprechen Ihrer Suche.",
-  "wishlist.searchPlaceholder": "Kurse suchen.."
+  "wishlist.noSearchMatches": "Nichts Gespeichertes entspricht Ihrer Suche oder Ihren Filtern.",
+  "wishlist.searchPlaceholder": "Ihre Wunschliste durchsuchen"
 }

@@ -319,7 +319,7 @@
   "register.footer.haveAccount": "Уже есть учётная запись?",
   "register.footer.signIn": "Войти",
   "register.heading.subtitle": "Создайте учётную запись, чтобы начать обучение",
-  "register.heading.title": "Начнём!",
+  "register.heading.title": "Настройте свою учётную запись",
   "register.institution.login.page.title": "Зарегистрируйтесь, используя учетные данные учреждения/кампуса.",
   "register.page.honor.code": "Я согласен с {platformName} {tosAndHonorCode}",
   "register.page.terms.of.service": "Я согласен с {platformName}&nbsp;{termsOfService}",

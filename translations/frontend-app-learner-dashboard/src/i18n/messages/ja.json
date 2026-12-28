@@ -1563,7 +1563,7 @@
   "learnerDashboard.support.featureType": "機能",
   "learnerDashboard.support.issuePlaceholder": "直面している問題を詳しく説明してください...",
   "learnerDashboard.support.issueType": "問題",
-  "learnerDashboard.support.modalSubtitle": "状況をお知らせいただければ、担当チームが1営業日以内にご返信します。",
+  "learnerDashboard.support.modalSubtitle": "状況をお知らせください。担当チームがこのチケット上で返信します。",
   "learnerDashboard.support.modalTitle": "チケットを作成",
   "learnerDashboard.support.noMessages": "まだメッセージがありません。下から会話を始めましょう。",
   "learnerDashboard.support.otherPlaceholder": "お困りの内容を詳しく説明してください...",
@@ -1824,6 +1824,6 @@
   "wishlist.heading": "マイウィッシュリスト",
   "wishlist.loadError": "ウィッシュリストを読み込めませんでした。後ほど再度お試しください。",
   "wishlist.loading": "ウィッシュリストを読み込み中",
-  "wishlist.noSearchMatches": "検索に一致する項目はありません。",
-  "wishlist.searchPlaceholder": "コースを検索.."
+  "wishlist.noSearchMatches": "保存した項目の中に、検索条件やフィルターに一致するものはありません。",
+  "wishlist.searchPlaceholder": "ウィッシュリストを検索"
 }

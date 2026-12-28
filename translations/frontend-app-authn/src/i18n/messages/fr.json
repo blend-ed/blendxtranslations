@@ -319,7 +319,7 @@
   "register.footer.haveAccount": "Vous avez déjà un compte ?",
   "register.footer.signIn": "Se connecter",
   "register.heading.subtitle": "Créez votre compte pour commencer à apprendre",
-  "register.heading.title": "Commencez !",
+  "register.heading.title": "Configurer votre compte",
   "register.institution.login.page.title": "Enregistrez-vous avec les crédentiels d'institution ou de campus",
   "register.page.honor.code": "J'accepte le {tosAndHonorCode} de la plateforme {platformName}.",
   "register.page.terms.of.service": "J'accepte les {termsOfService} de la plateforme {platformName}",
