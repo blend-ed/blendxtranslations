@@ -559,3 +559,17 @@ msgid ""
 msgstr ""
 "Функция «AI для персонала» отключена для вашей организации. Обратитесь в "
 "Blend-ed."
+
+#: blendxai/lms/learner_assistant/study_plan.py
+msgid "Today"
+msgstr "Сегодня"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "This week, to {day}"
+msgstr "Эта неделя, по {day}"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "{first} to {last}"
+msgstr "{first} — {last}"

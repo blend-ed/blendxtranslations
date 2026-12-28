@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "Un account può gestirne solo una. Esci e usa un altro account per accettare questo invito.",
   "managerInvitation.boundElsewhere.heading": "Questo account gestisce già un'altra azienda",
   "managerInvitation.cancel": "Annulla",
+  "managerInvitation.closed.body": "Chiedi a {siteName} quando puoi unirti, poi apri di nuovo questo link.",
+  "managerInvitation.closed.heading": "Al momento non puoi accettare questo invito",
   "managerInvitation.expired.body": "I link sono validi per 14 giorni. Chiedine uno nuovo a {siteName}. Il tuo ordine e i tuoi posti sono al sicuro.",
   "managerInvitation.expired.heading": "Questo link è scaduto il {date}",
   "managerInvitation.expired.headingNoDate": "Questo link è scaduto",

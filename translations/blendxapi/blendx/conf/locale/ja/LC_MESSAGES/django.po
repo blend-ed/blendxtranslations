@@ -4499,3 +4499,184 @@ msgstr "チケットに新しいコメントがあります"
 msgid ""
 "{name} from Blend-ed replied on the ticket {title} you escalated: {comment}"
 msgstr "Blend-ed の{name}さんが、エスカレーションしたチケット「{title}」に返信しました: {comment}"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} ほか{count}件"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title}に新しい項目が{count}件あります"
+
+#: blendx/programs/item_notices.py blendx/programs/item_notices.py
+msgid "Open the program to see it."
+msgstr "プログラムを開いて確認してください。"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes first now."
+msgstr "{item}が最初になりました。"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes earlier now."
+msgstr "{item}の順番が早くなりました。"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} has a new order"
+msgstr "{title}の順番が変わりました"
+
+#: blendx/programs/item_notices.py
+msgid "An item"
+msgstr "項目"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} was removed"
+msgstr "{item}が削除されました"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} counts your progress without it."
+msgstr "{title}では、この項目を除いて進捗を計算します。"
+
+#: blendx/programs/item_notices.py
+msgid "Open the program"
+msgstr "プログラムを開く"
+
+#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Course: {course}"
+msgstr "講座：{course}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Attempts used: {used} of {allowed}"
+msgstr "使用した受験回数：{allowed}回中{used}回"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Another attempt at {lesson}"
+msgstr "{lesson}の再挑戦"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Due: {when}"
+msgstr "期限：{when}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "New date asked for: {date}"
+msgstr "希望する新しい期限：{date}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "More time for {lesson}"
+msgstr "{lesson}の時間延長"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a reply"
+msgstr "返信であなたがタグ付けされました"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a post"
+msgstr "投稿であなたがタグ付けされました"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a reply"
+msgstr "{name}さんが返信であなたをタグ付けしました"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a post"
+msgstr "{name}さんが投稿であなたをタグ付けしました"
+
+#: blendx/integrations/openedx/lms/usernames.py
+msgid "This username is reserved. Choose another one."
+msgstr "このユーザー名は予約されています。別のものを選んでください。"
+
+#: blendx/notifications/catalogue.py
+msgid "A seat for you"
+msgstr "あなたの席"
+
+#: blendx/notifications/catalogue.py
+msgid "You are given a seat on a Session date."
+msgstr "セッションの日程の席が割り当てられます。"
+
+#: blendx/notifications/catalogue.py
+msgid "A date to choose"
+msgstr "選択する日程があります"
+
+#: blendx/notifications/catalogue.py
+msgid "A Session waits for you to choose your date."
+msgstr "日程を選ぶ必要があるセッションがあります。"
+
+#: blendx/notifications/catalogue.py
+msgid "Recording ready"
+msgstr "録画の準備ができました"
+
+#: blendx/notifications/catalogue.py
+msgid "The recording of a Session date you booked can be watched."
+msgstr "予約したセッションの日程の録画を視聴できます。"
+
+#: blendx/notifications/catalogue.py
+msgid "Changes in your program"
+msgstr "プログラムの変更"
+
+#: blendx/notifications/catalogue.py
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "受講中のプログラムで項目が追加、移動、削除されます。"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tags you"
+msgstr "誰かがあなたをタグ付けした場合"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tagged you in a post or a reply."
+msgstr "投稿または返信であなたがタグ付けされました。"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "{count}件の日程から選べます"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "Choose a date for {title}"
+msgstr "{title}の日程を選んでください"
+
+#: blendx/sessions/date_choice.py
+msgid "Book a seat"
+msgstr "席を予約"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
+msgstr "席があった{title}の日程はキャンセルされました。{when}のキャンセル待ちには引き続き登録されています。"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You have a seat in {title}"
+msgstr "{title}の席があります"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You are booked for {when}."
+msgstr "{when}に予約されています。"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The recording of {title} is ready"
+msgstr "{title}の録画の準備ができました"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You can now watch the date of {when}."
+msgstr "{when}の日程の録画を視聴できるようになりました。"

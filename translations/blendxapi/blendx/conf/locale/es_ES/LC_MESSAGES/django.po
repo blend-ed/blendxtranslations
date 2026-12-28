@@ -5104,3 +5104,187 @@ msgid ""
 msgstr ""
 "{name} de Blend-ed ha respondido en el ticket {title} que usted escaló: "
 "{comment}"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} y {count} más"
+msgstr[1] "{titles} y {count} más"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{count} elemento nuevo en {title}"
+msgstr[1] "{count} elementos nuevos en {title}"
+
+#: blendx/programs/item_notices.py blendx/programs/item_notices.py
+msgid "Open the program to see it."
+msgstr "Abra el programa para verlo."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes first now."
+msgstr "{item} ahora va primero."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes earlier now."
+msgstr "{item} ahora va antes."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} has a new order"
+msgstr "{title} tiene un nuevo orden"
+
+#: blendx/programs/item_notices.py
+msgid "An item"
+msgstr "Un elemento"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} was removed"
+msgstr "{item} se ha retirado"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} counts your progress without it."
+msgstr "{title} calcula su progreso sin ese elemento."
+
+#: blendx/programs/item_notices.py
+msgid "Open the program"
+msgstr "Abrir el programa"
+
+#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Course: {course}"
+msgstr "Curso: {course}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Attempts used: {used} of {allowed}"
+msgstr "Intentos utilizados: {used} de {allowed}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Another attempt at {lesson}"
+msgstr "Otro intento en {lesson}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Due: {when}"
+msgstr "Fecha límite: {when}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "New date asked for: {date}"
+msgstr "Nueva fecha solicitada: {date}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "More time for {lesson}"
+msgstr "Más tiempo para {lesson}"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a reply"
+msgstr "Alguien le ha mencionado en una respuesta"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a post"
+msgstr "Alguien le ha mencionado en una publicación"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a reply"
+msgstr "{name} le ha mencionado en una respuesta"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a post"
+msgstr "{name} le ha mencionado en una publicación"
+
+#: blendx/integrations/openedx/lms/usernames.py
+msgid "This username is reserved. Choose another one."
+msgstr "Este nombre de usuario está reservado. Elija otro."
+
+#: blendx/notifications/catalogue.py
+msgid "A seat for you"
+msgstr "Una plaza para usted"
+
+#: blendx/notifications/catalogue.py
+msgid "You are given a seat on a Session date."
+msgstr "Se le asigna una plaza en una fecha de sesión."
+
+#: blendx/notifications/catalogue.py
+msgid "A date to choose"
+msgstr "Una fecha por elegir"
+
+#: blendx/notifications/catalogue.py
+msgid "A Session waits for you to choose your date."
+msgstr "Una sesión espera a que elija su fecha."
+
+#: blendx/notifications/catalogue.py
+msgid "Recording ready"
+msgstr "Grabación lista"
+
+#: blendx/notifications/catalogue.py
+msgid "The recording of a Session date you booked can be watched."
+msgstr "Ya se puede ver la grabación de una fecha de sesión que reservó."
+
+#: blendx/notifications/catalogue.py
+msgid "Changes in your program"
+msgstr "Cambios en su programa"
+
+#: blendx/notifications/catalogue.py
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "Se añaden, mueven o retiran elementos de un programa en el que está."
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tags you"
+msgstr "Alguien le menciona"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tagged you in a post or a reply."
+msgstr "Alguien le ha mencionado en una publicación o en una respuesta."
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "{count} fecha para elegir"
+msgstr[1] "{count} fechas para elegir"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "Choose a date for {title}"
+msgstr "Elija una fecha para {title}"
+
+#: blendx/sessions/date_choice.py
+msgid "Book a seat"
+msgstr "Reservar una plaza"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
+msgstr "La fecha de {title} en la que tenía plaza se ha cancelado. Sigue en la lista de espera para {when}."
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You have a seat in {title}"
+msgstr "Tiene una plaza en {title}"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You are booked for {when}."
+msgstr "Tiene reserva para {when}."
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The recording of {title} is ready"
+msgstr "La grabación de {title} está lista"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You can now watch the date of {when}."
+msgstr "Ya puede ver la fecha del {when}."

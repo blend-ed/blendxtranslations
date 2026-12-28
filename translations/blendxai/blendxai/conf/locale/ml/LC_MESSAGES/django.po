@@ -569,3 +569,17 @@ msgid ""
 msgstr ""
 "നിങ്ങളുടെ സ്ഥാപനത്തിനായി സ്റ്റാഫിനുള്ള AI ഓഫാണ്. ദയവായി Blend-ed-നെ "
 "ബന്ധപ്പെടുക."
+
+#: blendxai/lms/learner_assistant/study_plan.py
+msgid "Today"
+msgstr "ഇന്ന്"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "This week, to {day}"
+msgstr "ഈ ആഴ്ച, {day} വരെ"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "{first} to {last}"
+msgstr "{first} മുതൽ {last} വരെ"

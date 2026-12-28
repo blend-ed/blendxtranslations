@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "一个账户只能管理一个。请退出登录并使用其他账户接受此邀请。",
   "managerInvitation.boundElsewhere.heading": "此账户已管理另一家公司",
   "managerInvitation.cancel": "取消",
+  "managerInvitation.closed.body": "请向 {siteName} 询问您何时可以加入，然后再次打开此链接。",
+  "managerInvitation.closed.heading": "您目前无法接受此邀请",
   "managerInvitation.expired.body": "链接有效期为 14 天。请向 {siteName} 索取新链接。您的订单和席位不受影响。",
   "managerInvitation.expired.heading": "此链接已于 {date} 过期",
   "managerInvitation.expired.headingNoDate": "此链接已过期",

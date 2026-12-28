@@ -569,3 +569,17 @@ msgid ""
 msgstr ""
 "သင့်အဖွဲ့အစည်းအတွက် ဝန်ထမ်းများအတွက် AI ကို ပိတ်ထားပါသည်။ Blend-ed ကို "
 "ဆက်သွယ်ပါ။"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+msgid "Today"
+msgstr "ယနေ့"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "This week, to {day}"
+msgstr "ဤအပတ်၊ {day} အထိ"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "{first} to {last}"
+msgstr "{first} မှ {last} အထိ"

@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "Un compte ne peut en gérer qu’une seule. Déconnectez-vous et utilisez un autre compte pour accepter cette invitation.",
   "managerInvitation.boundElsewhere.heading": "Ce compte gère déjà une autre entreprise",
   "managerInvitation.cancel": "Annuler",
+  "managerInvitation.closed.body": "Demandez à {siteName} quand vous pouvez rejoindre, puis ouvrez à nouveau ce lien.",
+  "managerInvitation.closed.heading": "Vous ne pouvez pas accepter cette invitation pour le moment",
   "managerInvitation.expired.body": "Les liens sont valables 14 jours. Demandez-en un nouveau à {siteName}. Votre commande et vos places sont préservées.",
   "managerInvitation.expired.heading": "Ce lien a expiré le {date}",
   "managerInvitation.expired.headingNoDate": "Ce lien a expiré",

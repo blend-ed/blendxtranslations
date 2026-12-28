@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "Ein Konto kann nur eines verwalten. Melden Sie sich ab und verwenden Sie ein anderes Konto, um diese Einladung anzunehmen.",
   "managerInvitation.boundElsewhere.heading": "Dieses Konto verwaltet bereits ein anderes Unternehmen",
   "managerInvitation.cancel": "Löschen",
+  "managerInvitation.closed.body": "Fragen Sie {siteName}, wann Sie beitreten können, und öffnen Sie diesen Link dann erneut.",
+  "managerInvitation.closed.heading": "Sie können diese Einladung derzeit nicht annehmen",
   "managerInvitation.expired.body": "Links sind 14 Tage gültig. Bitten Sie {siteName} um einen neuen. Ihre Bestellung und Ihre Plätze sind sicher.",
   "managerInvitation.expired.heading": "Dieser Link ist am {date} abgelaufen",
   "managerInvitation.expired.headingNoDate": "Dieser Link ist abgelaufen",
