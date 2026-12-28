@@ -5174,7 +5174,7 @@ msgstr "Otro intento en {lesson}"
 #: blendx/authoring/more_time.py
 #, python-brace-format
 msgid "Due: {when}"
-msgstr "Fecha límite: {when}"
+msgstr "Fecha de vencimiento: {when}"
 
 #: blendx/authoring/more_time.py
 #, python-brace-format
