@@ -4800,3 +4800,199 @@ msgstr "تعليق جديد على تذكرتك"
 msgid ""
 "{name} from Blend-ed replied on the ticket {title} you escalated: {comment}"
 msgstr "ردّ {name} من Blend-ed على التذكرة {title} التي صعّدتها: {comment}"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} و{count} أخرى"
+msgstr[1] "{titles} وعنصر آخر"
+msgstr[2] "{titles} وعنصران آخران"
+msgstr[3] "{titles} و{count} عناصر أخرى"
+msgstr[4] "{titles} و{count} عنصرًا آخر"
+msgstr[5] "{titles} و{count} عنصر آخر"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{count} عنصر جديد في {title}"
+msgstr[1] "عنصر جديد في {title}"
+msgstr[2] "عنصران جديدان في {title}"
+msgstr[3] "{count} عناصر جديدة في {title}"
+msgstr[4] "{count} عنصرًا جديدًا في {title}"
+msgstr[5] "{count} عنصر جديد في {title}"
+
+#: blendx/programs/item_notices.py blendx/programs/item_notices.py
+msgid "Open the program to see it."
+msgstr "افتح البرنامج للاطلاع على ذلك."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes first now."
+msgstr "{item} يأتي الآن أولًا."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes earlier now."
+msgstr "{item} يأتي الآن في ترتيب أسبق."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} has a new order"
+msgstr "تغيّر ترتيب {title}"
+
+#: blendx/programs/item_notices.py
+msgid "An item"
+msgstr "عنصر"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} was removed"
+msgstr "تمت إزالة {item}"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} counts your progress without it."
+msgstr "يُحتسب تقدمك في {title} من دونه."
+
+#: blendx/programs/item_notices.py
+msgid "Open the program"
+msgstr "افتح البرنامج"
+
+#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Course: {course}"
+msgstr "المساق: {course}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Attempts used: {used} of {allowed}"
+msgstr "المحاولات المستخدمة: {used} من {allowed}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Another attempt at {lesson}"
+msgstr "محاولة أخرى في {lesson}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Due: {when}"
+msgstr "تاريخ الاستحقاق: {when}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "New date asked for: {date}"
+msgstr "التاريخ الجديد المطلوب: {date}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "More time for {lesson}"
+msgstr "وقت إضافي لـ {lesson}"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a reply"
+msgstr "أشار إليك أحدهم في رد"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a post"
+msgstr "أشار إليك أحدهم في منشور"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a reply"
+msgstr "أشار إليك {name} في رد"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a post"
+msgstr "أشار إليك {name} في منشور"
+
+#: blendx/integrations/openedx/lms/usernames.py
+msgid "This username is reserved. Choose another one."
+msgstr "اسم المستخدم هذا محجوز. اختر اسمًا آخر."
+
+#: blendx/notifications/catalogue.py
+msgid "A seat for you"
+msgstr "مقعد لك"
+
+#: blendx/notifications/catalogue.py
+msgid "You are given a seat on a Session date."
+msgstr "يُمنح لك مقعد في موعد جلسة."
+
+#: blendx/notifications/catalogue.py
+msgid "A date to choose"
+msgstr "موعد للاختيار"
+
+#: blendx/notifications/catalogue.py
+msgid "A Session waits for you to choose your date."
+msgstr "هناك جلسة بانتظار أن تختار موعدك."
+
+#: blendx/notifications/catalogue.py
+msgid "Recording ready"
+msgstr "التسجيل جاهز"
+
+#: blendx/notifications/catalogue.py
+msgid "The recording of a Session date you booked can be watched."
+msgstr "يمكن مشاهدة تسجيل موعد جلسة حجزته."
+
+#: blendx/notifications/catalogue.py
+msgid "Changes in your program"
+msgstr "تغييرات في برنامجك"
+
+#: blendx/notifications/catalogue.py
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "تُضاف عناصر إلى برنامج أنت مسجّل فيه أو تُنقل ضمنه أو تُزال منه."
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tags you"
+msgstr "أحدهم يشير إليك"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tagged you in a post or a reply."
+msgstr "أشار إليك أحدهم في منشور أو رد."
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "{count} موعد للاختيار"
+msgstr[1] "موعد واحد للاختيار"
+msgstr[2] "موعدان للاختيار"
+msgstr[3] "{count} مواعيد للاختيار"
+msgstr[4] "{count} موعدًا للاختيار"
+msgstr[5] "{count} موعد للاختيار"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "Choose a date for {title}"
+msgstr "اختر موعدًا لـ {title}"
+
+#: blendx/sessions/date_choice.py
+msgid "Book a seat"
+msgstr "احجز مقعدًا"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
+msgstr "أُلغي موعد {title} الذي كان لديك مقعد فيه. ما زلت في قائمة الانتظار لموعد {when}."
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You have a seat in {title}"
+msgstr "لديك مقعد في {title}"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You are booked for {when}."
+msgstr "تم حجزك لـ {when}."
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The recording of {title} is ready"
+msgstr "تسجيل {title} جاهز"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You can now watch the date of {when}."
+msgstr "يمكنك الآن مشاهدة موعد {when}."

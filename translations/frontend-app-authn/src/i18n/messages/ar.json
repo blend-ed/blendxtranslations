@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "يمكن للحساب إدارة واحدة فقط. سجّل الخروج واستخدم حسابًا آخر لقبول هذه الدعوة.",
   "managerInvitation.boundElsewhere.heading": "هذا الحساب يدير شركة أخرى بالفعل",
   "managerInvitation.cancel": "ألغِ",
+  "managerInvitation.closed.body": "اسأل {siteName} متى يمكنك الانضمام، ثم افتح هذا الرابط مجددًا.",
+  "managerInvitation.closed.heading": "لا يمكنك قبول هذه الدعوة حاليًا",
   "managerInvitation.expired.body": "تعمل الروابط لمدة 14 يومًا. اطلب رابطًا جديدًا من {siteName}. طلبك ومقاعدك في أمان.",
   "managerInvitation.expired.heading": "انتهت صلاحية هذا الرابط في {date}",
   "managerInvitation.expired.headingNoDate": "انتهت صلاحية هذا الرابط",

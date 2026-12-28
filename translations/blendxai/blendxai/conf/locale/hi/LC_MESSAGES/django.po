@@ -552,3 +552,17 @@ msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr ""
 "कर्मचारियों के लिए AI आपके संगठन में बंद है। कृपया Blend-ed से संपर्क करें।"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+msgid "Today"
+msgstr "आज"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "This week, to {day}"
+msgstr "इस सप्ताह, {day} तक"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "{first} to {last}"
+msgstr "{first} से {last} तक"

@@ -4427,3 +4427,184 @@ msgstr "您的工单有新评论"
 msgid ""
 "{name} from Blend-ed replied on the ticket {title} you escalated: {comment}"
 msgstr "Blend-ed 的 {name} 回复了您升级的工单 {title}：{comment}"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} 及另外 {count} 项"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title} 新增了 {count} 个条目"
+
+#: blendx/programs/item_notices.py blendx/programs/item_notices.py
+msgid "Open the program to see it."
+msgstr "打开项目查看。"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes first now."
+msgstr "{item} 现在排在第一位。"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes earlier now."
+msgstr "{item} 现在顺序提前了。"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} has a new order"
+msgstr "{title} 的顺序已更新"
+
+#: blendx/programs/item_notices.py
+msgid "An item"
+msgstr "一个条目"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} was removed"
+msgstr "{item} 已移除"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} counts your progress without it."
+msgstr "{title} 计算您的进度时不再包含它。"
+
+#: blendx/programs/item_notices.py
+msgid "Open the program"
+msgstr "打开项目"
+
+#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Course: {course}"
+msgstr "课程：{course}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Attempts used: {used} of {allowed}"
+msgstr "已用尝试次数：{used}/{allowed}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Another attempt at {lesson}"
+msgstr "{lesson} 再尝试一次"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Due: {when}"
+msgstr "截止时间：{when}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "New date asked for: {date}"
+msgstr "申请的新日期：{date}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "More time for {lesson}"
+msgstr "为 {lesson} 申请更多时间"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a reply"
+msgstr "有人在回复中提及了您"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a post"
+msgstr "有人在帖子中提及了您"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a reply"
+msgstr "{name} 在回复中提及了您"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a post"
+msgstr "{name} 在帖子中提及了您"
+
+#: blendx/integrations/openedx/lms/usernames.py
+msgid "This username is reserved. Choose another one."
+msgstr "此用户名已被保留。请另选一个。"
+
+#: blendx/notifications/catalogue.py
+msgid "A seat for you"
+msgstr "为您安排的席位"
+
+#: blendx/notifications/catalogue.py
+msgid "You are given a seat on a Session date."
+msgstr "您获得了某个课堂日期的席位。"
+
+#: blendx/notifications/catalogue.py
+msgid "A date to choose"
+msgstr "有日期待选择"
+
+#: blendx/notifications/catalogue.py
+msgid "A Session waits for you to choose your date."
+msgstr "有课堂等待您选择日期。"
+
+#: blendx/notifications/catalogue.py
+msgid "Recording ready"
+msgstr "录像已就绪"
+
+#: blendx/notifications/catalogue.py
+msgid "The recording of a Session date you booked can be watched."
+msgstr "您预约过的课堂日期的录像可以观看了。"
+
+#: blendx/notifications/catalogue.py
+msgid "Changes in your program"
+msgstr "您项目中的变更"
+
+#: blendx/notifications/catalogue.py
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "您所在的项目中有条目被添加、移动或移除。"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tags you"
+msgstr "有人提及您"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tagged you in a post or a reply."
+msgstr "有人在帖子或回复中提及了您。"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "有 {count} 个日期可选"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "Choose a date for {title}"
+msgstr "为 {title} 选择日期"
+
+#: blendx/sessions/date_choice.py
+msgid "Book a seat"
+msgstr "预约席位"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
+msgstr "您在 {title} 中拥有席位的日期已取消。您仍在 {when} 的候补名单中。"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You have a seat in {title}"
+msgstr "您在 {title} 中拥有席位"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You are booked for {when}."
+msgstr "您已被预约到 {when}。"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The recording of {title} is ready"
+msgstr "{title} 的录像已就绪"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You can now watch the date of {when}."
+msgstr "您现在可以观看 {when} 日期的录像了。"

@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "အကောင့်တစ်ခုသည် တစ်ခုကိုသာ စီမံနိုင်ပါသည်။ ဤဖိတ်ကြားချက်ကို လက်ခံရန် ထွက်ပြီး အခြားအကောင့်ကို သုံးပါ။",
   "managerInvitation.boundElsewhere.heading": "ဤအကောင့်သည် အခြားကုမ္ပဏီတစ်ခုကို စီမံနေပြီး ဖြစ်သည်",
   "managerInvitation.cancel": "ပယ်ဖျက်ရန်",
+  "managerInvitation.closed.body": "မည်သည့်အချိန် ဝင်ရောက်နိုင်မလဲ {siteName} ကို မေးပြီး ဤလင့်ခ်ကို ထပ်ဖွင့်ပါ။",
+  "managerInvitation.closed.heading": "သင်သည် ဤဖိတ်ကြားချက်ကို ယခု လက်ခံ၍ မရပါ",
   "managerInvitation.expired.body": "လင့်ခ်များသည် ၁၄ ရက်ကြာ အလုပ်လုပ်သည်။ အသစ်တစ်ခုအတွက် {siteName} ကို တောင်းဆိုပါ။ သင့်အော်ဒါနှင့် နေရာများ လုံခြုံပါသည်။",
   "managerInvitation.expired.heading": "ဤလင့်ခ် {date} တွင် သက်တမ်းကုန်ခဲ့သည်",
   "managerInvitation.expired.headingNoDate": "ဤလင့်ခ် သက်တမ်းကုန်သွားပြီ",

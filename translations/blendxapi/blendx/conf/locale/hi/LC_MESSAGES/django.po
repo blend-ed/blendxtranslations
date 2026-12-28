@@ -5051,3 +5051,187 @@ msgid ""
 msgstr ""
 "Blend-ed के {name} ने आपके द्वारा एस्केलेट किए गए टिकट {title} पर जवाब दिया:"
 " {comment}"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} और {count} अन्य"
+msgstr[1] "{titles} और {count} अन्य"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title} में {count} नया आइटम"
+msgstr[1] "{title} में {count} नए आइटम"
+
+#: blendx/programs/item_notices.py blendx/programs/item_notices.py
+msgid "Open the program to see it."
+msgstr "इसे देखने के लिए कार्यक्रम खोलें।"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes first now."
+msgstr "अब {item} सबसे पहले है।"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes earlier now."
+msgstr "अब {item} का स्थान पहले आ गया है।"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} has a new order"
+msgstr "{title} का क्रम बदल गया है"
+
+#: blendx/programs/item_notices.py
+msgid "An item"
+msgstr "एक आइटम"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} was removed"
+msgstr "{item} को हटा दिया गया"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} counts your progress without it."
+msgstr "{title} अब आपकी प्रगति इसके बिना गिनता है।"
+
+#: blendx/programs/item_notices.py
+msgid "Open the program"
+msgstr "कार्यक्रम खोलें"
+
+#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Course: {course}"
+msgstr "पाठ्यक्रम: {course}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Attempts used: {used} of {allowed}"
+msgstr "इस्तेमाल किए गए प्रयास: {allowed} में से {used}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Another attempt at {lesson}"
+msgstr "{lesson} के लिए एक और प्रयास"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Due: {when}"
+msgstr "नियत तारीख: {when}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "New date asked for: {date}"
+msgstr "माँगी गई नई तारीख: {date}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "More time for {lesson}"
+msgstr "{lesson} के लिए और समय"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a reply"
+msgstr "किसी ने आपको एक जवाब में टैग किया"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a post"
+msgstr "किसी ने आपको एक पोस्ट में टैग किया"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a reply"
+msgstr "{name} ने आपको एक जवाब में टैग किया"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a post"
+msgstr "{name} ने आपको एक पोस्ट में टैग किया"
+
+#: blendx/integrations/openedx/lms/usernames.py
+msgid "This username is reserved. Choose another one."
+msgstr "यह उपयोगकर्ता नाम आरक्षित है। कोई दूसरा चुनें।"
+
+#: blendx/notifications/catalogue.py
+msgid "A seat for you"
+msgstr "आपके लिए एक सीट"
+
+#: blendx/notifications/catalogue.py
+msgid "You are given a seat on a Session date."
+msgstr "आपको सत्र की एक तारीख पर सीट दी जाती है।"
+
+#: blendx/notifications/catalogue.py
+msgid "A date to choose"
+msgstr "चुनने के लिए एक तारीख"
+
+#: blendx/notifications/catalogue.py
+msgid "A Session waits for you to choose your date."
+msgstr "एक सत्र में आपके तारीख चुनने का इंतज़ार है।"
+
+#: blendx/notifications/catalogue.py
+msgid "Recording ready"
+msgstr "रिकॉर्डिंग तैयार है"
+
+#: blendx/notifications/catalogue.py
+msgid "The recording of a Session date you booked can be watched."
+msgstr "आपके द्वारा बुक की गई सत्र की तारीख की रिकॉर्डिंग देखी जा सकती है।"
+
+#: blendx/notifications/catalogue.py
+msgid "Changes in your program"
+msgstr "आपके कार्यक्रम में बदलाव"
+
+#: blendx/notifications/catalogue.py
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "जिस कार्यक्रम में आप हैं, उसमें आइटम जोड़े, आगे-पीछे किए या उससे हटाए जाते हैं।"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tags you"
+msgstr "कोई आपको टैग करता है"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tagged you in a post or a reply."
+msgstr "किसी ने आपको किसी पोस्ट या जवाब में टैग किया।"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "चुनने के लिए {count} तारीख"
+msgstr[1] "चुनने के लिए {count} तारीखें"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "Choose a date for {title}"
+msgstr "{title} के लिए तारीख चुनें"
+
+#: blendx/sessions/date_choice.py
+msgid "Book a seat"
+msgstr "सीट बुक करें"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
+msgstr "{title} की जिस तारीख पर आपकी सीट थी, वह रद्द कर दी गई है। आप {when} के लिए अब भी प्रतीक्षा सूची में हैं।"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You have a seat in {title}"
+msgstr "{title} में आपके पास एक सीट है"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You are booked for {when}."
+msgstr "{when} के लिए आपकी बुकिंग हो गई है।"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The recording of {title} is ready"
+msgstr "{title} की रिकॉर्डिंग तैयार है"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You can now watch the date of {when}."
+msgstr "अब आप {when} वाली तारीख की रिकॉर्डिंग देख सकते हैं।"

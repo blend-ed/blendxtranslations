@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "ഒരു അക്കൗണ്ടിന് ഒന്ന് മാത്രമേ നിയന്ത്രിക്കാൻ കഴിയൂ. ഈ ക്ഷണം അംഗീകരിക്കാൻ സൈൻ ഔട്ട് ചെയ്ത് മറ്റൊരു അക്കൗണ്ട് ഉപയോഗിക്കുക.",
   "managerInvitation.boundElsewhere.heading": "ഈ അക്കൗണ്ട് ഇതിനകം മറ്റൊരു കമ്പനി കൈകാര്യം ചെയ്യുന്നു",
   "managerInvitation.cancel": "റദ്ദാക്കുക",
+  "managerInvitation.closed.body": "എപ്പോൾ ചേരാമെന്ന് {siteName}-നോട് ചോദിച്ച ശേഷം ഈ ലിങ്ക് വീണ്ടും തുറക്കുക.",
+  "managerInvitation.closed.heading": "നിങ്ങൾക്ക് ഇപ്പോൾ ഈ ക്ഷണം സ്വീകരിക്കാൻ കഴിയില്ല",
   "managerInvitation.expired.body": "ലിങ്കുകൾ 14 ദിവസം പ്രവർത്തിക്കും. പുതിയതൊന്നിനായി {siteName}-നോട് ചോദിക്കുക. നിങ്ങളുടെ ഓർഡറും സീറ്റുകളും സുരക്ഷിതമാണ്.",
   "managerInvitation.expired.heading": "ഈ ലിങ്കിന്റെ കാലാവധി {date}-ന് കഴിഞ്ഞു",
   "managerInvitation.expired.headingNoDate": "ഈ ലിങ്കിന്റെ കാലാവധി കഴിഞ്ഞു",

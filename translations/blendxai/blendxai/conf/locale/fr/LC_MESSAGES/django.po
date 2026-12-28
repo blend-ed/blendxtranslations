@@ -575,3 +575,17 @@ msgid ""
 msgstr ""
 "AI pour le personnel est désactivé pour votre organisation. Veuillez "
 "contacter Blend-ed."
+
+#: blendxai/lms/learner_assistant/study_plan.py
+msgid "Today"
+msgstr "Aujourd’hui"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "This week, to {day}"
+msgstr "Cette semaine, jusqu’au {day}"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "{first} to {last}"
+msgstr "Du {first} au {last}"

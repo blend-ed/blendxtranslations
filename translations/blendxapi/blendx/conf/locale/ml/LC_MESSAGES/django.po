@@ -5152,3 +5152,187 @@ msgid ""
 msgstr ""
 "നിങ്ങൾ എസ്കലേറ്റ് ചെയ്ത {title} ടിക്കറ്റിൽ Blend-ed-ൽ നിന്നുള്ള {name} "
 "മറുപടി നൽകി: {comment}"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles}, കൂടാതെ {count} എണ്ണം കൂടി"
+msgstr[1] "{titles}, കൂടാതെ {count} എണ്ണം കൂടി"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title} എന്നതിൽ {count} പുതിയ ഇനം"
+msgstr[1] "{title} എന്നതിൽ {count} പുതിയ ഇനങ്ങൾ"
+
+#: blendx/programs/item_notices.py blendx/programs/item_notices.py
+msgid "Open the program to see it."
+msgstr "കാണാൻ പ്രോഗ്രാം തുറക്കുക."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes first now."
+msgstr "{item} ഇപ്പോൾ ആദ്യം വരുന്നു."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes earlier now."
+msgstr "{item} ഇപ്പോൾ നേരത്തെ വരുന്നു."
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} has a new order"
+msgstr "{title}-ന് പുതിയ ക്രമമുണ്ട്"
+
+#: blendx/programs/item_notices.py
+msgid "An item"
+msgstr "ഒരു ഇനം"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} was removed"
+msgstr "{item} നീക്കം ചെയ്തു"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} counts your progress without it."
+msgstr "{title} ഇനി അത് ഇല്ലാതെയാണ് നിങ്ങളുടെ പുരോഗതി കണക്കാക്കുന്നത്."
+
+#: blendx/programs/item_notices.py
+msgid "Open the program"
+msgstr "പ്രോഗ്രാം തുറക്കുക"
+
+#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Course: {course}"
+msgstr "കോഴ്സ്: {course}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Attempts used: {used} of {allowed}"
+msgstr "ഉപയോഗിച്ച ശ്രമങ്ങൾ: {allowed} എണ്ണത്തിൽ {used}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Another attempt at {lesson}"
+msgstr "{lesson}-ൽ ഒരു ശ്രമം കൂടി"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Due: {when}"
+msgstr "അവസാന തീയതി: {when}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "New date asked for: {date}"
+msgstr "ആവശ്യപ്പെട്ട പുതിയ തീയതി: {date}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "More time for {lesson}"
+msgstr "{lesson}-ന് കൂടുതൽ സമയം"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a reply"
+msgstr "ഒരാൾ ഒരു മറുപടിയിൽ നിങ്ങളെ പരാമർശിച്ചു"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a post"
+msgstr "ഒരാൾ ഒരു പോസ്റ്റിൽ നിങ്ങളെ പരാമർശിച്ചു"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a reply"
+msgstr "{name} ഒരു മറുപടിയിൽ നിങ്ങളെ പരാമർശിച്ചു"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a post"
+msgstr "{name} ഒരു പോസ്റ്റിൽ നിങ്ങളെ പരാമർശിച്ചു"
+
+#: blendx/integrations/openedx/lms/usernames.py
+msgid "This username is reserved. Choose another one."
+msgstr "ഈ ഉപയോക്തൃനാമം റിസർവ് ചെയ്തിരിക്കുന്നു. മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക."
+
+#: blendx/notifications/catalogue.py
+msgid "A seat for you"
+msgstr "നിങ്ങൾക്കായി ഒരു സീറ്റ്"
+
+#: blendx/notifications/catalogue.py
+msgid "You are given a seat on a Session date."
+msgstr "ഒരു സെഷൻ തീയതിയിൽ നിങ്ങൾക്ക് ഒരു സീറ്റ് നൽകുന്നു."
+
+#: blendx/notifications/catalogue.py
+msgid "A date to choose"
+msgstr "തിരഞ്ഞെടുക്കാൻ ഒരു തീയതി"
+
+#: blendx/notifications/catalogue.py
+msgid "A Session waits for you to choose your date."
+msgstr "ഒരു സെഷൻ നിങ്ങൾ തീയതി തിരഞ്ഞെടുക്കാൻ കാത്തിരിക്കുന്നു."
+
+#: blendx/notifications/catalogue.py
+msgid "Recording ready"
+msgstr "റെക്കോർഡിംഗ് തയ്യാറായി"
+
+#: blendx/notifications/catalogue.py
+msgid "The recording of a Session date you booked can be watched."
+msgstr "നിങ്ങൾ ബുക്ക് ചെയ്ത ഒരു സെഷൻ തീയതിയുടെ റെക്കോർഡിംഗ് കാണാം."
+
+#: blendx/notifications/catalogue.py
+msgid "Changes in your program"
+msgstr "നിങ്ങളുടെ പ്രോഗ്രാമിലെ മാറ്റങ്ങൾ"
+
+#: blendx/notifications/catalogue.py
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "നിങ്ങൾ ഉള്ള ഒരു പ്രോഗ്രാമിൽ ഇനങ്ങൾ ചേർക്കുകയോ സ്ഥാനം മാറ്റുകയോ നീക്കം ചെയ്യുകയോ ചെയ്യുന്നു."
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tags you"
+msgstr "ആരെങ്കിലും നിങ്ങളെ പരാമർശിക്കുന്നു"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tagged you in a post or a reply."
+msgstr "ഒരാൾ ഒരു പോസ്റ്റിലോ മറുപടിയിലോ നിങ്ങളെ പരാമർശിച്ചു."
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "തിരഞ്ഞെടുക്കാൻ {count} തീയതി"
+msgstr[1] "തിരഞ്ഞെടുക്കാൻ {count} തീയതികൾ"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "Choose a date for {title}"
+msgstr "{title}-ന് ഒരു തീയതി തിരഞ്ഞെടുക്കുക"
+
+#: blendx/sessions/date_choice.py
+msgid "Book a seat"
+msgstr "സീറ്റ് ബുക്ക് ചെയ്യുക"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
+msgstr "നിങ്ങൾക്ക് സീറ്റുണ്ടായിരുന്ന {title} എന്നതിന്റെ തീയതി റദ്ദാക്കി. {when} തീയതിയുടെ വെയിറ്റ്‌ലിസ്റ്റിൽ നിങ്ങൾ ഇപ്പോഴും ഉണ്ട്."
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You have a seat in {title}"
+msgstr "{title} എന്നതിൽ നിങ്ങൾക്ക് ഒരു സീറ്റുണ്ട്"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You are booked for {when}."
+msgstr "{when} എന്നതിനായി നിങ്ങളെ ബുക്ക് ചെയ്തു."
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The recording of {title} is ready"
+msgstr "{title} എന്നതിന്റെ റെക്കോർഡിംഗ് തയ്യാറായി"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You can now watch the date of {when}."
+msgstr "{when}-ലെ തീയതി നിങ്ങൾക്ക് ഇപ്പോൾ കാണാം."

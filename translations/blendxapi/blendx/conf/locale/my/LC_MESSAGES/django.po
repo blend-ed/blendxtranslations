@@ -5163,3 +5163,184 @@ msgid ""
 msgstr ""
 "သင်အဆင့်တင်ခဲ့သော တီကတ် {title} တွင် Blend-ed မှ {name} က ပြန်ကြားခဲ့သည်- "
 "{comment}"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} နှင့် နောက်ထပ် {count} ခု"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title} တွင် အရာအသစ် {count} ခု"
+
+#: blendx/programs/item_notices.py blendx/programs/item_notices.py
+msgid "Open the program to see it."
+msgstr "ကြည့်ရန် ပရိုဂရမ်ကို ဖွင့်ပါ။"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes first now."
+msgstr "{item} သည် ယခု ပထမဆုံး ဖြစ်သွားပါပြီ။"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} comes earlier now."
+msgstr "{item} သည် ယခု ပိုစောပြီး လာပါသည်။"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} has a new order"
+msgstr "{title} တွင် အစီအစဉ်အသစ် ရှိသည်"
+
+#: blendx/programs/item_notices.py
+msgid "An item"
+msgstr "အရာတစ်ခု"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{item} was removed"
+msgstr "{item} ကို ဖယ်ရှားလိုက်ပါပြီ"
+
+#: blendx/programs/item_notices.py
+#, python-brace-format
+msgid "{title} counts your progress without it."
+msgstr "{title} သည် ၎င်းမပါဘဲ သင့်တိုးတက်မှုကို တွက်ချက်ပါသည်။"
+
+#: blendx/programs/item_notices.py
+msgid "Open the program"
+msgstr "ပရိုဂရမ်ကို ဖွင့်ရန်"
+
+#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Course: {course}"
+msgstr "သင်တန်း- {course}"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Attempts used: {used} of {allowed}"
+msgstr "အသုံးပြုပြီးသော ကြိုးစားမှုများ- {allowed} ကြိမ်အနက် {used} ကြိမ်"
+
+#: blendx/authoring/more_attempts.py
+#, python-brace-format
+msgid "Another attempt at {lesson}"
+msgstr "{lesson} တွင် နောက်ထပ် ကြိုးစားခွင့်တစ်ကြိမ်"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "Due: {when}"
+msgstr "သတ်မှတ်ရက်- {when}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "New date asked for: {date}"
+msgstr "တောင်းဆိုထားသော ရက်စွဲအသစ်- {date}"
+
+#: blendx/authoring/more_time.py
+#, python-brace-format
+msgid "More time for {lesson}"
+msgstr "{lesson} အတွက် အချိန်ပိုရန်"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a reply"
+msgstr "တစ်စုံတစ်ဦးက အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
+
+#: blendx/authoring/tags.py
+msgid "Someone tagged you in a post"
+msgstr "တစ်စုံတစ်ဦးက ပို့စ်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a reply"
+msgstr "{name} က အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
+
+#: blendx/authoring/tags.py
+#, python-brace-format
+msgid "{name} tagged you in a post"
+msgstr "{name} က ပို့စ်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
+
+#: blendx/integrations/openedx/lms/usernames.py
+msgid "This username is reserved. Choose another one."
+msgstr "ဤအသုံးပြုသူအမည်ကို သီးသန့်ထားပါသည်။ အခြားတစ်ခု ရွေးပါ။"
+
+#: blendx/notifications/catalogue.py
+msgid "A seat for you"
+msgstr "သင့်အတွက် နေရာတစ်ခု"
+
+#: blendx/notifications/catalogue.py
+msgid "You are given a seat on a Session date."
+msgstr "စာသင်ချိန်ရက်စွဲတစ်ခုတွင် သင့်ကို နေရာပေးပါသည်။"
+
+#: blendx/notifications/catalogue.py
+msgid "A date to choose"
+msgstr "ရွေးရန် ရက်စွဲတစ်ခု"
+
+#: blendx/notifications/catalogue.py
+msgid "A Session waits for you to choose your date."
+msgstr "စာသင်ချိန်တစ်ခုက သင့်ရက်စွဲ ရွေးချယ်မှုကို စောင့်နေပါသည်။"
+
+#: blendx/notifications/catalogue.py
+msgid "Recording ready"
+msgstr "ရိုက်ကူးမှတ်တမ်း အသင့်ဖြစ်ပြီ"
+
+#: blendx/notifications/catalogue.py
+msgid "The recording of a Session date you booked can be watched."
+msgstr "သင်ကြိုတင်စာရင်းသွင်းထားသော စာသင်ချိန်ရက်စွဲ၏ ရိုက်ကူးမှတ်တမ်းကို ကြည့်နိုင်ပါပြီ။"
+
+#: blendx/notifications/catalogue.py
+msgid "Changes in your program"
+msgstr "သင့်ပရိုဂရမ်ရှိ ပြောင်းလဲမှုများ"
+
+#: blendx/notifications/catalogue.py
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "သင်ပါဝင်နေသော ပရိုဂရမ်တွင် အရာများ ထည့်ခြင်း၊ ရွှေ့ခြင်း သို့မဟုတ် ဖယ်ရှားပါသည်။"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tags you"
+msgstr "တစ်စုံတစ်ဦးက သင့်ကို ဖော်ပြခြင်း"
+
+#: blendx/notifications/catalogue.py
+msgid "Someone tagged you in a post or a reply."
+msgstr "တစ်စုံတစ်ဦးက ပို့စ် သို့မဟုတ် အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်။"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "ရွေးချယ်ရန် ရက်စွဲ {count} ခု"
+
+#: blendx/sessions/date_choice.py
+#, python-brace-format
+msgid "Choose a date for {title}"
+msgstr "{title} အတွက် ရက်စွဲတစ်ခု ရွေးပါ"
+
+#: blendx/sessions/date_choice.py
+msgid "Book a seat"
+msgstr "နေရာ ကြိုတင်ယူရန်"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
+msgstr "သင် နေရာ ရယူထားသော {title} ၏ ရက်စွဲကို ပယ်ဖျက်လိုက်ပါပြီ။ {when} အတွက် စောင့်ဆိုင်းစာရင်းတွင် သင် ရှိနေဆဲဖြစ်ပါသည်။"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You have a seat in {title}"
+msgstr "{title} တွင် သင့်အတွက် နေရာ ရှိပါသည်"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You are booked for {when}."
+msgstr "{when} အတွက် သင့်ကို ကြိုတင်စာရင်းသွင်းပေးပြီးပါပြီ။"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "The recording of {title} is ready"
+msgstr "{title} ၏ ရိုက်ကူးမှတ်တမ်း အသင့်ဖြစ်ပြီ"
+
+#: blendx/sessions/learner_notices.py
+#, python-brace-format
+msgid "You can now watch the date of {when}."
+msgstr "{when} ရက်စွဲကို ယခု ကြည့်နိုင်ပါပြီ။"

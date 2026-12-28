@@ -509,3 +509,17 @@ msgstr "%(job)sの接続は使用できません。%(why)s"
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr "組織ではスタッフ向け AI がオフになっています。Blend-ed にお問い合わせください。"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+msgid "Today"
+msgstr "今日"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "This week, to {day}"
+msgstr "今週（{day}まで）"
+
+#: blendxai/lms/learner_assistant/study_plan.py
+#, python-brace-format
+msgid "{first} to {last}"
+msgstr "{first}～{last}"

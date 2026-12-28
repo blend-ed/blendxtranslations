@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "एक खाता केवल एक का प्रबंधन कर सकता है। यह आमंत्रण स्वीकार करने के लिए साइन आउट करें और किसी दूसरे खाते का इस्तेमाल करें।",
   "managerInvitation.boundElsewhere.heading": "यह खाता पहले से किसी अन्य कंपनी का प्रबंधन करता है",
   "managerInvitation.cancel": "रद्द करें",
+  "managerInvitation.closed.body": "{siteName} से पूछें कि आप कब शामिल हो सकते हैं, फिर यह लिंक दोबारा खोलें।",
+  "managerInvitation.closed.heading": "आप अभी यह आमंत्रण स्वीकार नहीं कर सकते",
   "managerInvitation.expired.body": "लिंक 14 दिनों तक काम करते हैं। नए लिंक के लिए {siteName} से पूछें। आपका ऑर्डर और सीटें सुरक्षित हैं।",
   "managerInvitation.expired.heading": "इस लिंक की समय-सीमा {date} को समाप्त हो गई",
   "managerInvitation.expired.headingNoDate": "इस लिंक की समय-सीमा समाप्त हो गई",

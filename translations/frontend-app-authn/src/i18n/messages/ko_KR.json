@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "하나의 계정은 하나만 관리할 수 있습니다. 이 초대를 수락하려면 로그아웃한 후 다른 계정을 사용하세요.",
   "managerInvitation.boundElsewhere.heading": "이 계정은 이미 다른 회사를 관리하고 있습니다",
   "managerInvitation.cancel": "취소",
+  "managerInvitation.closed.body": "언제 참여할 수 있는지 {siteName}에 문의한 후 이 링크를 다시 여세요.",
+  "managerInvitation.closed.heading": "지금은 이 초대를 수락할 수 없습니다",
   "managerInvitation.expired.body": "링크는 14일 동안 유효합니다. {siteName}에 새 링크를 요청하세요. 주문과 좌석은 안전하게 유지됩니다.",
   "managerInvitation.expired.heading": "이 링크는 {date}에 만료되었습니다",
   "managerInvitation.expired.headingNoDate": "이 링크는 만료되었습니다",
