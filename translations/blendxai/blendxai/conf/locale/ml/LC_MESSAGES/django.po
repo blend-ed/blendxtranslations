@@ -277,11 +277,6 @@ msgstr "സാധുവായ ഒരു പാഠം ആവശ്യമാണ്
 msgid "You do not have access to this lesson."
 msgstr "ഈ പാഠത്തിലേക്ക് നിങ്ങൾക്ക് ആക്സസ് ഇല്ല."
 
-msgid ""
-"I can't read this lesson, so I can't answer questions about it. "
-"Please ask your instructor."
-msgstr "എനിക്ക് ഈ പാഠം വായിക്കാൻ കഴിയുന്നില്ല, അതിനാൽ ഇതിനെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകാൻ കഴിയില്ല. ദയവായി നിങ്ങളുടെ ഇൻസ്ട്രക്ടറോട് ചോദിക്കുക."
-
 msgid "This lesson is not available."
 msgstr "ഈ പാഠം ലഭ്യമല്ല."
 
@@ -299,6 +294,14 @@ msgstr ""
 "ലക്ഷ്യങ്ങളും മുൻഗണനകളും ഓരോന്നും പരമാവധി 1000 അക്ഷരങ്ങളുള്ള ടെക്സ്റ്റ് "
 "ആയിരിക്കണം."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. Please ask "
+"your instructor."
+msgstr ""
+"എനിക്ക് ഈ പാഠം വായിക്കാൻ കഴിയുന്നില്ല, അതിനാൽ ഇതിനെക്കുറിച്ചുള്ള "
+"ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകാൻ കഴിയില്ല. ദയവായി നിങ്ങളുടെ ഇൻസ്ട്രക്ടറോട് "
+"ചോദിക്കുക."
+
 msgid "helpful must be true or false."
 msgstr "helpful true അല്ലെങ്കിൽ false ആയിരിക്കണം."
 
@@ -307,6 +310,15 @@ msgstr "സന്ദേശം കണ്ടെത്തിയില്ല."
 
 msgid "Only an assistant answer can be rated."
 msgstr "അസിസ്റ്റന്റിന്റെ ഉത്തരം മാത്രമേ റേറ്റ് ചെയ്യാനാകൂ."
+
+msgid "Today"
+msgstr "ഇന്ന്"
+
+msgid "This week, to {day}"
+msgstr "ഈ ആഴ്ച, {day} വരെ"
+
+msgid "{first} to {last}"
+msgstr "{first} മുതൽ {last} വരെ"
 
 msgid "Message is required."
 msgstr "സന്ദേശം ആവശ്യമാണ്."
@@ -574,17 +586,3 @@ msgid ""
 msgstr ""
 "നിങ്ങളുടെ സ്ഥാപനത്തിനായി സ്റ്റാഫിനുള്ള AI ഓഫാണ്. ദയവായി Blend-ed-നെ "
 "ബന്ധപ്പെടുക."
-
-#: blendxai/lms/learner_assistant/study_plan.py
-msgid "Today"
-msgstr "ഇന്ന്"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "This week, to {day}"
-msgstr "ഈ ആഴ്ച, {day} വരെ"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "{first} to {last}"
-msgstr "{first} മുതൽ {last} വരെ"

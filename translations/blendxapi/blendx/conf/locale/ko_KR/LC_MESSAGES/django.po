@@ -416,6 +416,47 @@ msgstr "{who} 님이 라이브러리 {library} 편집 권한을 요청합니다.
 msgid "Access request for {library}"
 msgstr "{library} 액세스 요청"
 
+#. Translators: a support ticket's text, under what the learner wrote;
+#. {course} is the course's title.
+msgid "Course: {course}"
+msgstr "강의: {course}"
+
+#. Translators: how many attempts the learner used at a quiz, of how many:
+#. "Attempts used: 2 of 2".
+msgid "Attempts used: {used} of {allowed}"
+msgstr "사용한 응시 횟수: {allowed}회 중 {used}회"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or exam's
+#. title.
+msgid "Another attempt at {lesson}"
+msgstr "{lesson} 추가 응시"
+
+#. Translators: {when} is the date and time the learner's work is due.
+msgid "Due: {when}"
+msgstr "마감일: {when}"
+
+#. Translators: {date} is the day the learner would like the work to be due.
+msgid "New date asked for: {date}"
+msgstr "요청한 새 날짜: {date}"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or
+#. assignment's title.
+msgid "More time for {lesson}"
+msgstr "{lesson} 시간 연장"
+
+msgid "Someone tagged you in a reply"
+msgstr "누군가 답글에서 회원님을 태그했습니다"
+
+msgid "Someone tagged you in a post"
+msgstr "누군가 게시물에서 회원님을 태그했습니다"
+
+#. Translators: {name} is the person who wrote the post or the reply.
+msgid "{name} tagged you in a reply"
+msgstr "{name} 님이 답글에서 회원님을 태그했습니다"
+
+msgid "{name} tagged you in a post"
+msgstr "{name} 님이 게시물에서 회원님을 태그했습니다"
+
 msgid "a deadline"
 msgstr "마감일"
 
@@ -1842,6 +1883,9 @@ msgstr "결제했거나 제공받은 강의이므로 여기에서 수강을 취�
 msgid "You do not have access to this course."
 msgstr "이 강의에 접근할 수 없습니다."
 
+msgid "This username is reserved. Choose another one."
+msgstr "예약된 사용자 이름입니다. 다른 이름을 선택하세요."
+
 msgid ""
 "<p><strong>{replier_name}</strong> commented on someone's response to your "
 "post <strong>{post_title}</strong></p>"
@@ -2353,6 +2397,30 @@ msgstr "대기자 명단에서 확정됨"
 msgid "A seat freed up and you are booked on a Session date."
 msgstr "좌석이 생겨 세션 날짜에 예약되었습니다."
 
+msgid "A seat for you"
+msgstr "회원님의 좌석"
+
+msgid "You are given a seat on a Session date."
+msgstr "세션 날짜의 좌석이 배정됩니다."
+
+msgid "A date to choose"
+msgstr "선택할 날짜"
+
+msgid "A Session waits for you to choose your date."
+msgstr "날짜 선택을 기다리는 세션이 있습니다."
+
+msgid "Recording ready"
+msgstr "녹화 준비 완료"
+
+msgid "The recording of a Session date you booked can be watched."
+msgstr "예약한 세션 날짜의 녹화를 볼 수 있습니다."
+
+msgid "Changes in your program"
+msgstr "프로그램 변경 사항"
+
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "참여 중인 프로그램에서 항목이 추가, 이동 또는 제거됩니다."
+
 msgid "Instructor time off"
 msgstr "강사 휴무"
 
@@ -2360,7 +2428,7 @@ msgid "A date you scheduled falls in its instructor's time off."
 msgstr "예약한 날짜가 담당 강사의 휴무 기간과 겹칩니다."
 
 msgid "Morning action items"
-msgstr "오전 할 일"
+msgstr "오전 작업 항목"
 
 msgid ""
 "What needs you in your Batches: work to grade, results to enter and learners"
@@ -2530,6 +2598,12 @@ msgstr "커뮤니티 — 새 게시물"
 
 msgid "Someone started a new post in the community."
 msgstr "누군가 커뮤니티에 새 게시물을 올렸습니다."
+
+msgid "Someone tags you"
+msgstr "누군가 나를 태그한 경우"
+
+msgid "Someone tagged you in a post or a reply."
+msgstr "누군가 게시물이나 답글에서 회원님을 태그했습니다."
 
 msgid "Escalated ticket updated"
 msgstr "에스컬레이션된 티켓이 업데이트되었습니다"
@@ -4064,6 +4138,40 @@ msgid ""
 " key."
 msgstr "자체 연결에는 이 제공업체의 자체 자격 증명이 필요합니다. API 키를 입력하세요."
 
+#. Translators: {titles} is a list of names; {count} how many more there are.
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} 외 {count}개"
+
+#. Translators: {title} is the program's name.
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title}에 새 항목 {count}개"
+
+msgid "Open the program to see it."
+msgstr "프로그램을 열어 확인하세요."
+
+msgid "{item} comes first now."
+msgstr "이제 {item}이(가) 가장 먼저 옵니다."
+
+msgid "{item} comes earlier now."
+msgstr "이제 {item}의 순서가 앞당겨졌습니다."
+
+msgid "{title} has a new order"
+msgstr "{title}의 순서가 바뀌었습니다"
+
+msgid "An item"
+msgstr "항목"
+
+msgid "{item} was removed"
+msgstr "{item}이(가) 제거되었습니다"
+
+msgid "{title} counts your progress without it."
+msgstr "{title}의 진도는 이 항목을 제외하고 계산됩니다."
+
+msgid "Open the program"
+msgstr "프로그램 열기"
+
 msgid "Grades"
 msgstr "성적"
 
@@ -4252,6 +4360,18 @@ msgstr "{when}의 {title} 일정이 강사의 휴무 기간과 겹칩니다. 변
 msgid "{name}, you earned a Session certificate!"
 msgstr "{name} 님, 세션 인증서를 획득했습니다!"
 
+#. Translators: {count} is how many dates of a session the learner can choose
+#. from.
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "선택 가능한 날짜 {count}개"
+
+msgid "Choose a date for {title}"
+msgstr "{title}의 날짜 선택"
+
+msgid "Book a seat"
+msgstr "좌석 예약"
+
 #. Translators: {part} is the date's number within the session; {title} is the
 #. session's name.
 msgid "Part {part} of {title}"
@@ -4387,19 +4507,36 @@ msgstr "{title}: 날짜가 변경되었습니다"
 msgid "Your date of {title} now starts at {when}."
 msgstr "{title} 날짜가 이제 {when}에 시작됩니다."
 
-msgid "{title}: your date is cancelled"
-msgstr "{title}: 날짜가 취소되었습니다"
-
 msgid ""
 "The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 msgstr "좌석이 있던 {title}의 날짜가 취소되었습니다. 다른 날짜를 예약할 수 있습니다."
+
+msgid ""
+"The date of {title} you had a seat on is cancelled. You are still on the "
+"waiting list for {when}."
+msgstr "좌석이 있던 {title} 날짜가 취소되었습니다. {when}의 대기자 명단에는 계속 남아 있습니다."
+
+msgid "{title}: your date is cancelled"
+msgstr "{title}: 날짜가 취소되었습니다"
 
 msgid "{title}: you have a seat"
 msgstr "{title}: 좌석이 있습니다"
 
 msgid "A seat freed up on {title} and you are booked for {when}."
 msgstr "{title}에 좌석이 생겨 {when}에 예약되었습니다."
+
+msgid "You have a seat in {title}"
+msgstr "{title}에 좌석이 있습니다"
+
+msgid "You are booked for {when}."
+msgstr "{when}에 예약되었습니다."
+
+msgid "The recording of {title} is ready"
+msgstr "{title}의 녹화가 준비되었습니다"
+
+msgid "You can now watch the date of {when}."
+msgstr "이제 {when} 날짜의 녹화를 볼 수 있습니다."
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.
@@ -4453,7 +4590,7 @@ msgstr "{line} 외 {more}건"
 #. for a
 #. person who chose no time zone.
 msgid "Your action items for {day}"
-msgstr "{day} 할 일"
+msgstr "{day} 작업 항목"
 
 #. Translators: {who} is the person asking, {course} the course's title.
 msgid "{who} asks to enroll learners in the course {course}."
@@ -4510,184 +4647,3 @@ msgstr "내 티켓에 새 댓글이 달렸습니다"
 msgid ""
 "{name} from Blend-ed replied on the ticket {title} you escalated: {comment}"
 msgstr "Blend-ed의 {name} 님이 에스컬레이션하신 티켓 {title}에 답변했습니다: {comment}"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{titles} and {count} more"
-msgid_plural "{titles} and {count} more"
-msgstr[0] "{titles} 외 {count}개"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{count} new item in {title}"
-msgid_plural "{count} new items in {title}"
-msgstr[0] "{title}에 새 항목 {count}개"
-
-#: blendx/programs/item_notices.py blendx/programs/item_notices.py
-msgid "Open the program to see it."
-msgstr "프로그램을 열어 확인하세요."
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes first now."
-msgstr "이제 {item}이(가) 가장 먼저 옵니다."
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes earlier now."
-msgstr "이제 {item}의 순서가 앞당겨졌습니다."
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} has a new order"
-msgstr "{title}의 순서가 바뀌었습니다"
-
-#: blendx/programs/item_notices.py
-msgid "An item"
-msgstr "항목"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} was removed"
-msgstr "{item}이(가) 제거되었습니다"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} counts your progress without it."
-msgstr "{title}의 진도는 이 항목을 제외하고 계산됩니다."
-
-#: blendx/programs/item_notices.py
-msgid "Open the program"
-msgstr "프로그램 열기"
-
-#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Course: {course}"
-msgstr "강의: {course}"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Attempts used: {used} of {allowed}"
-msgstr "사용한 응시 횟수: {allowed}회 중 {used}회"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Another attempt at {lesson}"
-msgstr "{lesson} 추가 응시"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Due: {when}"
-msgstr "마감일: {when}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "New date asked for: {date}"
-msgstr "요청한 새 날짜: {date}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "More time for {lesson}"
-msgstr "{lesson} 시간 연장"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a reply"
-msgstr "누군가 답글에서 회원님을 태그했습니다"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a post"
-msgstr "누군가 게시물에서 회원님을 태그했습니다"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a reply"
-msgstr "{name} 님이 답글에서 회원님을 태그했습니다"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a post"
-msgstr "{name} 님이 게시물에서 회원님을 태그했습니다"
-
-#: blendx/integrations/openedx/lms/usernames.py
-msgid "This username is reserved. Choose another one."
-msgstr "예약된 사용자 이름입니다. 다른 이름을 선택하세요."
-
-#: blendx/notifications/catalogue.py
-msgid "A seat for you"
-msgstr "회원님의 좌석"
-
-#: blendx/notifications/catalogue.py
-msgid "You are given a seat on a Session date."
-msgstr "세션 날짜의 좌석이 배정됩니다."
-
-#: blendx/notifications/catalogue.py
-msgid "A date to choose"
-msgstr "선택할 날짜"
-
-#: blendx/notifications/catalogue.py
-msgid "A Session waits for you to choose your date."
-msgstr "날짜 선택을 기다리는 세션이 있습니다."
-
-#: blendx/notifications/catalogue.py
-msgid "Recording ready"
-msgstr "녹화 준비 완료"
-
-#: blendx/notifications/catalogue.py
-msgid "The recording of a Session date you booked can be watched."
-msgstr "예약한 세션 날짜의 녹화를 볼 수 있습니다."
-
-#: blendx/notifications/catalogue.py
-msgid "Changes in your program"
-msgstr "프로그램 변경 사항"
-
-#: blendx/notifications/catalogue.py
-msgid "Items are added to, moved in or removed from a program you are in."
-msgstr "참여 중인 프로그램에서 항목이 추가, 이동 또는 제거됩니다."
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tags you"
-msgstr "누군가 나를 태그한 경우"
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tagged you in a post or a reply."
-msgstr "누군가 게시물이나 답글에서 회원님을 태그했습니다."
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "{count} date to choose from"
-msgid_plural "{count} dates to choose from"
-msgstr[0] "선택할 수 있는 날짜 {count}개"
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "Choose a date for {title}"
-msgstr "{title}의 날짜 선택"
-
-#: blendx/sessions/date_choice.py
-msgid "Book a seat"
-msgstr "좌석 예약"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
-msgstr "좌석이 있던 {title} 날짜가 취소되었습니다. {when}의 대기자 명단에는 계속 남아 있습니다."
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You have a seat in {title}"
-msgstr "{title}에 좌석이 있습니다"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You are booked for {when}."
-msgstr "{when}에 예약되었습니다."
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The recording of {title} is ready"
-msgstr "{title}의 녹화가 준비되었습니다"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You can now watch the date of {when}."
-msgstr "이제 {when} 날짜의 녹화를 볼 수 있습니다."

@@ -273,11 +273,6 @@ msgstr "È richiesta una lezione valida."
 msgid "You do not have access to this lesson."
 msgstr "Non hai accesso a questa lezione."
 
-msgid ""
-"I can't read this lesson, so I can't answer questions about it. "
-"Please ask your instructor."
-msgstr "Non riesco a leggere questa lezione, quindi non posso rispondere a domande su di essa. Chiedi al tuo docente."
-
 msgid "This lesson is not available."
 msgstr "Questa lezione non è disponibile."
 
@@ -295,6 +290,13 @@ msgstr ""
 "Obiettivi e preferenze devono essere ciascuno un testo di massimo 1000 "
 "caratteri."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. Please ask "
+"your instructor."
+msgstr ""
+"Non riesco a leggere questa lezione, quindi non posso rispondere a domande "
+"su di essa. Chiedi al tuo docente."
+
 msgid "helpful must be true or false."
 msgstr "helpful deve essere true o false."
 
@@ -303,6 +305,15 @@ msgstr "Messaggio non trovato."
 
 msgid "Only an assistant answer can be rated."
 msgstr "Solo una risposta dell'assistente può essere valutata."
+
+msgid "Today"
+msgstr "Oggi"
+
+msgid "This week, to {day}"
+msgstr "Questa settimana, fino a {day}"
+
+msgid "{first} to {last}"
+msgstr "Da {first} a {last}"
 
 msgid "Message is required."
 msgstr "Il messaggio è obbligatorio."
@@ -579,17 +590,3 @@ msgid ""
 msgstr ""
 "AI per il personale è disattivata per la tua organizzazione. Contatta Blend-"
 "ed."
-
-#: blendxai/lms/learner_assistant/study_plan.py
-msgid "Today"
-msgstr "Oggi"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "This week, to {day}"
-msgstr "Questa settimana, fino a {day}"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "{first} to {last}"
-msgstr "Da {first} a {last}"

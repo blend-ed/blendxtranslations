@@ -192,7 +192,7 @@
   "managerInvitation.boundElsewhere.body": "Одна учётная запись может управлять только одной. Выйдите и войдите под другой учётной записью, чтобы принять это приглашение.",
   "managerInvitation.boundElsewhere.heading": "Этот аккаунт уже управляет другой компанией",
   "managerInvitation.cancel": "Отмена",
-  "managerInvitation.closed.body": "Спросите {siteName}, когда вы сможете присоединиться, затем снова откройте эту ссылку.",
+  "managerInvitation.closed.body": "Уточните у {siteName}, когда вы сможете присоединиться, и снова откройте эту ссылку.",
   "managerInvitation.closed.heading": "Сейчас вы не можете принять это приглашение",
   "managerInvitation.expired.body": "Ссылки действуют 14 дней. Запросите новую у {siteName}. Ваш заказ и места в безопасности.",
   "managerInvitation.expired.heading": "Срок действия ссылки истёк {date}",
