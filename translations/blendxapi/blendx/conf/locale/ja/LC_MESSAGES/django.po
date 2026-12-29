@@ -410,6 +410,47 @@ msgstr "{who} さんがライブラリ {library} の編集をリクエストし�
 msgid "Access request for {library}"
 msgstr "{library} へのアクセスリクエスト"
 
+#. Translators: a support ticket's text, under what the learner wrote;
+#. {course} is the course's title.
+msgid "Course: {course}"
+msgstr "講座：{course}"
+
+#. Translators: how many attempts the learner used at a quiz, of how many:
+#. "Attempts used: 2 of 2".
+msgid "Attempts used: {used} of {allowed}"
+msgstr "使用した受験回数：{allowed}回中{used}回"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or exam's
+#. title.
+msgid "Another attempt at {lesson}"
+msgstr "{lesson}の再挑戦"
+
+#. Translators: {when} is the date and time the learner's work is due.
+msgid "Due: {when}"
+msgstr "期限：{when}"
+
+#. Translators: {date} is the day the learner would like the work to be due.
+msgid "New date asked for: {date}"
+msgstr "希望する新しい期限：{date}"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or
+#. assignment's title.
+msgid "More time for {lesson}"
+msgstr "{lesson}の時間延長"
+
+msgid "Someone tagged you in a reply"
+msgstr "返信であなたがタグ付けされました"
+
+msgid "Someone tagged you in a post"
+msgstr "投稿であなたがタグ付けされました"
+
+#. Translators: {name} is the person who wrote the post or the reply.
+msgid "{name} tagged you in a reply"
+msgstr "{name}さんが返信であなたをタグ付けしました"
+
+msgid "{name} tagged you in a post"
+msgstr "{name}さんが投稿であなたをタグ付けしました"
+
 msgid "a deadline"
 msgstr "期限"
 
@@ -1829,6 +1870,9 @@ msgstr "この講座は支払い済み、または付与されたものである
 msgid "You do not have access to this course."
 msgstr "この講座へのアクセス権がありません。"
 
+msgid "This username is reserved. Choose another one."
+msgstr "このユーザー名は予約されています。別のものを選んでください。"
+
 msgid ""
 "<p><strong>{replier_name}</strong> commented on someone's response to your "
 "post <strong>{post_title}</strong></p>"
@@ -2342,6 +2386,30 @@ msgstr "キャンセル待ちから繰り上げ"
 msgid "A seat freed up and you are booked on a Session date."
 msgstr "受講枠に空きが出たため、セッションの日程に予約されました。"
 
+msgid "A seat for you"
+msgstr "あなたの席"
+
+msgid "You are given a seat on a Session date."
+msgstr "セッションの日程の席が割り当てられます。"
+
+msgid "A date to choose"
+msgstr "選択する日程があります"
+
+msgid "A Session waits for you to choose your date."
+msgstr "日程を選ぶ必要があるセッションがあります。"
+
+msgid "Recording ready"
+msgstr "録画の準備ができました"
+
+msgid "The recording of a Session date you booked can be watched."
+msgstr "予約したセッションの日程の録画を視聴できます。"
+
+msgid "Changes in your program"
+msgstr "プログラムの変更"
+
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "受講中のプログラムで項目が追加、移動、削除されます。"
+
 msgid "Instructor time off"
 msgstr "講師の休暇"
 
@@ -2519,6 +2587,12 @@ msgstr "コミュニティ — 新しい投稿"
 
 msgid "Someone started a new post in the community."
 msgstr "コミュニティで新しい投稿が作成されました。"
+
+msgid "Someone tags you"
+msgstr "誰かがあなたをタグ付けした場合"
+
+msgid "Someone tagged you in a post or a reply."
+msgstr "投稿または返信であなたがタグ付けされました。"
 
 msgid "Escalated ticket updated"
 msgstr "エスカレーションされたチケットが更新されました"
@@ -4054,6 +4128,40 @@ msgid ""
 " key."
 msgstr "独自の接続には、このプロバイダー用の独自の認証情報が必要です。API キーを指定してください。"
 
+#. Translators: {titles} is a list of names; {count} how many more there are.
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} ほか{count}件"
+
+#. Translators: {title} is the program's name.
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title}に新しい項目が{count}件あります"
+
+msgid "Open the program to see it."
+msgstr "プログラムを開いて確認してください。"
+
+msgid "{item} comes first now."
+msgstr "{item}が最初になりました。"
+
+msgid "{item} comes earlier now."
+msgstr "{item}の順番が早くなりました。"
+
+msgid "{title} has a new order"
+msgstr "{title}の順番が変わりました"
+
+msgid "An item"
+msgstr "項目"
+
+msgid "{item} was removed"
+msgstr "{item}が削除されました"
+
+msgid "{title} counts your progress without it."
+msgstr "{title}では、この項目を除いて進捗を計算します。"
+
+msgid "Open the program"
+msgstr "プログラムを開く"
+
 msgid "Grades"
 msgstr "成績"
 
@@ -4241,6 +4349,18 @@ msgstr "{when} の {title} は講師の休暇期間と重なっています。�
 msgid "{name}, you earned a Session certificate!"
 msgstr "{name}さん、セッション証明書を取得しました!"
 
+#. Translators: {count} is how many dates of a session the learner can choose
+#. from.
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "選べる日程が{count}件あります"
+
+msgid "Choose a date for {title}"
+msgstr "{title}の日程を選んでください"
+
+msgid "Book a seat"
+msgstr "席を予約"
+
 #. Translators: {part} is the date's number within the session; {title} is the
 #. session's name.
 msgid "Part {part} of {title}"
@@ -4376,19 +4496,36 @@ msgstr "{title}: 日程が変更されました"
 msgid "Your date of {title} now starts at {when}."
 msgstr "{title} の日程は {when} 開始に変更されました。"
 
-msgid "{title}: your date is cancelled"
-msgstr "{title}: 日程がキャンセルされました"
-
 msgid ""
 "The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 msgstr "受講枠を予約していた {title} の日程がキャンセルされました。別の日程を予約できます。"
+
+msgid ""
+"The date of {title} you had a seat on is cancelled. You are still on the "
+"waiting list for {when}."
+msgstr "席があった{title}の日程はキャンセルされました。{when}のキャンセル待ちには引き続き登録されています。"
+
+msgid "{title}: your date is cancelled"
+msgstr "{title}: 日程がキャンセルされました"
 
 msgid "{title}: you have a seat"
 msgstr "{title}: 受講枠を確保しました"
 
 msgid "A seat freed up on {title} and you are booked for {when}."
 msgstr "{title} の受講枠に空きが出たため、{when} に予約されました。"
+
+msgid "You have a seat in {title}"
+msgstr "{title}の席があります"
+
+msgid "You are booked for {when}."
+msgstr "{when}に予約されています。"
+
+msgid "The recording of {title} is ready"
+msgstr "{title}の録画の準備ができました"
+
+msgid "You can now watch the date of {when}."
+msgstr "{when}の日程の録画を視聴できるようになりました。"
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.
@@ -4499,184 +4636,3 @@ msgstr "チケットに新しいコメントがあります"
 msgid ""
 "{name} from Blend-ed replied on the ticket {title} you escalated: {comment}"
 msgstr "Blend-ed の{name}さんが、エスカレーションしたチケット「{title}」に返信しました: {comment}"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{titles} and {count} more"
-msgid_plural "{titles} and {count} more"
-msgstr[0] "{titles} ほか{count}件"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{count} new item in {title}"
-msgid_plural "{count} new items in {title}"
-msgstr[0] "{title}に新しい項目が{count}件あります"
-
-#: blendx/programs/item_notices.py blendx/programs/item_notices.py
-msgid "Open the program to see it."
-msgstr "プログラムを開いて確認してください。"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes first now."
-msgstr "{item}が最初になりました。"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes earlier now."
-msgstr "{item}の順番が早くなりました。"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} has a new order"
-msgstr "{title}の順番が変わりました"
-
-#: blendx/programs/item_notices.py
-msgid "An item"
-msgstr "項目"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} was removed"
-msgstr "{item}が削除されました"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} counts your progress without it."
-msgstr "{title}では、この項目を除いて進捗を計算します。"
-
-#: blendx/programs/item_notices.py
-msgid "Open the program"
-msgstr "プログラムを開く"
-
-#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Course: {course}"
-msgstr "講座：{course}"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Attempts used: {used} of {allowed}"
-msgstr "使用した受験回数：{allowed}回中{used}回"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Another attempt at {lesson}"
-msgstr "{lesson}の再挑戦"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Due: {when}"
-msgstr "期限：{when}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "New date asked for: {date}"
-msgstr "希望する新しい期限：{date}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "More time for {lesson}"
-msgstr "{lesson}の時間延長"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a reply"
-msgstr "返信であなたがタグ付けされました"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a post"
-msgstr "投稿であなたがタグ付けされました"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a reply"
-msgstr "{name}さんが返信であなたをタグ付けしました"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a post"
-msgstr "{name}さんが投稿であなたをタグ付けしました"
-
-#: blendx/integrations/openedx/lms/usernames.py
-msgid "This username is reserved. Choose another one."
-msgstr "このユーザー名は予約されています。別のものを選んでください。"
-
-#: blendx/notifications/catalogue.py
-msgid "A seat for you"
-msgstr "あなたの席"
-
-#: blendx/notifications/catalogue.py
-msgid "You are given a seat on a Session date."
-msgstr "セッションの日程の席が割り当てられます。"
-
-#: blendx/notifications/catalogue.py
-msgid "A date to choose"
-msgstr "選択する日程があります"
-
-#: blendx/notifications/catalogue.py
-msgid "A Session waits for you to choose your date."
-msgstr "日程を選ぶ必要があるセッションがあります。"
-
-#: blendx/notifications/catalogue.py
-msgid "Recording ready"
-msgstr "録画の準備ができました"
-
-#: blendx/notifications/catalogue.py
-msgid "The recording of a Session date you booked can be watched."
-msgstr "予約したセッションの日程の録画を視聴できます。"
-
-#: blendx/notifications/catalogue.py
-msgid "Changes in your program"
-msgstr "プログラムの変更"
-
-#: blendx/notifications/catalogue.py
-msgid "Items are added to, moved in or removed from a program you are in."
-msgstr "受講中のプログラムで項目が追加、移動、削除されます。"
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tags you"
-msgstr "誰かがあなたをタグ付けした場合"
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tagged you in a post or a reply."
-msgstr "投稿または返信であなたがタグ付けされました。"
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "{count} date to choose from"
-msgid_plural "{count} dates to choose from"
-msgstr[0] "{count}件の日程から選べます"
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "Choose a date for {title}"
-msgstr "{title}の日程を選んでください"
-
-#: blendx/sessions/date_choice.py
-msgid "Book a seat"
-msgstr "席を予約"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
-msgstr "席があった{title}の日程はキャンセルされました。{when}のキャンセル待ちには引き続き登録されています。"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You have a seat in {title}"
-msgstr "{title}の席があります"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You are booked for {when}."
-msgstr "{when}に予約されています。"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The recording of {title} is ready"
-msgstr "{title}の録画の準備ができました"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You can now watch the date of {when}."
-msgstr "{when}の日程の録画を視聴できるようになりました。"

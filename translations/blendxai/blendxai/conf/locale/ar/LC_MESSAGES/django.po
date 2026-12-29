@@ -251,11 +251,6 @@ msgstr "يلزم درس صالح."
 msgid "You do not have access to this lesson."
 msgstr "ليس لديك وصول إلى هذا الدرس."
 
-msgid ""
-"I can't read this lesson, so I can't answer questions about it. "
-"Please ask your instructor."
-msgstr "لا يمكنني قراءة هذا الدرس، لذا لا يمكنني الإجابة عن الأسئلة المتعلقة به. يُرجى سؤال مدرّبك."
-
 msgid "This lesson is not available."
 msgstr "هذا الدرس غير متاح."
 
@@ -271,6 +266,13 @@ msgstr "اختر ما إذا كانت الذاكرة مفعّلة."
 msgid "Goals and preferences must each be text of at most 1000 characters."
 msgstr "يجب أن تكون الأهداف والتفضيلات نصًا لا يتجاوز 1000 حرف لكل منهما."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. Please ask "
+"your instructor."
+msgstr ""
+"لا يمكنني قراءة هذا الدرس، لذا لا يمكنني الإجابة عن الأسئلة المتعلقة به. "
+"يُرجى سؤال مدرّبك."
+
 msgid "helpful must be true or false."
 msgstr "يجب أن تكون قيمة helpful إما true أو false."
 
@@ -279,6 +281,15 @@ msgstr "لم يتم العثور على الرسالة."
 
 msgid "Only an assistant answer can be rated."
 msgstr "لا يمكن تقييم إلا إجابات المساعد."
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "This week, to {day}"
+msgstr "هذا الأسبوع، حتى {day}"
+
+msgid "{first} to {last}"
+msgstr "من {first} إلى {last}"
 
 msgid "Message is required."
 msgstr "الرسالة مطلوبة."
@@ -533,17 +544,3 @@ msgstr "لا يمكن استخدام اتصال %(job)s. %(why)s"
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr "AI للطاقم متوقف لمؤسستك. يُرجى التواصل مع Blend-ed."
-
-#: blendxai/lms/learner_assistant/study_plan.py
-msgid "Today"
-msgstr "اليوم"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "This week, to {day}"
-msgstr "هذا الأسبوع، حتى {day}"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "{first} to {last}"
-msgstr "من {first} إلى {last}"

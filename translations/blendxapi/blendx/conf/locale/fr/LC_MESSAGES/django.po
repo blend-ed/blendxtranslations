@@ -481,6 +481,47 @@ msgstr "{who} demande à modifier la bibliothèque {library}."
 msgid "Access request for {library}"
 msgstr "Demande d'accès pour {library}"
 
+#. Translators: a support ticket's text, under what the learner wrote;
+#. {course} is the course's title.
+msgid "Course: {course}"
+msgstr "Cours : {course}"
+
+#. Translators: how many attempts the learner used at a quiz, of how many:
+#. "Attempts used: 2 of 2".
+msgid "Attempts used: {used} of {allowed}"
+msgstr "Tentatives utilisées : {used} sur {allowed}"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or exam's
+#. title.
+msgid "Another attempt at {lesson}"
+msgstr "Une autre tentative pour {lesson}"
+
+#. Translators: {when} is the date and time the learner's work is due.
+msgid "Due: {when}"
+msgstr "Échéance : {when}"
+
+#. Translators: {date} is the day the learner would like the work to be due.
+msgid "New date asked for: {date}"
+msgstr "Nouvelle date demandée : {date}"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or
+#. assignment's title.
+msgid "More time for {lesson}"
+msgstr "Plus de temps pour {lesson}"
+
+msgid "Someone tagged you in a reply"
+msgstr "Quelqu’un vous a mentionné dans une réponse"
+
+msgid "Someone tagged you in a post"
+msgstr "Quelqu’un vous a mentionné dans une publication"
+
+#. Translators: {name} is the person who wrote the post or the reply.
+msgid "{name} tagged you in a reply"
+msgstr "{name} vous a mentionné dans une réponse"
+
+msgid "{name} tagged you in a post"
+msgstr "{name} vous a mentionné dans une publication"
+
 msgid "a deadline"
 msgstr "une échéance"
 
@@ -2198,6 +2239,9 @@ msgstr ""
 msgid "You do not have access to this course."
 msgstr "Vous n’avez pas accès à ce cours."
 
+msgid "This username is reserved. Choose another one."
+msgstr "Ce nom d’utilisateur est réservé. Choisissez-en un autre."
+
 msgid ""
 "<p><strong>{replier_name}</strong> commented on someone's response to your "
 "post <strong>{post_title}</strong></p>"
@@ -2747,6 +2791,34 @@ msgstr "Sorti de la liste d'attente"
 msgid "A seat freed up and you are booked on a Session date."
 msgstr "Une place s’est libérée et vous êtes réservé à une date de séance."
 
+msgid "A seat for you"
+msgstr "Une place pour vous"
+
+msgid "You are given a seat on a Session date."
+msgstr "Une place vous est attribuée à une date de séance."
+
+msgid "A date to choose"
+msgstr "Une date à choisir"
+
+msgid "A Session waits for you to choose your date."
+msgstr "Une séance attend que vous choisissiez votre date."
+
+msgid "Recording ready"
+msgstr "Enregistrement prêt"
+
+msgid "The recording of a Session date you booked can be watched."
+msgstr ""
+"L’enregistrement d’une date de séance que vous avez réservée peut être "
+"regardé."
+
+msgid "Changes in your program"
+msgstr "Changements dans votre programme"
+
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr ""
+"Des éléments sont ajoutés, déplacés ou retirés dans un programme que vous "
+"suivez."
+
 msgid "Instructor time off"
 msgstr "Congés de l'enseignant"
 
@@ -2958,6 +3030,12 @@ msgstr "Communauté — nouvelle publication"
 
 msgid "Someone started a new post in the community."
 msgstr "Quelqu’un a lancé une nouvelle publication dans la communauté."
+
+msgid "Someone tags you"
+msgstr "Quelqu’un vous mentionne"
+
+msgid "Someone tagged you in a post or a reply."
+msgstr "Quelqu’un vous a mentionné dans une publication ou une réponse."
 
 msgid "Escalated ticket updated"
 msgstr "Ticket transmis mis à jour"
@@ -4688,6 +4766,42 @@ msgstr ""
 "Une connexion personnelle nécessite ses propres identifiants pour ce "
 "fournisseur : une clé API."
 
+#. Translators: {titles} is a list of names; {count} how many more there are.
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} et {count} de plus"
+msgstr[1] "{titles} et {count} de plus"
+
+#. Translators: {title} is the program's name.
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{count} nouvel élément dans {title}"
+msgstr[1] "{count} nouveaux éléments dans {title}"
+
+msgid "Open the program to see it."
+msgstr "Ouvrez le programme pour le voir."
+
+msgid "{item} comes first now."
+msgstr "{item} vient désormais en premier."
+
+msgid "{item} comes earlier now."
+msgstr "{item} vient désormais plus tôt."
+
+msgid "{title} has a new order"
+msgstr "L’ordre de {title} a changé"
+
+msgid "An item"
+msgstr "Un élément"
+
+msgid "{item} was removed"
+msgstr "{item} a été retiré"
+
+msgid "{title} counts your progress without it."
+msgstr "{title} calcule votre progression sans cet élément."
+
+msgid "Open the program"
+msgstr "Ouvrir le programme"
+
 msgid "Grades"
 msgstr "Notes"
 
@@ -4887,6 +5001,19 @@ msgstr ""
 msgid "{name}, you earned a Session certificate!"
 msgstr "{name}, vous avez obtenu un certificat de séance !"
 
+#. Translators: {count} is how many dates of a session the learner can choose
+#. from.
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "{count} date à choisir"
+msgstr[1] "{count} dates à choisir"
+
+msgid "Choose a date for {title}"
+msgstr "Choisissez une date pour {title}"
+
+msgid "Book a seat"
+msgstr "Réserver une place"
+
 #. Translators: {part} is the date's number within the session; {title} is the
 #. session's name.
 msgid "Part {part} of {title}"
@@ -5028,9 +5155,6 @@ msgstr "{title} : votre date a été déplacée"
 msgid "Your date of {title} now starts at {when}."
 msgstr "Votre date pour {title} commence désormais le {when}."
 
-msgid "{title}: your date is cancelled"
-msgstr "{title} : votre date est annulée"
-
 msgid ""
 "The date of {title} you had a seat on is cancelled. You can book another "
 "date."
@@ -5038,12 +5162,34 @@ msgstr ""
 "La date de {title} pour laquelle vous aviez une place est annulée. Vous "
 "pouvez réserver une autre date."
 
+msgid ""
+"The date of {title} you had a seat on is cancelled. You are still on the "
+"waiting list for {when}."
+msgstr ""
+"La date de {title} pour laquelle vous aviez une place est annulée. Vous êtes"
+" toujours sur la liste d’attente pour {when}."
+
+msgid "{title}: your date is cancelled"
+msgstr "{title} : votre date est annulée"
+
 msgid "{title}: you have a seat"
 msgstr "{title} : vous avez une place"
 
 msgid "A seat freed up on {title} and you are booked for {when}."
 msgstr ""
 "Une place s’est libérée pour {title} et vous êtes réservé pour {when}."
+
+msgid "You have a seat in {title}"
+msgstr "Vous avez une place pour {title}"
+
+msgid "You are booked for {when}."
+msgstr "Votre place est réservée pour {when}."
+
+msgid "The recording of {title} is ready"
+msgstr "L’enregistrement de {title} est prêt"
+
+msgid "You can now watch the date of {when}."
+msgstr "Vous pouvez maintenant regarder la date du {when}."
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.
@@ -5162,187 +5308,3 @@ msgid ""
 msgstr ""
 "{name} de Blend-ed a répondu au ticket {title} que vous avez transmis : "
 "{comment}"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{titles} and {count} more"
-msgid_plural "{titles} and {count} more"
-msgstr[0] "{titles} et {count} de plus"
-msgstr[1] "{titles} et {count} de plus"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{count} new item in {title}"
-msgid_plural "{count} new items in {title}"
-msgstr[0] "{count} nouvel élément dans {title}"
-msgstr[1] "{count} nouveaux éléments dans {title}"
-
-#: blendx/programs/item_notices.py blendx/programs/item_notices.py
-msgid "Open the program to see it."
-msgstr "Ouvrez le programme pour le voir."
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes first now."
-msgstr "{item} vient désormais en premier."
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes earlier now."
-msgstr "{item} vient désormais plus tôt."
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} has a new order"
-msgstr "L’ordre de {title} a changé"
-
-#: blendx/programs/item_notices.py
-msgid "An item"
-msgstr "Un élément"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} was removed"
-msgstr "{item} a été retiré"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} counts your progress without it."
-msgstr "{title} calcule votre progression sans cet élément."
-
-#: blendx/programs/item_notices.py
-msgid "Open the program"
-msgstr "Ouvrir le programme"
-
-#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Course: {course}"
-msgstr "Cours : {course}"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Attempts used: {used} of {allowed}"
-msgstr "Tentatives utilisées : {used} sur {allowed}"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Another attempt at {lesson}"
-msgstr "Une autre tentative pour {lesson}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Due: {when}"
-msgstr "Échéance : {when}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "New date asked for: {date}"
-msgstr "Nouvelle date demandée : {date}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "More time for {lesson}"
-msgstr "Plus de temps pour {lesson}"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a reply"
-msgstr "Quelqu’un vous a mentionné dans une réponse"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a post"
-msgstr "Quelqu’un vous a mentionné dans une publication"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a reply"
-msgstr "{name} vous a mentionné dans une réponse"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a post"
-msgstr "{name} vous a mentionné dans une publication"
-
-#: blendx/integrations/openedx/lms/usernames.py
-msgid "This username is reserved. Choose another one."
-msgstr "Ce nom d’utilisateur est réservé. Choisissez-en un autre."
-
-#: blendx/notifications/catalogue.py
-msgid "A seat for you"
-msgstr "Une place pour vous"
-
-#: blendx/notifications/catalogue.py
-msgid "You are given a seat on a Session date."
-msgstr "Une place vous est attribuée à une date de séance."
-
-#: blendx/notifications/catalogue.py
-msgid "A date to choose"
-msgstr "Une date à choisir"
-
-#: blendx/notifications/catalogue.py
-msgid "A Session waits for you to choose your date."
-msgstr "Une séance attend que vous choisissiez votre date."
-
-#: blendx/notifications/catalogue.py
-msgid "Recording ready"
-msgstr "Enregistrement prêt"
-
-#: blendx/notifications/catalogue.py
-msgid "The recording of a Session date you booked can be watched."
-msgstr "L’enregistrement d’une date de séance que vous avez réservée peut être regardé."
-
-#: blendx/notifications/catalogue.py
-msgid "Changes in your program"
-msgstr "Changements dans votre programme"
-
-#: blendx/notifications/catalogue.py
-msgid "Items are added to, moved in or removed from a program you are in."
-msgstr "Des éléments sont ajoutés, déplacés ou retirés dans un programme que vous suivez."
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tags you"
-msgstr "Quelqu’un vous mentionne"
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tagged you in a post or a reply."
-msgstr "Quelqu’un vous a mentionné dans une publication ou une réponse."
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "{count} date to choose from"
-msgid_plural "{count} dates to choose from"
-msgstr[0] "{count} date au choix"
-msgstr[1] "{count} dates au choix"
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "Choose a date for {title}"
-msgstr "Choisissez une date pour {title}"
-
-#: blendx/sessions/date_choice.py
-msgid "Book a seat"
-msgstr "Réserver une place"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
-msgstr "La date de {title} pour laquelle vous aviez une place est annulée. Vous êtes toujours sur la liste d’attente pour {when}."
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You have a seat in {title}"
-msgstr "Vous avez une place pour {title}"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You are booked for {when}."
-msgstr "Votre place est réservée pour {when}."
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The recording of {title} is ready"
-msgstr "L’enregistrement de {title} est prêt"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You can now watch the date of {when}."
-msgstr "Vous pouvez maintenant regarder la date du {when}."

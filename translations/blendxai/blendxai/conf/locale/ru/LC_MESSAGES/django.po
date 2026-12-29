@@ -265,11 +265,6 @@ msgstr "Требуется действительный урок."
 msgid "You do not have access to this lesson."
 msgstr "У вас нет доступа к этому уроку."
 
-msgid ""
-"I can't read this lesson, so I can't answer questions about it. "
-"Please ask your instructor."
-msgstr "Я не могу прочитать этот урок, поэтому не могу отвечать на вопросы о нём. Обратитесь к своему преподавателю."
-
 msgid "This lesson is not available."
 msgstr "Этот урок недоступен."
 
@@ -287,6 +282,13 @@ msgstr ""
 "Цели и предпочтения должны быть текстом длиной не более 1000 символов "
 "каждый."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. Please ask "
+"your instructor."
+msgstr ""
+"Я не могу прочитать этот урок, поэтому не могу отвечать на вопросы о нём. "
+"Обратитесь к своему преподавателю."
+
 msgid "helpful must be true or false."
 msgstr "helpful должен быть true или false."
 
@@ -295,6 +297,15 @@ msgstr "Сообщение не найдено."
 
 msgid "Only an assistant answer can be rated."
 msgstr "Оценить можно только ответ ассистента."
+
+msgid "Today"
+msgstr "Сегодня"
+
+msgid "This week, to {day}"
+msgstr "Эта неделя, по {day}"
+
+msgid "{first} to {last}"
+msgstr "{first} — {last}"
 
 msgid "Message is required."
 msgstr "Требуется сообщение."
@@ -564,17 +575,3 @@ msgid ""
 msgstr ""
 "Функция «AI для персонала» отключена для вашей организации. Обратитесь в "
 "Blend-ed."
-
-#: blendxai/lms/learner_assistant/study_plan.py
-msgid "Today"
-msgstr "Сегодня"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "This week, to {day}"
-msgstr "Эта неделя, по {day}"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "{first} to {last}"
-msgstr "{first} — {last}"

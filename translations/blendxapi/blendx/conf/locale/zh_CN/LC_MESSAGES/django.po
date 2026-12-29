@@ -404,6 +404,47 @@ msgstr "{who} 申请编辑内容库 {library}。"
 msgid "Access request for {library}"
 msgstr "{library} 的访问请求"
 
+#. Translators: a support ticket's text, under what the learner wrote;
+#. {course} is the course's title.
+msgid "Course: {course}"
+msgstr "课程：{course}"
+
+#. Translators: how many attempts the learner used at a quiz, of how many:
+#. "Attempts used: 2 of 2".
+msgid "Attempts used: {used} of {allowed}"
+msgstr "已用尝试次数：{used}/{allowed}"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or exam's
+#. title.
+msgid "Another attempt at {lesson}"
+msgstr "{lesson} 再尝试一次"
+
+#. Translators: {when} is the date and time the learner's work is due.
+msgid "Due: {when}"
+msgstr "截止时间：{when}"
+
+#. Translators: {date} is the day the learner would like the work to be due.
+msgid "New date asked for: {date}"
+msgstr "申请的新日期：{date}"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or
+#. assignment's title.
+msgid "More time for {lesson}"
+msgstr "为 {lesson} 申请更多时间"
+
+msgid "Someone tagged you in a reply"
+msgstr "有人在回复中提及了您"
+
+msgid "Someone tagged you in a post"
+msgstr "有人在帖子中提及了您"
+
+#. Translators: {name} is the person who wrote the post or the reply.
+msgid "{name} tagged you in a reply"
+msgstr "{name} 在回复中提及了您"
+
+msgid "{name} tagged you in a post"
+msgstr "{name} 在帖子中提及了您"
+
 msgid "a deadline"
 msgstr "截止日期"
 
@@ -1812,6 +1853,9 @@ msgstr "此课程已付费或是分配给您的，因此无法在此退出。"
 msgid "You do not have access to this course."
 msgstr "您无权访问此课程。"
 
+msgid "This username is reserved. Choose another one."
+msgstr "此用户名已被保留。请另选一个。"
+
 msgid ""
 "<p><strong>{replier_name}</strong> commented on someone's response to your "
 "post <strong>{post_title}</strong></p>"
@@ -2322,6 +2366,30 @@ msgstr "已移出候补名单"
 msgid "A seat freed up and you are booked on a Session date."
 msgstr "有席位空出，您已被预约到一个课堂日期。"
 
+msgid "A seat for you"
+msgstr "为您安排的席位"
+
+msgid "You are given a seat on a Session date."
+msgstr "您获得了某个课堂日期的席位。"
+
+msgid "A date to choose"
+msgstr "有日期待选择"
+
+msgid "A Session waits for you to choose your date."
+msgstr "有课堂等待您选择日期。"
+
+msgid "Recording ready"
+msgstr "录像已就绪"
+
+msgid "The recording of a Session date you booked can be watched."
+msgstr "您预约过的课堂日期的录像可以观看了。"
+
+msgid "Changes in your program"
+msgstr "您项目中的变更"
+
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr "您所在的项目中有条目被添加、移动或移除。"
+
 msgid "Instructor time off"
 msgstr "讲师休假"
 
@@ -2499,6 +2567,12 @@ msgstr "社区 — 新帖子"
 
 msgid "Someone started a new post in the community."
 msgstr "有人在社区中发布了新帖子。"
+
+msgid "Someone tags you"
+msgstr "有人提及您"
+
+msgid "Someone tagged you in a post or a reply."
+msgstr "有人在帖子或回复中提及了您。"
 
 msgid "Escalated ticket updated"
 msgstr "已升级工单已更新"
@@ -3991,6 +4065,40 @@ msgid ""
 " key."
 msgstr "自有连接需要此提供商自己的凭据：API 密钥。"
 
+#. Translators: {titles} is a list of names; {count} how many more there are.
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} 以及另外 {count} 项"
+
+#. Translators: {title} is the program's name.
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title} 中有 {count} 个新条目"
+
+msgid "Open the program to see it."
+msgstr "打开项目查看。"
+
+msgid "{item} comes first now."
+msgstr "{item} 现在排在第一位。"
+
+msgid "{item} comes earlier now."
+msgstr "{item} 现在顺序提前了。"
+
+msgid "{title} has a new order"
+msgstr "{title} 的顺序已更新"
+
+msgid "An item"
+msgstr "一个条目"
+
+msgid "{item} was removed"
+msgstr "{item} 已移除"
+
+msgid "{title} counts your progress without it."
+msgstr "{title} 计算您的进度时不再包含它。"
+
+msgid "Open the program"
+msgstr "打开项目"
+
 msgid "Grades"
 msgstr "成绩"
 
@@ -4169,6 +4277,18 @@ msgstr "{when} 的 {title} 与讲师的休假时间冲突。在您更改之前�
 msgid "{name}, you earned a Session certificate!"
 msgstr "{name}，您获得了一张课堂证书！"
 
+#. Translators: {count} is how many dates of a session the learner can choose
+#. from.
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "有 {count} 个日期可供选择"
+
+msgid "Choose a date for {title}"
+msgstr "为 {title} 选择日期"
+
+msgid "Book a seat"
+msgstr "预约席位"
+
 #. Translators: {part} is the date's number within the session; {title} is the
 #. session's name.
 msgid "Part {part} of {title}"
@@ -4304,19 +4424,36 @@ msgstr "{title}：您的日期已变更"
 msgid "Your date of {title} now starts at {when}."
 msgstr "您的 {title} 日期现改为 {when} 开始。"
 
-msgid "{title}: your date is cancelled"
-msgstr "{title}：您的日期已取消"
-
 msgid ""
 "The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 msgstr "您在 {title} 中拥有席位的日期已取消。您可以预约其他日期。"
+
+msgid ""
+"The date of {title} you had a seat on is cancelled. You are still on the "
+"waiting list for {when}."
+msgstr "您在 {title} 中拥有席位的日期已取消。您仍在 {when} 的候补名单中。"
+
+msgid "{title}: your date is cancelled"
+msgstr "{title}：您的日期已取消"
 
 msgid "{title}: you have a seat"
 msgstr "{title}：您已拥有席位"
 
 msgid "A seat freed up on {title} and you are booked for {when}."
 msgstr "{title} 有席位空出，您已被预约到 {when}。"
+
+msgid "You have a seat in {title}"
+msgstr "您在 {title} 中拥有席位"
+
+msgid "You are booked for {when}."
+msgstr "您已被预约到 {when}。"
+
+msgid "The recording of {title} is ready"
+msgstr "{title} 的录像已就绪"
+
+msgid "You can now watch the date of {when}."
+msgstr "您现在可以观看 {when} 日期的录像了。"
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.
@@ -4427,184 +4564,3 @@ msgstr "您的工单有新评论"
 msgid ""
 "{name} from Blend-ed replied on the ticket {title} you escalated: {comment}"
 msgstr "Blend-ed 的 {name} 回复了您升级的工单 {title}：{comment}"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{titles} and {count} more"
-msgid_plural "{titles} and {count} more"
-msgstr[0] "{titles} 及另外 {count} 项"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{count} new item in {title}"
-msgid_plural "{count} new items in {title}"
-msgstr[0] "{title} 新增了 {count} 个条目"
-
-#: blendx/programs/item_notices.py blendx/programs/item_notices.py
-msgid "Open the program to see it."
-msgstr "打开项目查看。"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes first now."
-msgstr "{item} 现在排在第一位。"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes earlier now."
-msgstr "{item} 现在顺序提前了。"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} has a new order"
-msgstr "{title} 的顺序已更新"
-
-#: blendx/programs/item_notices.py
-msgid "An item"
-msgstr "一个条目"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} was removed"
-msgstr "{item} 已移除"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} counts your progress without it."
-msgstr "{title} 计算您的进度时不再包含它。"
-
-#: blendx/programs/item_notices.py
-msgid "Open the program"
-msgstr "打开项目"
-
-#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Course: {course}"
-msgstr "课程：{course}"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Attempts used: {used} of {allowed}"
-msgstr "已用尝试次数：{used}/{allowed}"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Another attempt at {lesson}"
-msgstr "{lesson} 再尝试一次"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Due: {when}"
-msgstr "截止时间：{when}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "New date asked for: {date}"
-msgstr "申请的新日期：{date}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "More time for {lesson}"
-msgstr "为 {lesson} 申请更多时间"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a reply"
-msgstr "有人在回复中提及了您"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a post"
-msgstr "有人在帖子中提及了您"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a reply"
-msgstr "{name} 在回复中提及了您"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a post"
-msgstr "{name} 在帖子中提及了您"
-
-#: blendx/integrations/openedx/lms/usernames.py
-msgid "This username is reserved. Choose another one."
-msgstr "此用户名已被保留。请另选一个。"
-
-#: blendx/notifications/catalogue.py
-msgid "A seat for you"
-msgstr "为您安排的席位"
-
-#: blendx/notifications/catalogue.py
-msgid "You are given a seat on a Session date."
-msgstr "您获得了某个课堂日期的席位。"
-
-#: blendx/notifications/catalogue.py
-msgid "A date to choose"
-msgstr "有日期待选择"
-
-#: blendx/notifications/catalogue.py
-msgid "A Session waits for you to choose your date."
-msgstr "有课堂等待您选择日期。"
-
-#: blendx/notifications/catalogue.py
-msgid "Recording ready"
-msgstr "录像已就绪"
-
-#: blendx/notifications/catalogue.py
-msgid "The recording of a Session date you booked can be watched."
-msgstr "您预约过的课堂日期的录像可以观看了。"
-
-#: blendx/notifications/catalogue.py
-msgid "Changes in your program"
-msgstr "您项目中的变更"
-
-#: blendx/notifications/catalogue.py
-msgid "Items are added to, moved in or removed from a program you are in."
-msgstr "您所在的项目中有条目被添加、移动或移除。"
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tags you"
-msgstr "有人提及您"
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tagged you in a post or a reply."
-msgstr "有人在帖子或回复中提及了您。"
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "{count} date to choose from"
-msgid_plural "{count} dates to choose from"
-msgstr[0] "有 {count} 个日期可选"
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "Choose a date for {title}"
-msgstr "为 {title} 选择日期"
-
-#: blendx/sessions/date_choice.py
-msgid "Book a seat"
-msgstr "预约席位"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
-msgstr "您在 {title} 中拥有席位的日期已取消。您仍在 {when} 的候补名单中。"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You have a seat in {title}"
-msgstr "您在 {title} 中拥有席位"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You are booked for {when}."
-msgstr "您已被预约到 {when}。"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The recording of {title} is ready"
-msgstr "{title} 的录像已就绪"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You can now watch the date of {when}."
-msgstr "您现在可以观看 {when} 日期的录像了。"

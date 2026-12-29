@@ -1577,8 +1577,6 @@
   "learnerDashboard.support.replyTo": "An {name} antworten",
   "learnerDashboard.support.rowMenu": "Ticket-Aktionen öffnen",
   "learnerDashboard.support.somethingWentWrong": "Etwas ist schiefgelaufen",
-  "learnerDashboard.support.statusActive": "Aktiv",
-  "learnerDashboard.support.statusClosed": "Geschlossen",
   "learnerDashboard.support.submit": "Absenden",
   "learnerDashboard.support.supportBadge": "Support",
   "learnerDashboard.support.supportStaff": "Support",

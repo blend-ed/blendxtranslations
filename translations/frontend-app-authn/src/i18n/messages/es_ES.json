@@ -193,7 +193,7 @@
   "managerInvitation.boundElsewhere.heading": "Esta cuenta ya gestiona otra compañía",
   "managerInvitation.cancel": "Cancelar",
   "managerInvitation.closed.body": "Pregunte a {siteName} cuándo puede unirse y vuelva a abrir este enlace.",
-  "managerInvitation.closed.heading": "No puede aceptar esta invitación en este momento",
+  "managerInvitation.closed.heading": "Ahora mismo no puede aceptar esta invitación",
   "managerInvitation.expired.body": "Los enlaces son válidos durante 14 días. Pida uno nuevo a {siteName}. Su pedido y sus plazas están a salvo.",
   "managerInvitation.expired.heading": "Este enlace caducó el {date}",
   "managerInvitation.expired.headingNoDate": "Este enlace ha caducado",

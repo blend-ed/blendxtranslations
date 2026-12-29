@@ -246,11 +246,6 @@ msgstr "유효한 레슨이 필요합니다."
 msgid "You do not have access to this lesson."
 msgstr "이 레슨에 액세스할 권한이 없습니다."
 
-msgid ""
-"I can't read this lesson, so I can't answer questions about it. "
-"Please ask your instructor."
-msgstr "이 레슨을 읽을 수 없어 관련 질문에 답변할 수 없습니다. 강사에게 문의해 주세요."
-
 msgid "This lesson is not available."
 msgstr "이 레슨은 이용할 수 없습니다."
 
@@ -266,6 +261,11 @@ msgstr "메모리 사용 여부를 선택하세요."
 msgid "Goals and preferences must each be text of at most 1000 characters."
 msgstr "목표와 선호 사항은 각각 1000자 이하의 텍스트여야 합니다."
 
+msgid ""
+"I can't read this lesson, so I can't answer questions about it. Please ask "
+"your instructor."
+msgstr "이 레슨을 읽을 수 없어 관련 질문에 답변할 수 없습니다. 강사에게 문의해 주세요."
+
 msgid "helpful must be true or false."
 msgstr "helpful은 true 또는 false여야 합니다."
 
@@ -274,6 +274,15 @@ msgstr "메시지를 찾을 수 없습니다."
 
 msgid "Only an assistant answer can be rated."
 msgstr "어시스턴트 답변만 평가할 수 있습니다."
+
+msgid "Today"
+msgstr "오늘"
+
+msgid "This week, to {day}"
+msgstr "이번 주, {day}까지"
+
+msgid "{first} to {last}"
+msgstr "{first}~{last}"
 
 msgid "Message is required."
 msgstr "메시지가 필요합니다."
@@ -510,17 +519,3 @@ msgstr "%(job)s 연결을 사용할 수 없습니다. %(why)s"
 msgid ""
 "AI for staff is turned off for your organisation. Please contact Blend-ed."
 msgstr "조직에서 직원용 AI가 꺼져 있습니다. Blend-ed에 문의하세요."
-
-#: blendxai/lms/learner_assistant/study_plan.py
-msgid "Today"
-msgstr "오늘"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "This week, to {day}"
-msgstr "이번 주, {day}까지"
-
-#: blendxai/lms/learner_assistant/study_plan.py
-#, python-brace-format
-msgid "{first} to {last}"
-msgstr "{first}~{last}"

@@ -192,6 +192,8 @@
   "managerInvitation.boundElsewhere.body": "An account can manage only one. Sign out and use a different account to accept this invitation.",
   "managerInvitation.boundElsewhere.heading": "This account already manages another company",
   "managerInvitation.cancel": "Cancel",
+  "managerInvitation.closed.body": "Ask {siteName} when you can join, then open this link again.",
+  "managerInvitation.closed.heading": "You can't accept this invitation right now",
   "managerInvitation.expired.body": "Links work for 14 days. Ask {siteName} for a new one. Your order and seats are safe.",
   "managerInvitation.expired.heading": "This link expired on {date}",
   "managerInvitation.expired.headingNoDate": "This link expired",

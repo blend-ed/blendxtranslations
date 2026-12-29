@@ -481,6 +481,47 @@ msgstr "{who} က စာကြည့်တိုက် {library} ကို တ�
 msgid "Access request for {library}"
 msgstr "{library} အတွက် ဝင်ရောက်ခွင့် တောင်းဆိုချက်"
 
+#. Translators: a support ticket's text, under what the learner wrote;
+#. {course} is the course's title.
+msgid "Course: {course}"
+msgstr "သင်တန်း- {course}"
+
+#. Translators: how many attempts the learner used at a quiz, of how many:
+#. "Attempts used: 2 of 2".
+msgid "Attempts used: {used} of {allowed}"
+msgstr "အသုံးပြုပြီးသော ကြိုးစားမှုများ- {allowed} ကြိမ်အနက် {used} ကြိမ်"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or exam's
+#. title.
+msgid "Another attempt at {lesson}"
+msgstr "{lesson} တွင် နောက်ထပ် ကြိုးစားခွင့်တစ်ကြိမ်"
+
+#. Translators: {when} is the date and time the learner's work is due.
+msgid "Due: {when}"
+msgstr "သတ်မှတ်ရက်- {when}"
+
+#. Translators: {date} is the day the learner would like the work to be due.
+msgid "New date asked for: {date}"
+msgstr "တောင်းဆိုထားသော ရက်စွဲအသစ်- {date}"
+
+#. Translators: a support ticket's title; {lesson} is the quiz's or
+#. assignment's title.
+msgid "More time for {lesson}"
+msgstr "{lesson} အတွက် အချိန်ပိုရန်"
+
+msgid "Someone tagged you in a reply"
+msgstr "တစ်စုံတစ်ဦးက အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
+
+msgid "Someone tagged you in a post"
+msgstr "တစ်စုံတစ်ဦးက ပို့စ်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
+
+#. Translators: {name} is the person who wrote the post or the reply.
+msgid "{name} tagged you in a reply"
+msgstr "{name} က အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
+
+msgid "{name} tagged you in a post"
+msgstr "{name} က ပို့စ်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
+
 msgid "a deadline"
 msgstr "နောက်ဆုံးရက်"
 
@@ -2165,6 +2206,9 @@ msgstr ""
 msgid "You do not have access to this course."
 msgstr "ဤသင်တန်းသို့ ဝင်ရောက်ခွင့် မရှိပါ။"
 
+msgid "This username is reserved. Choose another one."
+msgstr "ဤအသုံးပြုသူအမည်ကို သီးသန့်ထားပါသည်။ အခြားတစ်ခု ရွေးပါ။"
+
 msgid ""
 "<p><strong>{replier_name}</strong> commented on someone's response to your "
 "post <strong>{post_title}</strong></p>"
@@ -2729,6 +2773,34 @@ msgstr ""
 "နေရာတစ်ခု လွတ်လာသဖြင့် စာသင်ချိန် ရက်စွဲတစ်ခုတွင် သင့်ကို "
 "ကြိုတင်စာရင်းသွင်းပေးပြီးပါပြီ။"
 
+msgid "A seat for you"
+msgstr "သင့်အတွက် နေရာတစ်ခု"
+
+msgid "You are given a seat on a Session date."
+msgstr "စာသင်ချိန်ရက်စွဲတစ်ခုတွင် သင့်ကို နေရာပေးပါသည်။"
+
+msgid "A date to choose"
+msgstr "ရွေးရန် ရက်စွဲတစ်ခု"
+
+msgid "A Session waits for you to choose your date."
+msgstr "စာသင်ချိန်တစ်ခုက သင့်ရက်စွဲ ရွေးချယ်မှုကို စောင့်နေပါသည်။"
+
+msgid "Recording ready"
+msgstr "ရိုက်ကူးမှတ်တမ်း အသင့်ဖြစ်ပြီ"
+
+msgid "The recording of a Session date you booked can be watched."
+msgstr ""
+"သင်ကြိုတင်စာရင်းသွင်းထားသော စာသင်ချိန်ရက်စွဲ၏ ရိုက်ကူးမှတ်တမ်းကို "
+"ကြည့်နိုင်ပါပြီ။"
+
+msgid "Changes in your program"
+msgstr "သင့်ပရိုဂရမ်ရှိ ပြောင်းလဲမှုများ"
+
+msgid "Items are added to, moved in or removed from a program you are in."
+msgstr ""
+"သင်ပါဝင်နေသော ပရိုဂရမ်တွင် အရာများ ထည့်ခြင်း၊ ရွှေ့ခြင်း သို့မဟုတ် "
+"ဖယ်ရှားပါသည်။"
+
 msgid "Instructor time off"
 msgstr "နည်းပြ အားလပ်ချိန်"
 
@@ -2939,6 +3011,14 @@ msgstr "အသိုင်းအဝိုင်း — ပို့စ်အသ�
 
 msgid "Someone started a new post in the community."
 msgstr "တစ်စုံတစ်ဦးက အသိုင်းအဝိုင်းတွင် ပို့စ်အသစ်တစ်ခု စတင်ခဲ့သည်။"
+
+msgid "Someone tags you"
+msgstr "တစ်စုံတစ်ဦးက သင့်ကို ဖော်ပြခြင်း"
+
+msgid "Someone tagged you in a post or a reply."
+msgstr ""
+"တစ်စုံတစ်ဦးက ပို့စ် သို့မဟုတ် အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို "
+"ဖော်ပြခဲ့သည်။"
 
 msgid "Escalated ticket updated"
 msgstr "အဆင့်တင်ထားသော တီကတ် အပ်ဒိတ်လုပ်ပြီး"
@@ -4685,6 +4765,40 @@ msgstr ""
 "ကိုယ်ပိုင် ချိတ်ဆက်မှုတစ်ခုသည် ဤဝန်ဆောင်မှုပေးသူအတွက် ကိုယ်ပိုင် "
 "အထောက်အထားများ လိုအပ်သည်- API key တစ်ခု။"
 
+#. Translators: {titles} is a list of names; {count} how many more there are.
+msgid "{titles} and {count} more"
+msgid_plural "{titles} and {count} more"
+msgstr[0] "{titles} နှင့် နောက်ထပ် {count} ခု"
+
+#. Translators: {title} is the program's name.
+msgid "{count} new item in {title}"
+msgid_plural "{count} new items in {title}"
+msgstr[0] "{title} တွင် အရာအသစ် {count} ခု"
+
+msgid "Open the program to see it."
+msgstr "ကြည့်ရန် ပရိုဂရမ်ကို ဖွင့်ပါ။"
+
+msgid "{item} comes first now."
+msgstr "{item} သည် ယခု ပထမဆုံး ဖြစ်သွားပါပြီ။"
+
+msgid "{item} comes earlier now."
+msgstr "{item} သည် ယခု ပိုစောပြီး လာပါသည်။"
+
+msgid "{title} has a new order"
+msgstr "{title} တွင် အစီအစဉ်အသစ် ရှိသည်"
+
+msgid "An item"
+msgstr "အရာတစ်ခု"
+
+msgid "{item} was removed"
+msgstr "{item} ကို ဖယ်ရှားလိုက်ပါပြီ"
+
+msgid "{title} counts your progress without it."
+msgstr "{title} သည် ၎င်းမပါဘဲ သင့်တိုးတက်မှုကို တွက်ချက်ပါသည်။"
+
+msgid "Open the program"
+msgstr "ပရိုဂရမ်ကို ဖွင့်ရန်"
+
 msgid "Grades"
 msgstr "အမှတ်အဆင့်များ"
 
@@ -4890,6 +5004,18 @@ msgstr ""
 msgid "{name}, you earned a Session certificate!"
 msgstr "{name}၊ သင် စာသင်ချိန် လက်မှတ်တစ်ခု ရရှိပါပြီ!"
 
+#. Translators: {count} is how many dates of a session the learner can choose
+#. from.
+msgid "{count} date to choose from"
+msgid_plural "{count} dates to choose from"
+msgstr[0] "ရွေးရန် ရက်စွဲ {count} ခု"
+
+msgid "Choose a date for {title}"
+msgstr "{title} အတွက် ရက်စွဲတစ်ခု ရွေးပါ"
+
+msgid "Book a seat"
+msgstr "နေရာ ကြိုတင်ယူရန်"
+
 #. Translators: {part} is the date's number within the session; {title} is the
 #. session's name.
 msgid "Part {part} of {title}"
@@ -5029,15 +5155,22 @@ msgstr "{title}- သင့်ရက်စွဲ ရွှေ့သွားပ�
 msgid "Your date of {title} now starts at {when}."
 msgstr "{title} ၏ သင့်ရက်စွဲသည် ယခု {when} တွင် စတင်ပါမည်။"
 
-msgid "{title}: your date is cancelled"
-msgstr "{title}- သင့်ရက်စွဲကို ပယ်ဖျက်လိုက်ပါပြီ"
-
 msgid ""
 "The date of {title} you had a seat on is cancelled. You can book another "
 "date."
 msgstr ""
 "သင် နေရာ ရယူထားသော {title} ၏ ရက်စွဲကို ပယ်ဖျက်လိုက်ပါပြီ။ "
 "အခြားရက်စွဲတစ်ခုကို ကြိုတင်စာရင်းသွင်းနိုင်ပါသည်။"
+
+msgid ""
+"The date of {title} you had a seat on is cancelled. You are still on the "
+"waiting list for {when}."
+msgstr ""
+"သင် နေရာ ရယူထားသော {title} ၏ ရက်စွဲကို ပယ်ဖျက်လိုက်ပါပြီ။ {when} အတွက် "
+"စောင့်ဆိုင်းစာရင်းတွင် သင် ရှိနေဆဲဖြစ်ပါသည်။"
+
+msgid "{title}: your date is cancelled"
+msgstr "{title}- သင့်ရက်စွဲကို ပယ်ဖျက်လိုက်ပါပြီ"
 
 msgid "{title}: you have a seat"
 msgstr "{title}- သင့်အတွက် နေရာ ရှိပါသည်"
@@ -5046,6 +5179,18 @@ msgid "A seat freed up on {title} and you are booked for {when}."
 msgstr ""
 "{title} တွင် နေရာတစ်ခု လွတ်လာသဖြင့် {when} အတွက် သင့်ကို "
 "ကြိုတင်စာရင်းသွင်းပေးပြီးပါပြီ။"
+
+msgid "You have a seat in {title}"
+msgstr "{title} တွင် သင့်အတွက် နေရာ ရှိပါသည်"
+
+msgid "You are booked for {when}."
+msgstr "{when} အတွက် သင့်ကို ကြိုတင်စာရင်းသွင်းပေးပြီးပါပြီ။"
+
+msgid "The recording of {title} is ready"
+msgstr "{title} ၏ ရိုက်ကူးမှတ်တမ်း အသင့်ဖြစ်ပြီ"
+
+msgid "You can now watch the date of {when}."
+msgstr "{when} ရက်စွဲကို ယခု ကြည့်နိုင်ပါပြီ။"
 
 #. Translators: {title} is the session's name; {count} how many hours until it
 #. starts.
@@ -5163,184 +5308,3 @@ msgid ""
 msgstr ""
 "သင်အဆင့်တင်ခဲ့သော တီကတ် {title} တွင် Blend-ed မှ {name} က ပြန်ကြားခဲ့သည်- "
 "{comment}"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{titles} and {count} more"
-msgid_plural "{titles} and {count} more"
-msgstr[0] "{titles} နှင့် နောက်ထပ် {count} ခု"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{count} new item in {title}"
-msgid_plural "{count} new items in {title}"
-msgstr[0] "{title} တွင် အရာအသစ် {count} ခု"
-
-#: blendx/programs/item_notices.py blendx/programs/item_notices.py
-msgid "Open the program to see it."
-msgstr "ကြည့်ရန် ပရိုဂရမ်ကို ဖွင့်ပါ။"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes first now."
-msgstr "{item} သည် ယခု ပထမဆုံး ဖြစ်သွားပါပြီ။"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} comes earlier now."
-msgstr "{item} သည် ယခု ပိုစောပြီး လာပါသည်။"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} has a new order"
-msgstr "{title} တွင် အစီအစဉ်အသစ် ရှိသည်"
-
-#: blendx/programs/item_notices.py
-msgid "An item"
-msgstr "အရာတစ်ခု"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{item} was removed"
-msgstr "{item} ကို ဖယ်ရှားလိုက်ပါပြီ"
-
-#: blendx/programs/item_notices.py
-#, python-brace-format
-msgid "{title} counts your progress without it."
-msgstr "{title} သည် ၎င်းမပါဘဲ သင့်တိုးတက်မှုကို တွက်ချက်ပါသည်။"
-
-#: blendx/programs/item_notices.py
-msgid "Open the program"
-msgstr "ပရိုဂရမ်ကို ဖွင့်ရန်"
-
-#: blendx/authoring/more_attempts.py blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Course: {course}"
-msgstr "သင်တန်း- {course}"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Attempts used: {used} of {allowed}"
-msgstr "အသုံးပြုပြီးသော ကြိုးစားမှုများ- {allowed} ကြိမ်အနက် {used} ကြိမ်"
-
-#: blendx/authoring/more_attempts.py
-#, python-brace-format
-msgid "Another attempt at {lesson}"
-msgstr "{lesson} တွင် နောက်ထပ် ကြိုးစားခွင့်တစ်ကြိမ်"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "Due: {when}"
-msgstr "သတ်မှတ်ရက်- {when}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "New date asked for: {date}"
-msgstr "တောင်းဆိုထားသော ရက်စွဲအသစ်- {date}"
-
-#: blendx/authoring/more_time.py
-#, python-brace-format
-msgid "More time for {lesson}"
-msgstr "{lesson} အတွက် အချိန်ပိုရန်"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a reply"
-msgstr "တစ်စုံတစ်ဦးက အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
-
-#: blendx/authoring/tags.py
-msgid "Someone tagged you in a post"
-msgstr "တစ်စုံတစ်ဦးက ပို့စ်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a reply"
-msgstr "{name} က အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
-
-#: blendx/authoring/tags.py
-#, python-brace-format
-msgid "{name} tagged you in a post"
-msgstr "{name} က ပို့စ်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်"
-
-#: blendx/integrations/openedx/lms/usernames.py
-msgid "This username is reserved. Choose another one."
-msgstr "ဤအသုံးပြုသူအမည်ကို သီးသန့်ထားပါသည်။ အခြားတစ်ခု ရွေးပါ။"
-
-#: blendx/notifications/catalogue.py
-msgid "A seat for you"
-msgstr "သင့်အတွက် နေရာတစ်ခု"
-
-#: blendx/notifications/catalogue.py
-msgid "You are given a seat on a Session date."
-msgstr "စာသင်ချိန်ရက်စွဲတစ်ခုတွင် သင့်ကို နေရာပေးပါသည်။"
-
-#: blendx/notifications/catalogue.py
-msgid "A date to choose"
-msgstr "ရွေးရန် ရက်စွဲတစ်ခု"
-
-#: blendx/notifications/catalogue.py
-msgid "A Session waits for you to choose your date."
-msgstr "စာသင်ချိန်တစ်ခုက သင့်ရက်စွဲ ရွေးချယ်မှုကို စောင့်နေပါသည်။"
-
-#: blendx/notifications/catalogue.py
-msgid "Recording ready"
-msgstr "ရိုက်ကူးမှတ်တမ်း အသင့်ဖြစ်ပြီ"
-
-#: blendx/notifications/catalogue.py
-msgid "The recording of a Session date you booked can be watched."
-msgstr "သင်ကြိုတင်စာရင်းသွင်းထားသော စာသင်ချိန်ရက်စွဲ၏ ရိုက်ကူးမှတ်တမ်းကို ကြည့်နိုင်ပါပြီ။"
-
-#: blendx/notifications/catalogue.py
-msgid "Changes in your program"
-msgstr "သင့်ပရိုဂရမ်ရှိ ပြောင်းလဲမှုများ"
-
-#: blendx/notifications/catalogue.py
-msgid "Items are added to, moved in or removed from a program you are in."
-msgstr "သင်ပါဝင်နေသော ပရိုဂရမ်တွင် အရာများ ထည့်ခြင်း၊ ရွှေ့ခြင်း သို့မဟုတ် ဖယ်ရှားပါသည်။"
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tags you"
-msgstr "တစ်စုံတစ်ဦးက သင့်ကို ဖော်ပြခြင်း"
-
-#: blendx/notifications/catalogue.py
-msgid "Someone tagged you in a post or a reply."
-msgstr "တစ်စုံတစ်ဦးက ပို့စ် သို့မဟုတ် အကြောင်းပြန်ချက်တစ်ခုတွင် သင့်ကို ဖော်ပြခဲ့သည်။"
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "{count} date to choose from"
-msgid_plural "{count} dates to choose from"
-msgstr[0] "ရွေးချယ်ရန် ရက်စွဲ {count} ခု"
-
-#: blendx/sessions/date_choice.py
-#, python-brace-format
-msgid "Choose a date for {title}"
-msgstr "{title} အတွက် ရက်စွဲတစ်ခု ရွေးပါ"
-
-#: blendx/sessions/date_choice.py
-msgid "Book a seat"
-msgstr "နေရာ ကြိုတင်ယူရန်"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The date of {title} you had a seat on is cancelled. You are still on the waiting list for {when}."
-msgstr "သင် နေရာ ရယူထားသော {title} ၏ ရက်စွဲကို ပယ်ဖျက်လိုက်ပါပြီ။ {when} အတွက် စောင့်ဆိုင်းစာရင်းတွင် သင် ရှိနေဆဲဖြစ်ပါသည်။"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You have a seat in {title}"
-msgstr "{title} တွင် သင့်အတွက် နေရာ ရှိပါသည်"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You are booked for {when}."
-msgstr "{when} အတွက် သင့်ကို ကြိုတင်စာရင်းသွင်းပေးပြီးပါပြီ။"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "The recording of {title} is ready"
-msgstr "{title} ၏ ရိုက်ကူးမှတ်တမ်း အသင့်ဖြစ်ပြီ"
-
-#: blendx/sessions/learner_notices.py
-#, python-brace-format
-msgid "You can now watch the date of {when}."
-msgstr "{when} ရက်စွဲကို ယခု ကြည့်နိုင်ပါပြီ။"
