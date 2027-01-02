@@ -260,8 +260,11 @@ msgstr "多个字段"
 
 msgid ""
 "Choose 'None' if your JavaScript passes correct: true/false in "
-"submitInteraction()."
-msgstr "如果您的 JavaScript 在 submitInteraction() 中传递 correct: true/false，请选择“无”。"
+"submitInteraction(). The browser then decides the grade, so a learner can "
+"change it: for work that counts, set the answer here."
+msgstr ""
+"如果您的 JavaScript 在 submitInteraction() 中传递 correct: "
+"true/false，请选择“无”。此时由浏览器判定成绩，学员可能篡改：对计分的内容，请在此设置答案。"
 
 msgid "Correct Answer"
 msgstr "正确答案"

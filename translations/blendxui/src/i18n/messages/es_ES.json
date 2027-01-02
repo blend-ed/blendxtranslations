@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "Quitar {title}",
   "pgn.Picker.searchPlaceholder": "Buscar",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "Final del paso {step}",
+  "pgn.ProductTour.Checkpoint.close-tour": "Cerrar",
   "pgn.ProductTour.Checkpoint.page-index-text": "{step} de {totalSteps}",
   "pgn.ProductTour.Checkpoint.skip-tour": "Saltar la presentación",
   "pgn.ProductTour.Checkpoint.top-position-text": "Inicio del paso {step}",

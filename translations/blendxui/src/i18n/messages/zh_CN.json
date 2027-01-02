@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "移除《{title}》",
   "pgn.Picker.searchPlaceholder": "搜索",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "步骤 {step} 的底部",
+  "pgn.ProductTour.Checkpoint.close-tour": "关闭",
   "pgn.ProductTour.Checkpoint.page-index-text": "第 {step} 步，共 {totalSteps} 步",
   "pgn.ProductTour.Checkpoint.skip-tour": "跳过导览",
   "pgn.ProductTour.Checkpoint.top-position-text": "步骤 {step} 的顶部",

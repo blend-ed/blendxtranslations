@@ -260,6 +260,9 @@ msgstr ""
 "I apologize, but I encountered an error processing your request. Please try "
 "again later."
 
+msgid "AI is turned off while your exam is running."
+msgstr "AI is turned off while your exam is running."
+
 msgid "A valid lesson is required."
 msgstr "A valid lesson is required."
 
@@ -272,6 +275,13 @@ msgstr "This lesson is not available."
 msgid "The AI tutor is turned off for this course."
 msgstr "The AI tutor is turned off for this course."
 
+msgid ""
+"The tutor is off while you take a graded quiz. It's back when you hand it "
+"in."
+msgstr ""
+"The tutor is off while you take a graded quiz. It's back when you hand it "
+"in."
+
 msgid "Learning memory is not available."
 msgstr "Learning memory is not available."
 
@@ -281,12 +291,24 @@ msgstr "Choose whether memory is enabled."
 msgid "Goals and preferences must each be text of at most 1000 characters."
 msgstr "Goals and preferences must each be text of at most 1000 characters."
 
+msgid "Choose one of the options."
+msgstr "Choose one of the options."
+
 msgid ""
 "I can't read this lesson, so I can't answer questions about it. Please ask "
 "your instructor."
 msgstr ""
 "I can't read this lesson, so I can't answer questions about it. Please ask "
 "your instructor."
+
+msgid "You can ask your instructor in Discussions."
+msgstr "You can ask your instructor in Discussions."
+
+msgid "Send to support"
+msgstr "Send to support"
+
+msgid "Sent. You get an email when support answers."
+msgstr "Sent. You get an email when support answers."
 
 msgid "helpful must be true or false."
 msgstr "helpful must be true or false."
@@ -296,6 +318,12 @@ msgstr "Message not found."
 
 msgid "Only an assistant answer can be rated."
 msgstr "Only an assistant answer can be rated."
+
+msgid "Choose a reason, and keep the note under 1000 characters."
+msgstr "Choose a reason, and keep the note under 1000 characters."
+
+msgid "Only an assistant answer can be flagged."
+msgstr "Only an assistant answer can be flagged."
 
 msgid "Today"
 msgstr "Today"
@@ -312,19 +340,26 @@ msgstr "Message is required."
 msgid "Invalid message format."
 msgstr "Invalid message format."
 
+msgid "Chat session not found."
+msgstr "Chat session not found."
+
+msgid "There is no answer to try again."
+msgstr "There is no answer to try again."
+
 msgid "Organization not found."
 msgstr "Organization not found."
 
 msgid "Failed to create a new chat session."
 msgstr "Failed to create a new chat session."
 
-msgid "Chat session not found."
-msgstr "Chat session not found."
-
 msgid ""
 "An error occurred while processing your request. Please try again later."
 msgstr ""
 "An error occurred while processing your request. Please try again later."
+
+msgid "The request could not be sent. Please try again from the Support page."
+msgstr ""
+"The request could not be sent. Please try again from the Support page."
 
 msgid "An error occurred while creating the chat session."
 msgstr "An error occurred while creating the chat session."

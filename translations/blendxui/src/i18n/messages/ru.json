@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "Удалить «{title}»",
   "pgn.Picker.searchPlaceholder": "Поиск",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "Низ шага {step}",
+  "pgn.ProductTour.Checkpoint.close-tour": "Закрыть",
   "pgn.ProductTour.Checkpoint.page-index-text": "{step} из {totalSteps}",
   "pgn.ProductTour.Checkpoint.skip-tour": "Пропустить обзор",
   "pgn.ProductTour.Checkpoint.top-position-text": "Верх шага {step}",

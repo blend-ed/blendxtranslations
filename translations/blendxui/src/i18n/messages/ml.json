@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "{title} നീക്കം ചെയ്യുക",
   "pgn.Picker.searchPlaceholder": "തിരയുക",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "ഘട്ടം {step}-ന്റെ താഴെ",
+  "pgn.ProductTour.Checkpoint.close-tour": "അടയ്ക്കുക",
   "pgn.ProductTour.Checkpoint.page-index-text": "{totalSteps}-ൽ {step}",
   "pgn.ProductTour.Checkpoint.skip-tour": "ടൂർ ഒഴിവാക്കുക",
   "pgn.ProductTour.Checkpoint.top-position-text": "ഘട്ടം {step}-ന്റെ മുകളിൽ",

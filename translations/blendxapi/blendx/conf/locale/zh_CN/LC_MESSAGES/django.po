@@ -79,31 +79,37 @@ msgid ""
 msgstr "此链接在 %(days)s 天内有效。如果您申请新链接，此链接将失效。"
 
 #. Translators: %(organisation)s is the organisation's name.
-msgid "Set your password for %(organisation)s"
-msgstr "设置您在 %(organisation)s 的密码"
+msgid "You’re invited to %(organisation)s"
+msgstr "诚邀您加入 %(organisation)s"
 
-msgid ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
-msgstr "已在 %(organisation)s 为您创建了一个账户。请设置密码以登录。"
+msgid "Your account is ready. Choose a password to start learning."
+msgstr "您的账户已就绪。设置密码即可开始学习。"
 
-msgid "Choose your password"
-msgstr "设置您的密码"
+msgid "Choose a password"
+msgstr "设置密码"
 
-msgid ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgid_plural ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[0] ""
-"该链接 %(days)s 天内有效，且只能使用一次。如果在您选择密码之前链接失效，请联系 %(organisation)s 的管理员重新发送链接。"
+msgid "The link works for %(days)s day."
+msgid_plural "The link works for %(days)s days."
+msgstr[0] "链接有效期为 %(days)s 天。"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
 msgstr "您收到此邮件，是因为 %(organisation)s 为 %(email)s 创建了一个账户。"
+
+msgid "New company signed up by itself: %(tenant)s"
+msgstr "有新公司自行注册：%(tenant)s"
+
+msgid "%(tenant)s was opened in %(organisation)s without staff."
+msgstr "%(tenant)s 在 %(organisation)s 中开通时没有职员。"
+
+msgid "It waits for you to activate it. Check who it is first."
+msgstr "等待您激活。请先核实其身份。"
+
+msgid "It is active already. Check who it is."
+msgstr "已处于启用状态。请核实其身份。"
+
+msgid "Company ID: %(id)s"
+msgstr "公司 ID：%(id)s"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold; %(course)s is the course's
@@ -500,6 +506,9 @@ msgstr "您的 {count} 个班期中的截止日期已更改"
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} 更改了 {course} 的截止日期。"
 
+msgid "Learner"
+msgstr "学员"
+
 msgid "Certificate"
 msgstr "证书"
 
@@ -536,17 +545,37 @@ msgstr "日期"
 msgid "Verified"
 msgstr "已验证"
 
-msgid "Certificate expired"
-msgstr "证书已过期"
+msgid "Your certificates are ready"
+msgstr "您的证书已就绪"
 
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "您的证书已过期。重新学习课程即可续期。"
+#. Translators: {course} is the Course's title.
+msgid ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
+msgstr "{course} 的证书已可下载，打包为一个包含 PDF 的 ZIP 文件。"
 
-msgid "Your certificate has expired."
-msgstr "您的证书已过期。"
+msgid "Download the certificates"
+msgstr "下载证书"
 
-msgid "Renew"
-msgstr "续订"
+msgid "Your certificate expired"
+msgstr "您的证书已过期"
+
+msgid "Your %(title)s certificate expired on %(date)s."
+msgstr "您的 %(title)s 证书已于 %(date)s 到期。"
+
+msgid "Open the course"
+msgstr "打开课程"
+
+msgid "View my certificate"
+msgstr "查看我的证书"
+
+msgid "Issued by mistake"
+msgstr "误发"
+
+msgid "Academic misconduct"
+msgstr "学术不端"
+
+msgid "Identity couldn't be verified"
+msgstr "无法验证身份"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}，您获得了一张项目证书！"
@@ -559,6 +588,51 @@ msgstr "证书 ID"
 
 msgid "Date of issue"
 msgstr "颁发日期"
+
+msgid "Your certificate expires in 30 days"
+msgstr "您的证书将在 30 天后到期"
+
+msgid "Your certificate expires in 2 weeks"
+msgstr "您的证书将在 2 周后到期"
+
+msgid "Your certificate expires in 1 week"
+msgstr "您的证书将在 1 周后到期"
+
+msgid "Your certificate expires in 3 days"
+msgstr "您的证书将在 3 天后到期"
+
+msgid "Your certificate expires in 2 days"
+msgstr "您的证书将在 2 天后到期"
+
+msgid "Your certificate expires tomorrow"
+msgstr "您的证书明天到期"
+
+msgid "Your certificate expires soon"
+msgstr "您的证书即将到期"
+
+msgid "Your %(title)s certificate expires in 30 days"
+msgstr "您的 %(title)s 证书将在 30 天后到期"
+
+msgid "Your %(title)s certificate expires in 2 weeks"
+msgstr "您的 %(title)s 证书将在 2 周后到期"
+
+msgid "Your %(title)s certificate expires in 1 week"
+msgstr "您的 %(title)s 证书将在 1 周后到期"
+
+msgid "Your %(title)s certificate expires in 3 days"
+msgstr "您的 %(title)s 证书将在 3 天后到期"
+
+msgid "Your %(title)s certificate expires in 2 days"
+msgstr "您的 %(title)s 证书将在 2 天后到期"
+
+msgid "Your %(title)s certificate expires tomorrow"
+msgstr "您的 %(title)s 证书明天到期"
+
+msgid "Your %(title)s certificate expires soon"
+msgstr "您的 %(title)s 证书即将到期"
+
+msgid "%(title)s. Expires %(date)s."
+msgstr "%(title)s。%(date)s 到期。"
 
 msgid "Invoice"
 msgstr "发票"
@@ -674,11 +748,38 @@ msgstr "您收到此邮件，是因为 %(organisation)s 向 %(tenant)s 发送了
 msgid "Quote %(number)s from %(seller)s"
 msgstr "来自 %(seller)s 的报价单 %(number)s"
 
+msgid "Card"
+msgstr "银行卡"
+
 msgid "card"
 msgstr "银行卡"
 
+msgid "Online payment"
+msgstr "在线支付"
+
+msgid "online payment"
+msgstr "在线支付"
+
+msgid "Bank transfer"
+msgstr "银行转账"
+
 msgid "bank transfer"
 msgstr "银行转账"
+
+msgid "Cash"
+msgstr "现金"
+
+msgid "cash"
+msgstr "现金"
+
+msgid "Cheque"
+msgstr "支票"
+
+msgid "cheque"
+msgstr "支票"
+
+msgid "Account credit"
+msgstr "账户额度"
 
 msgid "account credit"
 msgstr "账户额度"
@@ -701,11 +802,26 @@ msgstr "您已成功为订单 %(number)s 支付 %(total)s。您已报名，现�
 msgid "Your purchase"
 msgstr "您的购买"
 
-msgid "Subtotal"
-msgstr "小计"
+msgid "Paid on"
+msgstr "付款日期"
+
+msgid "Item"
+msgstr "条目"
+
+msgid "Mode"
+msgstr "学习模式"
+
+msgid "Price"
+msgstr "价格"
+
+msgid "Coupon"
+msgstr "优惠券"
 
 msgid "Discount"
 msgstr "折扣"
+
+msgid "Already paid"
+msgstr "已付款"
 
 msgid "Tax (included)"
 msgstr "税费（已含）"
@@ -715,6 +831,21 @@ msgstr "税费"
 
 msgid "Total paid"
 msgstr "已付总额"
+
+msgid "Refunded"
+msgstr "已退款"
+
+msgid "Paid with"
+msgstr "支付方式"
+
+msgid "Receipt"
+msgstr "收据"
+
+msgid "Sold by"
+msgstr "销售方"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "如果按钮无法使用，请将此链接复制到浏览器中："
 
 msgid "your purchase"
 msgstr "您的购买"
@@ -1241,6 +1372,11 @@ msgid ""
 msgstr "此课程按班期分别讨论。如需以其他方式划分讨论，请先关闭该设置。"
 
 msgid ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+msgstr "此主题按群组分开讨论，而“综合”没有。请先让“综合”也按群组分开，然后再移除该主题。"
+
+msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
 "Create a batch first."
 msgstr "此课程没有班期，因此无法按班期分隔其讨论。请先创建班期。"
@@ -1674,6 +1810,12 @@ msgstr "此课程正在导入。请等待导入完成。"
 msgid "This response already has a grade."
 msgstr "此回答已有成绩。"
 
+msgid "Someone else is grading this response."
+msgstr "其他人正在为此作答评分。"
+
+msgid "This course has ended and its grades can no longer be changed."
+msgstr "本课程已结束，成绩无法再更改。"
+
 msgid "This assessment hasn't opened yet."
 msgstr "此评估尚未开放。"
 
@@ -1713,6 +1855,9 @@ msgstr "此课程的讨论区暂时关闭发帖。"
 
 msgid "This certificate is already revoked."
 msgstr "此证书已被撤销。"
+
+msgid "This certificate has no expiry date to be reminded of."
+msgstr "此证书没有可提醒的到期日期。"
 
 msgid "This person is already on the course team."
 msgstr "此人已在课程团队中。"
@@ -1956,6 +2101,13 @@ msgstr "出勤证书"
 msgid "Noted by"
 msgstr "记录人"
 
+msgid "This certificate has expired"
+msgstr "此证书已过期"
+
+msgid ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+msgstr "%(program)s 的证书已于 %(date)s 到期，现已失效。"
+
 msgid "This certificate has been revoked"
 msgstr "此证书已被撤销"
 
@@ -2061,6 +2213,48 @@ msgstr ""
 "                    <div><span style=\"font-weight:600;\">%(course_name)s</span> 课程</div>\n"
 "                    <div>达到 ACSF 3 级水平。</div>"
 
+msgid "You’re invited to"
+msgstr "诚邀您加入"
+
+msgid "You sign in with"
+msgstr "您的登录方式"
+
+msgid "Courses"
+msgstr "课程"
+
+msgid "From your organization, or from the catalog"
+msgstr "来自您的组织或课程目录"
+
+msgid "From your organization"
+msgstr "来自您的组织"
+
+msgid ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+msgstr "您收到此邮件，是因为 {{ org_name }} 为 {{ email_address }} 创建了账户。"
+
+msgid "You’re invited to {{ org_name }}"
+msgstr "诚邀您加入 {{ org_name }}"
+
+msgid "Open the link to finish creating your account."
+msgstr "打开链接即可完成账户创建。"
+
+msgid "Confirm your email"
+msgstr "确认您的邮箱"
+
+msgid "Open the link to finish creating your account at {{ platform_name }}."
+msgstr "打开链接，即可在 {{ platform_name }} 完成账户创建。"
+
+msgid "Confirm my email"
+msgstr "确认我的邮箱"
+
+msgid "This link is for {{ email_address }}."
+msgstr "此链接适用于 {{ email_address }}。"
+
+msgid ""
+"You got this email because an account was created with {{ email_address }}."
+msgstr "您收到此邮件，是因为有人使用 {{ email_address }} 创建了账户。"
+
 #. Translators: %(when)s is a date and time with its time zone, such as "17
 #. November 2026, 09:30 IST".
 msgid ""
@@ -2140,10 +2334,11 @@ msgstr "已获得证书"
 msgid "Sent when a learner earns a course certificate."
 msgstr "学员获得课程证书时发送。"
 
-msgid ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
-msgstr "学员证书过期且其计分尝试被重置时发送。"
+msgid "Certificate expired"
+msgstr "证书已过期"
+
+msgid "Sent when a learner's certificate expires."
+msgstr "在学员证书到期时发送。"
 
 msgid "Guest purchase — success"
 msgstr "访客购买 — 成功"
@@ -2655,6 +2850,18 @@ msgid ""
 "address already has an account."
 msgstr "在有人被添加到课程团队，或通过电子邮件受邀且该地址已有账户时发送。"
 
+msgid "Certificate revoked"
+msgstr "证书已撤销"
+
+msgid "Sent when staff revoke a learner's certificate."
+msgstr "在职员撤销学员证书时发送。"
+
+msgid "Certificate expires soon"
+msgstr "证书即将到期"
+
+msgid "Reminds a learner before their course certificate expires."
+msgstr "在学员的课程证书到期前提醒学员。"
+
 msgid "Essay assignment grade received"
 msgstr "收到论述作业成绩"
 
@@ -2675,6 +2882,18 @@ msgid ""
 "A learner made a submission for an essay assignment that includes a staff "
 "grading step."
 msgstr "一名学员为包含职员评分步骤的论述作业提交了作业。"
+
+msgid "Your certificate for %(title)s was revoked."
+msgstr "您的 %(title)s 证书已被撤销。"
+
+msgid "Reason: %(reason)s."
+msgstr "原因：%(reason)s。"
+
+msgid "Your results stay as they are."
+msgstr "您的成绩保持不变。"
+
+msgid "Your %(title)s certificate was revoked"
+msgstr "您的 %(title)s 证书已被撤销"
 
 #. Translators: {name} is the person who posted; {title} is the title of their
 #. new community post.
@@ -2726,10 +2945,19 @@ msgstr "隐私政策和条款链接（已渲染）"
 msgid "Primary button (rendered)"
 msgstr "主按钮（已渲染）"
 
+msgid "Comma before the mailing address, when there is one"
+msgstr "邮寄地址前的逗号（有邮寄地址时）"
+
+msgid "Email settings link (rendered)"
+msgstr "邮件设置链接（渲染后）"
+
+msgid "Privacy policy and terms links on their own line (rendered)"
+msgstr "单独成行的隐私政策和条款链接（渲染后）"
+
 msgid "Course Enrollment — Success"
 msgstr "课程报名 — 成功"
 
-msgid "You’ve been enrolled in {{ course_name }}"
+msgid "You’re enrolled in {{ course_name }}"
 msgstr "您已报名 {{ course_name }}"
 
 msgid "Go to my course"
@@ -2753,14 +2981,17 @@ msgstr "他们收到此邮件的原因"
 msgid "Course picture (rendered)"
 msgstr "课程图片（已渲染）"
 
-msgid "Open the course button (rendered)"
-msgstr "打开课程按钮（已渲染）"
+msgid "Go to my course button (rendered)"
+msgstr "“前往我的课程”按钮（渲染后）"
 
 msgid "Course dates and certificate (rendered)"
 msgstr "课程日期和证书（已渲染）"
 
 msgid "Course link written out (rendered)"
 msgstr "完整写出的课程链接（已渲染）"
+
+msgid "Email settings link on its own line (rendered)"
+msgstr "单独成行的邮件设置链接（渲染后）"
 
 msgid "Course Enrollment — Update"
 msgstr "课程报名 — 更新"
@@ -2777,28 +3008,72 @@ msgstr "已获得证书"
 msgid "Congratulations! You've earned your {{ course_name }} certificate"
 msgstr "恭喜！您已获得 {{ course_name }} 证书"
 
-msgid "View my certificate"
-msgstr "查看我的证书"
-
 msgid "Certificate URL"
 msgstr "证书 URL"
+
+msgid "Final grade and that the certificate is ready"
+msgstr "最终成绩以及证书已就绪"
+
+msgid "View my certificate button (rendered)"
+msgstr "“查看我的证书”按钮（渲染后）"
+
+msgid "Certificate number and expiry date (rendered)"
+msgstr "证书编号和到期日期（渲染后）"
+
+msgid "Certificate link written out (rendered)"
+msgstr "证书链接文字（渲染后）"
 
 msgid "Certificate Expired"
 msgstr "证书已过期"
 
 msgid ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
-msgstr "学员证书过期时发送。该课程的计分尝试和分数会同时被重置，因此邮件内容必须说明这一点。"
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
+msgstr "在学员证书到期时发送。其课程尝试记录和分数保持不变。"
 
 msgid "Your {{ course_name }} certificate has expired"
 msgstr "您的 {{ course_name }} 证书已过期"
 
-msgid "Retake the assessments"
-msgstr "重新参加评估"
+msgid "Certificate page URL"
+msgstr "证书页面网址"
 
 msgid "Date the certificate expired"
 msgstr "证书过期日期"
+
+msgid "Certificate Expires Soon"
+msgstr "证书即将到期"
+
+msgid ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+msgstr "在证书提醒开启期间，于学员课程证书到期前 30、14、7、3、2 和 1 天提醒学员。"
+
+msgid "{{ expiring_heading }}"
+msgstr "{{ expiring_heading }}"
+
+msgid "Certificate expires in ..."
+msgstr "证书到期时间…"
+
+msgid "Date the certificate expires"
+msgstr "证书到期日期"
+
+msgid "Skip this time URL"
+msgstr "“本次跳过”链接网址"
+
+msgid "Certificate Revoked"
+msgstr "证书已撤销"
+
+msgid "Your {{ course_name }} certificate was revoked"
+msgstr "您的 {{ course_name }} 证书已被撤销"
+
+msgid "Course, program or session name"
+msgstr "课程、项目或课堂名称"
+
+msgid "The reason chosen; empty for Other (rendered)"
+msgstr "所选原因；选择“其他”时为空（渲染后）"
+
+msgid "Course or certificate URL"
+msgstr "课程或证书网址"
 
 msgid "Invitation — New User"
 msgstr "邀请 — 新用户"
@@ -2855,9 +3130,6 @@ msgstr "对方的消息（已渲染）"
 
 msgid "You're on the team of {{ course_name }}"
 msgstr "您已加入 {{ course_name }} 的团队"
-
-msgid "Open the course"
-msgstr "打开课程"
 
 msgid "Who added them"
 msgstr "添加者"
@@ -2952,8 +3224,17 @@ msgstr "付款日期"
 msgid "Lines and totals (rendered)"
 msgstr "明细和合计（已渲染）"
 
+msgid "Start learning button (rendered)"
+msgstr "“开始学习”按钮（渲染后）"
+
+msgid "Learning link written out (rendered)"
+msgstr "学习链接文字（渲染后）"
+
 msgid "Who sold it (rendered)"
 msgstr "销售方（已渲染）"
+
+msgid "Subtotal"
+msgstr "小计"
 
 msgid "Currency"
 msgstr "货币"
@@ -3315,12 +3596,12 @@ msgstr "租户页面链接"
 msgid "The course is open for you at {{ org_name }}."
 msgstr "该课程已在 {{ org_name }} 向您开放。"
 
-msgid "You’ve been enrolled in"
+msgid "You’re enrolled in"
 msgstr "您已报名"
 
 #. Translators: %(address)s is the learner's email address in bold.
-msgid "Your account is %(address)s. Sign in with this address."
-msgstr "您的账户是 %(address)s。请使用此地址登录。"
+msgid "This course is for %(address)s. Sign in with this address."
+msgstr "本课程面向 %(address)s。请使用该邮箱登录。"
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "您在 {{ course_name }} 的报名信息已更改"
@@ -3338,30 +3619,40 @@ msgid ""
 "You got this email because your enrollment in {{ course_name }} changed."
 msgstr "您收到此邮件，是因为您在 {{ course_name }} 的报名信息已更改。"
 
-msgid "You earned your {{ course_name }} certificate"
-msgstr "您已获得 {{ course_name }} 证书"
+msgid "You’ve earned your certificate for"
+msgstr "您已获得以下证书："
 
-#. Translators: %(course)s is the course's name in bold.
+msgid "You got this email because you passed {{ course_name }}."
+msgstr "您收到此邮件，是因为您通过了 {{ course_name }}。"
+
+#. Translators: {{ expired_on }} is a date.
+msgid "It expired on {{ expired_on }}."
+msgstr "已于 {{ expired_on }} 到期。"
+
+msgid "You got this email because your {{ course_name }} certificate expired."
+msgstr "您收到此邮件，是因为您的 {{ course_name }} 证书已过期。"
+
+#. Translators: {{ expires_on }} is a date.
+msgid "It expires on {{ expires_on }}."
+msgstr "将于 {{ expires_on }} 到期。"
+
+#. Translators: %(skip)s is the link "Skip this time".
+msgid "Don’t want these reminders? %(skip)s, and they stop."
+msgstr "不想收到这些提醒？%(skip)s，提醒即会停止。"
+
+msgid "Skip this time"
+msgstr "本次跳过"
+
 msgid ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
-msgstr "恭喜！您已在 {{ org_name }} 通过 %(course)s 并获得证书。您可以查看、下载和分享该证书。"
+"You got this email because your {{ course_name }} certificate expires soon."
+msgstr "您收到此邮件，是因为您的 {{ course_name }} 证书即将到期。"
 
-msgid "You got this email because you completed {{ course_name }}."
-msgstr "您收到此邮件，是因为您完成了 {{ course_name }}。"
-
-#. Translators: %(course)s is the course's name in bold; {{ expired_on }} is a
-#. date.
+#. Translators: %(course)s is the course's, program's or session's name in
+#. bold.
 msgid ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
-msgstr "您在 {{ org_name }} 的 %(course)s 证书已于 {{ expired_on }} 过期。"
-
-msgid ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
-msgstr "您在该课程的计分尝试和分数已重置，您可以重新开始。再次通过评估后，系统将自动颁发新证书。"
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
+msgstr "您在 {{ org_name }} 的 %(course)s 证书已被撤销。任何人核验时都会看到它已失效。"
 
 msgid ""
 "You got this email because you held a certificate for {{ course_name }}."
@@ -3472,25 +3763,19 @@ msgid ""
 "email_address }}."
 msgstr "您收到此邮件，是因为有人为 {{ email_address }} 申请了 {{ org_name }} 的席位。"
 
+msgid "Your payment went through. You can start learning now."
+msgstr "付款成功。您现在可以开始学习了。"
+
 msgid "Thanks for your purchase"
 msgstr "感谢您的购买"
 
-msgid "Hi {{ first_name }},"
-msgstr "{{ first_name }}，您好："
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "您的账户是 %(address)s。请使用此地址登录。"
 
 msgid ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
-msgstr ""
-"您向 {{ org_name }} 的付款已成功。这是您于 {{ order_date }} 付款的订单 {{ order_number }} 的收据。"
-
-msgid ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-msgstr "已通过 {{ payment_method }} 付款。您已报名，现在即可开始学习。"
-
-msgid ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
-msgstr "您收到此邮件，是因为您在 {{ platform_name }} 上购买了 {{ items }}。"
+"You got this email because you bought {{ items }} at {{ platform_name }}."
+msgstr "您收到此邮件，是因为您在 {{ platform_name }} 购买了 {{ items }}。"
 
 #. Translators: {{ reason }} is the payment provider's sentence; %(amount)s is
 #. the currency and amount in
@@ -3535,6 +3820,9 @@ msgid ""
 "You got this email because it is the crash report address of {{ "
 "platform_name }}."
 msgstr "您收到此邮件，是因为这是 {{ platform_name }} 的崩溃报告地址。"
+
+msgid "Hi {{ first_name }},"
+msgstr "{{ first_name }}，您好："
 
 msgid ""
 "Your order for {{ order_summary }} is confirmed, and {{ tenant_name }} now "
@@ -3737,9 +4025,6 @@ msgid ""
 "This invitation is for %(address)s. Sign in or register with this address."
 msgstr "此邀请发给 %(address)s。请使用此地址登录或注册。"
 
-msgid "If the button doesn’t work, copy this link into your browser:"
-msgstr "如果按钮无法使用，请将此链接复制到浏览器中："
-
 msgid ""
 "The link works until {{ expires_on }}. A newer invitation replaces this one."
 msgstr "此链接在 {{ expires_on }} 之前有效。新的邀请将取代本邀请。"
@@ -3766,17 +4051,26 @@ msgstr "您在 %(title)s 中拥有席位。请从“我的学习”中打开。"
 msgid "Go to my program"
 msgstr "前往我的项目"
 
-msgid "You've earned your %(title)s certificate"
-msgstr "您已获得 %(title)s 证书"
+msgid "Your certificate is ready"
+msgstr "您的证书已就绪"
 
-msgid "Congratulations! You passed %(title)s and earned its certificate."
-msgstr "恭喜！您已通过 %(title)s 并获得证书。"
+msgid "%(title)s. See it on your profile."
+msgstr "%(title)s。可在您的个人资料中查看。"
+
+msgid "Your certificate is ready."
+msgstr "您的证书已就绪。"
+
+msgid "Expires"
+msgstr "有效期至"
 
 msgid "Self-paced, starts %(day)s"
 msgstr "自定进度，%(day)s 开始"
 
 msgid "Self-paced"
 msgstr "自定进度"
+
+msgid "Self-paced, start any time"
+msgstr "自定进度，随时开始"
 
 msgid "Instructor-paced"
 msgstr "讲师设置进度"
@@ -3792,14 +4086,18 @@ msgid ""
 "%(organisation)s."
 msgstr "您收到此邮件，是因为 %(email)s 在 %(organisation)s 报名了一门课程。"
 
-msgid "You got this email because %(organisation)s enrolled %(email)s."
-msgstr "您收到此邮件，是因为 %(organisation)s 为 %(email)s 办理了报名。"
+msgid ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
+msgstr "您收到此邮件，是因为 %(organisation)s 为 %(email)s 报名了一门课程。"
 
 msgid "The course"
 msgstr "课程"
 
 msgid "Yours when you pass the course"
 msgstr "通过课程后即可获得"
+
+msgid "Manage your email settings"
+msgstr "管理您的邮件设置"
 
 msgid "You got this email because of your notification settings."
 msgstr "您收到此邮件，是因为您的通知设置。"
@@ -4131,6 +4429,12 @@ msgstr "评估分数"
 
 msgid "Invited, not enrolled"
 msgstr "已邀请，未报名"
+
+msgid "ORA summary"
+msgstr "开放式作答汇总"
+
+msgid "Submission files archive"
+msgstr "提交文件归档"
 
 #. Translators: {report} is the report's name.
 msgid "Your {report} report is ready"

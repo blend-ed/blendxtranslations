@@ -79,31 +79,37 @@ msgid ""
 msgstr "このリンクは%(days)s日間有効です。新しいリンクをリクエストすると、このリンクは無効になります。"
 
 #. Translators: %(organisation)s is the organisation's name.
-msgid "Set your password for %(organisation)s"
-msgstr "%(organisation)s のパスワードを設定"
+msgid "You’re invited to %(organisation)s"
+msgstr "%(organisation)sに招待されています"
 
-msgid ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
-msgstr "%(organisation)s であなたのアカウントが作成されました。パスワードを設定してサインインしてください。"
+msgid "Your account is ready. Choose a password to start learning."
+msgstr "アカウントの準備ができました。パスワードを設定して学習を始めましょう。"
 
-msgid "Choose your password"
+msgid "Choose a password"
 msgstr "パスワードを設定"
 
-msgid ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgid_plural ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[0] ""
-"リンクは%(days)s日間有効で、1回のみ使えます。パスワードを選ぶ前にリンクが無効になった場合は、%(organisation)sの管理者にリンクの再送を依頼してください。"
+msgid "The link works for %(days)s day."
+msgid_plural "The link works for %(days)s days."
+msgstr[0] "リンクは%(days)s日間有効です。"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
 msgstr "このメールは、%(organisation)s が %(email)s のアカウントを作成したため送信されました。"
+
+msgid "New company signed up by itself: %(tenant)s"
+msgstr "新しい会社が自分で登録しました: %(tenant)s"
+
+msgid "%(tenant)s was opened in %(organisation)s without staff."
+msgstr "%(tenant)sは、スタッフがいない状態で%(organisation)sに開設されました。"
+
+msgid "It waits for you to activate it. Check who it is first."
+msgstr "あなたによる有効化を待っています。先に登録者を確認してください。"
+
+msgid "It is active already. Check who it is."
+msgstr "すでに有効になっています。登録者を確認してください。"
+
+msgid "Company ID: %(id)s"
+msgstr "会社 ID: %(id)s"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold; %(course)s is the course's
@@ -509,6 +515,9 @@ msgstr "{count}件の受講期で期限が変更されました"
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor}さんが{course}の期限を変更しました。"
 
+msgid "Learner"
+msgstr "学習者"
+
 msgid "Certificate"
 msgstr "証明書"
 
@@ -545,17 +554,37 @@ msgstr "日付"
 msgid "Verified"
 msgstr "認証済み"
 
-msgid "Certificate expired"
-msgstr "証明書の有効期限切れ"
+msgid "Your certificates are ready"
+msgstr "証明書の準備ができました"
 
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "証明書の有効期限が切れました。更新するには講座を再受講してください。"
+#. Translators: {course} is the Course's title.
+msgid ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
+msgstr "{course}の証明書を、PDF をまとめた1つの ZIP ファイルとしてダウンロードできます。"
 
-msgid "Your certificate has expired."
-msgstr "証明書の有効期限が切れました。"
+msgid "Download the certificates"
+msgstr "証明書をダウンロード"
 
-msgid "Renew"
-msgstr "更新"
+msgid "Your certificate expired"
+msgstr "証明書の有効期限が切れました"
+
+msgid "Your %(title)s certificate expired on %(date)s."
+msgstr "%(title)sの証明書は%(date)sに有効期限が切れました。"
+
+msgid "Open the course"
+msgstr "講座を開く"
+
+msgid "View my certificate"
+msgstr "証明書を表示"
+
+msgid "Issued by mistake"
+msgstr "誤って発行した"
+
+msgid "Academic misconduct"
+msgstr "学業上の不正行為"
+
+msgid "Identity couldn't be verified"
+msgstr "本人確認ができなかった"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}さん、プログラム証明書を取得しました!"
@@ -568,6 +597,51 @@ msgstr "証明書ID"
 
 msgid "Date of issue"
 msgstr "発行日"
+
+msgid "Your certificate expires in 30 days"
+msgstr "証明書はあと30日で有効期限が切れます"
+
+msgid "Your certificate expires in 2 weeks"
+msgstr "証明書はあと2週間で有効期限が切れます"
+
+msgid "Your certificate expires in 1 week"
+msgstr "証明書はあと1週間で有効期限が切れます"
+
+msgid "Your certificate expires in 3 days"
+msgstr "証明書はあと3日で有効期限が切れます"
+
+msgid "Your certificate expires in 2 days"
+msgstr "証明書はあと2日で有効期限が切れます"
+
+msgid "Your certificate expires tomorrow"
+msgstr "証明書は明日有効期限が切れます"
+
+msgid "Your certificate expires soon"
+msgstr "証明書の有効期限が近づいています"
+
+msgid "Your %(title)s certificate expires in 30 days"
+msgstr "%(title)sの証明書はあと30日で有効期限が切れます"
+
+msgid "Your %(title)s certificate expires in 2 weeks"
+msgstr "%(title)sの証明書はあと2週間で有効期限が切れます"
+
+msgid "Your %(title)s certificate expires in 1 week"
+msgstr "%(title)sの証明書はあと1週間で有効期限が切れます"
+
+msgid "Your %(title)s certificate expires in 3 days"
+msgstr "%(title)sの証明書はあと3日で有効期限が切れます"
+
+msgid "Your %(title)s certificate expires in 2 days"
+msgstr "%(title)sの証明書はあと2日で有効期限が切れます"
+
+msgid "Your %(title)s certificate expires tomorrow"
+msgstr "%(title)sの証明書は明日有効期限が切れます"
+
+msgid "Your %(title)s certificate expires soon"
+msgstr "%(title)sの証明書の有効期限が近づいています"
+
+msgid "%(title)s. Expires %(date)s."
+msgstr "%(title)s。有効期限: %(date)s。"
 
 msgid "Invoice"
 msgstr "請求書"
@@ -685,11 +759,38 @@ msgstr "このメールは、%(organisation)s が %(tenant)s に見積書を送�
 msgid "Quote %(number)s from %(seller)s"
 msgstr "%(seller)s からの見積書 %(number)s"
 
+msgid "Card"
+msgstr "カード"
+
 msgid "card"
 msgstr "カード"
 
+msgid "Online payment"
+msgstr "オンライン決済"
+
+msgid "online payment"
+msgstr "オンライン決済"
+
+msgid "Bank transfer"
+msgstr "銀行振込"
+
 msgid "bank transfer"
 msgstr "銀行振込"
+
+msgid "Cash"
+msgstr "現金"
+
+msgid "cash"
+msgstr "現金"
+
+msgid "Cheque"
+msgstr "小切手"
+
+msgid "cheque"
+msgstr "小切手"
+
+msgid "Account credit"
+msgstr "アカウントクレジット"
 
 msgid "account credit"
 msgstr "アカウントクレジット"
@@ -712,11 +813,26 @@ msgstr "注文%(number)sのお支払い%(total)sが完了しました。受講�
 msgid "Your purchase"
 msgstr "ご購入内容"
 
-msgid "Subtotal"
-msgstr "小計"
+msgid "Paid on"
+msgstr "支払日"
+
+msgid "Item"
+msgstr "項目"
+
+msgid "Mode"
+msgstr "受講形式"
+
+msgid "Price"
+msgstr "価格"
+
+msgid "Coupon"
+msgstr "クーポン"
 
 msgid "Discount"
 msgstr "割引"
+
+msgid "Already paid"
+msgstr "支払い済み"
 
 msgid "Tax (included)"
 msgstr "税（込み）"
@@ -726,6 +842,21 @@ msgstr "税"
 
 msgid "Total paid"
 msgstr "支払総額"
+
+msgid "Refunded"
+msgstr "返金済み"
+
+msgid "Paid with"
+msgstr "支払い方法"
+
+msgid "Receipt"
+msgstr "領収書"
+
+msgid "Sold by"
+msgstr "販売元"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "ボタンが機能しない場合は、このリンクをコピーしてブラウザに貼り付けてください："
 
 msgid "your purchase"
 msgstr "ご購入内容"
@@ -1257,6 +1388,12 @@ msgid ""
 msgstr "この講座は受講期ごとにディスカッションが分かれています。別の方法で分けるには、この設定をオフにしてください。"
 
 msgid ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+msgstr ""
+"このトピックはグループごとの個別ディスカッションがありますが、「一般」にはありません。「一般」も個別ディスカッションにしてから、トピックを削除してください。"
+
+msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
 "Create a batch first."
 msgstr "この講座には受講期がないため、ディスカッションを受講期ごとに分けられません。先に受講期を作成してください。"
@@ -1691,6 +1828,12 @@ msgstr "この講座はすでにインポート中です。そのインポート
 msgid "This response already has a grade."
 msgstr "この回答にはすでに成績が付いています。"
 
+msgid "Someone else is grading this response."
+msgstr "他のユーザーがこの回答を採点中です。"
+
+msgid "This course has ended and its grades can no longer be changed."
+msgstr "この講座は終了したため、成績は変更できません。"
+
 msgid "This assessment hasn't opened yet."
 msgstr "このアセスメントはまだ開始されていません。"
 
@@ -1730,6 +1873,9 @@ msgstr "この講座のディスカッションは、現在投稿が締め切ら
 
 msgid "This certificate is already revoked."
 msgstr "この証明書はすでに取り消されています。"
+
+msgid "This certificate has no expiry date to be reminded of."
+msgstr "この証明書には、リマインダーの対象となる有効期限がありません。"
 
 msgid "This person is already on the course team."
 msgstr "この人はすでに講座チームにいます。"
@@ -1973,6 +2119,13 @@ msgstr "出席証明書"
 msgid "Noted by"
 msgstr "記録者"
 
+msgid "This certificate has expired"
+msgstr "この証明書は有効期限が切れています"
+
+msgid ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+msgstr "%(program)sの証明書は%(date)sに有効期限が切れ、無効になりました。"
+
 msgid "This certificate has been revoked"
 msgstr "この証明書は取り消されています"
 
@@ -2078,6 +2231,48 @@ msgstr ""
 "                    <div><span style=\"font-weight:600;\">%(course_name)s</span> 講座を</div>\n"
 "                    <div>ACSF レベル3で無事に修了しました。</div>"
 
+msgid "You’re invited to"
+msgstr "招待されています:"
+
+msgid "You sign in with"
+msgstr "サインイン方法"
+
+msgid "Courses"
+msgstr "講座"
+
+msgid "From your organization, or from the catalog"
+msgstr "組織から、またはカタログから"
+
+msgid "From your organization"
+msgstr "組織から"
+
+msgid ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+msgstr "{{ org_name }}が{{ email_address }}のアカウントを作成したため、このメールをお送りしています。"
+
+msgid "You’re invited to {{ org_name }}"
+msgstr "{{ org_name }}に招待されています"
+
+msgid "Open the link to finish creating your account."
+msgstr "リンクを開いて、アカウントの作成を完了してください。"
+
+msgid "Confirm your email"
+msgstr "メールアドレスの確認"
+
+msgid "Open the link to finish creating your account at {{ platform_name }}."
+msgstr "リンクを開いて、{{ platform_name }}のアカウント作成を完了してください。"
+
+msgid "Confirm my email"
+msgstr "メールアドレスを確認"
+
+msgid "This link is for {{ email_address }}."
+msgstr "このリンクは{{ email_address }}宛てです。"
+
+msgid ""
+"You got this email because an account was created with {{ email_address }}."
+msgstr "{{ email_address }}でアカウントが作成されたため、このメールをお送りしています。"
+
 #. Translators: %(when)s is a date and time with its time zone, such as "17
 #. November 2026, 09:30 IST".
 msgid ""
@@ -2160,10 +2355,11 @@ msgstr "証明書を取得しました"
 msgid "Sent when a learner earns a course certificate."
 msgstr "学習者が講座の証明書を取得した場合に送信されます。"
 
-msgid ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
-msgstr "学習者の証明書の有効期限が切れ、採点対象の解答がリセットされた場合に送信されます。"
+msgid "Certificate expired"
+msgstr "証明書の有効期限切れ"
+
+msgid "Sent when a learner's certificate expires."
+msgstr "学習者の証明書の有効期限が切れたときに送信されます。"
 
 msgid "Guest purchase — success"
 msgstr "ゲスト購入 — 完了"
@@ -2675,6 +2871,18 @@ msgid ""
 "address already has an account."
 msgstr "講座のチームに誰かが追加されたとき、またはメールで招待され、そのアドレスにすでにアカウントがあるときに送信されます。"
 
+msgid "Certificate revoked"
+msgstr "証明書が取り消されました"
+
+msgid "Sent when staff revoke a learner's certificate."
+msgstr "スタッフが学習者の証明書を取り消したときに送信されます。"
+
+msgid "Certificate expires soon"
+msgstr "証明書の有効期限が近づいています"
+
+msgid "Reminds a learner before their course certificate expires."
+msgstr "講座の証明書の有効期限が切れる前に、学習者にリマインダーを送ります。"
+
 msgid "Essay assignment grade received"
 msgstr "エッセイ課題の成績を受信"
 
@@ -2695,6 +2903,18 @@ msgid ""
 "A learner made a submission for an essay assignment that includes a staff "
 "grading step."
 msgstr "学習者が、スタッフ採点のステップを含むエッセイ課題を提出しました。"
+
+msgid "Your certificate for %(title)s was revoked."
+msgstr "%(title)sの証明書が取り消されました。"
+
+msgid "Reason: %(reason)s."
+msgstr "理由: %(reason)s。"
+
+msgid "Your results stay as they are."
+msgstr "結果はそのまま残ります。"
+
+msgid "Your %(title)s certificate was revoked"
+msgstr "%(title)sの証明書が取り消されました"
 
 #. Translators: {name} is the person who posted; {title} is the title of their
 #. new community post.
@@ -2746,11 +2966,20 @@ msgstr "プライバシーポリシーと利用規約のリンク（レンダリ
 msgid "Primary button (rendered)"
 msgstr "メインボタン（レンダリング済み）"
 
+msgid "Comma before the mailing address, when there is one"
+msgstr "郵送先住所がある場合に、その前に付く読点"
+
+msgid "Email settings link (rendered)"
+msgstr "メール設定のリンク（レンダリング済み）"
+
+msgid "Privacy policy and terms links on their own line (rendered)"
+msgstr "独立した行に表示するプライバシーポリシーと利用規約のリンク（レンダリング済み）"
+
 msgid "Course Enrollment — Success"
 msgstr "講座の受講登録 — 完了"
 
-msgid "You’ve been enrolled in {{ course_name }}"
-msgstr "{{ course_name }} の受講登録が完了しました"
+msgid "You’re enrolled in {{ course_name }}"
+msgstr "{{ course_name }}に受講登録しました"
 
 msgid "Go to my course"
 msgstr "講座へ移動"
@@ -2773,14 +3002,17 @@ msgstr "このメールが届いた理由"
 msgid "Course picture (rendered)"
 msgstr "講座の画像（レンダリング済み）"
 
-msgid "Open the course button (rendered)"
-msgstr "講座を開くボタン（レンダリング済み）"
+msgid "Go to my course button (rendered)"
+msgstr "「自分の講座へ移動」ボタン（レンダリング済み）"
 
 msgid "Course dates and certificate (rendered)"
 msgstr "講座の日程と証明書（レンダリング済み）"
 
 msgid "Course link written out (rendered)"
 msgstr "講座リンクのテキスト表示（レンダリング済み）"
+
+msgid "Email settings link on its own line (rendered)"
+msgstr "独立した行に表示するメール設定のリンク（レンダリング済み）"
 
 msgid "Course Enrollment — Update"
 msgstr "講座の受講登録 — 更新"
@@ -2797,29 +3029,72 @@ msgstr "証明書を取得しました"
 msgid "Congratulations! You've earned your {{ course_name }} certificate"
 msgstr "おめでとうございます！{{ course_name }} の証明書を取得しました"
 
-msgid "View my certificate"
-msgstr "証明書を表示"
-
 msgid "Certificate URL"
 msgstr "証明書の URL"
+
+msgid "Final grade and that the certificate is ready"
+msgstr "最終成績と、証明書の準備ができたこと"
+
+msgid "View my certificate button (rendered)"
+msgstr "「証明書を表示」ボタン（レンダリング済み）"
+
+msgid "Certificate number and expiry date (rendered)"
+msgstr "証明書番号と有効期限（レンダリング済み）"
+
+msgid "Certificate link written out (rendered)"
+msgstr "証明書のリンクの全文表記（レンダリング済み）"
 
 msgid "Certificate Expired"
 msgstr "証明書の有効期限切れ"
 
 msgid ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
-msgstr ""
-"学習者の証明書の有効期限が切れた場合に送信されます。同時に講座の採点対象の解答とスコアもリセットされるため、本文でその旨を伝える必要があります。"
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
+msgstr "学習者の証明書の有効期限が切れたときに送信されます。講座の受験回数とスコアはそのまま残ります。"
 
 msgid "Your {{ course_name }} certificate has expired"
 msgstr "{{ course_name }} の証明書の有効期限が切れました"
 
-msgid "Retake the assessments"
-msgstr "アセスメントを再受験する"
+msgid "Certificate page URL"
+msgstr "証明書ページの URL"
 
 msgid "Date the certificate expired"
 msgstr "証明書の有効期限が切れた日"
+
+msgid "Certificate Expires Soon"
+msgstr "証明書の有効期限が近づいています"
+
+msgid ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+msgstr "証明書のリマインダーがオンの間、講座の証明書の有効期限が切れる30日、14日、7日、3日、2日、1日前に学習者にリマインダーを送ります。"
+
+msgid "{{ expiring_heading }}"
+msgstr "{{ expiring_heading }}"
+
+msgid "Certificate expires in ..."
+msgstr "証明書の有効期限まで…"
+
+msgid "Date the certificate expires"
+msgstr "証明書の有効期限日"
+
+msgid "Skip this time URL"
+msgstr "「今回はスキップ」の URL"
+
+msgid "Certificate Revoked"
+msgstr "証明書の取り消し"
+
+msgid "Your {{ course_name }} certificate was revoked"
+msgstr "{{ course_name }}の証明書が取り消されました"
+
+msgid "Course, program or session name"
+msgstr "講座、プログラム、またはセッションの名前"
+
+msgid "The reason chosen; empty for Other (rendered)"
+msgstr "選択した理由。「その他」の場合は空（レンダリング済み）"
+
+msgid "Course or certificate URL"
+msgstr "講座または証明書の URL"
 
 msgid "Invitation — New User"
 msgstr "招待 — 新規ユーザー"
@@ -2876,9 +3151,6 @@ msgstr "メッセージ本文（レンダリング済み）"
 
 msgid "You're on the team of {{ course_name }}"
 msgstr "{{ course_name }}のチームに追加されました"
-
-msgid "Open the course"
-msgstr "講座を開く"
 
 msgid "Who added them"
 msgstr "追加した人"
@@ -2973,8 +3245,17 @@ msgstr "支払日"
 msgid "Lines and totals (rendered)"
 msgstr "明細と合計（レンダリング済み）"
 
+msgid "Start learning button (rendered)"
+msgstr "「学習を始める」ボタン（レンダリング済み）"
+
+msgid "Learning link written out (rendered)"
+msgstr "学習ページのリンクの全文表記（レンダリング済み）"
+
 msgid "Who sold it (rendered)"
 msgstr "販売者（レンダリング済み）"
+
+msgid "Subtotal"
+msgstr "小計"
 
 msgid "Currency"
 msgstr "通貨"
@@ -3337,12 +3618,12 @@ msgstr "テナントページへのリンク"
 msgid "The course is open for you at {{ org_name }}."
 msgstr "{{ org_name }} でこの講座を受講できるようになりました。"
 
-msgid "You’ve been enrolled in"
-msgstr "以下の講座の受講登録が完了しました"
+msgid "You’re enrolled in"
+msgstr "受講登録した講座:"
 
 #. Translators: %(address)s is the learner's email address in bold.
-msgid "Your account is %(address)s. Sign in with this address."
-msgstr "アカウントは %(address)s です。このアドレスでサインインしてください。"
+msgid "This course is for %(address)s. Sign in with this address."
+msgstr "この講座は%(address)s向けです。このアドレスでサインインしてください。"
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "{{ course_name }} の受講登録が変更されました"
@@ -3361,32 +3642,40 @@ msgid ""
 "You got this email because your enrollment in {{ course_name }} changed."
 msgstr "このメールは、{{ course_name }} の受講登録が変更されたため送信されました。"
 
-msgid "You earned your {{ course_name }} certificate"
-msgstr "{{ course_name }} の証明書を取得しました"
+msgid "You’ve earned your certificate for"
+msgstr "証明書を取得した講座:"
 
-#. Translators: %(course)s is the course's name in bold.
+msgid "You got this email because you passed {{ course_name }}."
+msgstr "{{ course_name }}に合格されたため、このメールをお送りしています。"
+
+#. Translators: {{ expired_on }} is a date.
+msgid "It expired on {{ expired_on }}."
+msgstr "有効期限は{{ expired_on }}に切れました。"
+
+msgid "You got this email because your {{ course_name }} certificate expired."
+msgstr "{{ course_name }}の証明書の有効期限が切れたため、このメールをお送りしています。"
+
+#. Translators: {{ expires_on }} is a date.
+msgid "It expires on {{ expires_on }}."
+msgstr "有効期限は{{ expires_on }}です。"
+
+#. Translators: %(skip)s is the link "Skip this time".
+msgid "Don’t want these reminders? %(skip)s, and they stop."
+msgstr "このリマインダーが不要な場合は、%(skip)s を選ぶと停止します。"
+
+msgid "Skip this time"
+msgstr "今回はスキップ"
+
 msgid ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
-msgstr ""
-"おめでとうございます！{{ org_name }} の %(course)s "
-"に合格し、証明書を取得しました。証明書の表示、ダウンロード、共有ができます。"
+"You got this email because your {{ course_name }} certificate expires soon."
+msgstr "{{ course_name }}の証明書の有効期限が近づいているため、このメールをお送りしています。"
 
-msgid "You got this email because you completed {{ course_name }}."
-msgstr "このメールは、{{ course_name }} を修了されたため送信されました。"
-
-#. Translators: %(course)s is the course's name in bold; {{ expired_on }} is a
-#. date.
+#. Translators: %(course)s is the course's, program's or session's name in
+#. bold.
 msgid ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
-msgstr "{{ org_name }} の %(course)s の証明書は {{ expired_on }} に有効期限が切れました。"
-
-msgid ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
-msgstr "講座の採点対象の解答とスコアがリセットされたため、最初からやり直せます。アセスメントに再度合格すると、新しい証明書が自動的に発行されます。"
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
+msgstr "{{ org_name }}の%(course)sの証明書が取り消されました。確認した人には、無効であることが表示されます。"
 
 msgid ""
 "You got this email because you held a certificate for {{ course_name }}."
@@ -3500,26 +3789,19 @@ msgid ""
 "email_address }}."
 msgstr "このメールは、{{ email_address }} 宛てに {{ org_name }} の受講枠がリクエストされたため送信されました。"
 
+msgid "Your payment went through. You can start learning now."
+msgstr "お支払いが完了しました。学習を始められます。"
+
 msgid "Thanks for your purchase"
 msgstr "ご購入ありがとうございます"
 
-msgid "Hi {{ first_name }},"
-msgstr "{{ first_name }}様"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "アカウントは %(address)s です。このアドレスでサインインしてください。"
 
 msgid ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
-msgstr ""
-"{{ org_name }} へのお支払いが完了しました。{{ order_date }} にお支払いいただいた注文 {{ order_number "
-"}} の領収書をお送りします。"
-
-msgid ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-msgstr "{{ payment_method }}でお支払い済みです。受講登録が済み、すぐに学習を始められます。"
-
-msgid ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
-msgstr "このメールは、{{ platform_name }} で {{ items }} を購入されたため送信されました。"
+"You got this email because you bought {{ items }} at {{ platform_name }}."
+msgstr "{{ platform_name }}で{{ items }}を購入されたため、このメールをお送りしています。"
 
 #. Translators: {{ reason }} is the payment provider's sentence; %(amount)s is
 #. the currency and amount in
@@ -3569,6 +3851,9 @@ msgid ""
 "You got this email because it is the crash report address of {{ "
 "platform_name }}."
 msgstr "このメールは、このアドレスが {{ platform_name }} のクラッシュレポート送信先であるため送信されました。"
+
+msgid "Hi {{ first_name }},"
+msgstr "{{ first_name }}様"
 
 msgid ""
 "Your order for {{ order_summary }} is confirmed, and {{ tenant_name }} now "
@@ -3780,9 +4065,6 @@ msgid ""
 "This invitation is for %(address)s. Sign in or register with this address."
 msgstr "この招待は %(address)s 宛てです。このアドレスでサインインするか、登録してください。"
 
-msgid "If the button doesn’t work, copy this link into your browser:"
-msgstr "ボタンが機能しない場合は、このリンクをコピーしてブラウザに貼り付けてください："
-
 msgid ""
 "The link works until {{ expires_on }}. A newer invitation replaces this one."
 msgstr "このリンクは {{ expires_on }} まで有効です。新しい招待が届くと、この招待は置き換えられます。"
@@ -3809,17 +4091,26 @@ msgstr "%(title)s の受講枠があります。マイ学習から開いてく�
 msgid "Go to my program"
 msgstr "プログラムへ移動"
 
-msgid "You've earned your %(title)s certificate"
-msgstr "%(title)s の証明書を取得しました"
+msgid "Your certificate is ready"
+msgstr "証明書の準備ができました"
 
-msgid "Congratulations! You passed %(title)s and earned its certificate."
-msgstr "おめでとうございます！%(title)s に合格し、証明書を取得しました。"
+msgid "%(title)s. See it on your profile."
+msgstr "%(title)s。プロフィールで確認できます。"
+
+msgid "Your certificate is ready."
+msgstr "証明書の準備ができました。"
+
+msgid "Expires"
+msgstr "有効期限"
 
 msgid "Self-paced, starts %(day)s"
 msgstr "自己ペース、%(day)s に開始"
 
 msgid "Self-paced"
 msgstr "自己ペース"
+
+msgid "Self-paced, start any time"
+msgstr "自己ペース、いつでも開始可能"
 
 msgid "Instructor-paced"
 msgstr "講師主導"
@@ -3835,14 +4126,18 @@ msgid ""
 "%(organisation)s."
 msgstr "このメールは、%(email)s が %(organisation)s の講座に受講登録したため送信されました。"
 
-msgid "You got this email because %(organisation)s enrolled %(email)s."
-msgstr "このメールは、%(organisation)s が %(email)s を受講登録したため送信されました。"
+msgid ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
+msgstr "%(organisation)sが%(email)sを講座に受講登録したため、このメールをお送りしています。"
 
 msgid "The course"
 msgstr "講座"
 
 msgid "Yours when you pass the course"
 msgstr "講座に合格すると取得できます"
+
+msgid "Manage your email settings"
+msgstr "メール設定を管理"
 
 msgid "You got this email because of your notification settings."
 msgstr "このメールは、あなたの通知設定に基づいて送信されました。"
@@ -4194,6 +4489,12 @@ msgstr "アセスメントのスコア"
 
 msgid "Invited, not enrolled"
 msgstr "招待済み・未登録"
+
+msgid "ORA summary"
+msgstr "ORA サマリー"
+
+msgid "Submission files archive"
+msgstr "提出ファイルアーカイブ"
 
 #. Translators: {report} is the report's name.
 msgid "Your {report} report is ready"

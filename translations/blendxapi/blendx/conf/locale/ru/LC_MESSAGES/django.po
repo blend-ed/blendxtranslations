@@ -89,45 +89,43 @@ msgstr ""
 "работать."
 
 #. Translators: %(organisation)s is the organisation's name.
-msgid "Set your password for %(organisation)s"
-msgstr "Задайте пароль для организации %(organisation)s"
+msgid "You’re invited to %(organisation)s"
+msgstr "Вас приглашают в организацию %(organisation)s"
 
-msgid ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
-msgstr ""
-"Для вас создана учётная запись в организации %(organisation)s. Задайте "
-"пароль, чтобы войти."
+msgid "Your account is ready. Choose a password to start learning."
+msgstr "Ваша учётная запись готова. Придумайте пароль, чтобы начать обучение."
 
-msgid "Choose your password"
-msgstr "Задайте пароль"
+msgid "Choose a password"
+msgstr "Придумайте пароль"
 
-msgid ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgid_plural ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[0] ""
-"Ссылка действует %(days)s день и только один раз. Если она перестанет "
-"работать до того, как вы выберете пароль, попросите администратора в "
-"%(organisation)s отправить её снова."
-msgstr[1] ""
-"Ссылка действует %(days)s дня и только один раз. Если она перестанет "
-"работать до того, как вы выберете пароль, попросите администратора "
-"%(organisation)s отправить ссылку ещё раз."
-msgstr[2] ""
-"Ссылка действует %(days)s дней и только один раз. Если она перестанет "
-"работать до того, как вы выберете пароль, попросите администратора "
-"%(organisation)s отправить ссылку ещё раз."
+msgid "The link works for %(days)s day."
+msgid_plural "The link works for %(days)s days."
+msgstr[0] "Ссылка действует %(days)s день."
+msgstr[1] "Ссылка действует %(days)s дня."
+msgstr[2] "Ссылка действует %(days)s дней."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
 msgstr ""
 "Вы получили это письмо, потому что организация %(organisation)s создала "
 "учётную запись для %(email)s."
+
+msgid "New company signed up by itself: %(tenant)s"
+msgstr "Новая компания зарегистрировалась самостоятельно: %(tenant)s"
+
+msgid "%(tenant)s was opened in %(organisation)s without staff."
+msgstr ""
+"Клиентская организация «%(tenant)s» открыта в организации %(organisation)s "
+"без персонала."
+
+msgid "It waits for you to activate it. Check who it is first."
+msgstr "Она ожидает активации. Сначала проверьте, кто это."
+
+msgid "It is active already. Check who it is."
+msgstr "Она уже активна. Проверьте, кто это."
+
+msgid "Company ID: %(id)s"
+msgstr "ID компании: %(id)s"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold; %(course)s is the course's
@@ -587,6 +585,9 @@ msgstr "Сроки изменены в ваших потоках ({count})"
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} изменил(а) сроки курса {course}."
 
+msgid "Learner"
+msgstr "Слушатель"
+
 msgid "Certificate"
 msgstr "Сертификат"
 
@@ -623,19 +624,38 @@ msgstr "Дата"
 msgid "Verified"
 msgstr "Подтверждён"
 
-msgid "Certificate expired"
-msgstr "Срок действия сертификата истёк"
+msgid "Your certificates are ready"
+msgstr "Ваши сертификаты готовы"
 
-msgid "Your certificate has expired. Take the course again to renew it."
+#. Translators: {course} is the Course's title.
+msgid ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
 msgstr ""
-"Срок действия вашего сертификата истёк. Пройдите курс снова, чтобы продлить "
-"его."
+"Сертификаты курса «{course}» готовы к скачиванию одним ZIP-файлом с PDF."
 
-msgid "Your certificate has expired."
-msgstr "Срок действия вашего сертификата истёк."
+msgid "Download the certificates"
+msgstr "Скачать сертификаты"
 
-msgid "Renew"
-msgstr "Продлить"
+msgid "Your certificate expired"
+msgstr "Срок действия вашего сертификата истёк"
+
+msgid "Your %(title)s certificate expired on %(date)s."
+msgstr "Срок действия вашего сертификата «%(title)s» истёк %(date)s."
+
+msgid "Open the course"
+msgstr "Открыть курс"
+
+msgid "View my certificate"
+msgstr "Посмотреть мой сертификат"
+
+msgid "Issued by mistake"
+msgstr "Выдан по ошибке"
+
+msgid "Academic misconduct"
+msgstr "Нарушение академической честности"
+
+msgid "Identity couldn't be verified"
+msgstr "Не удалось подтвердить личность"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}, вы получили сертификат программы!"
@@ -648,6 +668,51 @@ msgstr "ID сертификата"
 
 msgid "Date of issue"
 msgstr "Дата выдачи"
+
+msgid "Your certificate expires in 30 days"
+msgstr "Срок действия вашего сертификата истекает через 30 дней"
+
+msgid "Your certificate expires in 2 weeks"
+msgstr "Срок действия вашего сертификата истекает через 2 недели"
+
+msgid "Your certificate expires in 1 week"
+msgstr "Срок действия вашего сертификата истекает через 1 неделю"
+
+msgid "Your certificate expires in 3 days"
+msgstr "Срок действия вашего сертификата истекает через 3 дня"
+
+msgid "Your certificate expires in 2 days"
+msgstr "Срок действия вашего сертификата истекает через 2 дня"
+
+msgid "Your certificate expires tomorrow"
+msgstr "Срок действия вашего сертификата истекает завтра"
+
+msgid "Your certificate expires soon"
+msgstr "Срок действия вашего сертификата скоро истекает"
+
+msgid "Your %(title)s certificate expires in 30 days"
+msgstr "Срок действия вашего сертификата «%(title)s» истекает через 30 дней"
+
+msgid "Your %(title)s certificate expires in 2 weeks"
+msgstr "Срок действия вашего сертификата «%(title)s» истекает через 2 недели"
+
+msgid "Your %(title)s certificate expires in 1 week"
+msgstr "Срок действия вашего сертификата «%(title)s» истекает через 1 неделю"
+
+msgid "Your %(title)s certificate expires in 3 days"
+msgstr "Срок действия вашего сертификата «%(title)s» истекает через 3 дня"
+
+msgid "Your %(title)s certificate expires in 2 days"
+msgstr "Срок действия вашего сертификата «%(title)s» истекает через 2 дня"
+
+msgid "Your %(title)s certificate expires tomorrow"
+msgstr "Срок действия вашего сертификата «%(title)s» истекает завтра"
+
+msgid "Your %(title)s certificate expires soon"
+msgstr "Срок действия вашего сертификата «%(title)s» скоро истекает"
+
+msgid "%(title)s. Expires %(date)s."
+msgstr "%(title)s. Действует до %(date)s."
 
 msgid "Invoice"
 msgstr "Счёт"
@@ -780,11 +845,38 @@ msgstr ""
 msgid "Quote %(number)s from %(seller)s"
 msgstr "Коммерческое предложение %(number)s от %(seller)s"
 
+msgid "Card"
+msgstr "Карта"
+
 msgid "card"
 msgstr "карта"
 
+msgid "Online payment"
+msgstr "Онлайн-оплата"
+
+msgid "online payment"
+msgstr "онлайн-оплата"
+
+msgid "Bank transfer"
+msgstr "Банковский перевод"
+
 msgid "bank transfer"
 msgstr "банковский перевод"
+
+msgid "Cash"
+msgstr "Наличные"
+
+msgid "cash"
+msgstr "наличные"
+
+msgid "Cheque"
+msgstr "Банковский чек"
+
+msgid "cheque"
+msgstr "банковский чек"
+
+msgid "Account credit"
+msgstr "Кредит на счёте"
 
 msgid "account credit"
 msgstr "кредит на аккаунте"
@@ -809,11 +901,26 @@ msgstr ""
 msgid "Your purchase"
 msgstr "Ваша покупка"
 
-msgid "Subtotal"
-msgstr "Промежуточный итог"
+msgid "Paid on"
+msgstr "Дата оплаты"
+
+msgid "Item"
+msgstr "Позиция"
+
+msgid "Mode"
+msgstr "Формат"
+
+msgid "Price"
+msgstr "Цена"
+
+msgid "Coupon"
+msgstr "Купон"
 
 msgid "Discount"
 msgstr "Скидка"
+
+msgid "Already paid"
+msgstr "Уже оплачено"
 
 msgid "Tax (included)"
 msgstr "Налог (включён)"
@@ -823,6 +930,21 @@ msgstr "Налог"
 
 msgid "Total paid"
 msgstr "Всего оплачено"
+
+msgid "Refunded"
+msgstr "Средства возвращены"
+
+msgid "Paid with"
+msgstr "Способ оплаты"
+
+msgid "Receipt"
+msgstr "Чек"
+
+msgid "Sold by"
+msgstr "Продавец"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "Если кнопка не работает, скопируйте эту ссылку в браузер:"
 
 msgid "your purchase"
 msgstr "ваша покупка"
@@ -1441,6 +1563,13 @@ msgstr ""
 "разделять обсуждения иначе."
 
 msgid ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+msgstr ""
+"В этой теме обсуждения разделены по группам, а в теме «Общие» — нет. "
+"Разделите также обсуждения в теме «Общие», а затем удалите эту тему."
+
+msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
 "Create a batch first."
 msgstr ""
@@ -1968,6 +2097,12 @@ msgstr "Этот курс уже импортируется. Дождитесь 
 msgid "This response already has a grade."
 msgstr "У этого ответа уже есть оценка."
 
+msgid "Someone else is grading this response."
+msgstr "Этот ответ оценивает кто-то другой."
+
+msgid "This course has ended and its grades can no longer be changed."
+msgstr "Этот курс завершён, и оценки в нём больше нельзя изменить."
+
 msgid "This assessment hasn't opened yet."
 msgstr "Это задание оценивания ещё не открыто."
 
@@ -2011,6 +2146,11 @@ msgstr "Публикация сообщений в обсуждениях это
 
 msgid "This certificate is already revoked."
 msgstr "Этот сертификат уже отозван."
+
+msgid "This certificate has no expiry date to be reminded of."
+msgstr ""
+"У этого сертификата нет даты окончания срока действия, о которой можно "
+"напомнить."
 
 msgid "This person is already on the course team."
 msgstr "Этот человек уже входит в команду курса."
@@ -2290,6 +2430,15 @@ msgstr "Сертификат о посещении"
 msgid "Noted by"
 msgstr "Подпись"
 
+msgid "This certificate has expired"
+msgstr "Срок действия этого сертификата истёк"
+
+msgid ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+msgstr ""
+"Срок действия сертификата за программу «%(program)s» истёк %(date)s. Он "
+"больше не действителен."
+
 msgid "This certificate has been revoked"
 msgstr "Этот сертификат отозван"
 
@@ -2397,6 +2546,54 @@ msgstr ""
 "                    <div>курс <span style=\"font-weight:600;\">%(course_name)s</span></div>\n"
 "                    <div>на уровне ACSF 3.</div>"
 
+msgid "You’re invited to"
+msgstr "Вас приглашают в организацию"
+
+msgid "You sign in with"
+msgstr "Вы входите с помощью"
+
+msgid "Courses"
+msgstr "Курсы"
+
+msgid "From your organization, or from the catalog"
+msgstr "От вашей организации или из каталога"
+
+msgid "From your organization"
+msgstr "От вашей организации"
+
+msgid ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+msgstr ""
+"Вы получили это письмо, потому что организация {{ org_name }} создала "
+"учётную запись для {{ email_address }}."
+
+msgid "You’re invited to {{ org_name }}"
+msgstr "Вас приглашают в организацию {{ org_name }}"
+
+msgid "Open the link to finish creating your account."
+msgstr "Откройте ссылку, чтобы завершить создание учётной записи."
+
+msgid "Confirm your email"
+msgstr "Подтвердите адрес электронной почты"
+
+msgid "Open the link to finish creating your account at {{ platform_name }}."
+msgstr ""
+"Откройте ссылку, чтобы завершить создание учётной записи на {{ platform_name"
+" }}."
+
+msgid "Confirm my email"
+msgstr "Подтвердить мой адрес"
+
+msgid "This link is for {{ email_address }}."
+msgstr "Эта ссылка предназначена для {{ email_address }}."
+
+msgid ""
+"You got this email because an account was created with {{ email_address }}."
+msgstr ""
+"Вы получили это письмо, потому что с адресом {{ email_address }} была "
+"создана учётная запись."
+
 #. Translators: %(when)s is a date and time with its time zone, such as "17
 #. November 2026, 09:30 IST".
 msgid ""
@@ -2489,12 +2686,11 @@ msgstr "Сертификат получен"
 msgid "Sent when a learner earns a course certificate."
 msgstr "Отправляется, когда слушатель получает сертификат курса."
 
-msgid ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
-msgstr ""
-"Отправляется, когда истекает срок действия сертификата слушателя и его "
-"оцениваемые попытки сбрасываются."
+msgid "Certificate expired"
+msgstr "Срок действия сертификата истёк"
+
+msgid "Sent when a learner's certificate expires."
+msgstr "Отправляется, когда срок действия сертификата слушателя истекает."
 
 msgid "Guest purchase — success"
 msgstr "Гостевая покупка — успешно"
@@ -3061,6 +3257,20 @@ msgstr ""
 "Отправляется, когда человека добавляют в команду курса или приглашают по "
 "электронной почте на адрес, у которого уже есть учётная запись."
 
+msgid "Certificate revoked"
+msgstr "Сертификат отозван"
+
+msgid "Sent when staff revoke a learner's certificate."
+msgstr "Отправляется, когда персонал отзывает сертификат слушателя."
+
+msgid "Certificate expires soon"
+msgstr "Срок действия сертификата скоро истечёт"
+
+msgid "Reminds a learner before their course certificate expires."
+msgstr ""
+"Напоминает слушателю до окончания срока действия сертификата о прохождении "
+"курса."
+
 msgid "Essay assignment grade received"
 msgstr "Получена оценка за задание-эссе"
 
@@ -3084,6 +3294,18 @@ msgid ""
 msgstr ""
 "Слушатель отправил работу на задание-эссе, которое включает этап оценки "
 "персоналом."
+
+msgid "Your certificate for %(title)s was revoked."
+msgstr "Ваш сертификат за «%(title)s» отозван."
+
+msgid "Reason: %(reason)s."
+msgstr "Причина: %(reason)s."
+
+msgid "Your results stay as they are."
+msgstr "Ваши результаты остаются без изменений."
+
+msgid "Your %(title)s certificate was revoked"
+msgstr "Ваш сертификат «%(title)s» отозван"
 
 #. Translators: {name} is the person who posted; {title} is the title of their
 #. new community post.
@@ -3135,11 +3357,22 @@ msgstr "Ссылки на политику конфиденциальности 
 msgid "Primary button (rendered)"
 msgstr "Основная кнопка (отрисовано)"
 
+msgid "Comma before the mailing address, when there is one"
+msgstr "Запятая перед почтовым адресом, если он есть"
+
+msgid "Email settings link (rendered)"
+msgstr "Ссылка на настройки писем (в готовом виде)"
+
+msgid "Privacy policy and terms links on their own line (rendered)"
+msgstr ""
+"Ссылки на политику конфиденциальности и условия отдельной строкой (в готовом"
+" виде)"
+
 msgid "Course Enrollment — Success"
 msgstr "Запись на курс — успешно"
 
-msgid "You’ve been enrolled in {{ course_name }}"
-msgstr "Вы записаны на курс «{{ course_name }}»"
+msgid "You’re enrolled in {{ course_name }}"
+msgstr "Вы записаны на курс {{ course_name }}"
 
 msgid "Go to my course"
 msgstr "Перейти к курсу"
@@ -3162,14 +3395,17 @@ msgstr "Почему они получили это письмо"
 msgid "Course picture (rendered)"
 msgstr "Изображение курса (отрисовано)"
 
-msgid "Open the course button (rendered)"
-msgstr "Кнопка «Открыть курс» (отрисовано)"
+msgid "Go to my course button (rendered)"
+msgstr "Кнопка «Перейти к моему курсу» (в готовом виде)"
 
 msgid "Course dates and certificate (rendered)"
 msgstr "Даты курса и сертификат (отрисовано)"
 
 msgid "Course link written out (rendered)"
 msgstr "Ссылка на курс текстом (отрисовано)"
+
+msgid "Email settings link on its own line (rendered)"
+msgstr "Ссылка на настройки писем отдельной строкой (в готовом виде)"
 
 msgid "Course Enrollment — Update"
 msgstr "Запись на курс — обновление"
@@ -3186,31 +3422,76 @@ msgstr "Сертификат получен"
 msgid "Congratulations! You've earned your {{ course_name }} certificate"
 msgstr "Поздравляем! Вы получили сертификат по курсу {{ course_name }}"
 
-msgid "View my certificate"
-msgstr "Посмотреть мой сертификат"
-
 msgid "Certificate URL"
 msgstr "URL сертификата"
+
+msgid "Final grade and that the certificate is ready"
+msgstr "Итоговая оценка и сообщение о готовности сертификата"
+
+msgid "View my certificate button (rendered)"
+msgstr "Кнопка «Посмотреть мой сертификат» (в готовом виде)"
+
+msgid "Certificate number and expiry date (rendered)"
+msgstr "Номер сертификата и дата окончания срока действия (в готовом виде)"
+
+msgid "Certificate link written out (rendered)"
+msgstr "Ссылка на сертификат, записанная полностью (в готовом виде)"
 
 msgid "Certificate Expired"
 msgstr "Срок действия сертификата истёк"
 
 msgid ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
 msgstr ""
-"Отправляется, когда истекает срок действия сертификата слушателя. "
-"Одновременно сбрасываются его оцениваемые попытки и результаты по курсу, "
-"поэтому в тексте это нужно указать."
+"Отправляется, когда срок действия сертификата слушателя истекает. Его "
+"попытки и баллы по курсу остаются без изменений."
 
 msgid "Your {{ course_name }} certificate has expired"
 msgstr "Срок действия вашего сертификата по курсу {{ course_name }} истёк"
 
-msgid "Retake the assessments"
-msgstr "Пройти задания оценивания повторно"
+msgid "Certificate page URL"
+msgstr "URL страницы сертификата"
 
 msgid "Date the certificate expired"
 msgstr "Дата истечения срока действия сертификата"
+
+msgid "Certificate Expires Soon"
+msgstr "Срок действия сертификата скоро истечёт"
+
+msgid ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+msgstr ""
+"Напоминает слушателю за 30, 14, 7, 3, 2 и 1 день до окончания срока действия"
+" сертификата о прохождении курса, пока напоминания о сертификатах включены."
+
+msgid "{{ expiring_heading }}"
+msgstr "{{ expiring_heading }}"
+
+msgid "Certificate expires in ..."
+msgstr "Срок действия сертификата истекает через…"
+
+msgid "Date the certificate expires"
+msgstr "Дата окончания срока действия сертификата"
+
+msgid "Skip this time URL"
+msgstr "URL ссылки «Пропустить на этот раз»"
+
+msgid "Certificate Revoked"
+msgstr "Сертификат отозван"
+
+msgid "Your {{ course_name }} certificate was revoked"
+msgstr "Ваш сертификат за курс {{ course_name }} отозван"
+
+msgid "Course, program or session name"
+msgstr "Название курса, программы или занятия"
+
+msgid "The reason chosen; empty for Other (rendered)"
+msgstr "Выбранная причина; пусто для варианта «Другое» (в готовом виде)"
+
+msgid "Course or certificate URL"
+msgstr "URL курса или сертификата"
 
 msgid "Invitation — New User"
 msgstr "Приглашение — новый пользователь"
@@ -3270,9 +3551,6 @@ msgstr "Их сообщение (отрисовано)"
 
 msgid "You're on the team of {{ course_name }}"
 msgstr "Вы в команде курса {{ course_name }}"
-
-msgid "Open the course"
-msgstr "Открыть курс"
 
 msgid "Who added them"
 msgstr "Кто их добавил"
@@ -3369,8 +3647,17 @@ msgstr "Дата оплаты"
 msgid "Lines and totals (rendered)"
 msgstr "Позиции и итоги (отрисовано)"
 
+msgid "Start learning button (rendered)"
+msgstr "Кнопка «Начать обучение» (в готовом виде)"
+
+msgid "Learning link written out (rendered)"
+msgstr "Ссылка на обучение, записанная полностью (в готовом виде)"
+
 msgid "Who sold it (rendered)"
 msgstr "Кто продал (отображается)"
+
+msgid "Subtotal"
+msgstr "Промежуточный итог"
 
 msgid "Currency"
 msgstr "Валюта"
@@ -3763,12 +4050,12 @@ msgstr "Ссылка на страницу клиентской организа
 msgid "The course is open for you at {{ org_name }}."
 msgstr "Курс открыт для вас в {{ org_name }}."
 
-msgid "You’ve been enrolled in"
-msgstr "Вы записаны на курс"
+msgid "You’re enrolled in"
+msgstr "Вы записаны на"
 
 #. Translators: %(address)s is the learner's email address in bold.
-msgid "Your account is %(address)s. Sign in with this address."
-msgstr "Ваша учётная запись: %(address)s. Войдите с этим адресом."
+msgid "This course is for %(address)s. Sign in with this address."
+msgstr "Этот курс предназначен для %(address)s. Войдите с этим адресом."
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "Ваша запись на {{ course_name }} изменилась"
@@ -3790,37 +4077,46 @@ msgstr ""
 "Вы получили это письмо, потому что ваша запись на {{ course_name }} "
 "изменилась."
 
-msgid "You earned your {{ course_name }} certificate"
-msgstr "Вы получили сертификат по курсу {{ course_name }}"
+msgid "You’ve earned your certificate for"
+msgstr "Вы получили сертификат за"
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
+msgid "You got this email because you passed {{ course_name }}."
+msgstr "Вы получили это письмо, потому что сдали курс {{ course_name }}."
+
+#. Translators: {{ expired_on }} is a date.
+msgid "It expired on {{ expired_on }}."
+msgstr "Срок действия истёк {{ expired_on }}."
+
+msgid "You got this email because your {{ course_name }} certificate expired."
 msgstr ""
-"Поздравляем! Вы успешно прошли %(course)s в {{ org_name }} и получили "
-"сертификат. Его можно просмотреть, скачать и поделиться им."
+"Вы получили это письмо, потому что срок действия вашего сертификата за курс "
+"{{ course_name }} истёк."
 
-msgid "You got this email because you completed {{ course_name }}."
-msgstr "Вы получили это письмо, потому что завершили {{ course_name }}."
+#. Translators: {{ expires_on }} is a date.
+msgid "It expires on {{ expires_on }}."
+msgstr "Срок действия истекает {{ expires_on }}."
 
-#. Translators: %(course)s is the course's name in bold; {{ expired_on }} is a
-#. date.
+#. Translators: %(skip)s is the link "Skip this time".
+msgid "Don’t want these reminders? %(skip)s, and they stop."
+msgstr "Не хотите получать эти напоминания? %(skip)s — и они прекратятся."
+
+msgid "Skip this time"
+msgstr "Пропустить на этот раз"
+
 msgid ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
+"You got this email because your {{ course_name }} certificate expires soon."
 msgstr ""
-"Срок действия вашего сертификата по %(course)s в {{ org_name }} истёк {{ "
-"expired_on }}."
+"Вы получили это письмо, потому что срок действия вашего сертификата за курс "
+"{{ course_name }} скоро истекает."
 
+#. Translators: %(course)s is the course's, program's or session's name in
+#. bold.
 msgid ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
 msgstr ""
-"Ваши оцениваемые попытки и результаты по курсу сброшены, чтобы вы могли "
-"начать заново. Пройдите задания оценивания снова, и новый сертификат будет "
-"выдан автоматически."
+"Ваш сертификат за курс «%(course)s» в организации {{ org_name }} отозван. "
+"Любой, кто его проверит, увидит, что он больше не действителен."
 
 msgid ""
 "You got this email because you held a certificate for {{ course_name }}."
@@ -3959,29 +4255,21 @@ msgstr ""
 "Вы получили это письмо, потому что для {{ email_address }} было запрошено "
 "место в {{ org_name }}."
 
+msgid "Your payment went through. You can start learning now."
+msgstr "Платёж прошёл. Вы можете начать обучение прямо сейчас."
+
 msgid "Thanks for your purchase"
 msgstr "Спасибо за покупку"
 
-msgid "Hi {{ first_name }},"
-msgstr "Здравствуйте, {{ first_name }}!"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "Ваша учётная запись: %(address)s. Войдите с этим адресом."
 
 msgid ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
+"You got this email because you bought {{ items }} at {{ platform_name }}."
 msgstr ""
-"Ваш платёж в {{ org_name }} прошёл. Вот чек по заказу {{ order_number }}, "
-"оплаченному {{ order_date }}."
-
-msgid ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-msgstr ""
-"Оплачено: {{ payment_method }}. Вы записаны и можете приступать к обучению."
-
-msgid ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
-msgstr ""
-"Вы получили это письмо, потому что приобрели {{ items }} на {{ platform_name"
-" }}."
+"Вы получили это письмо, потому что купили {{ items }} на {{ platform_name "
+"}}."
 
 #. Translators: {{ reason }} is the payment provider's sentence; %(amount)s is
 #. the currency and amount in
@@ -4038,6 +4326,9 @@ msgid ""
 msgstr ""
 "Вы получили это письмо, потому что этот адрес указан для отчётов о сбоях {{ "
 "platform_name }}."
+
+msgid "Hi {{ first_name }},"
+msgstr "Здравствуйте, {{ first_name }}!"
 
 msgid ""
 "Your order for {{ order_summary }} is confirmed, and {{ tenant_name }} now "
@@ -4278,9 +4569,6 @@ msgstr ""
 "Это приглашение для %(address)s. Войдите или зарегистрируйтесь с этим "
 "адресом."
 
-msgid "If the button doesn’t work, copy this link into your browser:"
-msgstr "Если кнопка не работает, скопируйте эту ссылку в браузер:"
-
 msgid ""
 "The link works until {{ expires_on }}. A newer invitation replaces this one."
 msgstr "Ссылка действует до {{ expires_on }}. Новое приглашение заменит это."
@@ -4311,17 +4599,26 @@ msgstr ""
 msgid "Go to my program"
 msgstr "Перейти к программе"
 
-msgid "You've earned your %(title)s certificate"
-msgstr "Вы получили сертификат «%(title)s»"
+msgid "Your certificate is ready"
+msgstr "Ваш сертификат готов"
 
-msgid "Congratulations! You passed %(title)s and earned its certificate."
-msgstr "Поздравляем! Вы успешно прошли «%(title)s» и получили сертификат."
+msgid "%(title)s. See it on your profile."
+msgstr "%(title)s. Смотрите в своём профиле."
+
+msgid "Your certificate is ready."
+msgstr "Ваш сертификат готов."
+
+msgid "Expires"
+msgstr "Действует до"
 
 msgid "Self-paced, starts %(day)s"
 msgstr "Самостоятельное обучение, начало %(day)s"
 
 msgid "Self-paced"
 msgstr "Самостоятельное обучение"
+
+msgid "Self-paced, start any time"
+msgstr "Самостоятельное обучение, начать можно в любое время"
 
 msgid "Instructor-paced"
 msgstr "С преподавателем"
@@ -4339,16 +4636,20 @@ msgstr ""
 "Вы получили это письмо, потому что пользователь %(email)s записался на курс "
 "в организации %(organisation)s."
 
-msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgid ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
 msgstr ""
 "Вы получили это письмо, потому что организация %(organisation)s записала "
-"%(email)s."
+"%(email)s на курс."
 
 msgid "The course"
 msgstr "Курс"
 
 msgid "Yours when you pass the course"
 msgstr "Будет вашим после успешного прохождения курса"
+
+msgid "Manage your email settings"
+msgstr "Настроить получение писем"
 
 msgid "You got this email because of your notification settings."
 msgstr ""
@@ -4738,6 +5039,12 @@ msgstr "Результаты оценивания"
 
 msgid "Invited, not enrolled"
 msgstr "Приглашён, не записан"
+
+msgid "ORA summary"
+msgstr "Сводка ORA"
+
+msgid "Submission files archive"
+msgstr "Архив файлов ответов"
 
 #. Translators: {report} is the report's name.
 msgid "Your {report} report is ready"
