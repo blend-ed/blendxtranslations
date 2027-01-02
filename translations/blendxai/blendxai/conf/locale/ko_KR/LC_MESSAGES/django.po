@@ -240,6 +240,9 @@ msgid ""
 "again later."
 msgstr "죄송합니다. 요청을 처리하는 중 오류가 발생했습니다. 나중에 다시 시도하세요."
 
+msgid "AI is turned off while your exam is running."
+msgstr "시험이 진행되는 동안에는 AI가 꺼집니다."
+
 msgid "A valid lesson is required."
 msgstr "유효한 레슨이 필요합니다."
 
@@ -252,6 +255,11 @@ msgstr "이 레슨은 이용할 수 없습니다."
 msgid "The AI tutor is turned off for this course."
 msgstr "이 강의에는 AI 튜터가 꺼져 있습니다."
 
+msgid ""
+"The tutor is off while you take a graded quiz. It's back when you hand it "
+"in."
+msgstr "채점 퀴즈를 푸는 동안에는 튜터가 꺼집니다. 제출하면 다시 사용할 수 있습니다."
+
 msgid "Learning memory is not available."
 msgstr "학습 메모리를 사용할 수 없습니다."
 
@@ -261,10 +269,22 @@ msgstr "메모리 사용 여부를 선택하세요."
 msgid "Goals and preferences must each be text of at most 1000 characters."
 msgstr "목표와 선호 사항은 각각 1000자 이하의 텍스트여야 합니다."
 
+msgid "Choose one of the options."
+msgstr "옵션 중 하나를 선택하세요."
+
 msgid ""
 "I can't read this lesson, so I can't answer questions about it. Please ask "
 "your instructor."
 msgstr "이 레슨을 읽을 수 없어 관련 질문에 답변할 수 없습니다. 강사에게 문의해 주세요."
+
+msgid "You can ask your instructor in Discussions."
+msgstr "토론에서 강사에게 질문할 수 있습니다."
+
+msgid "Send to support"
+msgstr "지원팀에 보내기"
+
+msgid "Sent. You get an email when support answers."
+msgstr "보냈습니다. 지원팀이 답변하면 이메일을 보내 드립니다."
 
 msgid "helpful must be true or false."
 msgstr "helpful은 true 또는 false여야 합니다."
@@ -274,6 +294,12 @@ msgstr "메시지를 찾을 수 없습니다."
 
 msgid "Only an assistant answer can be rated."
 msgstr "어시스턴트 답변만 평가할 수 있습니다."
+
+msgid "Choose a reason, and keep the note under 1000 characters."
+msgstr "이유를 선택하고 메모는 1000자 미만으로 작성하세요."
+
+msgid "Only an assistant answer can be flagged."
+msgstr "어시스턴트의 답변만 신고할 수 있습니다."
 
 msgid "Today"
 msgstr "오늘"
@@ -290,18 +316,24 @@ msgstr "메시지가 필요합니다."
 msgid "Invalid message format."
 msgstr "잘못된 메시지 형식입니다."
 
+msgid "Chat session not found."
+msgstr "채팅 세션을 찾을 수 없습니다."
+
+msgid "There is no answer to try again."
+msgstr "다시 시도할 답변이 없습니다."
+
 msgid "Organization not found."
 msgstr "조직을 찾을 수 없습니다."
 
 msgid "Failed to create a new chat session."
 msgstr "새 채팅 세션을 만들지 못했습니다."
 
-msgid "Chat session not found."
-msgstr "채팅 세션을 찾을 수 없습니다."
-
 msgid ""
 "An error occurred while processing your request. Please try again later."
 msgstr "요청을 처리하는 중 오류가 발생했습니다. 나중에 다시 시도하세요."
+
+msgid "The request could not be sent. Please try again from the Support page."
+msgstr "요청을 보내지 못했습니다. 지원 페이지에서 다시 시도하세요."
 
 msgid "An error occurred while creating the chat session."
 msgstr "채팅 세션을 만드는 중 오류가 발생했습니다."

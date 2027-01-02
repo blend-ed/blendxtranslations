@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "{title}を削除",
   "pgn.Picker.searchPlaceholder": "検索",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "ステップ {step} の下部",
+  "pgn.ProductTour.Checkpoint.close-tour": "閉じる",
   "pgn.ProductTour.Checkpoint.page-index-text": "{totalSteps} 件中 {step} 件目",
   "pgn.ProductTour.Checkpoint.skip-tour": "ツアーをスキップ",
   "pgn.ProductTour.Checkpoint.top-position-text": "ステップ {step} の上部",

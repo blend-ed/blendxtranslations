@@ -84,40 +84,39 @@ msgstr ""
 "working."
 
 #. Translators: %(organisation)s is the organisation's name.
-msgid "Set your password for %(organisation)s"
-msgstr "Set your password for %(organisation)s"
+msgid "You’re invited to %(organisation)s"
+msgstr "You’re invited to %(organisation)s"
 
-msgid ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
-msgstr ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
+msgid "Your account is ready. Choose a password to start learning."
+msgstr "Your account is ready. Choose a password to start learning."
 
-msgid "Choose your password"
-msgstr "Choose your password"
+msgid "Choose a password"
+msgstr "Choose a password"
 
-msgid ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgid_plural ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[0] ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[1] ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
+msgid "The link works for %(days)s day."
+msgid_plural "The link works for %(days)s days."
+msgstr[0] "The link works for %(days)s day."
+msgstr[1] "The link works for %(days)s days."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
 msgstr ""
 "You got this email because %(organisation)s made an account for %(email)s."
+
+msgid "New company signed up by itself: %(tenant)s"
+msgstr "New company signed up by itself: %(tenant)s"
+
+msgid "%(tenant)s was opened in %(organisation)s without staff."
+msgstr "%(tenant)s was opened in %(organisation)s without staff."
+
+msgid "It waits for you to activate it. Check who it is first."
+msgstr "It waits for you to activate it. Check who it is first."
+
+msgid "It is active already. Check who it is."
+msgstr "It is active already. Check who it is."
+
+msgid "Company ID: %(id)s"
+msgstr "Company ID: %(id)s"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold; %(course)s is the course's
@@ -566,6 +565,9 @@ msgstr "Due dates changed in {count} of your Batches"
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} changed the due dates of {course}."
 
+msgid "Learner"
+msgstr "Learner"
+
 msgid "Certificate"
 msgstr "Certificate"
 
@@ -602,17 +604,38 @@ msgstr "Date"
 msgid "Verified"
 msgstr "Verified"
 
-msgid "Certificate expired"
-msgstr "Certificate expired"
+msgid "Your certificates are ready"
+msgstr "Your certificates are ready"
 
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "Your certificate has expired. Take the course again to renew it."
+#. Translators: {course} is the Course's title.
+msgid ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
+msgstr ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
 
-msgid "Your certificate has expired."
-msgstr "Your certificate has expired."
+msgid "Download the certificates"
+msgstr "Download the certificates"
 
-msgid "Renew"
-msgstr "Renew"
+msgid "Your certificate expired"
+msgstr "Your certificate expired"
+
+msgid "Your %(title)s certificate expired on %(date)s."
+msgstr "Your %(title)s certificate expired on %(date)s."
+
+msgid "Open the course"
+msgstr "Open the course"
+
+msgid "View my certificate"
+msgstr "View my certificate"
+
+msgid "Issued by mistake"
+msgstr "Issued by mistake"
+
+msgid "Academic misconduct"
+msgstr "Academic misconduct"
+
+msgid "Identity couldn't be verified"
+msgstr "Identity couldn't be verified"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}, you earned a Program certificate!"
@@ -625,6 +648,51 @@ msgstr "Certificate ID"
 
 msgid "Date of issue"
 msgstr "Date of issue"
+
+msgid "Your certificate expires in 30 days"
+msgstr "Your certificate expires in 30 days"
+
+msgid "Your certificate expires in 2 weeks"
+msgstr "Your certificate expires in 2 weeks"
+
+msgid "Your certificate expires in 1 week"
+msgstr "Your certificate expires in 1 week"
+
+msgid "Your certificate expires in 3 days"
+msgstr "Your certificate expires in 3 days"
+
+msgid "Your certificate expires in 2 days"
+msgstr "Your certificate expires in 2 days"
+
+msgid "Your certificate expires tomorrow"
+msgstr "Your certificate expires tomorrow"
+
+msgid "Your certificate expires soon"
+msgstr "Your certificate expires soon"
+
+msgid "Your %(title)s certificate expires in 30 days"
+msgstr "Your %(title)s certificate expires in 30 days"
+
+msgid "Your %(title)s certificate expires in 2 weeks"
+msgstr "Your %(title)s certificate expires in 2 weeks"
+
+msgid "Your %(title)s certificate expires in 1 week"
+msgstr "Your %(title)s certificate expires in 1 week"
+
+msgid "Your %(title)s certificate expires in 3 days"
+msgstr "Your %(title)s certificate expires in 3 days"
+
+msgid "Your %(title)s certificate expires in 2 days"
+msgstr "Your %(title)s certificate expires in 2 days"
+
+msgid "Your %(title)s certificate expires tomorrow"
+msgstr "Your %(title)s certificate expires tomorrow"
+
+msgid "Your %(title)s certificate expires soon"
+msgstr "Your %(title)s certificate expires soon"
+
+msgid "%(title)s. Expires %(date)s."
+msgstr "%(title)s. Expires %(date)s."
 
 msgid "Invoice"
 msgstr "Invoice"
@@ -753,11 +821,38 @@ msgstr ""
 msgid "Quote %(number)s from %(seller)s"
 msgstr "Quote %(number)s from %(seller)s"
 
+msgid "Card"
+msgstr "Card"
+
 msgid "card"
 msgstr "card"
 
+msgid "Online payment"
+msgstr "Online payment"
+
+msgid "online payment"
+msgstr "online payment"
+
+msgid "Bank transfer"
+msgstr "Bank transfer"
+
 msgid "bank transfer"
 msgstr "bank transfer"
+
+msgid "Cash"
+msgstr "Cash"
+
+msgid "cash"
+msgstr "cash"
+
+msgid "Cheque"
+msgstr "Cheque"
+
+msgid "cheque"
+msgstr "cheque"
+
+msgid "Account credit"
+msgstr "Account credit"
 
 msgid "account credit"
 msgstr "account credit"
@@ -782,11 +877,26 @@ msgstr ""
 msgid "Your purchase"
 msgstr "Your purchase"
 
-msgid "Subtotal"
-msgstr "Subtotal"
+msgid "Paid on"
+msgstr "Paid on"
+
+msgid "Item"
+msgstr "Item"
+
+msgid "Mode"
+msgstr "Mode"
+
+msgid "Price"
+msgstr "Price"
+
+msgid "Coupon"
+msgstr "Coupon"
 
 msgid "Discount"
 msgstr "Discount"
+
+msgid "Already paid"
+msgstr "Already paid"
 
 msgid "Tax (included)"
 msgstr "Tax (included)"
@@ -796,6 +906,21 @@ msgstr "Tax"
 
 msgid "Total paid"
 msgstr "Total paid"
+
+msgid "Refunded"
+msgstr "Refunded"
+
+msgid "Paid with"
+msgstr "Paid with"
+
+msgid "Receipt"
+msgstr "Receipt"
+
+msgid "Sold by"
+msgstr "Sold by"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "If the button doesn’t work, copy this link into your browser:"
 
 msgid "your purchase"
 msgstr "your purchase"
@@ -1374,6 +1499,13 @@ msgstr ""
 "discussions another way."
 
 msgid ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+msgstr ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+
+msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
 "Create a batch first."
 msgstr ""
@@ -1865,6 +1997,12 @@ msgstr ""
 msgid "This response already has a grade."
 msgstr "This response already has a grade."
 
+msgid "Someone else is grading this response."
+msgstr "Someone else is grading this response."
+
+msgid "This course has ended and its grades can no longer be changed."
+msgstr "This course has ended and its grades can no longer be changed."
+
 msgid "This assessment hasn't opened yet."
 msgstr "This assessment hasn't opened yet."
 
@@ -1905,6 +2043,9 @@ msgstr "Posting is closed in this course's discussions for now."
 
 msgid "This certificate is already revoked."
 msgstr "This certificate is already revoked."
+
+msgid "This certificate has no expiry date to be reminded of."
+msgstr "This certificate has no expiry date to be reminded of."
 
 msgid "This person is already on the course team."
 msgstr "This person is already on the course team."
@@ -2163,6 +2304,14 @@ msgstr "Certificate of Attendance"
 msgid "Noted by"
 msgstr "Noted by"
 
+msgid "This certificate has expired"
+msgstr "This certificate has expired"
+
+msgid ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+msgstr ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+
 msgid "This certificate has been revoked"
 msgstr "This certificate has been revoked"
 
@@ -2273,6 +2422,51 @@ msgstr ""
 "                    <div><span style=\"font-weight:600;\">%(course_name)s</span> course</div>\n"
 "                    <div>at ACSF Level 3.</div>"
 
+msgid "You’re invited to"
+msgstr "You’re invited to"
+
+msgid "You sign in with"
+msgstr "You sign in with"
+
+msgid "Courses"
+msgstr "Courses"
+
+msgid "From your organization, or from the catalog"
+msgstr "From your organization, or from the catalog"
+
+msgid "From your organization"
+msgstr "From your organization"
+
+msgid ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+msgstr ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+
+msgid "You’re invited to {{ org_name }}"
+msgstr "You’re invited to {{ org_name }}"
+
+msgid "Open the link to finish creating your account."
+msgstr "Open the link to finish creating your account."
+
+msgid "Confirm your email"
+msgstr "Confirm your email"
+
+msgid "Open the link to finish creating your account at {{ platform_name }}."
+msgstr "Open the link to finish creating your account at {{ platform_name }}."
+
+msgid "Confirm my email"
+msgstr "Confirm my email"
+
+msgid "This link is for {{ email_address }}."
+msgstr "This link is for {{ email_address }}."
+
+msgid ""
+"You got this email because an account was created with {{ email_address }}."
+msgstr ""
+"You got this email because an account was created with {{ email_address }}."
+
 #. Translators: %(when)s is a date and time with its time zone, such as "17
 #. November 2026, 09:30 IST".
 msgid ""
@@ -2363,12 +2557,11 @@ msgstr "Certificate earned"
 msgid "Sent when a learner earns a course certificate."
 msgstr "Sent when a learner earns a course certificate."
 
-msgid ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
-msgstr ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
+msgid "Certificate expired"
+msgstr "Certificate expired"
+
+msgid "Sent when a learner's certificate expires."
+msgstr "Sent when a learner's certificate expires."
 
 msgid "Guest purchase — success"
 msgstr "Guest purchase — success"
@@ -2926,6 +3119,18 @@ msgstr ""
 "Sent when someone is added to a course's team, or invited by email and the "
 "address already has an account."
 
+msgid "Certificate revoked"
+msgstr "Certificate revoked"
+
+msgid "Sent when staff revoke a learner's certificate."
+msgstr "Sent when staff revoke a learner's certificate."
+
+msgid "Certificate expires soon"
+msgstr "Certificate expires soon"
+
+msgid "Reminds a learner before their course certificate expires."
+msgstr "Reminds a learner before their course certificate expires."
+
 msgid "Essay assignment grade received"
 msgstr "Essay assignment grade received"
 
@@ -2950,6 +3155,18 @@ msgid ""
 msgstr ""
 "A learner made a submission for an essay assignment that includes a staff "
 "grading step."
+
+msgid "Your certificate for %(title)s was revoked."
+msgstr "Your certificate for %(title)s was revoked."
+
+msgid "Reason: %(reason)s."
+msgstr "Reason: %(reason)s."
+
+msgid "Your results stay as they are."
+msgstr "Your results stay as they are."
+
+msgid "Your %(title)s certificate was revoked"
+msgstr "Your %(title)s certificate was revoked"
 
 #. Translators: {name} is the person who posted; {title} is the title of their
 #. new community post.
@@ -3001,11 +3218,20 @@ msgstr "Privacy policy and terms links (rendered)"
 msgid "Primary button (rendered)"
 msgstr "Primary button (rendered)"
 
+msgid "Comma before the mailing address, when there is one"
+msgstr "Comma before the mailing address, when there is one"
+
+msgid "Email settings link (rendered)"
+msgstr "Email settings link (rendered)"
+
+msgid "Privacy policy and terms links on their own line (rendered)"
+msgstr "Privacy policy and terms links on their own line (rendered)"
+
 msgid "Course Enrollment — Success"
 msgstr "Course Enrollment — Success"
 
-msgid "You’ve been enrolled in {{ course_name }}"
-msgstr "You’ve been enrolled in {{ course_name }}"
+msgid "You’re enrolled in {{ course_name }}"
+msgstr "You’re enrolled in {{ course_name }}"
 
 msgid "Go to my course"
 msgstr "Go to my course"
@@ -3028,14 +3254,17 @@ msgstr "Why they got the email"
 msgid "Course picture (rendered)"
 msgstr "Course picture (rendered)"
 
-msgid "Open the course button (rendered)"
-msgstr "Open the course button (rendered)"
+msgid "Go to my course button (rendered)"
+msgstr "Go to my course button (rendered)"
 
 msgid "Course dates and certificate (rendered)"
 msgstr "Course dates and certificate (rendered)"
 
 msgid "Course link written out (rendered)"
 msgstr "Course link written out (rendered)"
+
+msgid "Email settings link on its own line (rendered)"
+msgstr "Email settings link on its own line (rendered)"
 
 msgid "Course Enrollment — Update"
 msgstr "Course Enrollment — Update"
@@ -3052,30 +3281,76 @@ msgstr "Certificate Earned"
 msgid "Congratulations! You've earned your {{ course_name }} certificate"
 msgstr "Congratulations! You've earned your {{ course_name }} certificate"
 
-msgid "View my certificate"
-msgstr "View my certificate"
-
 msgid "Certificate URL"
 msgstr "Certificate URL"
+
+msgid "Final grade and that the certificate is ready"
+msgstr "Final grade and that the certificate is ready"
+
+msgid "View my certificate button (rendered)"
+msgstr "View my certificate button (rendered)"
+
+msgid "Certificate number and expiry date (rendered)"
+msgstr "Certificate number and expiry date (rendered)"
+
+msgid "Certificate link written out (rendered)"
+msgstr "Certificate link written out (rendered)"
 
 msgid "Certificate Expired"
 msgstr "Certificate Expired"
 
 msgid ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
 msgstr ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
 
 msgid "Your {{ course_name }} certificate has expired"
 msgstr "Your {{ course_name }} certificate has expired"
 
-msgid "Retake the assessments"
-msgstr "Retake the assessments"
+msgid "Certificate page URL"
+msgstr "Certificate page URL"
 
 msgid "Date the certificate expired"
 msgstr "Date the certificate expired"
+
+msgid "Certificate Expires Soon"
+msgstr "Certificate Expires Soon"
+
+msgid ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+msgstr ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+
+msgid "{{ expiring_heading }}"
+msgstr "{{ expiring_heading }}"
+
+msgid "Certificate expires in ..."
+msgstr "Certificate expires in ..."
+
+msgid "Date the certificate expires"
+msgstr "Date the certificate expires"
+
+msgid "Skip this time URL"
+msgstr "Skip this time URL"
+
+msgid "Certificate Revoked"
+msgstr "Certificate Revoked"
+
+msgid "Your {{ course_name }} certificate was revoked"
+msgstr "Your {{ course_name }} certificate was revoked"
+
+msgid "Course, program or session name"
+msgstr "Course, program or session name"
+
+msgid "The reason chosen; empty for Other (rendered)"
+msgstr "The reason chosen; empty for Other (rendered)"
+
+msgid "Course or certificate URL"
+msgstr "Course or certificate URL"
 
 msgid "Invitation — New User"
 msgstr "Invitation — New User"
@@ -3134,9 +3409,6 @@ msgstr "Their message (rendered)"
 
 msgid "You're on the team of {{ course_name }}"
 msgstr "You're on the team of {{ course_name }}"
-
-msgid "Open the course"
-msgstr "Open the course"
 
 msgid "Who added them"
 msgstr "Who added them"
@@ -3234,8 +3506,17 @@ msgstr "Date paid"
 msgid "Lines and totals (rendered)"
 msgstr "Lines and totals (rendered)"
 
+msgid "Start learning button (rendered)"
+msgstr "Start learning button (rendered)"
+
+msgid "Learning link written out (rendered)"
+msgstr "Learning link written out (rendered)"
+
 msgid "Who sold it (rendered)"
 msgstr "Who sold it (rendered)"
+
+msgid "Subtotal"
+msgstr "Subtotal"
 
 msgid "Currency"
 msgstr "Currency"
@@ -3623,12 +3904,12 @@ msgstr "Tenant page link"
 msgid "The course is open for you at {{ org_name }}."
 msgstr "The course is open for you at {{ org_name }}."
 
-msgid "You’ve been enrolled in"
-msgstr "You’ve been enrolled in"
+msgid "You’re enrolled in"
+msgstr "You’re enrolled in"
 
 #. Translators: %(address)s is the learner's email address in bold.
-msgid "Your account is %(address)s. Sign in with this address."
-msgstr "Your account is %(address)s. Sign in with this address."
+msgid "This course is for %(address)s. Sign in with this address."
+msgstr "This course is for %(address)s. Sign in with this address."
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "Your enrollment in {{ course_name }} changed"
@@ -3649,37 +3930,44 @@ msgid ""
 msgstr ""
 "You got this email because your enrollment in {{ course_name }} changed."
 
-msgid "You earned your {{ course_name }} certificate"
-msgstr "You earned your {{ course_name }} certificate"
+msgid "You’ve earned your certificate for"
+msgstr "You’ve earned your certificate for"
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
+msgid "You got this email because you passed {{ course_name }}."
+msgstr "You got this email because you passed {{ course_name }}."
+
+#. Translators: {{ expired_on }} is a date.
+msgid "It expired on {{ expired_on }}."
+msgstr "It expired on {{ expired_on }}."
+
+msgid "You got this email because your {{ course_name }} certificate expired."
 msgstr ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
+"You got this email because your {{ course_name }} certificate expired."
 
-msgid "You got this email because you completed {{ course_name }}."
-msgstr "You got this email because you completed {{ course_name }}."
+#. Translators: {{ expires_on }} is a date.
+msgid "It expires on {{ expires_on }}."
+msgstr "It expires on {{ expires_on }}."
 
-#. Translators: %(course)s is the course's name in bold; {{ expired_on }} is a
-#. date.
-msgid ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
-msgstr ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
+#. Translators: %(skip)s is the link "Skip this time".
+msgid "Don’t want these reminders? %(skip)s, and they stop."
+msgstr "Don’t want these reminders? %(skip)s, and they stop."
+
+msgid "Skip this time"
+msgstr "Skip this time"
 
 msgid ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
+"You got this email because your {{ course_name }} certificate expires soon."
 msgstr ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
+"You got this email because your {{ course_name }} certificate expires soon."
+
+#. Translators: %(course)s is the course's, program's or session's name in
+#. bold.
+msgid ""
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
+msgstr ""
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
 
 msgid ""
 "You got this email because you held a certificate for {{ course_name }}."
@@ -3815,28 +4103,20 @@ msgstr ""
 "You got this email because a seat at {{ org_name }} was requested for {{ "
 "email_address }}."
 
+msgid "Your payment went through. You can start learning now."
+msgstr "Your payment went through. You can start learning now."
+
 msgid "Thanks for your purchase"
 msgstr "Thanks for your purchase"
 
-msgid "Hi {{ first_name }},"
-msgstr "Hi {{ first_name }},"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "Your account is %(address)s. Sign in with this address."
 
 msgid ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
+"You got this email because you bought {{ items }} at {{ platform_name }}."
 msgstr ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
-
-msgid ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-msgstr ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-
-msgid ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
-msgstr ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
+"You got this email because you bought {{ items }} at {{ platform_name }}."
 
 #. Translators: {{ reason }} is the payment provider's sentence; %(amount)s is
 #. the currency and amount in
@@ -3890,6 +4170,9 @@ msgid ""
 msgstr ""
 "You got this email because it is the crash report address of {{ "
 "platform_name }}."
+
+msgid "Hi {{ first_name }},"
+msgstr "Hi {{ first_name }},"
 
 msgid ""
 "Your order for {{ order_summary }} is confirmed, and {{ tenant_name }} now "
@@ -4119,9 +4402,6 @@ msgid ""
 msgstr ""
 "This invitation is for %(address)s. Sign in or register with this address."
 
-msgid "If the button doesn’t work, copy this link into your browser:"
-msgstr "If the button doesn’t work, copy this link into your browser:"
-
 msgid ""
 "The link works until {{ expires_on }}. A newer invitation replaces this one."
 msgstr ""
@@ -4150,17 +4430,26 @@ msgstr "You have a seat in %(title)s. Open it from My learning."
 msgid "Go to my program"
 msgstr "Go to my program"
 
-msgid "You've earned your %(title)s certificate"
-msgstr "You've earned your %(title)s certificate"
+msgid "Your certificate is ready"
+msgstr "Your certificate is ready"
 
-msgid "Congratulations! You passed %(title)s and earned its certificate."
-msgstr "Congratulations! You passed %(title)s and earned its certificate."
+msgid "%(title)s. See it on your profile."
+msgstr "%(title)s. See it on your profile."
+
+msgid "Your certificate is ready."
+msgstr "Your certificate is ready."
+
+msgid "Expires"
+msgstr "Expires"
 
 msgid "Self-paced, starts %(day)s"
 msgstr "Self-paced, starts %(day)s"
 
 msgid "Self-paced"
 msgstr "Self-paced"
+
+msgid "Self-paced, start any time"
+msgstr "Self-paced, start any time"
 
 msgid "Instructor-paced"
 msgstr "Instructor-paced"
@@ -4178,14 +4467,19 @@ msgstr ""
 "You got this email because %(email)s enrolled in a course at "
 "%(organisation)s."
 
-msgid "You got this email because %(organisation)s enrolled %(email)s."
-msgstr "You got this email because %(organisation)s enrolled %(email)s."
+msgid ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
+msgstr ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
 
 msgid "The course"
 msgstr "The course"
 
 msgid "Yours when you pass the course"
 msgstr "Yours when you pass the course"
+
+msgid "Manage your email settings"
+msgstr "Manage your email settings"
 
 msgid "You got this email because of your notification settings."
 msgstr "You got this email because of your notification settings."
@@ -4569,6 +4863,12 @@ msgstr "Assessment scores"
 
 msgid "Invited, not enrolled"
 msgstr "Invited, not enrolled"
+
+msgid "ORA summary"
+msgstr "ORA summary"
+
+msgid "Submission files archive"
+msgstr "Submission files archive"
 
 #. Translators: {report} is the report's name.
 msgid "Your {report} report is ready"

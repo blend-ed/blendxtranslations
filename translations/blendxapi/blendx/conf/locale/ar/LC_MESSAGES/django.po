@@ -88,52 +88,42 @@ msgstr ""
 " العمل."
 
 #. Translators: %(organisation)s is the organisation's name.
-msgid "Set your password for %(organisation)s"
-msgstr "عيّن كلمة مرورك لـ %(organisation)s"
+msgid "You’re invited to %(organisation)s"
+msgstr "أنت مدعو إلى %(organisation)s"
 
-msgid ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
-msgstr "أُنشئ لك حساب في %(organisation)s. اختر كلمة مرورك لتسجيل الدخول."
+msgid "Your account is ready. Choose a password to start learning."
+msgstr "حسابك جاهز. اختر كلمة مرور لتبدأ التعلّم."
 
-msgid "Choose your password"
-msgstr "اختر كلمة مرورك"
+msgid "Choose a password"
+msgstr "اختر كلمة مرور"
 
-msgid ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgid_plural ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[0] ""
-"يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
-"مرة أخرى."
-msgstr[1] ""
-"يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تختار كلمة المرور، فاطلب من مسؤول في %(organisation)s إرسال الرابط مجددًا."
-msgstr[2] ""
-"يعمل الرابط لمدة %(days)s يومين ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
-"مرة أخرى."
-msgstr[3] ""
-"يعمل الرابط لمدة %(days)s أيام ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
-"مرة أخرى."
-msgstr[4] ""
-"يعمل الرابط لمدة %(days)s يومًا ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
-"مرة أخرى."
-msgstr[5] ""
-"يعمل الرابط لمدة %(days)s يوم ولمرة واحدة فقط. إذا توقف عن العمل قبل أن "
-"تعيّن كلمة المرور، فاطلب من أحد المسؤولين في %(organisation)s إرسال الرابط "
-"مرة أخرى."
+msgid "The link works for %(days)s day."
+msgid_plural "The link works for %(days)s days."
+msgstr[0] "الرابط صالح لمدة %(days)s يوم."
+msgstr[1] "الرابط صالح لمدة %(days)s يوم."
+msgstr[2] "الرابط صالح لمدة %(days)s يومين."
+msgstr[3] "الرابط صالح لمدة %(days)s أيام."
+msgstr[4] "الرابط صالح لمدة %(days)s يومًا."
+msgstr[5] "الرابط صالح لمدة %(days)s يوم."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
 msgstr "تلقيت هذه الرسالة لأن %(organisation)s أنشأت حسابًا لـ %(email)s."
+
+msgid "New company signed up by itself: %(tenant)s"
+msgstr "سجّلت شركة جديدة بنفسها: %(tenant)s"
+
+msgid "%(tenant)s was opened in %(organisation)s without staff."
+msgstr "تم فتح %(tenant)s في %(organisation)s دون طاقم."
+
+msgid "It waits for you to activate it. Check who it is first."
+msgstr "ينتظر منك تفعيله. تحقق من هويته أولًا."
+
+msgid "It is active already. Check who it is."
+msgstr "هو نشط بالفعل. تحقق من هويته."
+
+msgid "Company ID: %(id)s"
+msgstr "معرّف الشركة: %(id)s"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold; %(course)s is the course's
@@ -574,6 +564,9 @@ msgstr "تغيّرت تواريخ الاستحقاق في {count} من دفعا�
 msgid "{actor} changed the due dates of {course}."
 msgstr "غيّر {actor} تواريخ استحقاق {course}."
 
+msgid "Learner"
+msgstr "المتعلم"
+
 msgid "Certificate"
 msgstr "شهادة"
 
@@ -610,17 +603,37 @@ msgstr "التاريخ"
 msgid "Verified"
 msgstr "موثّق"
 
-msgid "Certificate expired"
-msgstr "انتهت صلاحية الشهادة"
+msgid "Your certificates are ready"
+msgstr "شهاداتك جاهزة"
 
-msgid "Your certificate has expired. Take the course again to renew it."
-msgstr "انتهت صلاحية شهادتك. خذ المساق مرة أخرى لتجديدها."
+#. Translators: {course} is the Course's title.
+msgid ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
+msgstr "شهادات {course} جاهزة للتنزيل، في ملف ZIP واحد من ملفات PDF."
 
-msgid "Your certificate has expired."
-msgstr "انتهت صلاحية شهادتك."
+msgid "Download the certificates"
+msgstr "نزّل الشهادات"
 
-msgid "Renew"
-msgstr "جدِّد"
+msgid "Your certificate expired"
+msgstr "انتهت صلاحية شهادتك"
+
+msgid "Your %(title)s certificate expired on %(date)s."
+msgstr "انتهت صلاحية شهادة %(title)s الخاصة بك في %(date)s."
+
+msgid "Open the course"
+msgstr "افتح المساق"
+
+msgid "View my certificate"
+msgstr "عرض شهادتي"
+
+msgid "Issued by mistake"
+msgstr "صدرت عن طريق الخطأ"
+
+msgid "Academic misconduct"
+msgstr "سوء سلوك أكاديمي"
+
+msgid "Identity couldn't be verified"
+msgstr "تعذّر التحقق من الهوية"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}، لقد حصلت على شهادة البرنامج!"
@@ -633,6 +646,51 @@ msgstr "معرّف الشهادة"
 
 msgid "Date of issue"
 msgstr "تاريخ الإصدار"
+
+msgid "Your certificate expires in 30 days"
+msgstr "تنتهي صلاحية شهادتك خلال 30 يومًا"
+
+msgid "Your certificate expires in 2 weeks"
+msgstr "تنتهي صلاحية شهادتك خلال أسبوعين"
+
+msgid "Your certificate expires in 1 week"
+msgstr "تنتهي صلاحية شهادتك خلال أسبوع"
+
+msgid "Your certificate expires in 3 days"
+msgstr "تنتهي صلاحية شهادتك خلال 3 أيام"
+
+msgid "Your certificate expires in 2 days"
+msgstr "تنتهي صلاحية شهادتك خلال يومين"
+
+msgid "Your certificate expires tomorrow"
+msgstr "تنتهي صلاحية شهادتك غدًا"
+
+msgid "Your certificate expires soon"
+msgstr "تنتهي صلاحية شهادتك قريبًا"
+
+msgid "Your %(title)s certificate expires in 30 days"
+msgstr "تنتهي صلاحية شهادة %(title)s خلال 30 يومًا"
+
+msgid "Your %(title)s certificate expires in 2 weeks"
+msgstr "تنتهي صلاحية شهادة %(title)s خلال أسبوعين"
+
+msgid "Your %(title)s certificate expires in 1 week"
+msgstr "تنتهي صلاحية شهادة %(title)s خلال أسبوع"
+
+msgid "Your %(title)s certificate expires in 3 days"
+msgstr "تنتهي صلاحية شهادة %(title)s خلال 3 أيام"
+
+msgid "Your %(title)s certificate expires in 2 days"
+msgstr "تنتهي صلاحية شهادة %(title)s خلال يومين"
+
+msgid "Your %(title)s certificate expires tomorrow"
+msgstr "تنتهي صلاحية شهادة %(title)s غدًا"
+
+msgid "Your %(title)s certificate expires soon"
+msgstr "تنتهي صلاحية شهادة %(title)s قريبًا"
+
+msgid "%(title)s. Expires %(date)s."
+msgstr "%(title)s. تنتهي صلاحيتها في %(date)s."
 
 msgid "Invoice"
 msgstr "الفاتورة"
@@ -755,11 +813,38 @@ msgstr "تلقيت هذه الرسالة لأن %(organisation)s أرسلت عر
 msgid "Quote %(number)s from %(seller)s"
 msgstr "عرض السعر %(number)s من %(seller)s"
 
+msgid "Card"
+msgstr "بطاقة"
+
 msgid "card"
 msgstr "بطاقة"
 
+msgid "Online payment"
+msgstr "الدفع عبر الإنترنت"
+
+msgid "online payment"
+msgstr "دفع عبر الإنترنت"
+
+msgid "Bank transfer"
+msgstr "تحويل مصرفي"
+
 msgid "bank transfer"
 msgstr "تحويل مصرفي"
+
+msgid "Cash"
+msgstr "نقدًا"
+
+msgid "cash"
+msgstr "نقدًا"
+
+msgid "Cheque"
+msgstr "شيك"
+
+msgid "cheque"
+msgstr "شيك"
+
+msgid "Account credit"
+msgstr "رصيد في الحساب"
 
 msgid "account credit"
 msgstr "رصيد الحساب"
@@ -784,11 +869,26 @@ msgstr ""
 msgid "Your purchase"
 msgstr "مشترياتك"
 
-msgid "Subtotal"
-msgstr "المجموع الفرعي"
+msgid "Paid on"
+msgstr "تاريخ الدفع"
+
+msgid "Item"
+msgstr "العنصر"
+
+msgid "Mode"
+msgstr "النمط"
+
+msgid "Price"
+msgstr "السعر"
+
+msgid "Coupon"
+msgstr "القسيمة"
 
 msgid "Discount"
 msgstr "الخصم"
+
+msgid "Already paid"
+msgstr "مدفوع بالفعل"
 
 msgid "Tax (included)"
 msgstr "الضريبة (مشمولة)"
@@ -798,6 +898,21 @@ msgstr "الضريبة"
 
 msgid "Total paid"
 msgstr "إجمالي المدفوع"
+
+msgid "Refunded"
+msgstr "تم استرداد المبلغ"
+
+msgid "Paid with"
+msgstr "طريقة الدفع"
+
+msgid "Receipt"
+msgstr "الإيصال"
+
+msgid "Sold by"
+msgstr "البائع"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "إذا لم يعمل الزر، فانسخ هذا الرابط في متصفحك:"
 
 msgid "your purchase"
 msgstr "عملية الشراء الخاصة بك"
@@ -1360,6 +1475,13 @@ msgstr ""
 "لهذا المساق نقاشات منفصلة لكل دفعة. أوقف ذلك لتقسيم نقاشاته بطريقة أخرى."
 
 msgid ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+msgstr ""
+"لهذا الموضوع نقاشات منفصلة لكل مجموعة، بخلاف «عام». اجعل لـ «عام» نقاشات "
+"منفصلة أيضًا، ثم أزل الموضوع."
+
+msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
 "Create a batch first."
 msgstr ""
@@ -1832,6 +1954,12 @@ msgstr "يجري استيراد هذا المساق بالفعل. انتظر ح�
 msgid "This response already has a grade."
 msgstr "لهذه الإجابة درجة بالفعل."
 
+msgid "Someone else is grading this response."
+msgstr "يقيّم شخص آخر هذه الإجابة."
+
+msgid "This course has ended and its grades can no longer be changed."
+msgstr "انتهى هذا المساق ولم يعد من الممكن تغيير درجاته."
+
 msgid "This assessment hasn't opened yet."
 msgstr "لم يُفتح هذا التقييم بعد."
 
@@ -1873,6 +2001,9 @@ msgstr "النشر مغلق حاليًا في نقاشات هذا المساق."
 
 msgid "This certificate is already revoked."
 msgstr "هذه الشهادة ملغاة بالفعل."
+
+msgid "This certificate has no expiry date to be reminded of."
+msgstr "ليس لهذه الشهادة تاريخ انتهاء صلاحية للتذكير به."
 
 msgid "This person is already on the course team."
 msgstr "هذا الشخص ضمن فريق المساق بالفعل."
@@ -2131,6 +2262,13 @@ msgstr "شهادة حضور"
 msgid "Noted by"
 msgstr "دوّنه"
 
+msgid "This certificate has expired"
+msgstr "انتهت صلاحية هذه الشهادة"
+
+msgid ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+msgstr "انتهت صلاحية شهادة %(program)s في %(date)s. لم تعد صالحة."
+
 msgid "This certificate has been revoked"
 msgstr "تم إلغاء هذه الشهادة"
 
@@ -2236,6 +2374,50 @@ msgstr ""
 "                    <div><span style=\"font-weight:600;\">%(course_name)s</span></div>\n"
 "                    <div>في المستوى 3 من إطار ACSF.</div>"
 
+msgid "You’re invited to"
+msgstr "أنت مدعو إلى"
+
+msgid "You sign in with"
+msgstr "تسجّل الدخول باستخدام"
+
+msgid "Courses"
+msgstr "المساقات"
+
+msgid "From your organization, or from the catalog"
+msgstr "من مؤسستك، أو من الكتالوج"
+
+msgid "From your organization"
+msgstr "من مؤسستك"
+
+msgid ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+msgstr ""
+"تلقيت هذه الرسالة لأن {{ org_name }} أنشأت حسابًا للعنوان {{ email_address "
+"}}."
+
+msgid "You’re invited to {{ org_name }}"
+msgstr "أنت مدعو إلى {{ org_name }}"
+
+msgid "Open the link to finish creating your account."
+msgstr "افتح الرابط لإكمال إنشاء حسابك."
+
+msgid "Confirm your email"
+msgstr "أكّد بريدك الإلكتروني"
+
+msgid "Open the link to finish creating your account at {{ platform_name }}."
+msgstr "افتح الرابط لإكمال إنشاء حسابك على {{ platform_name }}."
+
+msgid "Confirm my email"
+msgstr "أكّد بريدي الإلكتروني"
+
+msgid "This link is for {{ email_address }}."
+msgstr "هذا الرابط مخصص لـ {{ email_address }}."
+
+msgid ""
+"You got this email because an account was created with {{ email_address }}."
+msgstr "تلقيت هذه الرسالة لأنه تم إنشاء حساب بالعنوان {{ email_address }}."
+
 #. Translators: %(when)s is a date and time with its time zone, such as "17
 #. November 2026, 09:30 IST".
 msgid ""
@@ -2321,10 +2503,11 @@ msgstr "تم الحصول على الشهادة"
 msgid "Sent when a learner earns a course certificate."
 msgstr "يُرسل عندما يحصل متعلم على شهادة مساق."
 
-msgid ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
-msgstr "يُرسل عند انتهاء صلاحية شهادة متعلم وإعادة تعيين محاولاته المُقيَّمة."
+msgid "Certificate expired"
+msgstr "انتهت صلاحية الشهادة"
+
+msgid "Sent when a learner's certificate expires."
+msgstr "تُرسل عند انتهاء صلاحية شهادة متعلم."
 
 msgid "Guest purchase — success"
 msgstr "شراء الزائر — تم بنجاح"
@@ -2858,6 +3041,18 @@ msgstr ""
 "تُرسل عند إضافة شخص إلى فريق مساق، أو دعوته بالبريد الإلكتروني عندما يكون "
 "للعنوان حساب بالفعل."
 
+msgid "Certificate revoked"
+msgstr "تم إلغاء الشهادة"
+
+msgid "Sent when staff revoke a learner's certificate."
+msgstr "تُرسل عندما يلغي الطاقم شهادة متعلم."
+
+msgid "Certificate expires soon"
+msgstr "الشهادة تنتهي صلاحيتها قريبًا"
+
+msgid "Reminds a learner before their course certificate expires."
+msgstr "يذكّر المتعلم قبل انتهاء صلاحية شهادة مساقه."
+
 msgid "Essay assignment grade received"
 msgstr "تم استلام درجة الواجب المقالي"
 
@@ -2878,6 +3073,18 @@ msgid ""
 "A learner made a submission for an essay assignment that includes a staff "
 "grading step."
 msgstr "قدّم متعلم تسليمًا لواجب مقالي يتضمن خطوة تصحيح من الطاقم."
+
+msgid "Your certificate for %(title)s was revoked."
+msgstr "تم إلغاء شهادتك في %(title)s."
+
+msgid "Reason: %(reason)s."
+msgstr "السبب: %(reason)s."
+
+msgid "Your results stay as they are."
+msgstr "تبقى نتائجك كما هي."
+
+msgid "Your %(title)s certificate was revoked"
+msgstr "تم إلغاء شهادة %(title)s الخاصة بك"
 
 #. Translators: {name} is the person who posted; {title} is the title of their
 #. new community post.
@@ -2929,11 +3136,20 @@ msgstr "روابط سياسة الخصوصية والشروط (معروضة)"
 msgid "Primary button (rendered)"
 msgstr "الزر الرئيسي (معروض)"
 
+msgid "Comma before the mailing address, when there is one"
+msgstr "فاصلة قبل العنوان البريدي، عند وجوده"
+
+msgid "Email settings link (rendered)"
+msgstr "رابط إعدادات البريد الإلكتروني (معروض)"
+
+msgid "Privacy policy and terms links on their own line (rendered)"
+msgstr "رابطا سياسة الخصوصية والشروط في سطر مستقل (معروض)"
+
 msgid "Course Enrollment — Success"
 msgstr "التسجيل في المساق — تم بنجاح"
 
-msgid "You’ve been enrolled in {{ course_name }}"
-msgstr "تم تسجيلك في {{ course_name }}"
+msgid "You’re enrolled in {{ course_name }}"
+msgstr "أنت مسجّل في {{ course_name }}"
 
 msgid "Go to my course"
 msgstr "انتقل إلى مساقي"
@@ -2956,14 +3172,17 @@ msgstr "سبب تلقيهم الرسالة"
 msgid "Course picture (rendered)"
 msgstr "صورة المساق (معروضة)"
 
-msgid "Open the course button (rendered)"
-msgstr "زر فتح المساق (معروض)"
+msgid "Go to my course button (rendered)"
+msgstr "زر «انتقل إلى مساقي» (معروض)"
 
 msgid "Course dates and certificate (rendered)"
 msgstr "تواريخ المساق والشهادة (معروضة)"
 
 msgid "Course link written out (rendered)"
 msgstr "رابط المساق مكتوبًا بالكامل (معروض)"
+
+msgid "Email settings link on its own line (rendered)"
+msgstr "رابط إعدادات البريد الإلكتروني في سطر مستقل (معروض)"
 
 msgid "Course Enrollment — Update"
 msgstr "التسجيل في المساق — تحديث"
@@ -2980,30 +3199,76 @@ msgstr "تم الحصول على الشهادة"
 msgid "Congratulations! You've earned your {{ course_name }} certificate"
 msgstr "تهانينا! لقد حصلت على شهادة {{ course_name }}"
 
-msgid "View my certificate"
-msgstr "عرض شهادتي"
-
 msgid "Certificate URL"
 msgstr "URL الشهادة"
+
+msgid "Final grade and that the certificate is ready"
+msgstr "الدرجة النهائية وأن الشهادة جاهزة"
+
+msgid "View my certificate button (rendered)"
+msgstr "زر «اعرض شهادتي» (معروض)"
+
+msgid "Certificate number and expiry date (rendered)"
+msgstr "رقم الشهادة وتاريخ انتهاء صلاحيتها (معروض)"
+
+msgid "Certificate link written out (rendered)"
+msgstr "رابط الشهادة مكتوبًا كاملًا (معروض)"
 
 msgid "Certificate Expired"
 msgstr "انتهت صلاحية الشهادة"
 
 msgid ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
 msgstr ""
-"يُرسل عند انتهاء صلاحية شهادة متعلم. تُعاد في الوقت نفسه تعيين محاولاته "
-"المُقيَّمة ودرجاته في المساق، لذا يجب أن يذكر النص ذلك."
+"تُرسل عند انتهاء صلاحية شهادة متعلم. وتبقى محاولاته ودرجاته في المساق كما "
+"هي."
 
 msgid "Your {{ course_name }} certificate has expired"
 msgstr "انتهت صلاحية شهادة {{ course_name }} الخاصة بك"
 
-msgid "Retake the assessments"
-msgstr "أعد التقييمات"
+msgid "Certificate page URL"
+msgstr "عنوان URL لصفحة الشهادة"
 
 msgid "Date the certificate expired"
 msgstr "تاريخ انتهاء صلاحية الشهادة"
+
+msgid "Certificate Expires Soon"
+msgstr "الشهادة تنتهي صلاحيتها قريبًا"
+
+msgid ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+msgstr ""
+"يذكّر المتعلم قبل 30 يومًا و14 يومًا و7 أيام و3 أيام ويومين ويوم واحد من "
+"انتهاء صلاحية شهادة مساقه، ما دامت تذكيرات الشهادات مفعّلة."
+
+msgid "{{ expiring_heading }}"
+msgstr "{{ expiring_heading }}"
+
+msgid "Certificate expires in ..."
+msgstr "تنتهي صلاحية الشهادة خلال..."
+
+msgid "Date the certificate expires"
+msgstr "تاريخ انتهاء صلاحية الشهادة"
+
+msgid "Skip this time URL"
+msgstr "عنوان URL لـ «تخطَّ هذه المرة»"
+
+msgid "Certificate Revoked"
+msgstr "الشهادة ملغاة"
+
+msgid "Your {{ course_name }} certificate was revoked"
+msgstr "تم إلغاء شهادتك في {{ course_name }}"
+
+msgid "Course, program or session name"
+msgstr "اسم المساق أو البرنامج أو الجلسة"
+
+msgid "The reason chosen; empty for Other (rendered)"
+msgstr "السبب المختار؛ فارغ عند «أخرى» (معروض)"
+
+msgid "Course or certificate URL"
+msgstr "عنوان URL للمساق أو الشهادة"
 
 msgid "Invitation — New User"
 msgstr "الدعوة — مستخدم جديد"
@@ -3060,9 +3325,6 @@ msgstr "رسالتهم (معروضة)"
 
 msgid "You're on the team of {{ course_name }}"
 msgstr "أنت ضمن فريق {{ course_name }}"
-
-msgid "Open the course"
-msgstr "افتح المساق"
 
 msgid "Who added them"
 msgstr "من أضافهم"
@@ -3159,8 +3421,17 @@ msgstr "تاريخ الدفع"
 msgid "Lines and totals (rendered)"
 msgstr "البنود والإجماليات (معروضة)"
 
+msgid "Start learning button (rendered)"
+msgstr "زر «ابدأ التعلّم» (معروض)"
+
+msgid "Learning link written out (rendered)"
+msgstr "رابط التعلّم مكتوبًا كاملًا (معروض)"
+
 msgid "Who sold it (rendered)"
 msgstr "جهة البيع (معروضة)"
+
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
 
 msgid "Currency"
 msgstr "العملة"
@@ -3534,12 +3805,12 @@ msgstr "رابط صفحة المؤسسة العميلة"
 msgid "The course is open for you at {{ org_name }}."
 msgstr "المساق مفتوح لك لدى {{ org_name }}."
 
-msgid "You’ve been enrolled in"
-msgstr "تم تسجيلك في"
+msgid "You’re enrolled in"
+msgstr "أنت مسجّل في"
 
 #. Translators: %(address)s is the learner's email address in bold.
-msgid "Your account is %(address)s. Sign in with this address."
-msgstr "حسابك هو %(address)s. سجّل الدخول بهذا العنوان."
+msgid "This course is for %(address)s. Sign in with this address."
+msgstr "هذا المساق مخصص لـ %(address)s. سجِّل الدخول بهذا العنوان."
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "تغيّر تسجيلك في {{ course_name }}"
@@ -3559,35 +3830,43 @@ msgid ""
 "You got this email because your enrollment in {{ course_name }} changed."
 msgstr "تلقيت هذه الرسالة لأن تسجيلك في {{ course_name }} تغيّر."
 
-msgid "You earned your {{ course_name }} certificate"
-msgstr "حصلت على شهادة {{ course_name }}"
+msgid "You’ve earned your certificate for"
+msgstr "حصلت على شهادتك في"
 
-#. Translators: %(course)s is the course's name in bold.
+msgid "You got this email because you passed {{ course_name }}."
+msgstr "تلقيت هذه الرسالة لأنك اجتزت {{ course_name }}."
+
+#. Translators: {{ expired_on }} is a date.
+msgid "It expired on {{ expired_on }}."
+msgstr "انتهت صلاحيتها في {{ expired_on }}."
+
+msgid "You got this email because your {{ course_name }} certificate expired."
+msgstr "تلقيت هذه الرسالة لأن شهادتك في {{ course_name }} انتهت صلاحيتها."
+
+#. Translators: {{ expires_on }} is a date.
+msgid "It expires on {{ expires_on }}."
+msgstr "تنتهي صلاحيتها في {{ expires_on }}."
+
+#. Translators: %(skip)s is the link "Skip this time".
+msgid "Don’t want these reminders? %(skip)s, and they stop."
+msgstr "لا تريد هذه التذكيرات؟ %(skip)s، وستتوقف."
+
+msgid "Skip this time"
+msgstr "تخطَّ هذه المرة"
+
 msgid ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
+"You got this email because your {{ course_name }} certificate expires soon."
 msgstr ""
-"تهانينا! لقد اجتزت %(course)s في {{ org_name }} وحصلت على شهادته. يمكنك "
-"عرضها وتنزيلها ومشاركتها."
+"تلقيت هذه الرسالة لأن شهادتك في {{ course_name }} تنتهي صلاحيتها قريبًا."
 
-msgid "You got this email because you completed {{ course_name }}."
-msgstr "تلقيت هذه الرسالة لأنك أكملت {{ course_name }}."
-
-#. Translators: %(course)s is the course's name in bold; {{ expired_on }} is a
-#. date.
+#. Translators: %(course)s is the course's, program's or session's name in
+#. bold.
 msgid ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
 msgstr ""
-"انتهت صلاحية شهادتك في %(course)s في {{ org_name }} بتاريخ {{ expired_on }}."
-
-msgid ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
-msgstr ""
-"تمت إعادة تعيين محاولاتك المُقيَّمة ودرجاتك في المساق لتبدأ من جديد. اجتز "
-"التقييمات مرة أخرى وستصدر شهادة جديدة تلقائيًا."
+"تم إلغاء شهادتك في %(course)s لدى {{ org_name }}. كل من يتحقق منها يرى أنها "
+"لم تعد صالحة."
 
 msgid ""
 "You got this email because you held a certificate for {{ course_name }}."
@@ -3713,26 +3992,18 @@ msgid ""
 msgstr ""
 "تلقيت هذه الرسالة لأن مقعدًا لدى {{ org_name }} طُلب لـ {{ email_address }}."
 
+msgid "Your payment went through. You can start learning now."
+msgstr "تمت عملية الدفع. يمكنك بدء التعلّم الآن."
+
 msgid "Thanks for your purchase"
 msgstr "شكرًا على شرائك"
 
-msgid "Hi {{ first_name }},"
-msgstr "مرحبًا {{ first_name }}،"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "حسابك هو %(address)s. سجّل الدخول بهذا العنوان."
 
 msgid ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
-msgstr ""
-"تمت عملية دفعك إلى {{ org_name }} بنجاح. إليك إيصالك للطلب {{ order_number "
-"}}، المدفوع في {{ order_date }}."
-
-msgid ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-msgstr ""
-"تم الدفع بواسطة {{ payment_method }}. أنت مسجّل ويمكنك بدء التعلّم الآن."
-
-msgid ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
+"You got this email because you bought {{ items }} at {{ platform_name }}."
 msgstr "تلقيت هذه الرسالة لأنك اشتريت {{ items }} على {{ platform_name }}."
 
 #. Translators: {{ reason }} is the payment provider's sentence; %(amount)s is
@@ -3786,6 +4057,9 @@ msgid ""
 msgstr ""
 "تلقيت هذه الرسالة لأن هذا العنوان هو عنوان تقارير الأعطال لـ {{ "
 "platform_name }}."
+
+msgid "Hi {{ first_name }},"
+msgstr "مرحبًا {{ first_name }}،"
 
 msgid ""
 "Your order for {{ order_summary }} is confirmed, and {{ tenant_name }} now "
@@ -4009,9 +4283,6 @@ msgid ""
 msgstr ""
 "هذه الدعوة موجّهة إلى %(address)s. سجّل الدخول أو أنشئ حسابًا بهذا العنوان."
 
-msgid "If the button doesn’t work, copy this link into your browser:"
-msgstr "إذا لم يعمل الزر، فانسخ هذا الرابط في متصفحك:"
-
 msgid ""
 "The link works until {{ expires_on }}. A newer invitation replaces this one."
 msgstr "يعمل الرابط حتى {{ expires_on }}. وتحلّ أي دعوة أحدث محلّ هذه الدعوة."
@@ -4038,17 +4309,26 @@ msgstr "لديك مقعد في %(title)s. افتحه من تعلّمي."
 msgid "Go to my program"
 msgstr "انتقل إلى برنامجي"
 
-msgid "You've earned your %(title)s certificate"
-msgstr "حصلت على شهادة %(title)s"
+msgid "Your certificate is ready"
+msgstr "شهادتك جاهزة"
 
-msgid "Congratulations! You passed %(title)s and earned its certificate."
-msgstr "تهانينا! لقد اجتزت %(title)s وحصلت على شهادته."
+msgid "%(title)s. See it on your profile."
+msgstr "%(title)s. اطّلع عليها في ملفك الشخصي."
+
+msgid "Your certificate is ready."
+msgstr "شهادتك جاهزة."
+
+msgid "Expires"
+msgstr "تنتهي الصلاحية"
 
 msgid "Self-paced, starts %(day)s"
 msgstr "تعلم ذاتي، يبدأ %(day)s"
 
 msgid "Self-paced"
 msgstr "تعلم ذاتي"
+
+msgid "Self-paced, start any time"
+msgstr "ذاتي الإيقاع، ابدأ في أي وقت"
 
 msgid "Instructor-paced"
 msgstr "التعلم بإشراف معلم"
@@ -4064,14 +4344,18 @@ msgid ""
 "%(organisation)s."
 msgstr "تلقيت هذه الرسالة لأن %(email)s سجّل في مساق لدى %(organisation)s."
 
-msgid "You got this email because %(organisation)s enrolled %(email)s."
-msgstr "تلقيت هذه الرسالة لأن %(organisation)s سجّلت %(email)s."
+msgid ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
+msgstr "تلقيت هذه الرسالة لأن %(organisation)s سجّلت %(email)s في مساق."
 
 msgid "The course"
 msgstr "المساق"
 
 msgid "Yours when you pass the course"
 msgstr "تحصل عليها عند اجتيازك المساق"
+
+msgid "Manage your email settings"
+msgstr "إدارة إعدادات بريدك الإلكتروني"
 
 msgid "You got this email because of your notification settings."
 msgstr "تلقيت هذه الرسالة بسبب إعدادات الإشعارات لديك."
@@ -4455,6 +4739,12 @@ msgstr "درجات التقييم"
 
 msgid "Invited, not enrolled"
 msgstr "تمت دعوته، غير مسجّل"
+
+msgid "ORA summary"
+msgstr "ملخّص الإجابات المفتوحة"
+
+msgid "Submission files archive"
+msgstr "أرشيف ملفات التسليم"
 
 #. Translators: {report} is the report's name.
 msgid "Your {report} report is ready"

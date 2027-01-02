@@ -86,37 +86,39 @@ msgstr ""
 "အလုပ်မလုပ်တော့ပါ။"
 
 #. Translators: %(organisation)s is the organisation's name.
-msgid "Set your password for %(organisation)s"
-msgstr "%(organisation)s အတွက် သင့်စကားဝှက်ကို သတ်မှတ်ပါ"
+msgid "You’re invited to %(organisation)s"
+msgstr "%(organisation)s သို့ သင့်ကို ဖိတ်ကြားထားပါသည်"
 
-msgid ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
-msgstr ""
-"%(organisation)s တွင် သင့်အတွက် အကောင့်တစ်ခု ပြုလုပ်ပေးထားသည်။ အကောင့်ဝင်ရန်"
-" သင့်စကားဝှက်ကို ရွေးပါ။"
+msgid "Your account is ready. Choose a password to start learning."
+msgstr "သင့်အကောင့် အသင့်ဖြစ်ပါပြီ။ သင်ယူမှု စတင်ရန် စကားဝှက် ရွေးပါ။"
 
-msgid "Choose your password"
-msgstr "သင့်စကားဝှက်ကို ရွေးပါ"
+msgid "Choose a password"
+msgstr "စကားဝှက် ရွေးပါ"
 
-msgid ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgid_plural ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[0] ""
-"လင့်ခ်သည် %(days)s ရက် အသုံးပြုနိုင်ပြီး တစ်ကြိမ်သာ အသုံးပြုနိုင်သည်။ "
-"သင့်စကားဝှက် မရွေးမီ ၎င်း အလုပ်မလုပ်တော့ပါက လင့်ခ်ကို ထပ်ပို့ရန် "
-"%(organisation)s ရှိ အက်ဒမင်ကို တောင်းဆိုပါ။"
+msgid "The link works for %(days)s day."
+msgid_plural "The link works for %(days)s days."
+msgstr[0] "လင့်ခ်သည် %(days)s ရက် အသုံးပြုနိုင်ပါသည်။"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
 msgstr ""
 "%(organisation)s က %(email)s အတွက် အကောင့်တစ်ခု ပြုလုပ်ထားသောကြောင့် သင် "
 "ဤအီးမေးလ်ကို ရရှိခြင်း ဖြစ်သည်။"
+
+msgid "New company signed up by itself: %(tenant)s"
+msgstr "ကုမ္ပဏီအသစ်တစ်ခု ကိုယ်တိုင် အကောင့်ဖွင့်ခဲ့သည်- %(tenant)s"
+
+msgid "%(tenant)s was opened in %(organisation)s without staff."
+msgstr "%(tenant)s ကို %(organisation)s တွင် ဝန်ထမ်းမပါဘဲ ဖွင့်ခဲ့သည်။"
+
+msgid "It waits for you to activate it. Check who it is first."
+msgstr "သင် အသက်သွင်းရန် စောင့်နေပါသည်။ မည်သူဖြစ်သည်ကို အရင်စစ်ဆေးပါ။"
+
+msgid "It is active already. Check who it is."
+msgstr "အသက်ဝင်နေပြီဖြစ်ပါသည်။ မည်သူဖြစ်သည်ကို စစ်ဆေးပါ။"
+
+msgid "Company ID: %(id)s"
+msgstr "ကုမ္ပဏီ ID- %(id)s"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold; %(course)s is the course's
@@ -589,6 +591,9 @@ msgstr "သင့်အသုတ် {count} ခုတွင် သတ်မှ�
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} က {course} ၏ သတ်မှတ်ရက်များကို ပြောင်းခဲ့သည်။"
 
+msgid "Learner"
+msgstr "သင်ယူသူ"
+
 msgid "Certificate"
 msgstr "လက်မှတ်"
 
@@ -627,18 +632,39 @@ msgstr "ရက်စွဲ"
 msgid "Verified"
 msgstr "အတည်ပြုပြီး"
 
-msgid "Certificate expired"
-msgstr "လက်မှတ် သက်တမ်းကုန်ပြီ"
+msgid "Your certificates are ready"
+msgstr "သင့်လက်မှတ်များ အသင့်ဖြစ်ပါပြီ"
 
-msgid "Your certificate has expired. Take the course again to renew it."
+#. Translators: {course} is the Course's title.
+msgid ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
 msgstr ""
-"သင့်လက်မှတ် သက်တမ်းကုန်သွားပါပြီ။ သက်တမ်းတိုးရန် သင်တန်းကို ထပ်မံတက်ရောက်ပါ။"
+"{course} ၏ လက်မှတ်များကို PDF များပါသော ZIP ဖိုင်တစ်ခုအဖြစ် "
+"ဒေါင်းလုဒ်လုပ်ရန် အသင့်ဖြစ်ပါပြီ။"
 
-msgid "Your certificate has expired."
-msgstr "သင့်လက်မှတ် သက်တမ်းကုန်သွားပြီ။"
+msgid "Download the certificates"
+msgstr "လက်မှတ်များ ဒေါင်းလုဒ်လုပ်ရန်"
 
-msgid "Renew"
-msgstr "သက်တမ်းတိုးရန်"
+msgid "Your certificate expired"
+msgstr "သင့်လက်မှတ် သက်တမ်းကုန်သွားပါပြီ"
+
+msgid "Your %(title)s certificate expired on %(date)s."
+msgstr "သင့် %(title)s လက်မှတ်သည် %(date)s တွင် သက်တမ်းကုန်သွားပါပြီ။"
+
+msgid "Open the course"
+msgstr "သင်တန်းကို ဖွင့်ရန်"
+
+msgid "View my certificate"
+msgstr "ကျွန်ုပ်၏ လက်မှတ်ကို ကြည့်ရန်"
+
+msgid "Issued by mistake"
+msgstr "အမှားဖြင့် ထုတ်ပေးခဲ့သည်"
+
+msgid "Academic misconduct"
+msgstr "ပညာရေးဆိုင်ရာ မသမာမှု"
+
+msgid "Identity couldn't be verified"
+msgstr "အထောက်အထားကို အတည်ပြု၍ မရပါ"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}၊ သင် ပရိုဂရမ် လက်မှတ်တစ်ခု ရရှိပါပြီ!"
@@ -651,6 +677,51 @@ msgstr "လက်မှတ် ID"
 
 msgid "Date of issue"
 msgstr "ထုတ်ပေးသည့်ရက်"
+
+msgid "Your certificate expires in 30 days"
+msgstr "သင့်လက်မှတ်သည် ရက် 30 အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your certificate expires in 2 weeks"
+msgstr "သင့်လက်မှတ်သည် 2 ပတ်အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your certificate expires in 1 week"
+msgstr "သင့်လက်မှတ်သည် 1 ပတ်အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your certificate expires in 3 days"
+msgstr "သင့်လက်မှတ်သည် 3 ရက်အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your certificate expires in 2 days"
+msgstr "သင့်လက်မှတ်သည် 2 ရက်အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your certificate expires tomorrow"
+msgstr "သင့်လက်မှတ်သည် မနက်ဖြန် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your certificate expires soon"
+msgstr "သင့်လက်မှတ် မကြာမီ သက်တမ်းကုန်ပါမည်"
+
+msgid "Your %(title)s certificate expires in 30 days"
+msgstr "သင့် %(title)s လက်မှတ်သည် ရက် 30 အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your %(title)s certificate expires in 2 weeks"
+msgstr "သင့် %(title)s လက်မှတ်သည် 2 ပတ်အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your %(title)s certificate expires in 1 week"
+msgstr "သင့် %(title)s လက်မှတ်သည် 1 ပတ်အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your %(title)s certificate expires in 3 days"
+msgstr "သင့် %(title)s လက်မှတ်သည် 3 ရက်အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your %(title)s certificate expires in 2 days"
+msgstr "သင့် %(title)s လက်မှတ်သည် 2 ရက်အကြာတွင် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your %(title)s certificate expires tomorrow"
+msgstr "သင့် %(title)s လက်မှတ်သည် မနက်ဖြန် သက်တမ်းကုန်ပါမည်"
+
+msgid "Your %(title)s certificate expires soon"
+msgstr "သင့် %(title)s လက်မှတ် မကြာမီ သက်တမ်းကုန်ပါမည်"
+
+msgid "%(title)s. Expires %(date)s."
+msgstr "%(title)s။ %(date)s တွင် သက်တမ်းကုန်မည်။"
 
 msgid "Invoice"
 msgstr "ငွေတောင်းခံလွှာ"
@@ -785,11 +856,38 @@ msgstr ""
 msgid "Quote %(number)s from %(seller)s"
 msgstr "%(seller)s မှ စျေးနှုန်းတင်ပြချက် %(number)s"
 
+msgid "Card"
+msgstr "ကတ်"
+
 msgid "card"
 msgstr "ကတ်"
 
+msgid "Online payment"
+msgstr "အွန်လိုင်း ငွေပေးချေမှု"
+
+msgid "online payment"
+msgstr "အွန်လိုင်း ငွေပေးချေမှု"
+
+msgid "Bank transfer"
+msgstr "ဘဏ်ငွေလွှဲ"
+
 msgid "bank transfer"
 msgstr "ဘဏ်ငွေလွှဲ"
+
+msgid "Cash"
+msgstr "ငွေသား"
+
+msgid "cash"
+msgstr "ငွေသား"
+
+msgid "Cheque"
+msgstr "ချက်လက်မှတ်"
+
+msgid "cheque"
+msgstr "ချက်လက်မှတ်"
+
+msgid "Account credit"
+msgstr "အကောင့် ခရက်ဒစ်"
 
 msgid "account credit"
 msgstr "အကောင့် ခရက်ဒစ်"
@@ -814,11 +912,26 @@ msgstr ""
 msgid "Your purchase"
 msgstr "သင့်ဝယ်ယူမှု"
 
-msgid "Subtotal"
-msgstr "စုစုပေါင်းခွဲ"
+msgid "Paid on"
+msgstr "ပေးချေသည့်ရက်"
+
+msgid "Item"
+msgstr "ပစ္စည်း"
+
+msgid "Mode"
+msgstr "ပုံစံ"
+
+msgid "Price"
+msgstr "စျေးနှုန်း"
+
+msgid "Coupon"
+msgstr "ကူပွန်"
 
 msgid "Discount"
 msgstr "လျှော့စျေး"
+
+msgid "Already paid"
+msgstr "ပေးချေပြီးသား"
 
 msgid "Tax (included)"
 msgstr "အခွန် (ပါဝင်ပြီး)"
@@ -828,6 +941,21 @@ msgstr "အခွန်"
 
 msgid "Total paid"
 msgstr "ပေးချေပြီး စုစုပေါင်း"
+
+msgid "Refunded"
+msgstr "ငွေပြန်အမ်းပြီး"
+
+msgid "Paid with"
+msgstr "ငွေပေးချေသည့်နည်းလမ်း"
+
+msgid "Receipt"
+msgstr "ပြေစာ"
+
+msgid "Sold by"
+msgstr "ရောင်းချသူ"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "ခလုတ် အလုပ်မလုပ်ပါက ဤလင့်ခ်ကို သင့်ဘရောက်ဇာထဲသို့ ကူးထည့်ပါ:"
 
 msgid "your purchase"
 msgstr "သင့်ဝယ်ယူမှု"
@@ -1449,6 +1577,14 @@ msgstr ""
 "ဆွေးနွေးမှုများကို အခြားနည်းဖြင့် ခွဲရန် ထိုအရာကို ပိတ်ပါ။"
 
 msgid ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+msgstr ""
+"ဤခေါင်းစဉ်တွင် အုပ်စုတစ်ခုချင်းအတွက် သီးခြားဆွေးနွေးမှုများ ရှိသော်လည်း "
+"“အထွေထွေ” တွင် မရှိပါ။ “အထွေထွေ” ကိုပါ သီးခြားဆွေးနွေးမှုများ ပေးပြီးမှ "
+"ခေါင်းစဉ်ကို ဖယ်ရှားပါ။"
+
+msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
 "Create a batch first."
 msgstr ""
@@ -1988,6 +2124,13 @@ msgstr ""
 msgid "This response already has a grade."
 msgstr "ဤတုံ့ပြန်ချက်တွင် အမှတ် ရှိပြီးဖြစ်သည်။"
 
+msgid "Someone else is grading this response."
+msgstr "အခြားတစ်ဦးက ဤအဖြေကို အမှတ်ပေးနေပါသည်။"
+
+msgid "This course has ended and its grades can no longer be changed."
+msgstr ""
+"ဤသင်တန်း ပြီးဆုံးသွားပြီဖြစ်သဖြင့် အမှတ်အဆင့်များကို ပြောင်း၍ မရတော့ပါ။"
+
 msgid "This assessment hasn't opened yet."
 msgstr "ဤအကဲဖြတ်ချက်ကို မဖွင့်ရသေးပါ။"
 
@@ -2035,6 +2178,9 @@ msgstr ""
 
 msgid "This certificate is already revoked."
 msgstr "ဤလက်မှတ်ကို ရုပ်သိမ်းပြီးဖြစ်သည်။"
+
+msgid "This certificate has no expiry date to be reminded of."
+msgstr "ဤလက်မှတ်တွင် သတိပေးရန် သက်တမ်းကုန်ရက် မရှိပါ။"
 
 msgid "This person is already on the course team."
 msgstr "ဤပုဂ္ဂိုလ်သည် သင်တန်းအဖွဲ့တွင် ရှိပြီးသားဖြစ်သည်။"
@@ -2320,6 +2466,15 @@ msgstr "တက်ရောက်မှု လက်မှတ်"
 msgid "Noted by"
 msgstr "မှတ်သားသူ"
 
+msgid "This certificate has expired"
+msgstr "ဤလက်မှတ် သက်တမ်းကုန်သွားပါပြီ"
+
+msgid ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+msgstr ""
+"%(program)s ၏ လက်မှတ်သည် %(date)s တွင် သက်တမ်းကုန်သွားပါပြီ။ "
+"အကျုံးမဝင်တော့ပါ။"
+
 msgid "This certificate has been revoked"
 msgstr "ဤလက်မှတ်ကို ရုပ်သိမ်းထားသည်"
 
@@ -2430,6 +2585,54 @@ msgstr ""
 "                    <div><span style=\"font-weight:600;\">%(course_name)s</span> သင်တန်းကို</div>\n"
 "                    <div>ACSF အဆင့် 3 ဖြင့် အောင်မြင်စွာ ပြီးဆုံးခဲ့ပါသည်။</div>"
 
+msgid "You’re invited to"
+msgstr "သင့်ကို ဖိတ်ကြားထားသည်မှာ"
+
+msgid "You sign in with"
+msgstr "သင် အကောင့်ဝင်သည့်နည်းလမ်း"
+
+msgid "Courses"
+msgstr "သင်တန်းများ"
+
+msgid "From your organization, or from the catalog"
+msgstr "သင့်အဖွဲ့အစည်းထံမှ သို့မဟုတ် ကတ်တလောက်မှ"
+
+msgid "From your organization"
+msgstr "သင့်အဖွဲ့အစည်းထံမှ"
+
+msgid ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+msgstr ""
+"{{ org_name }} က {{ email_address }} အတွက် အကောင့်ဖန်တီးပေးသဖြင့် ဤအီးမေးလ် "
+"ရရှိခြင်းဖြစ်ပါသည်။"
+
+msgid "You’re invited to {{ org_name }}"
+msgstr "{{ org_name }} သို့ သင့်ကို ဖိတ်ကြားထားပါသည်"
+
+msgid "Open the link to finish creating your account."
+msgstr "သင့်အကောင့်ဖန်တီးခြင်းကို ပြီးအောင်လုပ်ရန် လင့်ခ်ကို ဖွင့်ပါ။"
+
+msgid "Confirm your email"
+msgstr "သင့်အီးမေးလ်ကို အတည်ပြုပါ"
+
+msgid "Open the link to finish creating your account at {{ platform_name }}."
+msgstr ""
+"{{ platform_name }} တွင် သင့်အကောင့်ဖန်တီးခြင်းကို ပြီးအောင်လုပ်ရန် "
+"လင့်ခ်ကို ဖွင့်ပါ။"
+
+msgid "Confirm my email"
+msgstr "ကျွန်ုပ်၏ အီးမေးလ်ကို အတည်ပြုရန်"
+
+msgid "This link is for {{ email_address }}."
+msgstr "ဤလင့်ခ်သည် {{ email_address }} အတွက် ဖြစ်ပါသည်။"
+
+msgid ""
+"You got this email because an account was created with {{ email_address }}."
+msgstr ""
+"{{ email_address }} ဖြင့် အကောင့်တစ်ခု ဖန်တီးထားသဖြင့် ဤအီးမေးလ် "
+"ရရှိခြင်းဖြစ်ပါသည်။"
+
 #. Translators: %(when)s is a date and time with its time zone, such as "17
 #. November 2026, 09:30 IST".
 msgid ""
@@ -2522,12 +2725,11 @@ msgstr "လက်မှတ် ရရှိပြီး"
 msgid "Sent when a learner earns a course certificate."
 msgstr "သင်ယူသူတစ်ဦး သင်တန်းလက်မှတ် ရရှိသည့်အခါ ပို့ပါသည်။"
 
-msgid ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
-msgstr ""
-"သင်ယူသူ၏ လက်မှတ် သက်တမ်းကုန်ပြီး ၎င်း၏ အမှတ်ပေးကြိုးစားမှုများကို "
-"ပြန်လည်သတ်မှတ်သည့်အခါ ပို့ပါသည်။"
+msgid "Certificate expired"
+msgstr "လက်မှတ် သက်တမ်းကုန်ပြီ"
+
+msgid "Sent when a learner's certificate expires."
+msgstr "သင်ယူသူ၏ လက်မှတ် သက်တမ်းကုန်သောအခါ ပို့ပါသည်။"
 
 msgid "Guest purchase — success"
 msgstr "ဧည့်သည် ဝယ်ယူမှု — အောင်မြင်သည်"
@@ -3123,6 +3325,18 @@ msgstr ""
 "တစ်စုံတစ်ဦးကို သင်တန်းအဖွဲ့သို့ ထည့်သည့်အခါ၊ သို့မဟုတ် အီးမေးလ်ဖြင့် "
 "ဖိတ်ကြားပြီး ထိုလိပ်စာတွင် အကောင့်ရှိပြီးဖြစ်သည့်အခါ ပို့သည်။"
 
+msgid "Certificate revoked"
+msgstr "လက်မှတ် ရုပ်သိမ်းပြီး"
+
+msgid "Sent when staff revoke a learner's certificate."
+msgstr "ဝန်ထမ်းက သင်ယူသူ၏ လက်မှတ်ကို ရုပ်သိမ်းသောအခါ ပို့ပါသည်။"
+
+msgid "Certificate expires soon"
+msgstr "လက်မှတ် မကြာမီ သက်တမ်းကုန်မည်"
+
+msgid "Reminds a learner before their course certificate expires."
+msgstr "သင်တန်းလက်မှတ် သက်တမ်းမကုန်မီ သင်ယူသူကို သတိပေးပါသည်။"
+
 msgid "Essay assignment grade received"
 msgstr "စာစီစာကုံး အလုပ်ပေးစာ အမှတ်ရရှိပြီ"
 
@@ -3149,6 +3363,18 @@ msgid ""
 msgstr ""
 "သင်ယူသူတစ်ဦးသည် ဝန်ထမ်းအမှတ်ပေးအဆင့်ပါသော စာစီစာကုံး အလုပ်ပေးစာအတွက် "
 "တင်သွင်းမှုတစ်ခု ပြုလုပ်ခဲ့သည်။"
+
+msgid "Your certificate for %(title)s was revoked."
+msgstr "%(title)s ၏ သင့်လက်မှတ်ကို ရုပ်သိမ်းခဲ့ပါသည်။"
+
+msgid "Reason: %(reason)s."
+msgstr "အကြောင်းရင်း- %(reason)s။"
+
+msgid "Your results stay as they are."
+msgstr "သင့်ရလဒ်များ ထိုအတိုင်း ကျန်ရှိပါသည်။"
+
+msgid "Your %(title)s certificate was revoked"
+msgstr "သင့် %(title)s လက်မှတ်ကို ရုပ်သိမ်းခဲ့ပါသည်"
 
 #. Translators: {name} is the person who posted; {title} is the title of their
 #. new community post.
@@ -3200,11 +3426,22 @@ msgstr "ကိုယ်ရေးအချက်အလက် မူဝါဒန�
 msgid "Primary button (rendered)"
 msgstr "ပင်မခလုတ် (ပြသထားသည်)"
 
+msgid "Comma before the mailing address, when there is one"
+msgstr "စာပို့လိပ်စာ ရှိသည့်အခါ ၎င်းရှေ့ရှိ ကော်မာ"
+
+msgid "Email settings link (rendered)"
+msgstr "အီးမေးလ် ဆက်တင် လင့်ခ် (ဖော်ပြပြီး)"
+
+msgid "Privacy policy and terms links on their own line (rendered)"
+msgstr ""
+"သီးခြားစာကြောင်းရှိ ကိုယ်ရေးအချက်အလက် မူဝါဒနှင့် စည်းမျဉ်းလင့်ခ်များ "
+"(ဖော်ပြပြီး)"
+
 msgid "Course Enrollment — Success"
 msgstr "သင်တန်း စာရင်းသွင်းခြင်း — အောင်မြင်သည်"
 
-msgid "You’ve been enrolled in {{ course_name }}"
-msgstr "သင့်ကို {{ course_name }} တွင် စာရင်းသွင်းပြီးပါပြီ"
+msgid "You’re enrolled in {{ course_name }}"
+msgstr "သင်သည် {{ course_name }} တွင် စာရင်းသွင်းပြီးပါပြီ"
 
 msgid "Go to my course"
 msgstr "ကျွန်ုပ်၏ သင်တန်းသို့ သွားရန်"
@@ -3227,14 +3464,17 @@ msgstr "၎င်းတို့ အီးမေးလ် ရရှိရသည�
 msgid "Course picture (rendered)"
 msgstr "သင်တန်းပုံ (ပြသထားသည်)"
 
-msgid "Open the course button (rendered)"
-msgstr "သင်တန်းဖွင့်ရန် ခလုတ် (ပြသထားသည်)"
+msgid "Go to my course button (rendered)"
+msgstr "ကျွန်ုပ်၏ သင်တန်းသို့ သွားရန် ခလုတ် (ဖော်ပြပြီး)"
 
 msgid "Course dates and certificate (rendered)"
 msgstr "သင်တန်း ရက်စွဲများနှင့် လက်မှတ် (ပြသထားသည်)"
 
 msgid "Course link written out (rendered)"
 msgstr "စာဖြင့် ရေးပြထားသော သင်တန်းလင့်ခ် (ပြသထားသည်)"
+
+msgid "Email settings link on its own line (rendered)"
+msgstr "သီးခြားစာကြောင်းရှိ အီးမေးလ် ဆက်တင် လင့်ခ် (ဖော်ပြပြီး)"
 
 msgid "Course Enrollment — Update"
 msgstr "သင်တန်း စာရင်းသွင်းခြင်း — အပ်ဒိတ်"
@@ -3251,31 +3491,76 @@ msgstr "လက်မှတ် ရရှိပြီး"
 msgid "Congratulations! You've earned your {{ course_name }} certificate"
 msgstr "ဂုဏ်ယူပါသည်။ သင်သည် {{ course_name }} လက်မှတ်ကို ရရှိခဲ့ပါပြီ"
 
-msgid "View my certificate"
-msgstr "ကျွန်ုပ်၏ လက်မှတ်ကို ကြည့်ရန်"
-
 msgid "Certificate URL"
 msgstr "လက်မှတ် URL"
+
+msgid "Final grade and that the certificate is ready"
+msgstr "နောက်ဆုံးအမှတ်အဆင့်နှင့် လက်မှတ် အသင့်ဖြစ်ကြောင်း"
+
+msgid "View my certificate button (rendered)"
+msgstr "ကျွန်ုပ်၏ လက်မှတ်ကို ကြည့်ရန် ခလုတ် (ဖော်ပြပြီး)"
+
+msgid "Certificate number and expiry date (rendered)"
+msgstr "လက်မှတ်နံပါတ်နှင့် သက်တမ်းကုန်ရက် (ဖော်ပြပြီး)"
+
+msgid "Certificate link written out (rendered)"
+msgstr "ရေးဖော်ပြထားသော လက်မှတ်လင့်ခ် (ဖော်ပြပြီး)"
 
 msgid "Certificate Expired"
 msgstr "လက်မှတ် သက်တမ်းကုန်ပြီ"
 
 msgid ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
 msgstr ""
-"သင်ယူသူ၏ လက်မှတ် သက်တမ်းကုန်သည့်အခါ ပို့ပါသည်။ ၎င်း၏ သင်တန်းအတွက် "
-"အမှတ်ပေးကြိုးစားမှုများနှင့် အမှတ်များကို တစ်ချိန်တည်းတွင် "
-"ပြန်လည်သတ်မှတ်သဖြင့် စာသားတွင် ထိုအကြောင်း ဖော်ပြရမည်။"
+"သင်ယူသူ၏ လက်မှတ် သက်တမ်းကုန်သောအခါ ပို့ပါသည်။ သင်တန်းအတွက် ၎င်းတို့၏ "
+"ကြိုးစားမှုများနှင့် ရမှတ်များ ထိုအတိုင်း ကျန်ရှိပါသည်။"
 
 msgid "Your {{ course_name }} certificate has expired"
 msgstr "သင့် {{ course_name }} လက်မှတ် သက်တမ်းကုန်သွားပါပြီ"
 
-msgid "Retake the assessments"
-msgstr "အကဲဖြတ်ချက်များကို ပြန်ဖြေဆိုရန်"
+msgid "Certificate page URL"
+msgstr "လက်မှတ်စာမျက်နှာ URL"
 
 msgid "Date the certificate expired"
 msgstr "လက်မှတ် သက်တမ်းကုန်သည့်ရက်"
+
+msgid "Certificate Expires Soon"
+msgstr "လက်မှတ် မကြာမီ သက်တမ်းကုန်မည်"
+
+msgid ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+msgstr ""
+"လက်မှတ် သတိပေးချက်များ ဖွင့်ထားစဉ် သင်တန်းလက်မှတ် သက်တမ်းမကုန်မီ ရက် 30၊ 14၊"
+" 7၊ 3၊ 2 နှင့် 1 ရက်အလိုတွင် သင်ယူသူကို သတိပေးပါသည်။"
+
+msgid "{{ expiring_heading }}"
+msgstr "{{ expiring_heading }}"
+
+msgid "Certificate expires in ..."
+msgstr "လက်မှတ် သက်တမ်းကုန်မည့်အချိန်..."
+
+msgid "Date the certificate expires"
+msgstr "လက်မှတ် သက်တမ်းကုန်သည့် ရက်စွဲ"
+
+msgid "Skip this time URL"
+msgstr "ဤတစ်ကြိမ် ကျော်ရန် URL"
+
+msgid "Certificate Revoked"
+msgstr "လက်မှတ် ရုပ်သိမ်းပြီး"
+
+msgid "Your {{ course_name }} certificate was revoked"
+msgstr "သင့် {{ course_name }} လက်မှတ်ကို ရုပ်သိမ်းခဲ့ပါသည်"
+
+msgid "Course, program or session name"
+msgstr "သင်တန်း၊ ပရိုဂရမ် သို့မဟုတ် စာသင်ချိန် အမည်"
+
+msgid "The reason chosen; empty for Other (rendered)"
+msgstr "ရွေးထားသော အကြောင်းရင်း၊ အခြား အတွက် ဗလာ (ဖော်ပြပြီး)"
+
+msgid "Course or certificate URL"
+msgstr "သင်တန်း သို့မဟုတ် လက်မှတ် URL"
 
 msgid "Invitation — New User"
 msgstr "ဖိတ်ကြားချက် — အသုံးပြုသူအသစ်"
@@ -3336,9 +3621,6 @@ msgstr "၎င်းတို့၏ မက်ဆေ့ချ် (ပြသထာ
 
 msgid "You're on the team of {{ course_name }}"
 msgstr "သင်သည် {{ course_name }} ၏ အဖွဲ့တွင် ပါဝင်သည်"
-
-msgid "Open the course"
-msgstr "သင်တန်းကို ဖွင့်ရန်"
 
 msgid "Who added them"
 msgstr "ထည့်သွင်းသူ"
@@ -3436,8 +3718,17 @@ msgstr "ငွေပေးချေသည့်ရက်"
 msgid "Lines and totals (rendered)"
 msgstr "စာကြောင်းများနှင့် စုစုပေါင်းများ (ပြသထားသည်)"
 
+msgid "Start learning button (rendered)"
+msgstr "သင်ယူမှု စတင်ရန် ခလုတ် (ဖော်ပြပြီး)"
+
+msgid "Learning link written out (rendered)"
+msgstr "ရေးဖော်ပြထားသော သင်ယူမှု လင့်ခ် (ဖော်ပြပြီး)"
+
 msgid "Who sold it (rendered)"
 msgstr "ရောင်းချသူ (ပြသထားသည်)"
+
+msgid "Subtotal"
+msgstr "စုစုပေါင်းခွဲ"
 
 msgid "Currency"
 msgstr "ငွေကြေး"
@@ -3832,12 +4123,12 @@ msgstr "ဖောက်သည်အဖွဲ့အစည်း စာမျက�
 msgid "The course is open for you at {{ org_name }}."
 msgstr "{{ org_name }} တွင် သင့်အတွက် သင်တန်းကို ဖွင့်ထားပါသည်။"
 
-msgid "You’ve been enrolled in"
-msgstr "သင့်ကို စာရင်းသွင်းပေးထားသည်မှာ"
+msgid "You’re enrolled in"
+msgstr "သင် စာရင်းသွင်းထားသည်မှာ"
 
 #. Translators: %(address)s is the learner's email address in bold.
-msgid "Your account is %(address)s. Sign in with this address."
-msgstr "သင့်အကောင့်သည် %(address)s ဖြစ်သည်။ ဤလိပ်စာဖြင့် အကောင့်ဝင်ပါ။"
+msgid "This course is for %(address)s. Sign in with this address."
+msgstr "ဤသင်တန်းသည် %(address)s အတွက် ဖြစ်ပါသည်။ ဤလိပ်စာဖြင့် အကောင့်ဝင်ပါ။"
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "{{ course_name }} တွင် သင့်စာရင်းသွင်းမှု ပြောင်းလဲသွားပါသည်"
@@ -3860,40 +4151,47 @@ msgstr ""
 "{{ course_name }} တွင် သင့်စာရင်းသွင်းမှု ပြောင်းလဲခဲ့သောကြောင့် "
 "ဤအီးမေးလ်ကို သင်ရရှိခြင်း ဖြစ်ပါသည်။"
 
-msgid "You earned your {{ course_name }} certificate"
-msgstr "သင်သည် {{ course_name }} လက်မှတ်ကို ရရှိခဲ့ပါပြီ"
+msgid "You’ve earned your certificate for"
+msgstr "သင် လက်မှတ် ရရှိခဲ့သည်မှာ"
 
-#. Translators: %(course)s is the course's name in bold.
+msgid "You got this email because you passed {{ course_name }}."
+msgstr ""
+"{{ course_name }} ကို အောင်မြင်ခဲ့သဖြင့် ဤအီးမေးလ် ရရှိခြင်းဖြစ်ပါသည်။"
+
+#. Translators: {{ expired_on }} is a date.
+msgid "It expired on {{ expired_on }}."
+msgstr "{{ expired_on }} တွင် သက်တမ်းကုန်သွားပါပြီ။"
+
+msgid "You got this email because your {{ course_name }} certificate expired."
+msgstr ""
+"သင့် {{ course_name }} လက်မှတ် သက်တမ်းကုန်သွားသဖြင့် ဤအီးမေးလ် "
+"ရရှိခြင်းဖြစ်ပါသည်။"
+
+#. Translators: {{ expires_on }} is a date.
+msgid "It expires on {{ expires_on }}."
+msgstr "{{ expires_on }} တွင် သက်တမ်းကုန်ပါမည်။"
+
+#. Translators: %(skip)s is the link "Skip this time".
+msgid "Don’t want these reminders? %(skip)s, and they stop."
+msgstr "ဤသတိပေးချက်များ မလိုချင်ပါသလား။ %(skip)s၊ ထိုအခါ ရပ်သွားပါမည်။"
+
+msgid "Skip this time"
+msgstr "ဤတစ်ကြိမ် ကျော်ရန်"
+
 msgid ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
+"You got this email because your {{ course_name }} certificate expires soon."
 msgstr ""
-"ဂုဏ်ယူပါသည်။ သင်သည် {{ org_name }} တွင် %(course)s ကို အောင်မြင်ပြီး "
-"၎င်း၏လက်မှတ်ကို ရရှိခဲ့ပါသည်။ ၎င်းကို ကြည့်ရှု၊ ဒေါင်းလုဒ်လုပ်ပြီး "
-"မျှဝေနိုင်ပါသည်။"
+"သင့် {{ course_name }} လက်မှတ် မကြာမီ သက်တမ်းကုန်မည်ဖြစ်သဖြင့် ဤအီးမေးလ် "
+"ရရှိခြင်းဖြစ်ပါသည်။"
 
-msgid "You got this email because you completed {{ course_name }}."
-msgstr ""
-"{{ course_name }} ကို သင်ပြီးဆုံးခဲ့သောကြောင့် ဤအီးမေးလ်ကို သင်ရရှိခြင်း "
-"ဖြစ်ပါသည်။"
-
-#. Translators: %(course)s is the course's name in bold; {{ expired_on }} is a
-#. date.
+#. Translators: %(course)s is the course's, program's or session's name in
+#. bold.
 msgid ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
 msgstr ""
-"{{ org_name }} ရှိ %(course)s အတွက် သင့်လက်မှတ်သည် {{ expired_on }} တွင် "
-"သက်တမ်းကုန်ခဲ့ပါသည်။"
-
-msgid ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
-msgstr ""
-"သင်တန်းအတွက် သင့်အမှတ်ပေးကြိုးစားမှုများနှင့် အမှတ်များကို "
-"ပြန်လည်သတ်မှတ်ထားသဖြင့် အသစ်မှ စတင်နိုင်ပါသည်။ အကဲဖြတ်ချက်များကို "
-"ထပ်မံအောင်မြင်ပါက လက်မှတ်အသစ်ကို အလိုအလျောက် ထုတ်ပေးပါမည်။"
+"{{ org_name }} ရှိ %(course)s ၏ သင့်လက်မှတ်ကို ရုပ်သိမ်းခဲ့ပါသည်။ "
+"စစ်ဆေးသူတိုင်း အကျုံးမဝင်တော့ကြောင်း မြင်ရပါမည်။"
 
 msgid ""
 "You got this email because you held a certificate for {{ course_name }}."
@@ -4035,30 +4333,21 @@ msgstr ""
 "{{ email_address }} အတွက် {{ org_name }} တွင် နေရာတစ်ခု "
 "တောင်းဆိုထားသောကြောင့် သင် ဤအီးမေးလ်ကို ရရှိခြင်း ဖြစ်ပါသည်။"
 
+msgid "Your payment went through. You can start learning now."
+msgstr "သင့်ငွေပေးချေမှု အောင်မြင်ပါသည်။ ယခု သင်ယူမှု စတင်နိုင်ပါပြီ။"
+
 msgid "Thanks for your purchase"
 msgstr "ဝယ်ယူသည့်အတွက် ကျေးဇူးတင်ပါသည်"
 
-msgid "Hi {{ first_name }},"
-msgstr "မင်္ဂလာပါ {{ first_name }}၊"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "သင့်အကောင့်သည် %(address)s ဖြစ်သည်။ ဤလိပ်စာဖြင့် အကောင့်ဝင်ပါ။"
 
 msgid ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
+"You got this email because you bought {{ items }} at {{ platform_name }}."
 msgstr ""
-"{{ org_name }} သို့ သင့်ငွေပေးချေမှု အောင်မြင်ပါသည်။ {{ order_date }} တွင် "
-"ပေးချေခဲ့သော မှာယူမှု {{ order_number }} အတွက် သင့်ပြေစာ ဖြစ်ပါသည်။"
-
-msgid ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-msgstr ""
-"{{ payment_method }} ဖြင့် ပေးချေပြီး။ သင်စာရင်းသွင်းပြီးဖြစ်ပြီး ယခု "
-"သင်ယူစတင်နိုင်ပါပြီ။"
-
-msgid ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
-msgstr ""
-"{{ platform_name }} တွင် {{ items }} ကို သင်ဝယ်ယူခဲ့သောကြောင့် ဤအီးမေးလ်ကို "
-"သင်ရရှိခြင်း ဖြစ်ပါသည်။"
+"{{ platform_name }} တွင် {{ items }} ဝယ်ယူခဲ့သဖြင့် ဤအီးမေးလ် "
+"ရရှိခြင်းဖြစ်ပါသည်။"
 
 #. Translators: {{ reason }} is the payment provider's sentence; %(amount)s is
 #. the currency and amount in
@@ -4116,6 +4405,9 @@ msgid ""
 msgstr ""
 "၎င်းသည် {{ platform_name }} ၏ ပျက်ကျမှု အစီရင်ခံစာ လိပ်စာဖြစ်သောကြောင့် "
 "ဤအီးမေးလ်ကို သင်ရရှိခြင်း ဖြစ်ပါသည်။"
+
+msgid "Hi {{ first_name }},"
+msgstr "မင်္ဂလာပါ {{ first_name }}၊"
 
 msgid ""
 "Your order for {{ order_summary }} is confirmed, and {{ tenant_name }} now "
@@ -4367,9 +4659,6 @@ msgstr ""
 "ဤဖိတ်ကြားချက်သည် %(address)s အတွက် ဖြစ်ပါသည်။ ဤလိပ်စာဖြင့် အကောင့်ဝင်ပါ "
 "သို့မဟုတ် မှတ်ပုံတင်ပါ။"
 
-msgid "If the button doesn’t work, copy this link into your browser:"
-msgstr "ခလုတ် အလုပ်မလုပ်ပါက ဤလင့်ခ်ကို သင့်ဘရောက်ဇာထဲသို့ ကူးထည့်ပါ:"
-
 msgid ""
 "The link works until {{ expires_on }}. A newer invitation replaces this one."
 msgstr ""
@@ -4404,19 +4693,26 @@ msgstr ""
 msgid "Go to my program"
 msgstr "ကျွန်ုပ်၏ ပရိုဂရမ်သို့ သွားရန်"
 
-msgid "You've earned your %(title)s certificate"
-msgstr "သင်သည် %(title)s လက်မှတ်ကို ရရှိခဲ့ပါပြီ"
+msgid "Your certificate is ready"
+msgstr "သင့်လက်မှတ် အသင့်ဖြစ်ပါပြီ"
 
-msgid "Congratulations! You passed %(title)s and earned its certificate."
-msgstr ""
-"ဂုဏ်ယူပါသည်။ သင်သည် %(title)s ကို အောင်မြင်ပြီး ၎င်း၏လက်မှတ်ကို "
-"ရရှိခဲ့ပါသည်။"
+msgid "%(title)s. See it on your profile."
+msgstr "%(title)s။ သင့်ပရိုဖိုင်တွင် ကြည့်ပါ။"
+
+msgid "Your certificate is ready."
+msgstr "သင့်လက်မှတ် အသင့်ဖြစ်ပါပြီ။"
+
+msgid "Expires"
+msgstr "သက်တမ်းကုန်ရက်"
 
 msgid "Self-paced, starts %(day)s"
 msgstr "ကိုယ်ပိုင်အရှိန်၊ %(day)s တွင် စတင်မည်"
 
 msgid "Self-paced"
 msgstr "ကိုယ်ပိုင်အရှိန်"
+
+msgid "Self-paced, start any time"
+msgstr "ကိုယ်ပိုင်အရှိန်ဖြင့်၊ အချိန်မရွေး စတင်နိုင်"
 
 msgid "Instructor-paced"
 msgstr "နည်းပြ သတ်မှတ်နှုန်းဖြင့်"
@@ -4434,16 +4730,20 @@ msgstr ""
 "%(email)s သည် %(organisation)s ရှိ သင်တန်းတစ်ခုတွင် စာရင်းသွင်းသောကြောင့် "
 "ဤအီးမေးလ်ကို သင် ရရှိခြင်း ဖြစ်သည်။"
 
-msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgid ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
 msgstr ""
-"%(organisation)s က %(email)s ကို စာရင်းသွင်းသောကြောင့် ဤအီးမေးလ်ကို သင် "
-"ရရှိခြင်း ဖြစ်သည်။"
+"%(organisation)s က %(email)s ကို သင်တန်းတစ်ခုတွင် စာရင်းသွင်းသဖြင့် "
+"ဤအီးမေးလ် ရရှိခြင်းဖြစ်ပါသည်။"
 
 msgid "The course"
 msgstr "သင်တန်း"
 
 msgid "Yours when you pass the course"
 msgstr "သင်တန်း အောင်မြင်သောအခါ သင်ရရှိမည်"
+
+msgid "Manage your email settings"
+msgstr "သင့်အီးမေးလ် ဆက်တင်များကို စီမံပါ"
 
 msgid "You got this email because of your notification settings."
 msgstr "သင့်အသိပေးချက် ဆက်တင်များကြောင့် ဤအီးမေးလ်ကို သင်ရရှိခြင်း ဖြစ်ပါသည်။"
@@ -4831,6 +5131,12 @@ msgstr "အကဲဖြတ်ချက် အမှတ်များ"
 
 msgid "Invited, not enrolled"
 msgstr "ဖိတ်ကြားထားပြီး စာရင်းမသွင်းရသေး"
+
+msgid "ORA summary"
+msgstr "ORA အနှစ်ချုပ်"
+
+msgid "Submission files archive"
+msgstr "တင်သွင်းမှုဖိုင်များ မော်ကွန်းဖိုင်"
 
 #. Translators: {report} is the report's name.
 msgid "Your {report} report is ready"

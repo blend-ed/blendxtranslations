@@ -88,41 +88,40 @@ msgstr ""
 " de funcionar."
 
 #. Translators: %(organisation)s is the organisation's name.
-msgid "Set your password for %(organisation)s"
-msgstr "Establezca su contraseña para %(organisation)s"
+msgid "You’re invited to %(organisation)s"
+msgstr "Tiene una invitación para %(organisation)s"
 
-msgid ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
-msgstr ""
-"Se ha creado una cuenta para usted en %(organisation)s. Elija su contraseña "
-"para iniciar sesión."
+msgid "Your account is ready. Choose a password to start learning."
+msgstr "Su cuenta está lista. Elija una contraseña para empezar a aprender."
 
-msgid "Choose your password"
-msgstr "Elija su contraseña"
+msgid "Choose a password"
+msgstr "Elija una contraseña"
 
-msgid ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgid_plural ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[0] ""
-"El enlace funciona durante %(days)s día y solo una vez. Si deja de funcionar"
-" antes de que elija su contraseña, pida a un administrador de "
-"%(organisation)s que vuelva a enviar el enlace."
-msgstr[1] ""
-"El enlace funciona durante %(days)s días y solo una vez. Si deja de "
-"funcionar antes de que elija su contraseña, pida a un administrador de "
-"%(organisation)s que vuelva a enviar el enlace."
+msgid "The link works for %(days)s day."
+msgid_plural "The link works for %(days)s days."
+msgstr[0] "El enlace funciona durante %(days)s día."
+msgstr[1] "El enlace funciona durante %(days)s días."
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
 msgstr ""
 "Recibe este correo electrónico porque %(organisation)s creó una cuenta para "
 "%(email)s."
+
+msgid "New company signed up by itself: %(tenant)s"
+msgstr "Nueva compañía que se ha dado de alta sola: %(tenant)s"
+
+msgid "%(tenant)s was opened in %(organisation)s without staff."
+msgstr "%(tenant)s se abrió en %(organisation)s sin personal."
+
+msgid "It waits for you to activate it. Check who it is first."
+msgstr "Está a la espera de que usted la active. Compruebe primero quién es."
+
+msgid "It is active already. Check who it is."
+msgstr "Ya está activa. Compruebe quién es."
+
+msgid "Company ID: %(id)s"
+msgstr "ID de compañía: %(id)s"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold; %(course)s is the course's
@@ -581,6 +580,9 @@ msgstr "Fechas de vencimiento cambiadas en {count} de sus ediciones"
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} cambió las fechas de vencimiento de {course}."
 
+msgid "Learner"
+msgstr "Estudiante"
+
 msgid "Certificate"
 msgstr "Certificado"
 
@@ -619,18 +621,39 @@ msgstr "Fecha"
 msgid "Verified"
 msgstr "Verificado"
 
-msgid "Certificate expired"
-msgstr "Certificado caducado"
+msgid "Your certificates are ready"
+msgstr "Sus certificados están listos"
 
-msgid "Your certificate has expired. Take the course again to renew it."
+#. Translators: {course} is the Course's title.
+msgid ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
 msgstr ""
-"Su certificado ha caducado. Vuelva a realizar el curso para renovarlo."
+"Los certificados de {course} están listos para descargar, en un solo archivo"
+" ZIP de PDF."
 
-msgid "Your certificate has expired."
-msgstr "Su certificado ha vencido."
+msgid "Download the certificates"
+msgstr "Descargar los certificados"
 
-msgid "Renew"
-msgstr "Renovar"
+msgid "Your certificate expired"
+msgstr "Su certificado ha vencido"
+
+msgid "Your %(title)s certificate expired on %(date)s."
+msgstr "Su certificado de %(title)s venció el %(date)s."
+
+msgid "Open the course"
+msgstr "Abrir el curso"
+
+msgid "View my certificate"
+msgstr "Ver mi certificado"
+
+msgid "Issued by mistake"
+msgstr "Emitido por error"
+
+msgid "Academic misconduct"
+msgstr "Falta de integridad académica"
+
+msgid "Identity couldn't be verified"
+msgstr "No se pudo verificar la identidad"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}, ¡ha obtenido un certificado de programa!"
@@ -643,6 +666,51 @@ msgstr "ID del certificado"
 
 msgid "Date of issue"
 msgstr "Fecha de emisión"
+
+msgid "Your certificate expires in 30 days"
+msgstr "Su certificado vence en 30 días"
+
+msgid "Your certificate expires in 2 weeks"
+msgstr "Su certificado vence en 2 semanas"
+
+msgid "Your certificate expires in 1 week"
+msgstr "Su certificado vence en 1 semana"
+
+msgid "Your certificate expires in 3 days"
+msgstr "Su certificado vence en 3 días"
+
+msgid "Your certificate expires in 2 days"
+msgstr "Su certificado vence en 2 días"
+
+msgid "Your certificate expires tomorrow"
+msgstr "Su certificado vence mañana"
+
+msgid "Your certificate expires soon"
+msgstr "Su certificado vence pronto"
+
+msgid "Your %(title)s certificate expires in 30 days"
+msgstr "Su certificado de %(title)s vence en 30 días"
+
+msgid "Your %(title)s certificate expires in 2 weeks"
+msgstr "Su certificado de %(title)s vence en 2 semanas"
+
+msgid "Your %(title)s certificate expires in 1 week"
+msgstr "Su certificado de %(title)s vence en 1 semana"
+
+msgid "Your %(title)s certificate expires in 3 days"
+msgstr "Su certificado de %(title)s vence en 3 días"
+
+msgid "Your %(title)s certificate expires in 2 days"
+msgstr "Su certificado de %(title)s vence en 2 días"
+
+msgid "Your %(title)s certificate expires tomorrow"
+msgstr "Su certificado de %(title)s vence mañana"
+
+msgid "Your %(title)s certificate expires soon"
+msgstr "Su certificado de %(title)s vence pronto"
+
+msgid "%(title)s. Expires %(date)s."
+msgstr "%(title)s. Vence el %(date)s."
 
 msgid "Invoice"
 msgstr "Factura"
@@ -778,11 +846,38 @@ msgstr ""
 msgid "Quote %(number)s from %(seller)s"
 msgstr "Presupuesto %(number)s de %(seller)s"
 
+msgid "Card"
+msgstr "Tarjeta"
+
 msgid "card"
 msgstr "tarjeta"
 
+msgid "Online payment"
+msgstr "Pago en línea"
+
+msgid "online payment"
+msgstr "pago en línea"
+
+msgid "Bank transfer"
+msgstr "Transferencia bancaria"
+
 msgid "bank transfer"
 msgstr "transferencia bancaria"
+
+msgid "Cash"
+msgstr "Efectivo"
+
+msgid "cash"
+msgstr "efectivo"
+
+msgid "Cheque"
+msgstr "Cheque"
+
+msgid "cheque"
+msgstr "cheque"
+
+msgid "Account credit"
+msgstr "Crédito en cuenta"
 
 msgid "account credit"
 msgstr "crédito en la cuenta"
@@ -807,11 +902,26 @@ msgstr ""
 msgid "Your purchase"
 msgstr "Su compra"
 
-msgid "Subtotal"
-msgstr "Subtotal"
+msgid "Paid on"
+msgstr "Pagado el"
+
+msgid "Item"
+msgstr "Concepto"
+
+msgid "Mode"
+msgstr "Modalidad"
+
+msgid "Price"
+msgstr "Precio"
+
+msgid "Coupon"
+msgstr "Cupón"
 
 msgid "Discount"
 msgstr "Descuento"
+
+msgid "Already paid"
+msgstr "Ya pagado"
 
 msgid "Tax (included)"
 msgstr "Impuestos (incluidos)"
@@ -821,6 +931,21 @@ msgstr "Impuestos"
 
 msgid "Total paid"
 msgstr "Total pagado"
+
+msgid "Refunded"
+msgstr "Reembolsado"
+
+msgid "Paid with"
+msgstr "Pagado con"
+
+msgid "Receipt"
+msgstr "Recibo"
+
+msgid "Sold by"
+msgstr "Vendido por"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "Si el botón no funciona, copie este enlace en su navegador:"
 
 msgid "your purchase"
 msgstr "su compra"
@@ -1444,6 +1569,13 @@ msgstr ""
 "dividir sus foros de otra manera."
 
 msgid ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+msgstr ""
+"Este tema tiene foros separados para cada grupo, y General no. Separe "
+"también los foros de General y después quite el tema."
+
+msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
 "Create a batch first."
 msgstr ""
@@ -1979,6 +2111,12 @@ msgstr ""
 msgid "This response already has a grade."
 msgstr "Esta respuesta ya tiene una nota."
 
+msgid "Someone else is grading this response."
+msgstr "Otra persona está calificando esta respuesta."
+
+msgid "This course has ended and its grades can no longer be changed."
+msgstr "Este curso ha terminado y sus notas ya no se pueden cambiar."
+
 msgid "This assessment hasn't opened yet."
 msgstr "Esta evaluación todavía no se ha abierto."
 
@@ -2024,6 +2162,9 @@ msgstr "De momento no se puede publicar en los foros de este curso."
 
 msgid "This certificate is already revoked."
 msgstr "Este certificado ya está revocado."
+
+msgid "This certificate has no expiry date to be reminded of."
+msgstr "Este certificado no tiene fecha de vencimiento que recordar."
 
 msgid "This person is already on the course team."
 msgstr "Esta persona ya está en el equipo del curso."
@@ -2308,6 +2449,13 @@ msgstr "Certificado de asistencia"
 msgid "Noted by"
 msgstr "Registrado por"
 
+msgid "This certificate has expired"
+msgstr "Este certificado ha vencido"
+
+msgid ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+msgstr "El certificado de %(program)s venció el %(date)s. Ya no es válido."
+
 msgid "This certificate has been revoked"
 msgstr "Este certificado se ha revocado"
 
@@ -2413,6 +2561,53 @@ msgstr ""
 "                    <div><span style=\"font-weight:600;\">%(course_name)s</span></div>\n"
 "                    <div>en el nivel 3 del ACSF.</div>"
 
+msgid "You’re invited to"
+msgstr "Tiene una invitación para"
+
+msgid "You sign in with"
+msgstr "Inicia sesión con"
+
+msgid "Courses"
+msgstr "Cursos"
+
+msgid "From your organization, or from the catalog"
+msgstr "De su organización o del catálogo"
+
+msgid "From your organization"
+msgstr "De su organización"
+
+msgid ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+msgstr ""
+"Recibe este correo electrónico porque {{ org_name }} ha creado una cuenta "
+"para {{ email_address }}."
+
+msgid "You’re invited to {{ org_name }}"
+msgstr "Tiene una invitación para {{ org_name }}"
+
+msgid "Open the link to finish creating your account."
+msgstr "Abra el enlace para terminar de crear su cuenta."
+
+msgid "Confirm your email"
+msgstr "Confirme su correo electrónico"
+
+msgid "Open the link to finish creating your account at {{ platform_name }}."
+msgstr ""
+"Abra el enlace para terminar de crear su cuenta en {{ platform_name }}."
+
+msgid "Confirm my email"
+msgstr "Confirmar mi correo electrónico"
+
+msgid "This link is for {{ email_address }}."
+msgstr "Este enlace es para {{ email_address }}."
+
+msgid ""
+"You got this email because an account was created with {{ email_address }}."
+msgstr ""
+"Recibe este correo electrónico porque se ha creado una cuenta con {{ "
+"email_address }}."
+
 #. Translators: %(when)s is a date and time with its time zone, such as "17
 #. November 2026, 09:30 IST".
 msgid ""
@@ -2506,12 +2701,11 @@ msgstr "Certificado obtenido"
 msgid "Sent when a learner earns a course certificate."
 msgstr "Se envía cuando un estudiante obtiene un certificado de curso."
 
-msgid ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
-msgstr ""
-"Se envía cuando caduca el certificado de un estudiante y se restablecen sus "
-"intentos calificados."
+msgid "Certificate expired"
+msgstr "Certificado caducado"
+
+msgid "Sent when a learner's certificate expires."
+msgstr "Se envía cuando vence el certificado de un estudiante."
 
 msgid "Guest purchase — success"
 msgstr "Compra como invitado: correcta"
@@ -3091,6 +3285,20 @@ msgstr ""
 "Se envía cuando alguien se añade al equipo de un curso o se invita por "
 "correo electrónico y la dirección ya tiene una cuenta."
 
+msgid "Certificate revoked"
+msgstr "Certificado revocado"
+
+msgid "Sent when staff revoke a learner's certificate."
+msgstr "Se envía cuando el personal revoca el certificado de un estudiante."
+
+msgid "Certificate expires soon"
+msgstr "El certificado vence pronto"
+
+msgid "Reminds a learner before their course certificate expires."
+msgstr ""
+"Envía un recordatorio a los estudiantes antes de que venza su certificado "
+"del curso."
+
 msgid "Essay assignment grade received"
 msgstr "Calificación de tarea de redacción recibida"
 
@@ -3117,6 +3325,18 @@ msgid ""
 msgstr ""
 "Un estudiante hizo una entrega de una tarea de redacción que incluye un paso"
 " de calificación por el personal."
+
+msgid "Your certificate for %(title)s was revoked."
+msgstr "Se ha revocado su certificado de %(title)s."
+
+msgid "Reason: %(reason)s."
+msgstr "Motivo: %(reason)s."
+
+msgid "Your results stay as they are."
+msgstr "Sus resultados se mantienen como están."
+
+msgid "Your %(title)s certificate was revoked"
+msgstr "Se ha revocado su certificado de %(title)s"
 
 #. Translators: {name} is the person who posted; {title} is the title of their
 #. new community post.
@@ -3168,11 +3388,22 @@ msgstr "Enlaces a la política de privacidad y las condiciones (renderizado)"
 msgid "Primary button (rendered)"
 msgstr "Botón principal (renderizado)"
 
+msgid "Comma before the mailing address, when there is one"
+msgstr "Coma antes de la dirección postal, cuando la hay"
+
+msgid "Email settings link (rendered)"
+msgstr "Enlace a los ajustes de correo electrónico (renderizado)"
+
+msgid "Privacy policy and terms links on their own line (rendered)"
+msgstr ""
+"Enlaces a la política de privacidad y las condiciones en su propia línea "
+"(renderizado)"
+
 msgid "Course Enrollment — Success"
 msgstr "Inscripción en el curso: correcta"
 
-msgid "You’ve been enrolled in {{ course_name }}"
-msgstr "Se le ha inscrito en {{ course_name }}"
+msgid "You’re enrolled in {{ course_name }}"
+msgstr "Está inscrito en {{ course_name }}"
 
 msgid "Go to my course"
 msgstr "Ir a mi curso"
@@ -3195,14 +3426,18 @@ msgstr "Por qué recibieron el correo electrónico"
 msgid "Course picture (rendered)"
 msgstr "Imagen del curso (renderizado)"
 
-msgid "Open the course button (rendered)"
-msgstr "Botón para abrir el curso (renderizado)"
+msgid "Go to my course button (rendered)"
+msgstr "Botón «Ir a mi curso» (renderizado)"
 
 msgid "Course dates and certificate (rendered)"
 msgstr "Fechas del curso y certificado (renderizado)"
 
 msgid "Course link written out (rendered)"
 msgstr "Enlace del curso escrito (renderizado)"
+
+msgid "Email settings link on its own line (rendered)"
+msgstr ""
+"Enlace a los ajustes de correo electrónico en su propia línea (renderizado)"
 
 msgid "Course Enrollment — Update"
 msgstr "Inscripción en el curso: actualización"
@@ -3219,31 +3454,77 @@ msgstr "Certificado obtenido"
 msgid "Congratulations! You've earned your {{ course_name }} certificate"
 msgstr "¡Enhorabuena! Ha obtenido su certificado de {{ course_name }}"
 
-msgid "View my certificate"
-msgstr "Ver mi certificado"
-
 msgid "Certificate URL"
 msgstr "URL del certificado"
+
+msgid "Final grade and that the certificate is ready"
+msgstr "Nota final y aviso de que el certificado está listo"
+
+msgid "View my certificate button (rendered)"
+msgstr "Botón «Ver mi certificado» (renderizado)"
+
+msgid "Certificate number and expiry date (rendered)"
+msgstr "Número y fecha de vencimiento del certificado (renderizado)"
+
+msgid "Certificate link written out (rendered)"
+msgstr "Enlace del certificado escrito completo (renderizado)"
 
 msgid "Certificate Expired"
 msgstr "Certificado caducado"
 
 msgid ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
 msgstr ""
-"Se envía cuando caduca el certificado de un estudiante. Al mismo tiempo se "
-"restablecen sus intentos calificados y sus puntuaciones del curso, por lo "
-"que el texto debe indicarlo."
+"Se envía cuando vence el certificado de un estudiante. Sus intentos y "
+"puntuaciones del curso se mantienen como están."
 
 msgid "Your {{ course_name }} certificate has expired"
 msgstr "Su certificado de {{ course_name }} ha caducado"
 
-msgid "Retake the assessments"
-msgstr "Repetir las evaluaciones"
+msgid "Certificate page URL"
+msgstr "URL de la página del certificado"
 
 msgid "Date the certificate expired"
 msgstr "Fecha en que caducó el certificado"
+
+msgid "Certificate Expires Soon"
+msgstr "El certificado vence pronto"
+
+msgid ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+msgstr ""
+"Envía un recordatorio a los estudiantes 30, 14, 7, 3, 2 y 1 días antes de "
+"que venza su certificado del curso, mientras los recordatorios de "
+"certificados estén activados."
+
+msgid "{{ expiring_heading }}"
+msgstr "{{ expiring_heading }}"
+
+msgid "Certificate expires in ..."
+msgstr "El certificado vence en..."
+
+msgid "Date the certificate expires"
+msgstr "Fecha de vencimiento del certificado"
+
+msgid "Skip this time URL"
+msgstr "URL de «Omitir esta vez»"
+
+msgid "Certificate Revoked"
+msgstr "Certificado revocado"
+
+msgid "Your {{ course_name }} certificate was revoked"
+msgstr "Se ha revocado su certificado de {{ course_name }}"
+
+msgid "Course, program or session name"
+msgstr "Nombre del curso, programa o sesión"
+
+msgid "The reason chosen; empty for Other (rendered)"
+msgstr "El motivo elegido; vacío si es Otro (renderizado)"
+
+msgid "Course or certificate URL"
+msgstr "URL del curso o del certificado"
 
 msgid "Invitation — New User"
 msgstr "Invitación: usuario nuevo"
@@ -3302,9 +3583,6 @@ msgstr "Su mensaje (renderizado)"
 
 msgid "You're on the team of {{ course_name }}"
 msgstr "Está en el equipo de {{ course_name }}"
-
-msgid "Open the course"
-msgstr "Abrir el curso"
 
 msgid "Who added them"
 msgstr "Quién les añadió"
@@ -3403,8 +3681,17 @@ msgstr "Fecha de pago"
 msgid "Lines and totals (rendered)"
 msgstr "Líneas y totales (renderizado)"
 
+msgid "Start learning button (rendered)"
+msgstr "Botón «Empezar a aprender» (renderizado)"
+
+msgid "Learning link written out (rendered)"
+msgstr "Enlace de aprendizaje escrito completo (renderizado)"
+
 msgid "Who sold it (rendered)"
 msgstr "Quién lo vendió (renderizado)"
+
+msgid "Subtotal"
+msgstr "Subtotal"
 
 msgid "Currency"
 msgstr "Moneda"
@@ -3801,12 +4088,12 @@ msgstr "Enlace a la página de la organización cliente"
 msgid "The course is open for you at {{ org_name }}."
 msgstr "El curso está disponible para usted en {{ org_name }}."
 
-msgid "You’ve been enrolled in"
-msgstr "Se le ha inscrito en"
+msgid "You’re enrolled in"
+msgstr "Está inscrito en"
 
 #. Translators: %(address)s is the learner's email address in bold.
-msgid "Your account is %(address)s. Sign in with this address."
-msgstr "Su cuenta es %(address)s. Inicie sesión con esta dirección."
+msgid "This course is for %(address)s. Sign in with this address."
+msgstr "Este curso es para %(address)s. Inicie sesión con esta dirección."
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "Ha cambiado su inscripción en {{ course_name }}"
@@ -3828,36 +4115,46 @@ msgstr ""
 "Recibe este correo electrónico porque ha cambiado su inscripción en {{ "
 "course_name }}."
 
-msgid "You earned your {{ course_name }} certificate"
-msgstr "Ha obtenido su certificado de {{ course_name }}"
+msgid "You’ve earned your certificate for"
+msgstr "Ha obtenido su certificado de"
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
+msgid "You got this email because you passed {{ course_name }}."
+msgstr "Recibe este correo electrónico porque ha aprobado {{ course_name }}."
+
+#. Translators: {{ expired_on }} is a date.
+msgid "It expired on {{ expired_on }}."
+msgstr "Venció el {{ expired_on }}."
+
+msgid "You got this email because your {{ course_name }} certificate expired."
 msgstr ""
-"¡Enhorabuena! Ha aprobado %(course)s en {{ org_name }} y ha obtenido su "
-"certificado. Puede verlo, descargarlo y compartirlo."
+"Recibe este correo electrónico porque su certificado de {{ course_name }} ha"
+" vencido."
 
-msgid "You got this email because you completed {{ course_name }}."
-msgstr "Recibe este correo electrónico porque completó {{ course_name }}."
+#. Translators: {{ expires_on }} is a date.
+msgid "It expires on {{ expires_on }}."
+msgstr "Vence el {{ expires_on }}."
 
-#. Translators: %(course)s is the course's name in bold; {{ expired_on }} is a
-#. date.
+#. Translators: %(skip)s is the link "Skip this time".
+msgid "Don’t want these reminders? %(skip)s, and they stop."
+msgstr "¿No quiere estos recordatorios? %(skip)s y dejarán de llegar."
+
+msgid "Skip this time"
+msgstr "Omitir esta vez"
+
 msgid ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
+"You got this email because your {{ course_name }} certificate expires soon."
 msgstr ""
-"Su certificado de %(course)s en {{ org_name }} caducó el {{ expired_on }}."
+"Recibe este correo electrónico porque su certificado de {{ course_name }} "
+"vence pronto."
 
+#. Translators: %(course)s is the course's, program's or session's name in
+#. bold.
 msgid ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
 msgstr ""
-"Se han restablecido sus intentos calificados y sus puntuaciones del curso "
-"para que pueda empezar de cero. Vuelva a aprobar las evaluaciones y se "
-"emitirá automáticamente un nuevo certificado."
+"Se ha revocado su certificado de %(course)s en {{ org_name }}. Quien lo "
+"compruebe verá que ya no es válido."
 
 msgid ""
 "You got this email because you held a certificate for {{ course_name }}."
@@ -3997,30 +4294,21 @@ msgstr ""
 "Recibe este correo electrónico porque se solicitó una plaza en {{ org_name "
 "}} para {{ email_address }}."
 
+msgid "Your payment went through. You can start learning now."
+msgstr "Su pago se ha realizado. Ya puede empezar a aprender."
+
 msgid "Thanks for your purchase"
 msgstr "Gracias por su compra"
 
-msgid "Hi {{ first_name }},"
-msgstr "Hola, {{ first_name }}:"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "Su cuenta es %(address)s. Inicie sesión con esta dirección."
 
 msgid ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
+"You got this email because you bought {{ items }} at {{ platform_name }}."
 msgstr ""
-"Se ha procesado su pago a {{ org_name }}. Este es su recibo del pedido {{ "
-"order_number }}, pagado el {{ order_date }}."
-
-msgid ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-msgstr ""
-"Pagado con {{ payment_method }}. Su inscripción está lista y ya puede "
-"empezar a aprender."
-
-msgid ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
-msgstr ""
-"Recibe este correo electrónico porque compró {{ items }} en {{ platform_name"
-" }}."
+"Recibe este correo electrónico porque ha comprado {{ items }} en {{ "
+"platform_name }}."
 
 #. Translators: {{ reason }} is the payment provider's sentence; %(amount)s is
 #. the currency and amount in
@@ -4076,6 +4364,9 @@ msgid ""
 msgstr ""
 "Recibe este correo electrónico porque es la dirección de informes de fallos "
 "de {{ platform_name }}."
+
+msgid "Hi {{ first_name }},"
+msgstr "Hola, {{ first_name }}:"
 
 msgid ""
 "Your order for {{ order_summary }} is confirmed, and {{ tenant_name }} now "
@@ -4316,9 +4607,6 @@ msgstr ""
 "Esta invitación es para %(address)s. Inicie sesión o regístrese con esta "
 "dirección."
 
-msgid "If the button doesn’t work, copy this link into your browser:"
-msgstr "Si el botón no funciona, copie este enlace en su navegador:"
-
 msgid ""
 "The link works until {{ expires_on }}. A newer invitation replaces this one."
 msgstr ""
@@ -4350,17 +4638,26 @@ msgstr "Tiene una plaza en %(title)s. Ábrala desde Mi aprendizaje."
 msgid "Go to my program"
 msgstr "Ir a mi programa"
 
-msgid "You've earned your %(title)s certificate"
-msgstr "Ha obtenido su certificado de %(title)s"
+msgid "Your certificate is ready"
+msgstr "Su certificado está listo"
 
-msgid "Congratulations! You passed %(title)s and earned its certificate."
-msgstr "¡Enhorabuena! Ha aprobado %(title)s y ha obtenido su certificado."
+msgid "%(title)s. See it on your profile."
+msgstr "%(title)s. Véalo en su perfil."
+
+msgid "Your certificate is ready."
+msgstr "Su certificado está listo."
+
+msgid "Expires"
+msgstr "Vence"
 
 msgid "Self-paced, starts %(day)s"
 msgstr "A su propio ritmo, empieza el %(day)s"
 
 msgid "Self-paced"
 msgstr "A su propio ritmo"
+
+msgid "Self-paced, start any time"
+msgstr "A su ritmo, empiece cuando quiera"
 
 msgid "Instructor-paced"
 msgstr "Ritmo del docente"
@@ -4378,16 +4675,20 @@ msgstr ""
 "Recibe este correo electrónico porque %(email)s se inscribió en un curso de "
 "%(organisation)s."
 
-msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgid ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
 msgstr ""
-"Recibe este correo electrónico porque %(organisation)s inscribió a "
-"%(email)s."
+"Recibe este correo electrónico porque %(organisation)s ha inscrito a "
+"%(email)s en un curso."
 
 msgid "The course"
 msgstr "El curso"
 
 msgid "Yours when you pass the course"
 msgstr "Suyo cuando apruebe el curso"
+
+msgid "Manage your email settings"
+msgstr "Gestionar sus ajustes de correo electrónico"
 
 msgid "You got this email because of your notification settings."
 msgstr ""
@@ -4778,6 +5079,12 @@ msgstr "Puntuaciones de la evaluación"
 
 msgid "Invited, not enrolled"
 msgstr "Invitado, sin inscribir"
+
+msgid "ORA summary"
+msgstr "Resumen de ORA"
+
+msgid "Submission files archive"
+msgstr "Archivo de entregas"
 
 #. Translators: {report} is the report's name.
 msgid "Your {report} report is ready"

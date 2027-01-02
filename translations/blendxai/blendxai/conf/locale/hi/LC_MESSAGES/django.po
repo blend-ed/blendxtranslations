@@ -262,6 +262,9 @@ msgstr ""
 "क्षमा करें, आपके अनुरोध को संसाधित करते समय मुझे एक त्रुटि मिली। कृपया बाद "
 "में पुनः प्रयास करें।"
 
+msgid "AI is turned off while your exam is running."
+msgstr "आपकी परीक्षा चलते समय AI बंद रहता है।"
+
 msgid "A valid lesson is required."
 msgstr "एक मान्य पाठ आवश्यक है।"
 
@@ -274,6 +277,13 @@ msgstr "यह पाठ उपलब्ध नहीं है।"
 msgid "The AI tutor is turned off for this course."
 msgstr "इस पाठ्यक्रम के लिए AI ट्यूटर बंद है।"
 
+msgid ""
+"The tutor is off while you take a graded quiz. It's back when you hand it "
+"in."
+msgstr ""
+"ग्रेड वाली क्विज़ देते समय ट्यूटर बंद रहता है। जमा करने पर यह वापस आ जाता "
+"है।"
+
 msgid "Learning memory is not available."
 msgstr "लर्निंग मेमोरी उपलब्ध नहीं है।"
 
@@ -284,12 +294,24 @@ msgid "Goals and preferences must each be text of at most 1000 characters."
 msgstr ""
 "लक्ष्य और प्राथमिकताएँ प्रत्येक अधिकतम 1000 वर्णों का टेक्स्ट होना चाहिए।"
 
+msgid "Choose one of the options."
+msgstr "विकल्पों में से एक चुनें।"
+
 msgid ""
 "I can't read this lesson, so I can't answer questions about it. Please ask "
 "your instructor."
 msgstr ""
 "मैं यह पाठ पढ़ नहीं पा रहा हूँ, इसलिए इसके बारे में सवालों के जवाब नहीं दे "
 "सकता। कृपया अपने प्रशिक्षक से पूछें।"
+
+msgid "You can ask your instructor in Discussions."
+msgstr "आप चर्चाओं में अपने प्रशिक्षक से पूछ सकते हैं।"
+
+msgid "Send to support"
+msgstr "सहायता को भेजें"
+
+msgid "Sent. You get an email when support answers."
+msgstr "भेज दिया गया। सहायता के जवाब देने पर आपको ईमेल मिलेगा।"
 
 msgid "helpful must be true or false."
 msgstr "helpful का मान true या false होना चाहिए।"
@@ -299,6 +321,12 @@ msgstr "संदेश नहीं मिला।"
 
 msgid "Only an assistant answer can be rated."
 msgstr "केवल सहायक के उत्तर को रेट किया जा सकता है।"
+
+msgid "Choose a reason, and keep the note under 1000 characters."
+msgstr "कोई कारण चुनें, और नोट 1000 वर्णों से कम रखें।"
+
+msgid "Only an assistant answer can be flagged."
+msgstr "केवल सहायक के उत्तर को फ़्लैग किया जा सकता है।"
 
 msgid "Today"
 msgstr "आज"
@@ -315,20 +343,26 @@ msgstr "संदेश आवश्यक है।"
 msgid "Invalid message format."
 msgstr "अमान्य संदेश फ़ॉर्मैट।"
 
+msgid "Chat session not found."
+msgstr "चैट सत्र नहीं मिला।"
+
+msgid "There is no answer to try again."
+msgstr "फिर से प्रयास करने के लिए कोई उत्तर नहीं है।"
+
 msgid "Organization not found."
 msgstr "संगठन नहीं मिला।"
 
 msgid "Failed to create a new chat session."
 msgstr "नया चैट सत्र बनाने में विफल।"
 
-msgid "Chat session not found."
-msgstr "चैट सत्र नहीं मिला।"
-
 msgid ""
 "An error occurred while processing your request. Please try again later."
 msgstr ""
 "आपके अनुरोध को संसाधित करते समय एक त्रुटि हुई। कृपया बाद में पुनः प्रयास "
 "करें।"
+
+msgid "The request could not be sent. Please try again from the Support page."
+msgstr "अनुरोध भेजा नहीं जा सका। कृपया सहायता पेज से फिर से प्रयास करें।"
 
 msgid "An error occurred while creating the chat session."
 msgstr "चैट सत्र बनाते समय एक त्रुटि हुई।"

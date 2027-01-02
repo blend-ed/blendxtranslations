@@ -268,6 +268,9 @@ msgstr ""
 "Je suis désolé, une erreur s'est produite lors du traitement de votre "
 "demande. Veuillez réessayer plus tard."
 
+msgid "AI is turned off while your exam is running."
+msgstr "L’AI est désactivée pendant le déroulement de votre examen."
+
 msgid "A valid lesson is required."
 msgstr "Une leçon valide est requise."
 
@@ -280,6 +283,13 @@ msgstr "Cette leçon n'est pas disponible."
 msgid "The AI tutor is turned off for this course."
 msgstr "Le Tuteur AI est désactivé pour ce cours."
 
+msgid ""
+"The tutor is off while you take a graded quiz. It's back when you hand it "
+"in."
+msgstr ""
+"Le tuteur est désactivé pendant que vous passez un quiz noté. Il revient dès"
+" que vous l’avez rendu."
+
 msgid "Learning memory is not available."
 msgstr "La mémoire d'apprentissage n'est pas disponible."
 
@@ -291,12 +301,24 @@ msgstr ""
 "Les objectifs et les préférences doivent chacun être un texte de 1000 "
 "caractères au maximum."
 
+msgid "Choose one of the options."
+msgstr "Choisissez l’une des options."
+
 msgid ""
 "I can't read this lesson, so I can't answer questions about it. Please ask "
 "your instructor."
 msgstr ""
 "Je ne peux pas lire cette leçon et ne peux donc pas répondre aux questions à"
 " son sujet. Veuillez vous adresser à votre enseignant."
+
+msgid "You can ask your instructor in Discussions."
+msgstr "Vous pouvez interroger votre enseignant dans les discussions."
+
+msgid "Send to support"
+msgstr "Envoyer à l’assistance"
+
+msgid "Sent. You get an email when support answers."
+msgstr "Envoyé. Vous recevrez un e-mail quand l’assistance répondra."
 
 msgid "helpful must be true or false."
 msgstr "helpful doit valoir true ou false."
@@ -306,6 +328,13 @@ msgstr "Message introuvable."
 
 msgid "Only an assistant answer can be rated."
 msgstr "Seule une réponse de l'assistant peut être évaluée."
+
+msgid "Choose a reason, and keep the note under 1000 characters."
+msgstr ""
+"Choisissez une raison et limitez la remarque à moins de 1000 caractères."
+
+msgid "Only an assistant answer can be flagged."
+msgstr "Seule une réponse de l’assistant peut être signalée."
 
 msgid "Today"
 msgstr "Aujourd’hui"
@@ -322,20 +351,28 @@ msgstr "Le message est requis."
 msgid "Invalid message format."
 msgstr "Format de message non valide."
 
+msgid "Chat session not found."
+msgstr "Session de chat introuvable."
+
+msgid "There is no answer to try again."
+msgstr "Il n’y a aucune réponse à relancer."
+
 msgid "Organization not found."
 msgstr "Organisation introuvable."
 
 msgid "Failed to create a new chat session."
 msgstr "Échec de la création d'une nouvelle session de chat."
 
-msgid "Chat session not found."
-msgstr "Session de chat introuvable."
-
 msgid ""
 "An error occurred while processing your request. Please try again later."
 msgstr ""
 "Une erreur s'est produite lors du traitement de votre demande. Veuillez "
 "réessayer plus tard."
+
+msgid "The request could not be sent. Please try again from the Support page."
+msgstr ""
+"Impossible d’envoyer la demande. Veuillez réessayer depuis la page "
+"Assistance."
 
 msgid "An error occurred while creating the chat session."
 msgstr "Une erreur s'est produite lors de la création de la session de chat."

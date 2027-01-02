@@ -260,9 +260,11 @@ msgstr "複数フィールド"
 
 msgid ""
 "Choose 'None' if your JavaScript passes correct: true/false in "
-"submitInteraction()."
+"submitInteraction(). The browser then decides the grade, so a learner can "
+"change it: for work that counts, set the answer here."
 msgstr ""
-"JavaScriptがsubmitInteraction()でcorrect: true/falseを渡す場合は「なし」を選択してください。"
+"JavaScript が submitInteraction() で correct: true/false "
+"を渡す場合は「なし」を選んでください。その場合はブラウザーが成績を決めるため、学習者が変更できます。成績に反映される課題では、ここで正解を設定してください。"
 
 msgid "Correct Answer"
 msgstr "正解"

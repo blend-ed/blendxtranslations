@@ -271,6 +271,9 @@ msgstr ""
 "ക്ഷമിക്കണം, നിങ്ങളുടെ അഭ്യർത്ഥന പ്രോസസ്സ് ചെയ്യുമ്പോൾ എനിക്ക് ഒരു പിശക് "
 "നേരിട്ടു. ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
 
+msgid "AI is turned off while your exam is running."
+msgstr "നിങ്ങളുടെ പരീക്ഷ നടക്കുമ്പോൾ AI ഓഫ് ആയിരിക്കും."
+
 msgid "A valid lesson is required."
 msgstr "സാധുവായ ഒരു പാഠം ആവശ്യമാണ്."
 
@@ -283,6 +286,13 @@ msgstr "ഈ പാഠം ലഭ്യമല്ല."
 msgid "The AI tutor is turned off for this course."
 msgstr "ഈ കോഴ്സിന് AI ട്യൂട്ടർ ഓഫാക്കിയിരിക്കുന്നു."
 
+msgid ""
+"The tutor is off while you take a graded quiz. It's back when you hand it "
+"in."
+msgstr ""
+"നിങ്ങൾ ഗ്രേഡ് ചെയ്യുന്ന ക്വിസ് എഴുതുമ്പോൾ ട്യൂട്ടർ ഓഫ് ആയിരിക്കും. നിങ്ങൾ "
+"അത് സമർപ്പിച്ചാൽ തിരികെ വരും."
+
 msgid "Learning memory is not available."
 msgstr "പഠന മെമ്മറി ലഭ്യമല്ല."
 
@@ -294,6 +304,9 @@ msgstr ""
 "ലക്ഷ്യങ്ങളും മുൻഗണനകളും ഓരോന്നും പരമാവധി 1000 അക്ഷരങ്ങളുള്ള ടെക്സ്റ്റ് "
 "ആയിരിക്കണം."
 
+msgid "Choose one of the options."
+msgstr "ഓപ്ഷനുകളിലൊന്ന് തിരഞ്ഞെടുക്കുക."
+
 msgid ""
 "I can't read this lesson, so I can't answer questions about it. Please ask "
 "your instructor."
@@ -301,6 +314,15 @@ msgstr ""
 "എനിക്ക് ഈ പാഠം വായിക്കാൻ കഴിയുന്നില്ല, അതിനാൽ ഇതിനെക്കുറിച്ചുള്ള "
 "ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകാൻ കഴിയില്ല. ദയവായി നിങ്ങളുടെ ഇൻസ്ട്രക്ടറോട് "
 "ചോദിക്കുക."
+
+msgid "You can ask your instructor in Discussions."
+msgstr "നിങ്ങൾക്ക് ചർച്ചകളിൽ ഇൻസ്ട്രക്ടറോട് ചോദിക്കാം."
+
+msgid "Send to support"
+msgstr "സപ്പോർട്ടിന് അയയ്ക്കുക"
+
+msgid "Sent. You get an email when support answers."
+msgstr "അയച്ചു. സപ്പോർട്ട് മറുപടി നൽകുമ്പോൾ നിങ്ങൾക്ക് ഒരു ഇമെയിൽ ലഭിക്കും."
 
 msgid "helpful must be true or false."
 msgstr "helpful true അല്ലെങ്കിൽ false ആയിരിക്കണം."
@@ -310,6 +332,13 @@ msgstr "സന്ദേശം കണ്ടെത്തിയില്ല."
 
 msgid "Only an assistant answer can be rated."
 msgstr "അസിസ്റ്റന്റിന്റെ ഉത്തരം മാത്രമേ റേറ്റ് ചെയ്യാനാകൂ."
+
+msgid "Choose a reason, and keep the note under 1000 characters."
+msgstr ""
+"ഒരു കാരണം തിരഞ്ഞെടുക്കുക, കുറിപ്പ് 1000 പ്രതീകങ്ങളിൽ താഴെ നിലനിർത്തുക."
+
+msgid "Only an assistant answer can be flagged."
+msgstr "അസിസ്റ്റന്റിന്റെ ഉത്തരം മാത്രമേ ഫ്ലാഗ് ചെയ്യാനാകൂ."
 
 msgid "Today"
 msgstr "ഇന്ന്"
@@ -326,20 +355,28 @@ msgstr "സന്ദേശം ആവശ്യമാണ്."
 msgid "Invalid message format."
 msgstr "അസാധുവായ സന്ദേശ ഫോർമാറ്റ്."
 
+msgid "Chat session not found."
+msgstr "ചാറ്റ് സെഷൻ കണ്ടെത്തിയില്ല."
+
+msgid "There is no answer to try again."
+msgstr "വീണ്ടും ശ്രമിക്കാൻ ഉത്തരമില്ല."
+
 msgid "Organization not found."
 msgstr "സ്ഥാപനം കണ്ടെത്തിയില്ല."
 
 msgid "Failed to create a new chat session."
 msgstr "പുതിയ ചാറ്റ് സെഷൻ സൃഷ്ടിക്കാനായില്ല."
 
-msgid "Chat session not found."
-msgstr "ചാറ്റ് സെഷൻ കണ്ടെത്തിയില്ല."
-
 msgid ""
 "An error occurred while processing your request. Please try again later."
 msgstr ""
 "നിങ്ങളുടെ അഭ്യർത്ഥന പ്രോസസ്സ് ചെയ്യുമ്പോൾ ഒരു പിശക് സംഭവിച്ചു. ദയവായി "
 "പിന്നീട് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "The request could not be sent. Please try again from the Support page."
+msgstr ""
+"അഭ്യർത്ഥന അയയ്ക്കാനായില്ല. ദയവായി സപ്പോർട്ട് പേജിൽ നിന്ന് വീണ്ടും "
+"ശ്രമിക്കുക."
 
 msgid "An error occurred while creating the chat session."
 msgstr "ചാറ്റ് സെഷൻ സൃഷ്ടിക്കുമ്പോൾ ഒരു പിശക് സംഭവിച്ചു."

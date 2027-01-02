@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "{title} 제거",
   "pgn.Picker.searchPlaceholder": "찾다",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "{step}단계 하단",
+  "pgn.ProductTour.Checkpoint.close-tour": "닫기",
   "pgn.ProductTour.Checkpoint.page-index-text": "{totalSteps} 중 {step}",
   "pgn.ProductTour.Checkpoint.skip-tour": "둘러보기 건너뛰기",
   "pgn.ProductTour.Checkpoint.top-position-text": "{step}단계 상단",

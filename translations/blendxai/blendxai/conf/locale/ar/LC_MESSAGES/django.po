@@ -245,6 +245,9 @@ msgid ""
 msgstr ""
 "أعتذر، لكنني واجهت خطأ أثناء معالجة طلبك. يُرجى المحاولة مرة أخرى لاحقًا."
 
+msgid "AI is turned off while your exam is running."
+msgstr "AI متوقف أثناء امتحانك الجاري."
+
 msgid "A valid lesson is required."
 msgstr "يلزم درس صالح."
 
@@ -257,6 +260,12 @@ msgstr "هذا الدرس غير متاح."
 msgid "The AI tutor is turned off for this course."
 msgstr "المعلّم الذكي معطّل لهذا المساق."
 
+msgid ""
+"The tutor is off while you take a graded quiz. It's back when you hand it "
+"in."
+msgstr ""
+"المعلّم متوقف أثناء أدائك اختبارًا قصيرًا مقيّمًا. وسيعود عندما ترسل إجابتك."
+
 msgid "Learning memory is not available."
 msgstr "ذاكرة التعلّم غير متاحة."
 
@@ -266,12 +275,24 @@ msgstr "اختر ما إذا كانت الذاكرة مفعّلة."
 msgid "Goals and preferences must each be text of at most 1000 characters."
 msgstr "يجب أن تكون الأهداف والتفضيلات نصًا لا يتجاوز 1000 حرف لكل منهما."
 
+msgid "Choose one of the options."
+msgstr "اختر أحد الخيارات."
+
 msgid ""
 "I can't read this lesson, so I can't answer questions about it. Please ask "
 "your instructor."
 msgstr ""
 "لا يمكنني قراءة هذا الدرس، لذا لا يمكنني الإجابة عن الأسئلة المتعلقة به. "
 "يُرجى سؤال مدرّبك."
+
+msgid "You can ask your instructor in Discussions."
+msgstr "يمكنك أن تسأل مدرّبك في النقاشات."
+
+msgid "Send to support"
+msgstr "أرسل إلى الدعم"
+
+msgid "Sent. You get an email when support answers."
+msgstr "تم الإرسال. تصلك رسالة بريد إلكتروني عندما يرد الدعم."
 
 msgid "helpful must be true or false."
 msgstr "يجب أن تكون قيمة helpful إما true أو false."
@@ -281,6 +302,12 @@ msgstr "لم يتم العثور على الرسالة."
 
 msgid "Only an assistant answer can be rated."
 msgstr "لا يمكن تقييم إلا إجابات المساعد."
+
+msgid "Choose a reason, and keep the note under 1000 characters."
+msgstr "اختر سببًا، وأبقِ الملاحظة أقل من 1000 حرف."
+
+msgid "Only an assistant answer can be flagged."
+msgstr "لا يمكن الإبلاغ إلا عن إجابة المساعد."
 
 msgid "Today"
 msgstr "اليوم"
@@ -297,18 +324,24 @@ msgstr "الرسالة مطلوبة."
 msgid "Invalid message format."
 msgstr "صيغة الرسالة غير صالحة."
 
+msgid "Chat session not found."
+msgstr "لم يتم العثور على جلسة المحادثة."
+
+msgid "There is no answer to try again."
+msgstr "لا توجد إجابة لإعادة المحاولة."
+
 msgid "Organization not found."
 msgstr "لم يتم العثور على المؤسسة."
 
 msgid "Failed to create a new chat session."
 msgstr "فشل إنشاء جلسة محادثة جديدة."
 
-msgid "Chat session not found."
-msgstr "لم يتم العثور على جلسة المحادثة."
-
 msgid ""
 "An error occurred while processing your request. Please try again later."
 msgstr "حدث خطأ أثناء معالجة طلبك. يُرجى المحاولة مرة أخرى لاحقًا."
+
+msgid "The request could not be sent. Please try again from the Support page."
+msgstr "تعذّر إرسال الطلب. يُرجى المحاولة مرة أخرى من صفحة الدعم."
 
 msgid "An error occurred while creating the chat session."
 msgstr "حدث خطأ أثناء إنشاء جلسة المحادثة."

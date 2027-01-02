@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "أزل {title}",
   "pgn.Picker.searchPlaceholder": "ابحث",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "أسفل الخطوة {step}",
+  "pgn.ProductTour.Checkpoint.close-tour": "أغلِق",
   "pgn.ProductTour.Checkpoint.page-index-text": "{step} من {totalSteps}",
   "pgn.ProductTour.Checkpoint.skip-tour": "تخطَّ الجولة",
   "pgn.ProductTour.Checkpoint.top-position-text": "أعلى الخطوة {step}",

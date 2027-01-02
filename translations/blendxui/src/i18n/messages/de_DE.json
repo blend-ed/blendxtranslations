@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "{title} entfernen",
   "pgn.Picker.searchPlaceholder": "Suchen",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "Unterer Rand von Schritt {step}",
+  "pgn.ProductTour.Checkpoint.close-tour": "Schließen",
   "pgn.ProductTour.Checkpoint.page-index-text": "{step} von {totalSteps}",
   "pgn.ProductTour.Checkpoint.skip-tour": "Tour überspringen",
   "pgn.ProductTour.Checkpoint.top-position-text": "Oberer Rand von Schritt {step}",

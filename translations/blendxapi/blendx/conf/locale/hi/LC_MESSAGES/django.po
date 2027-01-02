@@ -87,41 +87,40 @@ msgstr ""
 "करना बंद कर देगा।"
 
 #. Translators: %(organisation)s is the organisation's name.
-msgid "Set your password for %(organisation)s"
-msgstr "%(organisation)s के लिए अपना पासवर्ड सेट करें"
+msgid "You’re invited to %(organisation)s"
+msgstr "आपको %(organisation)s में आमंत्रित किया गया है"
 
-msgid ""
-"An account was made for you at %(organisation)s. Choose your password to "
-"sign in."
-msgstr ""
-"%(organisation)s में आपके लिए एक खाता बनाया गया है। साइन इन करने के लिए अपना"
-" पासवर्ड चुनें।"
+msgid "Your account is ready. Choose a password to start learning."
+msgstr "आपका खाता तैयार है। सीखना शुरू करने के लिए पासवर्ड चुनें।"
 
-msgid "Choose your password"
-msgstr "अपना पासवर्ड चुनें"
+msgid "Choose a password"
+msgstr "पासवर्ड चुनें"
 
-msgid ""
-"The link works for %(days)s day and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgid_plural ""
-"The link works for %(days)s days and only once. If it stops working before "
-"you choose your password, ask an admin at %(organisation)s to send the link "
-"again."
-msgstr[0] ""
-"यह लिंक %(days)s दिन तक और केवल एक बार काम करता है। यदि पासवर्ड चुनने से "
-"पहले यह काम करना बंद कर दे, तो %(organisation)s के किसी व्यवस्थापक से लिंक "
-"दोबारा भेजने को कहें।"
-msgstr[1] ""
-"यह लिंक %(days)s दिन तक और केवल एक बार काम करता है। यदि पासवर्ड चुनने से "
-"पहले यह काम करना बंद कर दे, तो %(organisation)s के किसी व्यवस्थापक से लिंक "
-"दोबारा भेजने को कहें।"
+msgid "The link works for %(days)s day."
+msgid_plural "The link works for %(days)s days."
+msgstr[0] "लिंक %(days)s दिन तक काम करता है।"
+msgstr[1] "लिंक %(days)s दिन तक काम करता है।"
 
 msgid ""
 "You got this email because %(organisation)s made an account for %(email)s."
 msgstr ""
 "आपको यह ईमेल इसलिए मिला क्योंकि %(organisation)s ने %(email)s के लिए एक खाता"
 " बनाया।"
+
+msgid "New company signed up by itself: %(tenant)s"
+msgstr "नई कंपनी ने खुद साइन अप किया: %(tenant)s"
+
+msgid "%(tenant)s was opened in %(organisation)s without staff."
+msgstr "%(tenant)s को %(organisation)s में कर्मचारियों के बिना खोला गया।"
+
+msgid "It waits for you to activate it. Check who it is first."
+msgstr "यह आपके सक्रिय करने की प्रतीक्षा में है। पहले जाँचें कि यह कौन है।"
+
+msgid "It is active already. Check who it is."
+msgstr "यह पहले से सक्रिय है। जाँचें कि यह कौन है।"
+
+msgid "Company ID: %(id)s"
+msgstr "कंपनी ID: %(id)s"
 
 #. Translators: %(inviter)s is a person's name; %(role)s is the role's name in
 #. bold; %(course)s is the course's
@@ -581,6 +580,9 @@ msgstr "आपके {count} बैच में नियत तारीखे
 msgid "{actor} changed the due dates of {course}."
 msgstr "{actor} ने {course} की नियत तारीखें बदलीं।"
 
+msgid "Learner"
+msgstr "शिक्षार्थी"
+
 msgid "Certificate"
 msgstr "प्रमाणपत्र"
 
@@ -618,19 +620,39 @@ msgstr "तारीख"
 msgid "Verified"
 msgstr "सत्यापित"
 
-msgid "Certificate expired"
-msgstr "प्रमाणपत्र की अवधि समाप्त"
+msgid "Your certificates are ready"
+msgstr "आपके प्रमाणपत्र तैयार हैं"
 
-msgid "Your certificate has expired. Take the course again to renew it."
+#. Translators: {course} is the Course's title.
+msgid ""
+"The certificates of {course} are ready to download, as one ZIP file of PDFs."
 msgstr ""
-"आपके प्रमाणपत्र की अवधि समाप्त हो गई है। इसे नवीनीकृत करने के लिए पाठ्यक्रम "
-"फिर से करें।"
+"{course} के प्रमाणपत्र PDF की एक ZIP फ़ाइल के रूप में डाउनलोड के लिए तैयार "
+"हैं।"
 
-msgid "Your certificate has expired."
-msgstr "आपका प्रमाणपत्र समाप्त हो गया है।"
+msgid "Download the certificates"
+msgstr "प्रमाणपत्र डाउनलोड करें"
 
-msgid "Renew"
-msgstr "नवीनीकृत करें"
+msgid "Your certificate expired"
+msgstr "आपके प्रमाणपत्र की अवधि समाप्त हो गई"
+
+msgid "Your %(title)s certificate expired on %(date)s."
+msgstr "आपके %(title)s प्रमाणपत्र की अवधि %(date)s को समाप्त हो गई।"
+
+msgid "Open the course"
+msgstr "पाठ्यक्रम खोलें"
+
+msgid "View my certificate"
+msgstr "मेरा प्रमाणपत्र देखें"
+
+msgid "Issued by mistake"
+msgstr "गलती से जारी किया गया"
+
+msgid "Academic misconduct"
+msgstr "शैक्षणिक कदाचार"
+
+msgid "Identity couldn't be verified"
+msgstr "पहचान सत्यापित नहीं हो सकी"
 
 msgid "{name}, you earned a Program certificate!"
 msgstr "{name}, आपने एक कार्यक्रम प्रमाणपत्र अर्जित किया है!"
@@ -643,6 +665,51 @@ msgstr "प्रमाणपत्र ID"
 
 msgid "Date of issue"
 msgstr "जारी करने की तिथि"
+
+msgid "Your certificate expires in 30 days"
+msgstr "आपका प्रमाणपत्र 30 दिन में समाप्त होगा"
+
+msgid "Your certificate expires in 2 weeks"
+msgstr "आपका प्रमाणपत्र 2 सप्ताह में समाप्त होगा"
+
+msgid "Your certificate expires in 1 week"
+msgstr "आपका प्रमाणपत्र 1 सप्ताह में समाप्त होगा"
+
+msgid "Your certificate expires in 3 days"
+msgstr "आपका प्रमाणपत्र 3 दिन में समाप्त होगा"
+
+msgid "Your certificate expires in 2 days"
+msgstr "आपका प्रमाणपत्र 2 दिन में समाप्त होगा"
+
+msgid "Your certificate expires tomorrow"
+msgstr "आपका प्रमाणपत्र कल समाप्त होगा"
+
+msgid "Your certificate expires soon"
+msgstr "आपका प्रमाणपत्र जल्द समाप्त होगा"
+
+msgid "Your %(title)s certificate expires in 30 days"
+msgstr "आपका %(title)s प्रमाणपत्र 30 दिन में समाप्त होगा"
+
+msgid "Your %(title)s certificate expires in 2 weeks"
+msgstr "आपका %(title)s प्रमाणपत्र 2 सप्ताह में समाप्त होगा"
+
+msgid "Your %(title)s certificate expires in 1 week"
+msgstr "आपका %(title)s प्रमाणपत्र 1 सप्ताह में समाप्त होगा"
+
+msgid "Your %(title)s certificate expires in 3 days"
+msgstr "आपका %(title)s प्रमाणपत्र 3 दिन में समाप्त होगा"
+
+msgid "Your %(title)s certificate expires in 2 days"
+msgstr "आपका %(title)s प्रमाणपत्र 2 दिन में समाप्त होगा"
+
+msgid "Your %(title)s certificate expires tomorrow"
+msgstr "आपका %(title)s प्रमाणपत्र कल समाप्त होगा"
+
+msgid "Your %(title)s certificate expires soon"
+msgstr "आपका %(title)s प्रमाणपत्र जल्द समाप्त होगा"
+
+msgid "%(title)s. Expires %(date)s."
+msgstr "%(title)s। %(date)s को समाप्त होता है।"
 
 msgid "Invoice"
 msgstr "चालान"
@@ -772,11 +839,38 @@ msgstr ""
 msgid "Quote %(number)s from %(seller)s"
 msgstr "%(seller)s से कोटेशन %(number)s"
 
+msgid "Card"
+msgstr "कार्ड"
+
 msgid "card"
 msgstr "कार्ड"
 
+msgid "Online payment"
+msgstr "ऑनलाइन भुगतान"
+
+msgid "online payment"
+msgstr "ऑनलाइन भुगतान"
+
+msgid "Bank transfer"
+msgstr "बैंक ट्रांसफ़र"
+
 msgid "bank transfer"
 msgstr "बैंक ट्रांसफ़र"
+
+msgid "Cash"
+msgstr "नकद"
+
+msgid "cash"
+msgstr "नकद"
+
+msgid "Cheque"
+msgstr "चेक"
+
+msgid "cheque"
+msgstr "चेक"
+
+msgid "Account credit"
+msgstr "खाता क्रेडिट"
 
 msgid "account credit"
 msgstr "खाता क्रेडिट"
@@ -801,11 +895,26 @@ msgstr ""
 msgid "Your purchase"
 msgstr "आपकी खरीद"
 
-msgid "Subtotal"
-msgstr "उप-योग"
+msgid "Paid on"
+msgstr "भुगतान की तारीख"
+
+msgid "Item"
+msgstr "आइटम"
+
+msgid "Mode"
+msgstr "मोड"
+
+msgid "Price"
+msgstr "कीमत"
+
+msgid "Coupon"
+msgstr "कूपन"
 
 msgid "Discount"
 msgstr "छूट"
+
+msgid "Already paid"
+msgstr "पहले ही भुगतान किया गया"
 
 msgid "Tax (included)"
 msgstr "कर (शामिल)"
@@ -815,6 +924,21 @@ msgstr "कर"
 
 msgid "Total paid"
 msgstr "कुल भुगतान"
+
+msgid "Refunded"
+msgstr "धनवापसी की गई"
+
+msgid "Paid with"
+msgstr "भुगतान का तरीका"
+
+msgid "Receipt"
+msgstr "रसीद"
+
+msgid "Sold by"
+msgstr "विक्रेता"
+
+msgid "If the button doesn’t work, copy this link into your browser:"
+msgstr "अगर बटन काम न करे, तो यह लिंक अपने ब्राउज़र में कॉपी करें:"
 
 msgid "your purchase"
 msgstr "आपकी खरीद"
@@ -1421,6 +1545,13 @@ msgstr ""
 " बाँटने के लिए उसे बंद करें।"
 
 msgid ""
+"This topic has separate discussions for each group, and General doesn't. "
+"Give General separate discussions too, then remove the topic."
+msgstr ""
+"इस विषय में हर समूह के लिए अलग चर्चाएँ हैं, और “सामान्य” में नहीं। “सामान्य”"
+" को भी अलग चर्चाएँ दें, फिर विषय हटाएँ।"
+
+msgid ""
 "This course has no batch, so its discussions can't be separated per batch. "
 "Create a batch first."
 msgstr ""
@@ -1942,6 +2073,12 @@ msgstr ""
 msgid "This response already has a grade."
 msgstr "इस जवाब को पहले से ग्रेड मिल चुका है।"
 
+msgid "Someone else is grading this response."
+msgstr "कोई और इस उत्तर को ग्रेड दे रहा है।"
+
+msgid "This course has ended and its grades can no longer be changed."
+msgstr "यह पाठ्यक्रम खत्म हो चुका है और इसके ग्रेड अब बदले नहीं जा सकते।"
+
 msgid "This assessment hasn't opened yet."
 msgstr "यह आकलन अभी शुरू नहीं हुआ है।"
 
@@ -1986,6 +2123,9 @@ msgstr "इस पाठ्यक्रम की चर्चाओं मे�
 
 msgid "This certificate is already revoked."
 msgstr "यह प्रमाणपत्र पहले ही रद्द किया जा चुका है।"
+
+msgid "This certificate has no expiry date to be reminded of."
+msgstr "इस प्रमाणपत्र की कोई समाप्ति तारीख नहीं है, जिसके लिए याद दिलाया जाए।"
 
 msgid "This person is already on the course team."
 msgstr "यह व्यक्ति पहले से पाठ्यक्रम टीम में है।"
@@ -2267,6 +2407,14 @@ msgstr "उपस्थिति प्रमाणपत्र"
 msgid "Noted by"
 msgstr "द्वारा नोट किया गया"
 
+msgid "This certificate has expired"
+msgstr "इस प्रमाणपत्र की अवधि समाप्त हो गई है"
+
+msgid ""
+"The certificate for %(program)s expired on %(date)s. It is no longer valid."
+msgstr ""
+"%(program)s का प्रमाणपत्र %(date)s को समाप्त हो गया। यह अब मान्य नहीं है।"
+
 msgid "This certificate has been revoked"
 msgstr "यह प्रमाणपत्र रद्द कर दिया गया है"
 
@@ -2379,6 +2527,51 @@ msgstr ""
 "                    <div><span style=\"font-weight:600;\">%(course_name)s</span> पाठ्यक्रम</div>\n"
 "                    <div>ACSF स्तर 3 पर पूरा किया है।</div>"
 
+msgid "You’re invited to"
+msgstr "आपको यहाँ आमंत्रित किया गया है"
+
+msgid "You sign in with"
+msgstr "आप इससे साइन इन करते हैं"
+
+msgid "Courses"
+msgstr "पाठ्यक्रम"
+
+msgid "From your organization, or from the catalog"
+msgstr "आपके संगठन से, या सूची से"
+
+msgid "From your organization"
+msgstr "आपके संगठन से"
+
+msgid ""
+"You got this email because {{ org_name }} made an account for {{ "
+"email_address }}."
+msgstr ""
+"आपको यह ईमेल इसलिए मिला क्योंकि {{ org_name }} ने {{ email_address }} के लिए"
+" एक खाता बनाया।"
+
+msgid "You’re invited to {{ org_name }}"
+msgstr "आपको {{ org_name }} में आमंत्रित किया गया है"
+
+msgid "Open the link to finish creating your account."
+msgstr "अपना खाता बनाना पूरा करने के लिए लिंक खोलें।"
+
+msgid "Confirm your email"
+msgstr "अपने ईमेल की पुष्टि करें"
+
+msgid "Open the link to finish creating your account at {{ platform_name }}."
+msgstr "{{ platform_name }} पर अपना खाता बनाना पूरा करने के लिए लिंक खोलें।"
+
+msgid "Confirm my email"
+msgstr "मेरे ईमेल की पुष्टि करें"
+
+msgid "This link is for {{ email_address }}."
+msgstr "यह लिंक {{ email_address }} के लिए है।"
+
+msgid ""
+"You got this email because an account was created with {{ email_address }}."
+msgstr ""
+"आपको यह ईमेल इसलिए मिला क्योंकि {{ email_address }} से एक खाता बनाया गया था।"
+
 #. Translators: %(when)s is a date and time with its time zone, such as "17
 #. November 2026, 09:30 IST".
 msgid ""
@@ -2472,12 +2665,11 @@ msgid "Sent when a learner earns a course certificate."
 msgstr ""
 "तब भेजा जाता है जब कोई शिक्षार्थी पाठ्यक्रम प्रमाणपत्र अर्जित करता है।"
 
-msgid ""
-"Sent when a learner's certificate expires and their graded attempts are "
-"reset."
-msgstr ""
-"तब भेजा जाता है जब किसी शिक्षार्थी के प्रमाणपत्र की अवधि समाप्त होती है और "
-"उनके ग्रेड किए गए प्रयास रीसेट हो जाते हैं।"
+msgid "Certificate expired"
+msgstr "प्रमाणपत्र की अवधि समाप्त"
+
+msgid "Sent when a learner's certificate expires."
+msgstr "शिक्षार्थी का प्रमाणपत्र समाप्त होने पर भेजा जाता है।"
 
 msgid "Guest purchase — success"
 msgstr "अतिथि खरीद — सफल"
@@ -3052,6 +3244,20 @@ msgstr ""
 "तब भेजा जाता है जब किसी को पाठ्यक्रम की टीम में जोड़ा जाए, या ईमेल से "
 "आमंत्रित किया जाए और उस पते का खाता पहले से हो।"
 
+msgid "Certificate revoked"
+msgstr "प्रमाणपत्र रद्द किया गया"
+
+msgid "Sent when staff revoke a learner's certificate."
+msgstr ""
+"कर्मचारियों द्वारा शिक्षार्थी का प्रमाणपत्र रद्द किए जाने पर भेजा जाता है।"
+
+msgid "Certificate expires soon"
+msgstr "प्रमाणपत्र जल्द समाप्त होगा"
+
+msgid "Reminds a learner before their course certificate expires."
+msgstr ""
+"शिक्षार्थी को उसके पाठ्यक्रम प्रमाणपत्र की समाप्ति से पहले याद दिलाता है।"
+
 msgid "Essay assignment grade received"
 msgstr "निबंध असाइनमेंट का ग्रेड मिला"
 
@@ -3076,6 +3282,18 @@ msgid ""
 msgstr ""
 "किसी शिक्षार्थी ने ऐसे निबंध असाइनमेंट के लिए सबमिशन किया है जिसमें कर्मचारी"
 " द्वारा ग्रेडिंग का चरण है।"
+
+msgid "Your certificate for %(title)s was revoked."
+msgstr "%(title)s का आपका प्रमाणपत्र रद्द कर दिया गया।"
+
+msgid "Reason: %(reason)s."
+msgstr "कारण: %(reason)s।"
+
+msgid "Your results stay as they are."
+msgstr "आपके परिणाम वैसे ही रहते हैं।"
+
+msgid "Your %(title)s certificate was revoked"
+msgstr "आपका %(title)s प्रमाणपत्र रद्द कर दिया गया"
 
 #. Translators: {name} is the person who posted; {title} is the title of their
 #. new community post.
@@ -3128,11 +3346,20 @@ msgstr "गोपनीयता नीति और शर्तों के �
 msgid "Primary button (rendered)"
 msgstr "प्राथमिक बटन (रेंडर किया गया)"
 
+msgid "Comma before the mailing address, when there is one"
+msgstr "डाक पते से पहले कॉमा, जब पता मौजूद हो"
+
+msgid "Email settings link (rendered)"
+msgstr "ईमेल सेटिंग्स का लिंक (रेंडर किया गया)"
+
+msgid "Privacy policy and terms links on their own line (rendered)"
+msgstr "गोपनीयता नीति और शर्तों के लिंक अपनी अलग पंक्ति में (रेंडर किया गया)"
+
 msgid "Course Enrollment — Success"
 msgstr "पाठ्यक्रम नामांकन — सफल"
 
-msgid "You’ve been enrolled in {{ course_name }}"
-msgstr "आपका नामांकन {{ course_name }} में किया गया है"
+msgid "You’re enrolled in {{ course_name }}"
+msgstr "{{ course_name }} में आपका नामांकन हो गया है"
 
 msgid "Go to my course"
 msgstr "मेरे पाठ्यक्रम पर जाएँ"
@@ -3155,14 +3382,17 @@ msgstr "उन्हें यह ईमेल क्यों मिला"
 msgid "Course picture (rendered)"
 msgstr "पाठ्यक्रम का चित्र (रेंडर किया गया)"
 
-msgid "Open the course button (rendered)"
-msgstr "पाठ्यक्रम खोलने का बटन (रेंडर किया गया)"
+msgid "Go to my course button (rendered)"
+msgstr "“मेरे पाठ्यक्रम पर जाएँ” बटन (रेंडर किया गया)"
 
 msgid "Course dates and certificate (rendered)"
 msgstr "पाठ्यक्रम की तारीखें और प्रमाणपत्र (रेंडर किए गए)"
 
 msgid "Course link written out (rendered)"
 msgstr "पूरा लिखा हुआ पाठ्यक्रम लिंक (रेंडर किया गया)"
+
+msgid "Email settings link on its own line (rendered)"
+msgstr "ईमेल सेटिंग्स का लिंक अपनी अलग पंक्ति में (रेंडर किया गया)"
 
 msgid "Course Enrollment — Update"
 msgstr "पाठ्यक्रम नामांकन — अपडेट"
@@ -3179,31 +3409,76 @@ msgstr "प्रमाणपत्र अर्जित किया"
 msgid "Congratulations! You've earned your {{ course_name }} certificate"
 msgstr "बधाई हो! आपने अपना {{ course_name }} प्रमाणपत्र अर्जित कर लिया है"
 
-msgid "View my certificate"
-msgstr "मेरा प्रमाणपत्र देखें"
-
 msgid "Certificate URL"
 msgstr "प्रमाणपत्र URL"
+
+msgid "Final grade and that the certificate is ready"
+msgstr "अंतिम ग्रेड और यह कि प्रमाणपत्र तैयार है"
+
+msgid "View my certificate button (rendered)"
+msgstr "“मेरा प्रमाणपत्र देखें” बटन (रेंडर किया गया)"
+
+msgid "Certificate number and expiry date (rendered)"
+msgstr "प्रमाणपत्र संख्या और समाप्ति तारीख (रेंडर किया गया)"
+
+msgid "Certificate link written out (rendered)"
+msgstr "प्रमाणपत्र का लिंक पूरा लिखा हुआ (रेंडर किया गया)"
 
 msgid "Certificate Expired"
 msgstr "प्रमाणपत्र की अवधि समाप्त"
 
 msgid ""
-"Sent when a learner's certificate expires. Their graded attempts and scores "
-"for the course are reset at the same time, so the copy must say so."
+"Sent when a learner's certificate expires. Their attempts and scores for the"
+" course stay as they are."
 msgstr ""
-"तब भेजा जाता है जब किसी शिक्षार्थी के प्रमाणपत्र की अवधि समाप्त होती है। उसी"
-" समय पाठ्यक्रम के लिए उनके ग्रेड किए गए प्रयास और स्कोर रीसेट हो जाते हैं, "
-"इसलिए संदेश में यह बताया जाना चाहिए।"
+"शिक्षार्थी का प्रमाणपत्र समाप्त होने पर भेजा जाता है। पाठ्यक्रम के उनके "
+"प्रयास और स्कोर वैसे ही रहते हैं।"
 
 msgid "Your {{ course_name }} certificate has expired"
 msgstr "आपके {{ course_name }} प्रमाणपत्र की अवधि समाप्त हो गई है"
 
-msgid "Retake the assessments"
-msgstr "आकलन फिर से दें"
+msgid "Certificate page URL"
+msgstr "प्रमाणपत्र पेज का URL"
 
 msgid "Date the certificate expired"
 msgstr "प्रमाणपत्र की अवधि समाप्त होने की तारीख"
+
+msgid "Certificate Expires Soon"
+msgstr "प्रमाणपत्र जल्द समाप्त होगा"
+
+msgid ""
+"Reminds a learner 30, 14, 7, 3, 2 and 1 days before their course certificate"
+" expires, while certificate reminders are on."
+msgstr ""
+"प्रमाणपत्र के रिमाइंडर चालू होने पर, शिक्षार्थी को उसके पाठ्यक्रम प्रमाणपत्र"
+" की समाप्ति से 30, 14, 7, 3, 2 और 1 दिन पहले याद दिलाता है।"
+
+msgid "{{ expiring_heading }}"
+msgstr "{{ expiring_heading }}"
+
+msgid "Certificate expires in ..."
+msgstr "प्रमाणपत्र इतने समय में समाप्त होगा ..."
+
+msgid "Date the certificate expires"
+msgstr "प्रमाणपत्र की समाप्ति तारीख"
+
+msgid "Skip this time URL"
+msgstr "“इस बार छोड़ें” का URL"
+
+msgid "Certificate Revoked"
+msgstr "प्रमाणपत्र रद्द किया गया"
+
+msgid "Your {{ course_name }} certificate was revoked"
+msgstr "आपका {{ course_name }} प्रमाणपत्र रद्द कर दिया गया"
+
+msgid "Course, program or session name"
+msgstr "पाठ्यक्रम, कार्यक्रम या सत्र का नाम"
+
+msgid "The reason chosen; empty for Other (rendered)"
+msgstr "चुना गया कारण; “अन्य” के लिए खाली (रेंडर किया गया)"
+
+msgid "Course or certificate URL"
+msgstr "पाठ्यक्रम या प्रमाणपत्र का URL"
 
 msgid "Invitation — New User"
 msgstr "आमंत्रण — नया उपयोगकर्ता"
@@ -3265,9 +3540,6 @@ msgstr "उनका संदेश (रेंडर किया गया)"
 
 msgid "You're on the team of {{ course_name }}"
 msgstr "आप {{ course_name }} की टीम में हैं"
-
-msgid "Open the course"
-msgstr "पाठ्यक्रम खोलें"
 
 msgid "Who added them"
 msgstr "उन्हें किसने जोड़ा"
@@ -3366,8 +3638,17 @@ msgstr "भुगतान की तारीख"
 msgid "Lines and totals (rendered)"
 msgstr "पंक्तियाँ और योग (रेंडर किए गए)"
 
+msgid "Start learning button (rendered)"
+msgstr "“सीखना शुरू करें” बटन (रेंडर किया गया)"
+
+msgid "Learning link written out (rendered)"
+msgstr "सीखने का लिंक पूरा लिखा हुआ (रेंडर किया गया)"
+
 msgid "Who sold it (rendered)"
 msgstr "इसे किसने बेचा (रेंडर किया गया)"
+
+msgid "Subtotal"
+msgstr "उप-योग"
 
 msgid "Currency"
 msgstr "मुद्रा"
@@ -3760,12 +4041,12 @@ msgstr "क्लाइंट संगठन पेज लिंक"
 msgid "The course is open for you at {{ org_name }}."
 msgstr "{{ org_name }} में यह पाठ्यक्रम आपके लिए खुला है।"
 
-msgid "You’ve been enrolled in"
-msgstr "आपका नामांकन यहाँ किया गया है:"
+msgid "You’re enrolled in"
+msgstr "इसमें आपका नामांकन हो गया है"
 
 #. Translators: %(address)s is the learner's email address in bold.
-msgid "Your account is %(address)s. Sign in with this address."
-msgstr "आपका खाता %(address)s है। इसी पते से साइन इन करें।"
+msgid "This course is for %(address)s. Sign in with this address."
+msgstr "यह पाठ्यक्रम %(address)s के लिए है। इसी पते से साइन इन करें।"
 
 msgid "Your enrollment in {{ course_name }} changed"
 msgstr "{{ course_name }} में आपका नामांकन बदल गया"
@@ -3786,37 +4067,47 @@ msgid ""
 msgstr ""
 "आपको यह ईमेल इसलिए मिला क्योंकि {{ course_name }} में आपका नामांकन बदल गया।"
 
-msgid "You earned your {{ course_name }} certificate"
-msgstr "आपने अपना {{ course_name }} प्रमाणपत्र अर्जित किया"
+msgid "You’ve earned your certificate for"
+msgstr "आपने इसके लिए अपना प्रमाणपत्र अर्जित कर लिया है"
 
-#. Translators: %(course)s is the course's name in bold.
-msgid ""
-"Congratulations! You passed %(course)s at {{ org_name }} and earned its "
-"certificate. You can view it, download it and share it."
+msgid "You got this email because you passed {{ course_name }}."
 msgstr ""
-"बधाई हो! आपने {{ org_name }} पर %(course)s उत्तीर्ण किया और इसका प्रमाणपत्र "
-"अर्जित किया। आप इसे देख, डाउनलोड और साझा कर सकते हैं।"
+"आपको यह ईमेल इसलिए मिला क्योंकि आप {{ course_name }} में उत्तीर्ण हुए।"
 
-msgid "You got this email because you completed {{ course_name }}."
-msgstr "आपको यह ईमेल इसलिए मिला क्योंकि आपने {{ course_name }} पूरा किया।"
+#. Translators: {{ expired_on }} is a date.
+msgid "It expired on {{ expired_on }}."
+msgstr "इसकी अवधि {{ expired_on }} को समाप्त हुई।"
 
-#. Translators: %(course)s is the course's name in bold; {{ expired_on }} is a
-#. date.
-msgid ""
-"Your certificate for %(course)s at {{ org_name }} expired on {{ expired_on "
-"}}."
+msgid "You got this email because your {{ course_name }} certificate expired."
 msgstr ""
-"{{ org_name }} पर %(course)s के लिए आपके प्रमाणपत्र की अवधि {{ expired_on }}"
-" को समाप्त हो गई।"
+"आपको यह ईमेल इसलिए मिला क्योंकि आपके {{ course_name }} प्रमाणपत्र की अवधि "
+"समाप्त हो गई।"
+
+#. Translators: {{ expires_on }} is a date.
+msgid "It expires on {{ expires_on }}."
+msgstr "इसकी अवधि {{ expires_on }} को समाप्त होगी।"
+
+#. Translators: %(skip)s is the link "Skip this time".
+msgid "Don’t want these reminders? %(skip)s, and they stop."
+msgstr "ये रिमाइंडर नहीं चाहिए? %(skip)s, और ये बंद हो जाएँगे।"
+
+msgid "Skip this time"
+msgstr "इस बार छोड़ें"
 
 msgid ""
-"Your graded attempts and scores for the course were reset, so you can start "
-"fresh. Pass the assessments again and a new certificate is issued "
-"automatically."
+"You got this email because your {{ course_name }} certificate expires soon."
 msgstr ""
-"पाठ्यक्रम के लिए आपके ग्रेड किए गए प्रयास और स्कोर रीसेट कर दिए गए हैं, ताकि"
-" आप नए सिरे से शुरू कर सकें। आकलन फिर से उत्तीर्ण करें और नया प्रमाणपत्र "
-"स्वचालित रूप से जारी हो जाएगा।"
+"आपको यह ईमेल इसलिए मिला क्योंकि आपका {{ course_name }} प्रमाणपत्र जल्द "
+"समाप्त होगा।"
+
+#. Translators: %(course)s is the course's, program's or session's name in
+#. bold.
+msgid ""
+"Your certificate for %(course)s at {{ org_name }} was revoked. Anyone who "
+"checks it sees that it is no longer valid."
+msgstr ""
+"{{ org_name }} में %(course)s का आपका प्रमाणपत्र रद्द कर दिया गया। इसे "
+"जाँचने वाला कोई भी व्यक्ति देखेगा कि यह अब मान्य नहीं है।"
 
 msgid ""
 "You got this email because you held a certificate for {{ course_name }}."
@@ -3955,27 +4246,18 @@ msgstr ""
 "आपको यह ईमेल इसलिए मिला क्योंकि {{ email_address }} के लिए {{ org_name }} पर"
 " एक सीट का अनुरोध किया गया था।"
 
+msgid "Your payment went through. You can start learning now."
+msgstr "आपका भुगतान हो गया। अब आप सीखना शुरू कर सकते हैं।"
+
 msgid "Thanks for your purchase"
 msgstr "आपकी खरीद के लिए धन्यवाद"
 
-msgid "Hi {{ first_name }},"
-msgstr "नमस्ते {{ first_name }},"
+#. Translators: %(address)s is the learner's email address in bold.
+msgid "Your account is %(address)s. Sign in with this address."
+msgstr "आपका खाता %(address)s है। इसी पते से साइन इन करें।"
 
 msgid ""
-"Your payment to {{ org_name }} went through. Here is your receipt for order "
-"{{ order_number }}, paid on {{ order_date }}."
-msgstr ""
-"{{ org_name }} को आपका भुगतान हो गया। {{ order_date }} को भुगतान किए गए "
-"ऑर्डर {{ order_number }} की आपकी रसीद यहाँ है।"
-
-msgid ""
-"Paid by {{ payment_method }}. You're enrolled and can start learning now."
-msgstr ""
-"{{ payment_method }} से भुगतान किया गया। आपका नामांकन हो गया है और आप अभी "
-"सीखना शुरू कर सकते हैं।"
-
-msgid ""
-"You got this email because you bought {{ items }} on {{ platform_name }}."
+"You got this email because you bought {{ items }} at {{ platform_name }}."
 msgstr ""
 "आपको यह ईमेल इसलिए मिला क्योंकि आपने {{ platform_name }} पर {{ items }} "
 "खरीदा।"
@@ -4033,6 +4315,9 @@ msgid ""
 msgstr ""
 "आपको यह ईमेल इसलिए मिला क्योंकि यह {{ platform_name }} का क्रैश रिपोर्ट पता "
 "है।"
+
+msgid "Hi {{ first_name }},"
+msgstr "नमस्ते {{ first_name }},"
 
 msgid ""
 "Your order for {{ order_summary }} is confirmed, and {{ tenant_name }} now "
@@ -4271,9 +4556,6 @@ msgid ""
 "This invitation is for %(address)s. Sign in or register with this address."
 msgstr "यह आमंत्रण %(address)s के लिए है। इसी पते से साइन इन या रजिस्टर करें।"
 
-msgid "If the button doesn’t work, copy this link into your browser:"
-msgstr "अगर बटन काम न करे, तो यह लिंक अपने ब्राउज़र में कॉपी करें:"
-
 msgid ""
 "The link works until {{ expires_on }}. A newer invitation replaces this one."
 msgstr ""
@@ -4305,17 +4587,26 @@ msgstr "%(title)s में आपके पास एक सीट है। �
 msgid "Go to my program"
 msgstr "मेरे कार्यक्रम पर जाएँ"
 
-msgid "You've earned your %(title)s certificate"
-msgstr "आपने अपना %(title)s प्रमाणपत्र अर्जित कर लिया है"
+msgid "Your certificate is ready"
+msgstr "आपका प्रमाणपत्र तैयार है"
 
-msgid "Congratulations! You passed %(title)s and earned its certificate."
-msgstr "बधाई हो! आपने %(title)s उत्तीर्ण किया और इसका प्रमाणपत्र अर्जित किया।"
+msgid "%(title)s. See it on your profile."
+msgstr "%(title)s। इसे अपनी प्रोफ़ाइल पर देखें।"
+
+msgid "Your certificate is ready."
+msgstr "आपका प्रमाणपत्र तैयार है।"
+
+msgid "Expires"
+msgstr "समाप्ति"
 
 msgid "Self-paced, starts %(day)s"
 msgstr "अपनी गति, %(day)s को शुरू होगा"
 
 msgid "Self-paced"
 msgstr "अपनी गति"
+
+msgid "Self-paced, start any time"
+msgstr "स्व-गति, कभी भी शुरू करें"
 
 msgid "Instructor-paced"
 msgstr "प्रशिक्षक-निर्धारित गति"
@@ -4333,16 +4624,20 @@ msgstr ""
 "आपको यह ईमेल इसलिए मिला क्योंकि %(email)s ने %(organisation)s के एक "
 "पाठ्यक्रम में नामांकन किया है।"
 
-msgid "You got this email because %(organisation)s enrolled %(email)s."
+msgid ""
+"You got this email because %(organisation)s enrolled %(email)s in a course."
 msgstr ""
-"आपको यह ईमेल इसलिए मिला क्योंकि %(organisation)s ने %(email)s का नामांकन "
-"किया है।"
+"आपको यह ईमेल इसलिए मिला क्योंकि %(organisation)s ने %(email)s का किसी "
+"पाठ्यक्रम में नामांकन किया है।"
 
 msgid "The course"
 msgstr "पाठ्यक्रम"
 
 msgid "Yours when you pass the course"
 msgstr "पाठ्यक्रम उत्तीर्ण करने पर आपका होगा"
+
+msgid "Manage your email settings"
+msgstr "अपनी ईमेल सेटिंग्स प्रबंधित करें"
 
 msgid "You got this email because of your notification settings."
 msgstr "आपको यह ईमेल आपकी सूचना सेटिंग्स के कारण मिला।"
@@ -4725,6 +5020,12 @@ msgstr "आकलन स्कोर"
 
 msgid "Invited, not enrolled"
 msgstr "आमंत्रित, नामांकित नहीं"
+
+msgid "ORA summary"
+msgstr "ORA सारांश"
+
+msgid "Submission files archive"
+msgstr "सबमिशन फ़ाइल आर्काइव"
 
 #. Translators: {report} is the report's name.
 msgid "Your {report} report is ready"

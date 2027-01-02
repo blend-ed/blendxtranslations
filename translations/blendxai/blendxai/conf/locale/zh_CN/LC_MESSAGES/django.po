@@ -239,6 +239,9 @@ msgid ""
 "again later."
 msgstr "抱歉，处理您的请求时出错。请稍后重试。"
 
+msgid "AI is turned off while your exam is running."
+msgstr "考试进行期间 AI 处于关闭状态。"
+
 msgid "A valid lesson is required."
 msgstr "需要有效的课时。"
 
@@ -251,6 +254,11 @@ msgstr "此课时不可用。"
 msgid "The AI tutor is turned off for this course."
 msgstr "此课程的 AI 导师已关闭。"
 
+msgid ""
+"The tutor is off while you take a graded quiz. It's back when you hand it "
+"in."
+msgstr "参加计分测验时，导师处于关闭状态。提交后即可恢复使用。"
+
 msgid "Learning memory is not available."
 msgstr "学习记忆不可用。"
 
@@ -260,10 +268,22 @@ msgstr "选择是否启用记忆。"
 msgid "Goals and preferences must each be text of at most 1000 characters."
 msgstr "目标和偏好均须为不超过 1000 个字符的文本。"
 
+msgid "Choose one of the options."
+msgstr "请选择其中一个选项。"
+
 msgid ""
 "I can't read this lesson, so I can't answer questions about it. Please ask "
 "your instructor."
 msgstr "我无法读取此课时，因此无法回答与其相关的问题。请咨询您的讲师。"
+
+msgid "You can ask your instructor in Discussions."
+msgstr "您可以在讨论区向讲师提问。"
+
+msgid "Send to support"
+msgstr "发送给支持团队"
+
+msgid "Sent. You get an email when support answers."
+msgstr "已发送。支持团队回复后您会收到邮件。"
 
 msgid "helpful must be true or false."
 msgstr "helpful 必须为 true 或 false。"
@@ -273,6 +293,12 @@ msgstr "未找到消息。"
 
 msgid "Only an assistant answer can be rated."
 msgstr "只能对助手的回答进行评分。"
+
+msgid "Choose a reason, and keep the note under 1000 characters."
+msgstr "请选择原因，且备注不超过 1000 个字符。"
+
+msgid "Only an assistant answer can be flagged."
+msgstr "只能报告 AI 助手的回答。"
 
 msgid "Today"
 msgstr "今天"
@@ -289,18 +315,24 @@ msgstr "消息为必填项。"
 msgid "Invalid message format."
 msgstr "消息格式无效。"
 
+msgid "Chat session not found."
+msgstr "未找到聊天会话。"
+
+msgid "There is no answer to try again."
+msgstr "没有可重试的回答。"
+
 msgid "Organization not found."
 msgstr "未找到组织。"
 
 msgid "Failed to create a new chat session."
 msgstr "创建新聊天会话失败。"
 
-msgid "Chat session not found."
-msgstr "未找到聊天会话。"
-
 msgid ""
 "An error occurred while processing your request. Please try again later."
 msgstr "处理您的请求时出错。请稍后重试。"
+
+msgid "The request could not be sent. Please try again from the Support page."
+msgstr "无法发送请求。请在“支持”页面重试。"
 
 msgid "An error occurred while creating the chat session."
 msgstr "创建聊天会话时出错。"

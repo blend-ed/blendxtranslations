@@ -87,6 +87,7 @@
   "pgn.Picker.remove": "{title} ဖယ်ရှားရန်",
   "pgn.Picker.searchPlaceholder": "ရှာဖွေရန်",
   "pgn.ProductTour.Checkpoint.bottom-position-text": "အဆင့် {step} ၏ အောက်ခြေ",
+  "pgn.ProductTour.Checkpoint.close-tour": "ပိတ်ရန်",
   "pgn.ProductTour.Checkpoint.page-index-text": "{totalSteps} အနက် {step}",
   "pgn.ProductTour.Checkpoint.skip-tour": "လမ်းညွှန်ပြသမှုကို ကျော်ရန်",
   "pgn.ProductTour.Checkpoint.top-position-text": "အဆင့် {step} ၏ ထိပ်ပိုင်း",
